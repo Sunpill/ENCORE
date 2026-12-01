@@ -1,0 +1,2068 @@
+{
+  "status": "PASS",
+  "configuration": "DenseOn768 encoder, Tiptoe native transform: PCA-192, five signed bits, 2240 clusters, one probe, 20% duplication",
+  "metrics": {
+    "mrr_at10": 0.46063095238095236,
+    "ndcg_at10": 0.21663910906545952
+  },
+  "costs_per_query": {
+    "online_seconds": 0.2425234361675,
+    "token_seconds": 3.8945182899525,
+    "online_up_mib": 0.14838227033615112,
+    "online_down_mib": 0.53633131980896,
+    "token_up_mib": 32.384788513183594,
+    "token_down_mib": 7.777544021606445
+  },
+  "online_total_mib": 0.6847135901451111,
+  "token_total_mib": 40.16233253479004,
+  "server_hint_serialized_mib": 1098.13738155365,
+  "database_setup_seconds": 1588.248699518,
+  "transform": {
+    "s0": 354.0,
+    "t": 16.02702122643999,
+    "records_rms": 1.2972445728508701,
+    "clip_fraction": 0.0,
+    "variance_kept_by_192": 0.6435606898997365
+  },
+  "quality_plaintext_variants": {
+    "pca192_5bit_native_rms": {
+      "t": 16.02702122643999,
+      "rms": 1.2972445728508701,
+      "clip_fraction": 0.0,
+      "mrr_at10": 0.46063095238095236,
+      "ndcg_at10": 0.21663910906545955
+    },
+    "pca192_5bit_range_filling": {
+      "t": 8.866709729400146,
+      "rms": 2.3127420525313185,
+      "clip_fraction": 0.0002011218947744735,
+      "mrr_at10": 0.45748412698412694,
+      "ndcg_at10": 0.2212707379586682
+    },
+    "pca192_float": {
+      "mrr_at10": 0.4688918650793651,
+      "ndcg_at10": 0.2269163442142774
+    },
+    "full768_float_same_routing": {
+      "mrr_at10": 0.4995039682539683,
+      "ndcg_at10": 0.24526830794583618
+    }
+  },
+  "reference_768_4bit": {
+    "metrics": {
+      "mrr_at10": 0.2950535714285714,
+      "ndcg_at10": 0.3085714263479521
+    },
+    "costs": {
+      "online_seconds": 0.576282443675,
+      "token_seconds": 3.90567884213,
+      "online_up_mib": 0.3427547216415405,
+      "online_down_mib": 0.53633225440979,
+      "token_up_mib": 32.384788513183594,
+      "token_down_mib": 7.777544021606445
+    }
+  },
+  "per_query": [
+    {
+      "qid": "INEX_LD-2009022",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.2520649403266671
+    },
+    {
+      "qid": "INEX_LD-2009039",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.5235448327933641
+    },
+    {
+      "qid": "INEX_LD-2009053",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-2009061",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-2009062",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-2009063",
+      "mrr_at10": 0.125,
+      "ndcg_at10": 0.13305201013572898
+    },
+    {
+      "qid": "INEX_LD-2009074",
+      "mrr_at10": 0.5,
+      "ndcg_at10": 0.30587921524301603
+    },
+    {
+      "qid": "INEX_LD-2009115",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.5724841914871358
+    },
+    {
+      "qid": "INEX_LD-2010004",
+      "mrr_at10": 0.16666666666666666,
+      "ndcg_at10": 0.17673466814601568
+    },
+    {
+      "qid": "INEX_LD-2010014",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-2010019",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-2010020",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-2010037",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-2010043",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-2010057",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.5058990502438742
+    },
+    {
+      "qid": "INEX_LD-2010069",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-2010100",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-2010106",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-20120111",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.5693389556183401
+    },
+    {
+      "qid": "INEX_LD-20120121",
+      "mrr_at10": 0.5,
+      "ndcg_at10": 0.08879873949105598
+    },
+    {
+      "qid": "INEX_LD-20120122",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-20120131",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.6470669440417359
+    },
+    {
+      "qid": "INEX_LD-20120211",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.55502294157452
+    },
+    {
+      "qid": "INEX_LD-20120221",
+      "mrr_at10": 0.5,
+      "ndcg_at10": 0.14082879395484593
+    },
+    {
+      "qid": "INEX_LD-20120231",
+      "mrr_at10": 0.2,
+      "ndcg_at10": 0.06978419164318803
+    },
+    {
+      "qid": "INEX_LD-20120232",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.3665291225682145
+    },
+    {
+      "qid": "INEX_LD-20120311",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.11768826558093261
+    },
+    {
+      "qid": "INEX_LD-20120312",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.4890888047984298
+    },
+    {
+      "qid": "INEX_LD-20120321",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.5130692525936895
+    },
+    {
+      "qid": "INEX_LD-20120331",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.6048090120151519
+    },
+    {
+      "qid": "INEX_LD-20120332",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.856624469892365
+    },
+    {
+      "qid": "INEX_LD-20120411",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.3416278824032591
+    },
+    {
+      "qid": "INEX_LD-20120412",
+      "mrr_at10": 0.5,
+      "ndcg_at10": 0.17759747898211195
+    },
+    {
+      "qid": "INEX_LD-20120421",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-20120422",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-20120431",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-20120511",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.3340514446642156
+    },
+    {
+      "qid": "INEX_LD-20120512",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.711534332709872
+    },
+    {
+      "qid": "INEX_LD-20120521",
+      "mrr_at10": 0.25,
+      "ndcg_at10": 0.2654510097534233
+    },
+    {
+      "qid": "INEX_LD-20120522",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.2732469817421752
+    },
+    {
+      "qid": "INEX_LD-20120531",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-20120532",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-2012301",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.41966500663677697
+    },
+    {
+      "qid": "INEX_LD-2012303",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.46927872602275644
+    },
+    {
+      "qid": "INEX_LD-2012305",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.6020521034564038
+    },
+    {
+      "qid": "INEX_LD-2012309",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-2012311",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.30708026742387173
+    },
+    {
+      "qid": "INEX_LD-2012313",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.4711217773173437
+    },
+    {
+      "qid": "INEX_LD-2012315",
+      "mrr_at10": 0.3333333333333333,
+      "ndcg_at10": 0.23570626668600975
+    },
+    {
+      "qid": "INEX_LD-2012317",
+      "mrr_at10": 0.5,
+      "ndcg_at10": 0.4030302838010049
+    },
+    {
+      "qid": "INEX_LD-2012318",
+      "mrr_at10": 0.5,
+      "ndcg_at10": 0.19092086617893467
+    },
+    {
+      "qid": "INEX_LD-2012319",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-2012321",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-2012323",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.542073954210509
+    },
+    {
+      "qid": "INEX_LD-2012325",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-2012327",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-2012329",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.4097413894440761
+    },
+    {
+      "qid": "INEX_LD-2012331",
+      "mrr_at10": 0.5,
+      "ndcg_at10": 0.21398626473452756
+    },
+    {
+      "qid": "INEX_LD-2012333",
+      "mrr_at10": 0.25,
+      "ndcg_at10": 0.07768953695765952
+    },
+    {
+      "qid": "INEX_LD-2012335",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-2012337",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.4371994911049732
+    },
+    {
+      "qid": "INEX_LD-2012339",
+      "mrr_at10": 0.1,
+      "ndcg_at10": 0.06794340091829075
+    },
+    {
+      "qid": "INEX_LD-2012341",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-2012345",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-2012349",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-2012353",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-2012354",
+      "mrr_at10": 0.25,
+      "ndcg_at10": 0.04739418218477539
+    },
+    {
+      "qid": "INEX_LD-2012355",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-2012357",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-2012359",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-2012361",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-2012365",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-2012367",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.43089865353945916
+    },
+    {
+      "qid": "INEX_LD-2012369",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-2012371",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-2012372",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-2012373",
+      "mrr_at10": 0.5,
+      "ndcg_at10": 0.3354350434265105
+    },
+    {
+      "qid": "INEX_LD-2012377",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-2012381",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-2012383",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-2012385",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-2012387",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-2012389",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_LD-2012390",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_XER-106",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.4801194638202051
+    },
+    {
+      "qid": "INEX_XER-108",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.3589542101716347
+    },
+    {
+      "qid": "INEX_XER-109",
+      "mrr_at10": 0.16666666666666666,
+      "ndcg_at10": 0.11020866307815119
+    },
+    {
+      "qid": "INEX_XER-110",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_XER-113",
+      "mrr_at10": 0.5,
+      "ndcg_at10": 0.2051166673279436
+    },
+    {
+      "qid": "INEX_XER-114",
+      "mrr_at10": 0.3333333333333333,
+      "ndcg_at10": 0.43345434987023396
+    },
+    {
+      "qid": "INEX_XER-115",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.5749267221005578
+    },
+    {
+      "qid": "INEX_XER-116",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_XER-117",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.22009176629808017
+    },
+    {
+      "qid": "INEX_XER-118",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.3466905247671068
+    },
+    {
+      "qid": "INEX_XER-119",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.4658230948382866
+    },
+    {
+      "qid": "INEX_XER-121",
+      "mrr_at10": 0.5,
+      "ndcg_at10": 0.11785811109683524
+    },
+    {
+      "qid": "INEX_XER-122",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_XER-123",
+      "mrr_at10": 0.5,
+      "ndcg_at10": 0.15905431817566307
+    },
+    {
+      "qid": "INEX_XER-124",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.5197075636615259
+    },
+    {
+      "qid": "INEX_XER-127",
+      "mrr_at10": 0.5,
+      "ndcg_at10": 0.3030820301798826
+    },
+    {
+      "qid": "INEX_XER-128",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_XER-129",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.5912781081978635
+    },
+    {
+      "qid": "INEX_XER-130",
+      "mrr_at10": 0.5,
+      "ndcg_at10": 0.3125291152215463
+    },
+    {
+      "qid": "INEX_XER-132",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_XER-133",
+      "mrr_at10": 0.5,
+      "ndcg_at10": 0.14044075052559077
+    },
+    {
+      "qid": "INEX_XER-134",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.30393126859711467
+    },
+    {
+      "qid": "INEX_XER-135",
+      "mrr_at10": 0.2,
+      "ndcg_at10": 0.12434225213095865
+    },
+    {
+      "qid": "INEX_XER-136",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.5520789737085258
+    },
+    {
+      "qid": "INEX_XER-138",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_XER-139",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.3946973044336933
+    },
+    {
+      "qid": "INEX_XER-140",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.6974789857676416
+    },
+    {
+      "qid": "INEX_XER-141",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.6732054161605361
+    },
+    {
+      "qid": "INEX_XER-143",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_XER-144",
+      "mrr_at10": 0.16666666666666666,
+      "ndcg_at10": 0.039199134489337664
+    },
+    {
+      "qid": "INEX_XER-147",
+      "mrr_at10": 0.1,
+      "ndcg_at10": 0.06362078819895171
+    },
+    {
+      "qid": "INEX_XER-60",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.2615385214652794
+    },
+    {
+      "qid": "INEX_XER-62",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.3436966913921454
+    },
+    {
+      "qid": "INEX_XER-63",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.4109629331928776
+    },
+    {
+      "qid": "INEX_XER-64",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_XER-65",
+      "mrr_at10": 0.25,
+      "ndcg_at10": 0.09478836436955078
+    },
+    {
+      "qid": "INEX_XER-67",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.6691255538181726
+    },
+    {
+      "qid": "INEX_XER-72",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.11004588314904008
+    },
+    {
+      "qid": "INEX_XER-74",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_XER-79",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_XER-81",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_XER-86",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.3565998166610882
+    },
+    {
+      "qid": "INEX_XER-87",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.390585293559173
+    },
+    {
+      "qid": "INEX_XER-88",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.22009176629808017
+    },
+    {
+      "qid": "INEX_XER-91",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.3589542101716347
+    },
+    {
+      "qid": "INEX_XER-94",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.28952298823485745
+    },
+    {
+      "qid": "INEX_XER-95",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.30186245960822833
+    },
+    {
+      "qid": "INEX_XER-96",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.2869861697332982
+    },
+    {
+      "qid": "INEX_XER-98",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "INEX_XER-99",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_te-1",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.6569631336505852
+    },
+    {
+      "qid": "QALD2_te-100",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_te-11",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_te-12",
+      "mrr_at10": 0.25,
+      "ndcg_at10": 0.2080973865467772
+    },
+    {
+      "qid": "QALD2_te-13",
+      "mrr_at10": 0.125,
+      "ndcg_at10": 0.04439936974552799
+    },
+    {
+      "qid": "QALD2_te-14",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.2814853444092611
+    },
+    {
+      "qid": "QALD2_te-17",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_te-2",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_te-21",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_te-22",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.6080216477298278
+    },
+    {
+      "qid": "QALD2_te-24",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.23230604393401819
+    },
+    {
+      "qid": "QALD2_te-25",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_te-27",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_te-28",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.28952298823485745
+    },
+    {
+      "qid": "QALD2_te-3",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.6505917897993546
+    },
+    {
+      "qid": "QALD2_te-31",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_te-33",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_te-35",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_te-39",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.5022037311331263
+    },
+    {
+      "qid": "QALD2_te-40",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.398684348074683
+    },
+    {
+      "qid": "QALD2_te-42",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_te-43",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.5877029794608291
+    },
+    {
+      "qid": "QALD2_te-44",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_te-45",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_te-46",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_te-48",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_te-49",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.6387878864795979
+    },
+    {
+      "qid": "QALD2_te-5",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_te-51",
+      "mrr_at10": 0.3333333333333333,
+      "ndcg_at10": 0.17010317160287539
+    },
+    {
+      "qid": "QALD2_te-53",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_te-55",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.16078413422405044
+    },
+    {
+      "qid": "QALD2_te-57",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.7202586417369671
+    },
+    {
+      "qid": "QALD2_te-58",
+      "mrr_at10": 0.3333333333333333,
+      "ndcg_at10": 0.1403860944330722
+    },
+    {
+      "qid": "QALD2_te-59",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_te-6",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_te-60",
+      "mrr_at10": 0.3333333333333333,
+      "ndcg_at10": 0.4311942596204002
+    },
+    {
+      "qid": "QALD2_te-63",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.4491369470507399
+    },
+    {
+      "qid": "QALD2_te-64",
+      "mrr_at10": 0.25,
+      "ndcg_at10": 0.0489513437202143
+    },
+    {
+      "qid": "QALD2_te-65",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_te-66",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_te-67",
+      "mrr_at10": 0.5,
+      "ndcg_at10": 0.15048880767085435
+    },
+    {
+      "qid": "QALD2_te-72",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_te-75",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_te-76",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.4770382338730848
+    },
+    {
+      "qid": "QALD2_te-77",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.1803895185407797
+    },
+    {
+      "qid": "QALD2_te-8",
+      "mrr_at10": 0.5,
+      "ndcg_at10": 0.0945285466658181
+    },
+    {
+      "qid": "QALD2_te-80",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_te-81",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_te-82",
+      "mrr_at10": 0.25,
+      "ndcg_at10": 0.04739418218477539
+    },
+    {
+      "qid": "QALD2_te-84",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.2346921745249383
+    },
+    {
+      "qid": "QALD2_te-88",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.4346298575932762
+    },
+    {
+      "qid": "QALD2_te-89",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_te-9",
+      "mrr_at10": 0.5,
+      "ndcg_at10": 0.2440367600723904
+    },
+    {
+      "qid": "QALD2_te-90",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.7601875334318685
+    },
+    {
+      "qid": "QALD2_te-91",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.5440011518047928
+    },
+    {
+      "qid": "QALD2_te-92",
+      "mrr_at10": 0.2,
+      "ndcg_at10": 0.08514311764162098
+    },
+    {
+      "qid": "QALD2_te-93",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.30523488393970116
+    },
+    {
+      "qid": "QALD2_te-95",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.6387878864795979
+    },
+    {
+      "qid": "QALD2_te-97",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.5693100238390901
+    },
+    {
+      "qid": "QALD2_te-98",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_te-99",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.3239134396887189
+    },
+    {
+      "qid": "QALD2_tr-1",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.5490741901540191
+    },
+    {
+      "qid": "QALD2_tr-10",
+      "mrr_at10": 0.25,
+      "ndcg_at10": 0.1584652550904766
+    },
+    {
+      "qid": "QALD2_tr-11",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_tr-13",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_tr-15",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.35185668051157637
+    },
+    {
+      "qid": "QALD2_tr-16",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_tr-17",
+      "mrr_at10": 0.25,
+      "ndcg_at10": 0.12981390244129512
+    },
+    {
+      "qid": "QALD2_tr-18",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_tr-21",
+      "mrr_at10": 0.3333333333333333,
+      "ndcg_at10": 0.07830333259355116
+    },
+    {
+      "qid": "QALD2_tr-24",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.1803895185407797
+    },
+    {
+      "qid": "QALD2_tr-25",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.8398625486866789
+    },
+    {
+      "qid": "QALD2_tr-26",
+      "mrr_at10": 0.5,
+      "ndcg_at10": 0.3157104641393756
+    },
+    {
+      "qid": "QALD2_tr-28",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.39194011199415285
+    },
+    {
+      "qid": "QALD2_tr-29",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_tr-3",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.6131471927654584
+    },
+    {
+      "qid": "QALD2_tr-30",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_tr-31",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.18979187714092388
+    },
+    {
+      "qid": "QALD2_tr-32",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.2489083270225946
+    },
+    {
+      "qid": "QALD2_tr-34",
+      "mrr_at10": 0.3333333333333333,
+      "ndcg_at10": 0.11004588314904008
+    },
+    {
+      "qid": "QALD2_tr-35",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_tr-36",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.30260241349881345
+    },
+    {
+      "qid": "QALD2_tr-38",
+      "mrr_at10": 0.3333333333333333,
+      "ndcg_at10": 0.11615302196700909
+    },
+    {
+      "qid": "QALD2_tr-4",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.3937481555797838
+    },
+    {
+      "qid": "QALD2_tr-40",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.4645957826173887
+    },
+    {
+      "qid": "QALD2_tr-41",
+      "mrr_at10": 0.5,
+      "ndcg_at10": 0.4263071706467819
+    },
+    {
+      "qid": "QALD2_tr-42",
+      "mrr_at10": 0.5,
+      "ndcg_at10": 0.3282196699080066
+    },
+    {
+      "qid": "QALD2_tr-43",
+      "mrr_at10": 0.5,
+      "ndcg_at10": 0.3139105947591292
+    },
+    {
+      "qid": "QALD2_tr-45",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.5468475389409839
+    },
+    {
+      "qid": "QALD2_tr-47",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.3338909958444282
+    },
+    {
+      "qid": "QALD2_tr-49",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.3628869103342175
+    },
+    {
+      "qid": "QALD2_tr-50",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_tr-51",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_tr-52",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_tr-53",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_tr-54",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.5615443777322888
+    },
+    {
+      "qid": "QALD2_tr-55",
+      "mrr_at10": 0.2,
+      "ndcg_at10": 0.16483672506293193
+    },
+    {
+      "qid": "QALD2_tr-57",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.36755205679606634
+    },
+    {
+      "qid": "QALD2_tr-58",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_tr-59",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_tr-6",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_tr-61",
+      "mrr_at10": 0.25,
+      "ndcg_at10": 0.09766480928205289
+    },
+    {
+      "qid": "QALD2_tr-62",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.6421755823489528
+    },
+    {
+      "qid": "QALD2_tr-64",
+      "mrr_at10": 0.3333333333333333,
+      "ndcg_at10": 0.05502294157452004
+    },
+    {
+      "qid": "QALD2_tr-65",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_tr-68",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_tr-69",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_tr-70",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.47585877832649226
+    },
+    {
+      "qid": "QALD2_tr-71",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.3903800499921017
+    },
+    {
+      "qid": "QALD2_tr-74",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_tr-75",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_tr-77",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_tr-78",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.17947710508581735
+    },
+    {
+      "qid": "QALD2_tr-79",
+      "mrr_at10": 0.3333333333333333,
+      "ndcg_at10": 0.3546300885153349
+    },
+    {
+      "qid": "QALD2_tr-8",
+      "mrr_at10": 0.3333333333333333,
+      "ndcg_at10": 0.12485350142749295
+    },
+    {
+      "qid": "QALD2_tr-80",
+      "mrr_at10": 0.14285714285714285,
+      "ndcg_at10": 0.1590127446243616
+    },
+    {
+      "qid": "QALD2_tr-81",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.21071055051685958
+    },
+    {
+      "qid": "QALD2_tr-82",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_tr-83",
+      "mrr_at10": 0.3333333333333333,
+      "ndcg_at10": 0.05502294157452004
+    },
+    {
+      "qid": "QALD2_tr-84",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.5166154514935443
+    },
+    {
+      "qid": "QALD2_tr-85",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.7780158492147935
+    },
+    {
+      "qid": "QALD2_tr-87",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_tr-89",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.5566787590452547
+    },
+    {
+      "qid": "QALD2_tr-9",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "QALD2_tr-91",
+      "mrr_at10": 0.2,
+      "ndcg_at10": 0.08514311764162098
+    },
+    {
+      "qid": "SemSearch_ES-1",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.24051935805437294
+    },
+    {
+      "qid": "SemSearch_ES-10",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-100",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-101",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-102",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-104",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.7780158492147935
+    },
+    {
+      "qid": "SemSearch_ES-106",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-107",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-108",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-11",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-111",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-114",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-115",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-118",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.30190255404928124
+    },
+    {
+      "qid": "SemSearch_ES-119",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.22009176629808017
+    },
+    {
+      "qid": "SemSearch_ES-120",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.5615443777322888
+    },
+    {
+      "qid": "SemSearch_ES-123",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-124",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-125",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-127",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-128",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.6131471927654584
+    },
+    {
+      "qid": "SemSearch_ES-129",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-13",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-130",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.5615443777322888
+    },
+    {
+      "qid": "SemSearch_ES-132",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-135",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-136",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.5065267082131061
+    },
+    {
+      "qid": "SemSearch_ES-139",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-14",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-15",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-16",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.3703761900349659
+    },
+    {
+      "qid": "SemSearch_ES-17",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.4601600123469537
+    },
+    {
+      "qid": "SemSearch_ES-18",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.9455026032023701
+    },
+    {
+      "qid": "SemSearch_ES-19",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-2",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-20",
+      "mrr_at10": 0.2,
+      "ndcg_at10": 0.08514311764162098
+    },
+    {
+      "qid": "SemSearch_ES-21",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-23",
+      "mrr_at10": 0.3333333333333333,
+      "ndcg_at10": 0.48256996733484653
+    },
+    {
+      "qid": "SemSearch_ES-24",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.1803895185407797
+    },
+    {
+      "qid": "SemSearch_ES-25",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-26",
+      "mrr_at10": 0.5,
+      "ndcg_at10": 0.18359730612299605
+    },
+    {
+      "qid": "SemSearch_ES-29",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-3",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.6131471927654584
+    },
+    {
+      "qid": "SemSearch_ES-30",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-32",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 1.0
+    },
+    {
+      "qid": "SemSearch_ES-33",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.5185018354914179
+    },
+    {
+      "qid": "SemSearch_ES-36",
+      "mrr_at10": 0.5,
+      "ndcg_at10": 0.3217513983974337
+    },
+    {
+      "qid": "SemSearch_ES-38",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.398684348074683
+    },
+    {
+      "qid": "SemSearch_ES-39",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.6387878864795979
+    },
+    {
+      "qid": "SemSearch_ES-4",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.5508596748847981
+    },
+    {
+      "qid": "SemSearch_ES-41",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.49286264928807944
+    },
+    {
+      "qid": "SemSearch_ES-45",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-47",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.3239134396887189
+    },
+    {
+      "qid": "SemSearch_ES-49",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-5",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-50",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-52",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.482047062904415
+    },
+    {
+      "qid": "SemSearch_ES-56",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.7815061854158577
+    },
+    {
+      "qid": "SemSearch_ES-58",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.6387878864795979
+    },
+    {
+      "qid": "SemSearch_ES-59",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.6824663776358925
+    },
+    {
+      "qid": "SemSearch_ES-6",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.403757813041132
+    },
+    {
+      "qid": "SemSearch_ES-60",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-61",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-7",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.45749139526970894
+    },
+    {
+      "qid": "SemSearch_ES-71",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.7388474278097739
+    },
+    {
+      "qid": "SemSearch_ES-72",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.6131471927654584
+    },
+    {
+      "qid": "SemSearch_ES-74",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-75",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-76",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-77",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-78",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 1.0
+    },
+    {
+      "qid": "SemSearch_ES-80",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-82",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.6867153673215032
+    },
+    {
+      "qid": "SemSearch_ES-83",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-84",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-85",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-86",
+      "mrr_at10": 0.5,
+      "ndcg_at10": 0.2960819109658652
+    },
+    {
+      "qid": "SemSearch_ES-88",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.4709099311043575
+    },
+    {
+      "qid": "SemSearch_ES-89",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.22954141169568654
+    },
+    {
+      "qid": "SemSearch_ES-9",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.7386919056633241
+    },
+    {
+      "qid": "SemSearch_ES-90",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-91",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.24435274837880966
+    },
+    {
+      "qid": "SemSearch_ES-95",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-96",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-97",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_ES-98",
+      "mrr_at10": 0.3333333333333333,
+      "ndcg_at10": 0.06673768929853467
+    },
+    {
+      "qid": "SemSearch_LS-1",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.6367230969248906
+    },
+    {
+      "qid": "SemSearch_LS-10",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_LS-11",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.6511539278431719
+    },
+    {
+      "qid": "SemSearch_LS-12",
+      "mrr_at10": 0.3333333333333333,
+      "ndcg_at10": 0.18453945115836204
+    },
+    {
+      "qid": "SemSearch_LS-13",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.6092336091033367
+    },
+    {
+      "qid": "SemSearch_LS-14",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.2881074615119323
+    },
+    {
+      "qid": "SemSearch_LS-16",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.8649816397829796
+    },
+    {
+      "qid": "SemSearch_LS-18",
+      "mrr_at10": 0.5,
+      "ndcg_at10": 0.4030302838010049
+    },
+    {
+      "qid": "SemSearch_LS-2",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.44149883260375705
+    },
+    {
+      "qid": "SemSearch_LS-20",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.20135724184377266
+    },
+    {
+      "qid": "SemSearch_LS-21",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_LS-22",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.13347537859706934
+    },
+    {
+      "qid": "SemSearch_LS-24",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_LS-25",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_LS-26",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_LS-29",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.33522605909750025
+    },
+    {
+      "qid": "SemSearch_LS-3",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.4272012535939512
+    },
+    {
+      "qid": "SemSearch_LS-30",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_LS-31",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.3969200289318882
+    },
+    {
+      "qid": "SemSearch_LS-32",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_LS-33",
+      "mrr_at10": 0.3333333333333333,
+      "ndcg_at10": 0.05502294157452004
+    },
+    {
+      "qid": "SemSearch_LS-34",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.11366150026645364
+    },
+    {
+      "qid": "SemSearch_LS-35",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.5274519187553056
+    },
+    {
+      "qid": "SemSearch_LS-36",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.48330591477533713
+    },
+    {
+      "qid": "SemSearch_LS-37",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.4597310979308185
+    },
+    {
+      "qid": "SemSearch_LS-38",
+      "mrr_at10": 0.1,
+      "ndcg_at10": 0.054862156002287076
+    },
+    {
+      "qid": "SemSearch_LS-39",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.5111606372204397
+    },
+    {
+      "qid": "SemSearch_LS-4",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.6210583149387774
+    },
+    {
+      "qid": "SemSearch_LS-41",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_LS-42",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.6975780666107746
+    },
+    {
+      "qid": "SemSearch_LS-43",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_LS-44",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.3511643449202447
+    },
+    {
+      "qid": "SemSearch_LS-46",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_LS-49",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.42477821262980126
+    },
+    {
+      "qid": "SemSearch_LS-50",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "SemSearch_LS-6",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.29319111096161155
+    },
+    {
+      "qid": "SemSearch_LS-7",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.18340980524840012
+    },
+    {
+      "qid": "SemSearch_LS-8",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.37026346128138493
+    },
+    {
+      "qid": "SemSearch_LS-9",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "TREC_Entity-1",
+      "mrr_at10": 0.25,
+      "ndcg_at10": 0.2338140550114246
+    },
+    {
+      "qid": "TREC_Entity-10",
+      "mrr_at10": 0.5,
+      "ndcg_at10": 0.49552358318568795
+    },
+    {
+      "qid": "TREC_Entity-11",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "TREC_Entity-12",
+      "mrr_at10": 0.14285714285714285,
+      "ndcg_at10": 0.040742031470253126
+    },
+    {
+      "qid": "TREC_Entity-14",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "TREC_Entity-15",
+      "mrr_at10": 0.3333333333333333,
+      "ndcg_at10": 0.1018550786756328
+    },
+    {
+      "qid": "TREC_Entity-16",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "TREC_Entity-18",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.11768826558093261
+    },
+    {
+      "qid": "TREC_Entity-19",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "TREC_Entity-2",
+      "mrr_at10": 0.1,
+      "ndcg_at10": 0.052461232985827805
+    },
+    {
+      "qid": "TREC_Entity-20",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.6008109831872667
+    },
+    {
+      "qid": "TREC_Entity-4",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.17947710508581735
+    },
+    {
+      "qid": "TREC_Entity-5",
+      "mrr_at10": 0.2,
+      "ndcg_at10": 0.04257155882081049
+    },
+    {
+      "qid": "TREC_Entity-6",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 0.5918539855134606
+    },
+    {
+      "qid": "TREC_Entity-7",
+      "mrr_at10": 0.5,
+      "ndcg_at10": 0.13886244387355454
+    },
+    {
+      "qid": "TREC_Entity-9",
+      "mrr_at10": 0.5,
+      "ndcg_at10": 0.09256461574101553
+    }
+  ],
+  "scope": "Adapted public implementation on common DenseOn768 inputs with the native PCA-192/5-bit transform; in-process resident server; no CE or text fetch; CPU allocation 24-31."
+}

@@ -1,0 +1,3 @@
+{"dataset": "miracl", "encoder": "minilm", "tag": "s1", "s": 2944, "leaf_pairs": {"s1_B64_r128": 600593896, "s1_B16_r128": 842136177, "s1_B16_r8": 842136177}}
+{"dataset": "miracl", "encoder": "minilm", "tag": "s2", "s": 5151, "leaf_pairs": {"s2_B64_r128": 600654422, "s2_B16_r128": 842163682, "s2_B16_r8": 842163682}}
+{"dataset": "miracl", "encoder": "minilm", "tag": "s3", "s": 7070, "leaf_pairs": {"s3_B64_r128": 600835786, "s3_B16_r128": 842315542, "s3_B16_r8": 842315542}}

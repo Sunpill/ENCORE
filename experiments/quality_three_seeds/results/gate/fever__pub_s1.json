@@ -1,0 +1,174 @@
+{
+ "dataset": "fever",
+ "tag": "pub_s1",
+ "status": "PASS",
+ "failures": [],
+ "checks": {
+  "centroids_bit_identical": {
+   "ok": true,
+   "rows_identical": 4096,
+   "max_abs_diff": 0.0
+  },
+  "file_centroids_pca.f32": {
+   "ok": true,
+   "sha256": "7c691a9b1087ede9e8493fb031d002059397b28904314f94e9b72c67a71fcd78"
+  },
+  "file_assignment_raw.u32": {
+   "ok": true,
+   "sha256": "139018ec078b8a91ead6e8ceec58836d851ce4dc1d9ac8eecb51c579aeba3bde"
+  },
+  "file_assignment_strict_cap1.5.u32": {
+   "ok": true,
+   "sha256": "5b11063a7a1e780730ebf743a7ee214cb4908ae825f00e79d4f2b2013ec1a7d7"
+  },
+  "probes_512": {
+   "ok": true,
+   "sha256": "83e5d71faaad935eb2238b9a827b2526ba9e8e19fb6d634f71e8d0f8519763d1"
+  },
+  "spill_fraction": {
+   "ok": true,
+   "mine": 0.08012435180357746,
+   "published": 0.08012435180357746,
+   "fallback": 0,
+   "published_fallback": 0
+  },
+  "content_exact_top10.json": {
+   "ok": true
+  },
+  "content_pool_metrics.json": {
+   "ok": true
+  },
+  "content_exact_candidates.json": {
+   "ok": true
+  },
+  "codec_b1_packed": {
+   "ok": true,
+   "sha256": "edd8d949ecd679e4e9cd1447c6a94fd4324ff50f7871fda4c9a7f6a8b60308ef"
+  },
+  "codec_b1_parameters": {
+   "ok": true,
+   "sha256": "8c0db06c7b1d58fdc74eaad12ba33753be27d4c96b0d2706e39a8fcc3dc895d4"
+  },
+  "codec_b2_packed": {
+   "ok": true,
+   "sha256": "5464a2e5344f0c76e68eee25b5ef62484655c59fc8db1a2987ae3497edbba439"
+  },
+  "codec_b2_parameters": {
+   "ok": true,
+   "sha256": "8675befa9964adfc46e65d60b0f37cb2c358547da7aedd86a52303a2912c57a4"
+  },
+  "saq_candidate_lists": {
+   "ok": true,
+   "compared": 11
+  },
+  "per_query_metrics_equal_published": {
+   "ok": true,
+   "cells": 4,
+   "worst_abs_difference": 0.0
+  }
+ },
+ "table2": {
+  "Exhaustive": {
+   "measured": 90.93803292183539,
+   "measured_2dp": "90.94",
+   "published": "90.94",
+   "ok": true
+  },
+  "Esti-only": {
+   "measured": 86.74615942861794,
+   "measured_2dp": "86.75",
+   "published": "86.75",
+   "ok": true
+  },
+  "FP32 CE": {
+   "measured": 89.04121232203711,
+   "measured_2dp": "89.04",
+   "published": "89.04",
+   "ok": true
+  },
+  "SAQ1 CE": {
+   "measured": 88.87572729507441,
+   "measured_2dp": "88.88",
+   "published": "88.88",
+   "ok": true
+  },
+  "SAQ2 CE": {
+   "measured": 88.95566338015468,
+   "measured_2dp": "88.96",
+   "published": "88.96",
+   "ok": true
+  },
+  "FP32 CE MRR": {
+   "measured": 90.39166666666668,
+   "measured_2dp": "90.39",
+   "published": "90.39",
+   "ok": true
+  },
+  "SAQ1 CE MRR": {
+   "measured": 90.41875,
+   "measured_2dp": "90.42",
+   "published": "90.42",
+   "ok": true
+  },
+  "SAQ2 CE MRR": {
+   "measured": 90.50833333333333,
+   "measured_2dp": "90.51",
+   "published": "90.51",
+   "ok": true
+  }
+ },
+ "cell_checks": [
+  {
+   "config": "strict_cap1.5__exact_fp32__p128",
+   "R": 32,
+   "max_abs_per_query_difference": 0.0,
+   "ndcg": 89.04121232203711,
+   "published_ndcg": 89.04121232203711,
+   "mrr": 90.39166666666668,
+   "published_mrr": 90.39166666666668,
+   "source": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_fever/A1/results.json"
+  },
+  {
+   "config": "strict_cap1.5__saq_b1__p128",
+   "R": 32,
+   "max_abs_per_query_difference": 0.0,
+   "ndcg": 88.87572729507441,
+   "published_ndcg": 88.87572729507441,
+   "mrr": 90.41875,
+   "published_mrr": 90.41875,
+   "source": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_fever/A1/results.json"
+  },
+  {
+   "config": "strict_cap1.5__saq_b2__p128",
+   "R": 32,
+   "max_abs_per_query_difference": 0.0,
+   "ndcg": 88.95566338015468,
+   "published_ndcg": 88.95566338015468,
+   "mrr": 90.50833333333333,
+   "published_mrr": 90.50833333333333,
+   "source": "/encore/runs/r32_sweep_0922/bitsweep/fever/R32/results.json"
+  },
+  {
+   "config": "raw__exact_fp32__p128",
+   "R": 32,
+   "max_abs_per_query_difference": 0.0,
+   "ndcg": 89.29121232203711,
+   "published_ndcg": 89.29121232203711,
+   "mrr": 90.64166666666668,
+   "published_mrr": 90.64166666666668,
+   "source": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_fever/A1/results.json"
+  }
+ ],
+ "extra": {
+  "candidate_recall_at32": 92.5625,
+  "ann_recall_at10": 85.75,
+  "ann_top10_agreement": 78.55000000000001,
+  "fp32_bounded_minus_unbounded_ndcg_pp": -0.2500000000000058,
+  "saq2_bounded_minus_unbounded_ndcg_pp": -0.2500000000000058
+ },
+ "pair_counts": {
+  "new": 0,
+  "own": 0,
+  "published": 17662
+ }
+}

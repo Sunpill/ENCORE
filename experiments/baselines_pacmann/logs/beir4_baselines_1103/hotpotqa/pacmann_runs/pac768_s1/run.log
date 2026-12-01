@@ -1,0 +1,925 @@
+Working directory:  /encore/runs/beir4_baselines_1103/hotpotqa/inputs_pac768
+Data name:  pacmann_documents
+Dataset name:  pacmann_documents_5233329_768_32
+2026/11/03 04:36:38 Loading vectors from file: /encore/runs/beir4_baselines_1103/hotpotqa/inputs_pac768/pacmann_documents.fvecs
+2026/11/03 04:37:12 Loading graph from file /encore/runs/beir4_baselines_1103/hotpotqa/inputs_pac768/pacmann_documents_5233329_768_32_graph.npy
+2026/11/03 04:37:16 Loading queries from file: /encore/runs/beir4_baselines_1103/hotpotqa/inputs_pac768/pacmann_queries.fvecs
+DBEntryByteNum:  3200
+DB Entry Number:  5233329
+The raw DB has size (GB):  15.596535801887512
+DB size:  2093331600
+-----------BatchPIR config --------
+DB size in MB = 15970.852661132812
+DBSize: 5233329, DBEntryByteNum: 3200, BatchSize: 32, PartitionNum: 16, PartitionSize: 327084, ThreadNum: 1, FailureProbLog2: 8
+max query num = 3631
+max query per chunk = 136
+total storage = 2833.8125 MB
+comm cost per batch = 120 KB
+amortized preprocessing comm cost = 4504.035561828698 KB
+total amortized comm cost = 4624.035561828698 KB
+-----------------------------
+2026/11/03 04:39:02 Preprocessing time = 58.34754272s
+2026/11/03 04:39:02 Preprocessing time:  1m45.629925342s
+2026/11/03 04:39:02 Processing query 0
+-----------BatchPIR config --------
+DB size in MB = 15970.852661132812
+DBSize: 5233329, DBEntryByteNum: 3200, BatchSize: 32, PartitionNum: 16, PartitionSize: 327084, ThreadNum: 1, FailureProbLog2: 8
+max query num = 3631
+max query per chunk = 136
+total storage = 2833.8125 MB
+comm cost per batch = 120 KB
+amortized preprocessing comm cost = 4504.035561828698 KB
+total amortized comm cost = 4624.035561828698 KB
+-----------------------------
+2026/11/03 04:44:22 Preprocessing time = 1m0.090936354s
+2026/11/03 04:47:13 Processing query 100
+-----------BatchPIR config --------
+DB size in MB = 15970.852661132812
+DBSize: 5233329, DBEntryByteNum: 3200, BatchSize: 32, PartitionNum: 16, PartitionSize: 327084, ThreadNum: 1, FailureProbLog2: 8
+max query num = 3631
+max query per chunk = 136
+total storage = 2833.8125 MB
+comm cost per batch = 120 KB
+amortized preprocessing comm cost = 4504.035561828698 KB
+total amortized comm cost = 4624.035561828698 KB
+-----------------------------
+2026/11/03 04:49:45 Preprocessing time = 1m8.38751915s
+2026/11/03 04:53:22 Too many queries in chunk 41
+2026/11/03 04:53:22 Max query per chunk = 136
+2026/11/03 04:53:22 Too many queries in chunk 41
+2026/11/03 04:53:22 Max query per chunk = 136
+2026/11/03 04:53:22 Too many queries in chunk 41
+2026/11/03 04:53:22 Max query per chunk = 136
+2026/11/03 04:53:22 Too many queries in chunk 41
+2026/11/03 04:53:22 Max query per chunk = 136
+2026/11/03 04:53:22 Too many queries in chunk 41
+2026/11/03 04:53:22 Max query per chunk = 136
+2026/11/03 04:53:22 Too many queries in chunk 41
+2026/11/03 04:53:22 Max query per chunk = 136
+2026/11/03 04:53:22 Too many queries in chunk 41
+2026/11/03 04:53:22 Max query per chunk = 136
+2026/11/03 04:53:22 Too many queries in chunk 41
+2026/11/03 04:53:22 Max query per chunk = 136
+2026/11/03 04:53:22 Too many queries in chunk 41
+2026/11/03 04:53:22 Max query per chunk = 136
+2026/11/03 04:53:22 Too many queries in chunk 41
+2026/11/03 04:53:22 Max query per chunk = 136
+2026/11/03 04:53:22 Too many queries in chunk 41
+2026/11/03 04:53:22 Max query per chunk = 136
+2026/11/03 04:53:22 Too many queries in chunk 41
+2026/11/03 04:53:22 Max query per chunk = 136
+2026/11/03 04:53:22 Too many queries in chunk 41
+2026/11/03 04:53:22 Max query per chunk = 136
+2026/11/03 04:53:22 Too many queries in chunk 41
+2026/11/03 04:53:22 Max query per chunk = 136
+2026/11/03 04:53:22 Too many queries in chunk 41
+2026/11/03 04:53:22 Max query per chunk = 136
+2026/11/03 04:53:22 Too many queries in chunk 41
+2026/11/03 04:53:22 Max query per chunk = 136
+2026/11/03 04:53:22 Too many queries in chunk 41
+2026/11/03 04:53:22 Max query per chunk = 136
+2026/11/03 04:53:22 Too many queries in chunk 41
+2026/11/03 04:53:22 Max query per chunk = 136
+2026/11/03 04:53:22 Too many queries in chunk 41
+2026/11/03 04:53:22 Max query per chunk = 136
+2026/11/03 04:53:22 Too many queries in chunk 41
+2026/11/03 04:53:22 Max query per chunk = 136
+2026/11/03 04:53:22 Too many queries in chunk 41
+2026/11/03 04:53:22 Max query per chunk = 136
+2026/11/03 04:53:22 Too many queries in chunk 41
+2026/11/03 04:53:22 Max query per chunk = 136
+2026/11/03 04:53:22 Too many queries in chunk 41
+2026/11/03 04:53:22 Max query per chunk = 136
+2026/11/03 04:53:22 Too many queries in chunk 41
+2026/11/03 04:53:22 Max query per chunk = 136
+2026/11/03 04:53:22 Too many queries in chunk 41
+2026/11/03 04:53:22 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:23 Too many queries in chunk 41
+2026/11/03 04:53:23 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:24 Too many queries in chunk 41
+2026/11/03 04:53:24 Max query per chunk = 136
+2026/11/03 04:53:32 Too many queries in chunk 148
+2026/11/03 04:53:32 Max query per chunk = 136
+2026/11/03 04:53:32 Too many queries in chunk 148
+2026/11/03 04:53:32 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:33 Too many queries in chunk 148
+2026/11/03 04:53:33 Max query per chunk = 136
+2026/11/03 04:53:35 Too many queries in chunk 41
+2026/11/03 04:53:35 Max query per chunk = 136
+2026/11/03 04:53:35 Too many queries in chunk 41
+2026/11/03 04:53:35 Max query per chunk = 136
+-----------BatchPIR config --------
+DB size in MB = 15970.852661132812
+DBSize: 5233329, DBEntryByteNum: 3200, BatchSize: 32, PartitionNum: 16, PartitionSize: 327084, ThreadNum: 1, FailureProbLog2: 8
+max query num = 3631
+max query per chunk = 136
+total storage = 2833.8125 MB
+comm cost per batch = 120 KB
+amortized preprocessing comm cost = 4504.035561828698 KB
+total amortized comm cost = 4624.035561828698 KB
+-----------------------------
+2026/11/03 04:54:39 Preprocessing time = 59.764448214s
+2026/11/03 04:55:53 Too many queries in chunk 109
+2026/11/03 04:55:53 Max query per chunk = 136
+2026/11/03 04:55:54 Too many queries in chunk 109
+2026/11/03 04:55:54 Max query per chunk = 136
+2026/11/03 04:55:55 Too many queries in chunk 109
+2026/11/03 04:55:55 Max query per chunk = 136
+2026/11/03 04:55:55 Too many queries in chunk 109
+2026/11/03 04:55:55 Max query per chunk = 136
+2026/11/03 04:55:56 Too many queries in chunk 109
+2026/11/03 04:55:56 Max query per chunk = 136
+2026/11/03 04:55:56 Too many queries in chunk 109
+2026/11/03 04:55:56 Max query per chunk = 136
+2026/11/03 04:56:00 Processing query 200
+2026/11/03 04:56:05 Too many queries in chunk 109
+2026/11/03 04:56:05 Max query per chunk = 136
+2026/11/03 04:56:05 Too many queries in chunk 109
+2026/11/03 04:56:05 Max query per chunk = 136
+2026/11/03 04:56:37 Too many queries in chunk 109
+2026/11/03 04:56:37 Max query per chunk = 136
+2026/11/03 04:56:40 Too many queries in chunk 109
+2026/11/03 04:56:40 Max query per chunk = 136
+2026/11/03 04:56:41 Too many queries in chunk 109
+2026/11/03 04:56:41 Max query per chunk = 136
+2026/11/03 04:56:42 Too many queries in chunk 109
+2026/11/03 04:56:42 Max query per chunk = 136
+2026/11/03 04:56:49 Too many queries in chunk 109
+2026/11/03 04:56:49 Max query per chunk = 136
+2026/11/03 04:56:50 Too many queries in chunk 109
+2026/11/03 04:56:50 Max query per chunk = 136
+2026/11/03 04:56:50 Too many queries in chunk 109
+2026/11/03 04:56:50 Max query per chunk = 136
+2026/11/03 04:56:55 Too many queries in chunk 109
+2026/11/03 04:56:55 Max query per chunk = 136
+2026/11/03 04:56:55 Too many queries in chunk 109
+2026/11/03 04:56:55 Max query per chunk = 136
+2026/11/03 04:56:55 Too many queries in chunk 109
+2026/11/03 04:56:55 Max query per chunk = 136
+2026/11/03 04:56:56 Too many queries in chunk 109
+2026/11/03 04:56:56 Max query per chunk = 136
+2026/11/03 04:56:56 Too many queries in chunk 109
+2026/11/03 04:56:56 Max query per chunk = 136
+2026/11/03 04:56:57 Too many queries in chunk 109
+2026/11/03 04:56:57 Max query per chunk = 136
+2026/11/03 04:56:57 Too many queries in chunk 109
+2026/11/03 04:56:57 Max query per chunk = 136
+2026/11/03 04:56:57 Too many queries in chunk 109
+2026/11/03 04:56:57 Max query per chunk = 136
+2026/11/03 04:56:57 Too many queries in chunk 109
+2026/11/03 04:56:57 Max query per chunk = 136
+2026/11/03 04:57:00 Too many queries in chunk 67
+2026/11/03 04:57:00 Max query per chunk = 136
+2026/11/03 04:57:00 Too many queries in chunk 67
+2026/11/03 04:57:00 Max query per chunk = 136
+2026/11/03 04:57:00 Too many queries in chunk 67
+2026/11/03 04:57:00 Max query per chunk = 136
+2026/11/03 04:57:00 Too many queries in chunk 67
+2026/11/03 04:57:00 Max query per chunk = 136
+2026/11/03 04:57:00 Too many queries in chunk 67
+2026/11/03 04:57:00 Max query per chunk = 136
+2026/11/03 04:57:00 Too many queries in chunk 67
+2026/11/03 04:57:00 Max query per chunk = 136
+2026/11/03 04:57:00 Too many queries in chunk 67
+2026/11/03 04:57:00 Max query per chunk = 136
+2026/11/03 04:57:00 Too many queries in chunk 67
+2026/11/03 04:57:00 Max query per chunk = 136
+2026/11/03 04:57:00 Too many queries in chunk 67
+2026/11/03 04:57:00 Max query per chunk = 136
+2026/11/03 04:57:00 Too many queries in chunk 67
+2026/11/03 04:57:00 Max query per chunk = 136
+2026/11/03 04:57:00 Too many queries in chunk 67
+2026/11/03 04:57:00 Max query per chunk = 136
+2026/11/03 04:57:06 Too many queries in chunk 109
+2026/11/03 04:57:06 Max query per chunk = 136
+2026/11/03 04:57:07 Too many queries in chunk 67
+2026/11/03 04:57:07 Max query per chunk = 136
+2026/11/03 04:57:07 Too many queries in chunk 67
+2026/11/03 04:57:07 Max query per chunk = 136
+2026/11/03 04:57:07 Too many queries in chunk 67
+2026/11/03 04:57:07 Max query per chunk = 136
+2026/11/03 04:57:07 Too many queries in chunk 67
+2026/11/03 04:57:07 Max query per chunk = 136
+2026/11/03 04:57:07 Too many queries in chunk 67
+2026/11/03 04:57:07 Max query per chunk = 136
+2026/11/03 04:57:07 Too many queries in chunk 67
+2026/11/03 04:57:07 Max query per chunk = 136
+2026/11/03 04:57:07 Too many queries in chunk 67
+2026/11/03 04:57:07 Max query per chunk = 136
+2026/11/03 04:57:07 Too many queries in chunk 67
+2026/11/03 04:57:07 Max query per chunk = 136
+2026/11/03 04:57:08 Too many queries in chunk 67
+2026/11/03 04:57:08 Max query per chunk = 136
+2026/11/03 04:57:08 Too many queries in chunk 67
+2026/11/03 04:57:08 Max query per chunk = 136
+2026/11/03 04:57:08 Too many queries in chunk 67
+2026/11/03 04:57:08 Max query per chunk = 136
+2026/11/03 04:57:08 Too many queries in chunk 67
+2026/11/03 04:57:08 Max query per chunk = 136
+2026/11/03 04:57:08 Too many queries in chunk 67
+2026/11/03 04:57:08 Max query per chunk = 136
+2026/11/03 04:57:08 Too many queries in chunk 67
+2026/11/03 04:57:08 Max query per chunk = 136
+2026/11/03 04:57:08 Too many queries in chunk 67
+2026/11/03 04:57:08 Max query per chunk = 136
+2026/11/03 04:57:09 Too many queries in chunk 67
+2026/11/03 04:57:09 Max query per chunk = 136
+2026/11/03 04:57:09 Too many queries in chunk 67
+2026/11/03 04:57:09 Max query per chunk = 136
+2026/11/03 04:57:10 Too many queries in chunk 67
+2026/11/03 04:57:10 Max query per chunk = 136
+2026/11/03 04:57:11 Too many queries in chunk 67
+2026/11/03 04:57:11 Max query per chunk = 136
+2026/11/03 04:57:16 Too many queries in chunk 109
+2026/11/03 04:57:16 Max query per chunk = 136
+2026/11/03 04:57:18 Too many queries in chunk 109
+2026/11/03 04:57:18 Max query per chunk = 136
+2026/11/03 04:57:20 Too many queries in chunk 67
+2026/11/03 04:57:20 Max query per chunk = 136
+2026/11/03 04:57:20 Too many queries in chunk 109
+2026/11/03 04:57:20 Max query per chunk = 136
+2026/11/03 04:57:21 Too many queries in chunk 67
+2026/11/03 04:57:21 Max query per chunk = 136
+2026/11/03 04:57:24 Too many queries in chunk 109
+2026/11/03 04:57:24 Max query per chunk = 136
+2026/11/03 04:57:27 Too many queries in chunk 67
+2026/11/03 04:57:27 Max query per chunk = 136
+2026/11/03 04:57:27 Too many queries in chunk 67
+2026/11/03 04:57:27 Max query per chunk = 136
+2026/11/03 04:57:27 Too many queries in chunk 67
+2026/11/03 04:57:27 Max query per chunk = 136
+2026/11/03 04:57:29 Too many queries in chunk 67
+2026/11/03 04:57:29 Max query per chunk = 136
+2026/11/03 04:57:34 Too many queries in chunk 67
+2026/11/03 04:57:34 Max query per chunk = 136
+2026/11/03 04:57:34 Too many queries in chunk 67
+2026/11/03 04:57:34 Max query per chunk = 136
+2026/11/03 04:57:35 Too many queries in chunk 67
+2026/11/03 04:57:35 Max query per chunk = 136
+2026/11/03 04:57:36 Too many queries in chunk 67
+2026/11/03 04:57:36 Max query per chunk = 136
+2026/11/03 04:57:39 Too many queries in chunk 67
+2026/11/03 04:57:39 Max query per chunk = 136
+2026/11/03 04:57:42 Too many queries in chunk 109
+2026/11/03 04:57:42 Max query per chunk = 136
+2026/11/03 04:57:42 Too many queries in chunk 109
+2026/11/03 04:57:42 Max query per chunk = 136
+2026/11/03 04:57:42 Too many queries in chunk 109
+2026/11/03 04:57:42 Max query per chunk = 136
+2026/11/03 04:57:42 Too many queries in chunk 109
+2026/11/03 04:57:42 Max query per chunk = 136
+2026/11/03 04:57:42 Too many queries in chunk 109
+2026/11/03 04:57:42 Max query per chunk = 136
+2026/11/03 04:57:42 Too many queries in chunk 109
+2026/11/03 04:57:42 Max query per chunk = 136
+2026/11/03 04:57:42 Too many queries in chunk 109
+2026/11/03 04:57:42 Max query per chunk = 136
+2026/11/03 04:57:42 Too many queries in chunk 109
+2026/11/03 04:57:42 Max query per chunk = 136
+2026/11/03 04:57:42 Too many queries in chunk 109
+2026/11/03 04:57:42 Max query per chunk = 136
+2026/11/03 04:57:42 Too many queries in chunk 109
+2026/11/03 04:57:42 Max query per chunk = 136
+2026/11/03 04:57:42 Too many queries in chunk 109
+2026/11/03 04:57:42 Max query per chunk = 136
+2026/11/03 04:57:42 Too many queries in chunk 109
+2026/11/03 04:57:42 Max query per chunk = 136
+2026/11/03 04:57:42 Too many queries in chunk 109
+2026/11/03 04:57:42 Max query per chunk = 136
+2026/11/03 04:57:42 Too many queries in chunk 109
+2026/11/03 04:57:42 Max query per chunk = 136
+2026/11/03 04:57:43 Too many queries in chunk 109
+2026/11/03 04:57:43 Max query per chunk = 136
+2026/11/03 04:57:44 Too many queries in chunk 67
+2026/11/03 04:57:44 Max query per chunk = 136
+2026/11/03 04:57:45 Too many queries in chunk 109
+2026/11/03 04:57:45 Max query per chunk = 136
+2026/11/03 04:57:45 Too many queries in chunk 109
+2026/11/03 04:57:45 Max query per chunk = 136
+2026/11/03 04:57:48 Too many queries in chunk 109
+2026/11/03 04:57:48 Max query per chunk = 136
+2026/11/03 04:57:48 Too many queries in chunk 109
+2026/11/03 04:57:48 Max query per chunk = 136
+2026/11/03 04:57:48 Too many queries in chunk 109
+2026/11/03 04:57:48 Max query per chunk = 136
+2026/11/03 04:57:50 Too many queries in chunk 67
+2026/11/03 04:57:50 Max query per chunk = 136
+2026/11/03 04:58:01 Too many queries in chunk 67
+2026/11/03 04:58:01 Max query per chunk = 136
+2026/11/03 04:58:03 Too many queries in chunk 67
+2026/11/03 04:58:03 Max query per chunk = 136
+2026/11/03 04:58:07 Too many queries in chunk 109
+2026/11/03 04:58:07 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:13 Too many queries in chunk 127
+2026/11/03 04:58:13 Max query per chunk = 136
+2026/11/03 04:58:14 Too many queries in chunk 127
+2026/11/03 04:58:14 Max query per chunk = 136
+2026/11/03 04:58:14 Too many queries in chunk 127
+2026/11/03 04:58:14 Max query per chunk = 136
+2026/11/03 04:58:14 Too many queries in chunk 127
+2026/11/03 04:58:14 Max query per chunk = 136
+2026/11/03 04:58:14 Too many queries in chunk 127
+2026/11/03 04:58:14 Max query per chunk = 136
+2026/11/03 04:58:14 Too many queries in chunk 127
+2026/11/03 04:58:14 Max query per chunk = 136
+2026/11/03 04:58:14 Too many queries in chunk 127
+2026/11/03 04:58:14 Max query per chunk = 136
+2026/11/03 04:58:14 Too many queries in chunk 127
+2026/11/03 04:58:14 Max query per chunk = 136
+2026/11/03 04:58:14 Too many queries in chunk 127
+2026/11/03 04:58:14 Max query per chunk = 136
+2026/11/03 04:58:14 Too many queries in chunk 127
+2026/11/03 04:58:14 Max query per chunk = 136
+2026/11/03 04:58:14 Too many queries in chunk 127
+2026/11/03 04:58:14 Max query per chunk = 136
+2026/11/03 04:58:14 Too many queries in chunk 127
+2026/11/03 04:58:14 Max query per chunk = 136
+2026/11/03 04:58:14 Too many queries in chunk 127
+2026/11/03 04:58:14 Max query per chunk = 136
+2026/11/03 04:58:14 Too many queries in chunk 127
+2026/11/03 04:58:14 Max query per chunk = 136
+2026/11/03 04:58:14 Too many queries in chunk 127
+2026/11/03 04:58:14 Max query per chunk = 136
+2026/11/03 04:58:15 Too many queries in chunk 127
+2026/11/03 04:58:15 Max query per chunk = 136
+2026/11/03 04:58:15 Too many queries in chunk 127
+2026/11/03 04:58:15 Max query per chunk = 136
+2026/11/03 04:58:15 Too many queries in chunk 127
+2026/11/03 04:58:15 Max query per chunk = 136
+2026/11/03 04:58:15 Too many queries in chunk 127
+2026/11/03 04:58:15 Max query per chunk = 136
+2026/11/03 04:58:15 Too many queries in chunk 127
+2026/11/03 04:58:15 Max query per chunk = 136
+2026/11/03 04:58:16 Too many queries in chunk 127
+2026/11/03 04:58:16 Max query per chunk = 136
+2026/11/03 04:58:16 Too many queries in chunk 127
+2026/11/03 04:58:16 Max query per chunk = 136
+2026/11/03 04:58:16 Too many queries in chunk 67
+2026/11/03 04:58:16 Max query per chunk = 136
+2026/11/03 04:58:18 Too many queries in chunk 67
+2026/11/03 04:58:18 Max query per chunk = 136
+2026/11/03 04:58:21 Too many queries in chunk 67
+2026/11/03 04:58:21 Max query per chunk = 136
+2026/11/03 04:58:22 Too many queries in chunk 127
+2026/11/03 04:58:22 Max query per chunk = 136
+2026/11/03 04:58:22 Too many queries in chunk 127
+2026/11/03 04:58:22 Max query per chunk = 136
+2026/11/03 04:58:23 Too many queries in chunk 127
+2026/11/03 04:58:23 Max query per chunk = 136
+2026/11/03 04:58:29 Too many queries in chunk 67
+2026/11/03 04:58:29 Max query per chunk = 136
+2026/11/03 04:58:29 Too many queries in chunk 67
+2026/11/03 04:58:29 Max query per chunk = 136
+2026/11/03 04:58:29 Too many queries in chunk 67
+2026/11/03 04:58:29 Max query per chunk = 136
+2026/11/03 04:58:29 Too many queries in chunk 67
+2026/11/03 04:58:29 Max query per chunk = 136
+2026/11/03 04:58:30 Too many queries in chunk 67
+2026/11/03 04:58:30 Max query per chunk = 136
+2026/11/03 04:58:30 Too many queries in chunk 67
+2026/11/03 04:58:30 Max query per chunk = 136
+2026/11/03 04:58:31 Too many queries in chunk 67
+2026/11/03 04:58:31 Max query per chunk = 136
+2026/11/03 04:58:31 Too many queries in chunk 67
+2026/11/03 04:58:31 Max query per chunk = 136
+2026/11/03 04:58:31 Too many queries in chunk 67
+2026/11/03 04:58:31 Max query per chunk = 136
+2026/11/03 04:58:31 Too many queries in chunk 67
+2026/11/03 04:58:31 Max query per chunk = 136
+2026/11/03 04:58:32 Too many queries in chunk 109
+2026/11/03 04:58:32 Max query per chunk = 136
+2026/11/03 04:58:33 Too many queries in chunk 109
+2026/11/03 04:58:33 Max query per chunk = 136
+2026/11/03 04:58:34 Too many queries in chunk 127
+2026/11/03 04:58:34 Max query per chunk = 136
+2026/11/03 04:58:34 Too many queries in chunk 109
+2026/11/03 04:58:34 Max query per chunk = 136
+2026/11/03 04:58:38 Too many queries in chunk 127
+2026/11/03 04:58:38 Max query per chunk = 136
+2026/11/03 04:58:38 Too many queries in chunk 127
+2026/11/03 04:58:38 Max query per chunk = 136
+2026/11/03 04:58:38 Too many queries in chunk 127
+2026/11/03 04:58:38 Max query per chunk = 136
+2026/11/03 04:58:38 Too many queries in chunk 67
+2026/11/03 04:58:38 Max query per chunk = 136
+2026/11/03 04:58:38 Too many queries in chunk 127
+2026/11/03 04:58:38 Max query per chunk = 136
+-----------BatchPIR config --------
+DB size in MB = 15970.852661132812
+DBSize: 5233329, DBEntryByteNum: 3200, BatchSize: 32, PartitionNum: 16, PartitionSize: 327084, ThreadNum: 1, FailureProbLog2: 8
+max query num = 3631
+max query per chunk = 136
+total storage = 2833.8125 MB
+comm cost per batch = 120 KB
+amortized preprocessing comm cost = 4504.035561828698 KB
+total amortized comm cost = 4624.035561828698 KB
+-----------------------------
+2026/11/03 04:59:38 Preprocessing time = 58.591271563s
+-----------BatchPIR config --------
+DB size in MB = 15970.852661132812
+DBSize: 5233329, DBEntryByteNum: 3200, BatchSize: 32, PartitionNum: 16, PartitionSize: 327084, ThreadNum: 1, FailureProbLog2: 8
+max query num = 3631
+max query per chunk = 136
+total storage = 2833.8125 MB
+comm cost per batch = 120 KB
+amortized preprocessing comm cost = 4504.035561828698 KB
+total amortized comm cost = 4624.035561828698 KB
+-----------------------------
+2026/11/03 05:04:37 Preprocessing time = 1m0.805864615s
+2026/11/03 05:04:37 Processing query 300
+2026/11/03 05:06:17 Too many queries in chunk 20
+2026/11/03 05:06:17 Max query per chunk = 136
+2026/11/03 05:06:17 Too many queries in chunk 20
+2026/11/03 05:06:17 Max query per chunk = 136
+2026/11/03 05:06:17 Too many queries in chunk 20
+2026/11/03 05:06:17 Max query per chunk = 136
+2026/11/03 05:06:17 Too many queries in chunk 20
+2026/11/03 05:06:17 Max query per chunk = 136
+2026/11/03 05:06:17 Too many queries in chunk 20
+2026/11/03 05:06:17 Max query per chunk = 136
+2026/11/03 05:06:17 Too many queries in chunk 20
+2026/11/03 05:06:17 Max query per chunk = 136
+2026/11/03 05:06:17 Too many queries in chunk 20
+2026/11/03 05:06:17 Max query per chunk = 136
+2026/11/03 05:06:17 Too many queries in chunk 20
+2026/11/03 05:06:17 Max query per chunk = 136
+2026/11/03 05:06:17 Too many queries in chunk 20
+2026/11/03 05:06:17 Max query per chunk = 136
+2026/11/03 05:06:17 Too many queries in chunk 20
+2026/11/03 05:06:17 Max query per chunk = 136
+2026/11/03 05:06:17 Too many queries in chunk 20
+2026/11/03 05:06:17 Max query per chunk = 136
+2026/11/03 05:06:17 Too many queries in chunk 20
+2026/11/03 05:06:17 Max query per chunk = 136
+2026/11/03 05:06:17 Too many queries in chunk 20
+2026/11/03 05:06:17 Max query per chunk = 136
+2026/11/03 05:06:17 Too many queries in chunk 20
+2026/11/03 05:06:17 Max query per chunk = 136
+2026/11/03 05:06:17 Too many queries in chunk 20
+2026/11/03 05:06:17 Max query per chunk = 136
+2026/11/03 05:06:17 Too many queries in chunk 20
+2026/11/03 05:06:17 Max query per chunk = 136
+2026/11/03 05:06:17 Too many queries in chunk 20
+2026/11/03 05:06:17 Max query per chunk = 136
+2026/11/03 05:06:24 Too many queries in chunk 20
+2026/11/03 05:06:24 Max query per chunk = 136
+2026/11/03 05:06:24 Too many queries in chunk 20
+2026/11/03 05:06:24 Max query per chunk = 136
+2026/11/03 05:06:25 Too many queries in chunk 20
+2026/11/03 05:06:25 Max query per chunk = 136
+2026/11/03 05:06:25 Too many queries in chunk 20
+2026/11/03 05:06:25 Max query per chunk = 136
+2026/11/03 05:07:05 Too many queries in chunk 20
+2026/11/03 05:07:05 Max query per chunk = 136
+2026/11/03 05:07:08 Too many queries in chunk 20
+2026/11/03 05:07:08 Max query per chunk = 136
+2026/11/03 05:07:08 Too many queries in chunk 20
+2026/11/03 05:07:08 Max query per chunk = 136
+2026/11/03 05:07:10 Too many queries in chunk 20
+2026/11/03 05:07:10 Max query per chunk = 136
+2026/11/03 05:07:10 Too many queries in chunk 20
+2026/11/03 05:07:10 Max query per chunk = 136
+2026/11/03 05:07:13 Too many queries in chunk 20
+2026/11/03 05:07:13 Max query per chunk = 136
+2026/11/03 05:07:13 Too many queries in chunk 20
+2026/11/03 05:07:13 Max query per chunk = 136
+2026/11/03 05:07:20 Too many queries in chunk 20
+2026/11/03 05:07:20 Max query per chunk = 136
+2026/11/03 05:07:21 Too many queries in chunk 20
+2026/11/03 05:07:21 Max query per chunk = 136
+2026/11/03 05:07:22 Too many queries in chunk 20
+2026/11/03 05:07:22 Max query per chunk = 136
+2026/11/03 05:07:22 Too many queries in chunk 20
+2026/11/03 05:07:22 Max query per chunk = 136
+2026/11/03 05:07:35 Too many queries in chunk 20
+2026/11/03 05:07:35 Max query per chunk = 136
+2026/11/03 05:07:35 Too many queries in chunk 20
+2026/11/03 05:07:35 Max query per chunk = 136
+2026/11/03 05:07:35 Too many queries in chunk 20
+2026/11/03 05:07:35 Max query per chunk = 136
+2026/11/03 05:07:36 Too many queries in chunk 20
+2026/11/03 05:07:36 Max query per chunk = 136
+2026/11/03 05:07:36 Too many queries in chunk 20
+2026/11/03 05:07:36 Max query per chunk = 136
+2026/11/03 05:07:36 Too many queries in chunk 20
+2026/11/03 05:07:36 Max query per chunk = 136
+2026/11/03 05:07:38 Too many queries in chunk 20
+2026/11/03 05:07:38 Max query per chunk = 136
+2026/11/03 05:07:43 Too many queries in chunk 20
+2026/11/03 05:07:43 Max query per chunk = 136
+2026/11/03 05:07:48 Too many queries in chunk 20
+2026/11/03 05:07:48 Max query per chunk = 136
+2026/11/03 05:07:48 Too many queries in chunk 20
+2026/11/03 05:07:48 Max query per chunk = 136
+2026/11/03 05:07:48 Too many queries in chunk 20
+2026/11/03 05:07:48 Max query per chunk = 136
+2026/11/03 05:07:48 Too many queries in chunk 20
+2026/11/03 05:07:48 Max query per chunk = 136
+-----------BatchPIR config --------
+DB size in MB = 15970.852661132812
+DBSize: 5233329, DBEntryByteNum: 3200, BatchSize: 32, PartitionNum: 16, PartitionSize: 327084, ThreadNum: 1, FailureProbLog2: 8
+max query num = 3631
+max query per chunk = 136
+total storage = 2833.8125 MB
+comm cost per batch = 120 KB
+amortized preprocessing comm cost = 4504.035561828698 KB
+total amortized comm cost = 4624.035561828698 KB
+-----------------------------
+2026/11/03 05:08:41 Preprocessing time = 50.410276937s
+2026/11/03 05:10:49 Total Online time:  25m48.946658076s
+2026/11/03 05:10:49 Average search time:  3.87236664519  seconds per query
+2026/11/03 05:10:49 Average maintainence time:  0.8951290693525  seconds per query
+2026/11/03 05:10:49 Total query number:  768000
+2026/11/03 05:10:49 Successful query number:  766964
+2026/11/03 05:10:49 Success rate:  0.998651
+2026/11/03 05:10:49 Writing answers to the output file:  /encore/runs/beir4_baselines_1103/hotpotqa/pacmann_runs/pac768_s1/rankings.txt
+2026/11/03 05:10:49 Writing the report to the file: /encore/runs/beir4_baselines_1103/hotpotqa/pacmann_runs/pac768_s1/cost_report.txt
+2026/11/03 05:10:49 Wrote CPU report to /encore/runs/beir4_baselines_1103/hotpotqa/pacmann_runs/pac768_s1/cpu_report.json

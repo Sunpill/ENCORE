@@ -1,0 +1,16 @@
+\begin{table}[!htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Separate development-selected configurations on 200 test queries per corpus. $b=32$ is FP32. This uncapped rule differs from the main operating-point choice.}
+\label{tab:eval_development}
+\begin{tabular}{lrrrrrr}
+\toprule
+Corpus & $p$ & $R$ & $b$ & MRR & nDCG & Crecall@$R$ \\
+\midrule
+NQ & 512 & 32 & 2 & 54.03 & 59.96 & 90.75 \\
+HotpotQA & 512 & 128 & 2 & 92.27 & 78.97 & 84.75 \\
+Climate-FEVER & 256 & 64 & 32 & 56.19 & 42.91 & 62.98 \\
+\bottomrule
+\end{tabular}
+\end{table}
+

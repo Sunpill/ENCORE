@@ -1,0 +1,11 @@
+{
+ "name": "dbpedia",
+ "beir_name": "dbpedia-entity",
+ "split": "test",
+ "n_docs": 4635922,
+ "n_queries": 400,
+ "n_qrels": 43515,
+ "n_empty_docs": 0,
+ "corpus_sha256": "abd0a993f69b0abc2a4a5367695bceb081f0c0efd22d65b9986d4ac6ff8baf95",
+ "docs_ordered_bytes": 1781667571
+}

@@ -1,0 +1,14 @@
+{
+ "dataset": "nq",
+ "cells": 11,
+ "worst_abs_per_query_difference": 0.0,
+ "centroids_sha256_equal": true,
+ "pub_centroids_sha256": "05976c5abb70ebef7369fc26e50a793b2b097778191bb0c58d4a9118b9afb9df",
+ "leg_centroids_sha256": "05976c5abb70ebef7369fc26e50a793b2b097778191bb0c58d4a9118b9afb9df",
+ "assignment_spill_equal": true,
+ "saq_srand_seed": [
+  20260915,
+  20260915
+ ],
+ "status": "PASS"
+}

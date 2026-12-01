@@ -1,0 +1,196 @@
+{
+ "build": "work/builds/dbpedia/leg_s3",
+ "system_seed": 3,
+ "saq_srand_seed": 20260917,
+ "encoder": "/encore/runs/quality_seeds_0930/bin/saq_aligned_seed",
+ "encoder_sha256": "8ad2c5021f6ec0b6b86d1b408048241891360f363d9ed8b5d132dead541b9b72",
+ "search": "/encore/runs/eval_0916/quality_source_1789487068/search",
+ "search_sha256": "ff4316475194d4f56687840d88d8191631230a99a0c978b13157a9fba6616f9b",
+ "codecs": {
+  "strict_cap1.5__saq_b1": {
+   "official_saq_commit": "2163ebcedd0ad9c9f4de326e6ca7a860f9eafe52",
+   "implementation": "official_source_plus_onebit_code_transfer_fix",
+   "N": 4635922,
+   "D": 768,
+   "L": 4096,
+   "average_bits_requested": 1,
+   "native_record_bytes": 192,
+   "packed_record_bytes_with_ID": 132,
+   "document_ID_bytes": 4,
+   "packed_roundtrip_mismatches": 0,
+   "serialized_all_bytes_equal": true,
+   "reloaded_estimator_samples": 32,
+   "reloaded_estimator_max_error": 0,
+   "nonfinite_long_factor_fields": 0,
+   "pruning_used": false,
+   "plan": [
+    [
+     384,
+     2
+    ],
+    [
+     384,
+     0
+    ]
+   ],
+   "sections": [
+    {
+     "offset": 0,
+     "bytes": 16
+    },
+    {
+     "offset": 64,
+     "bytes": 48
+    },
+    {
+     "offset": 128,
+     "bytes": 48
+    },
+    {
+     "offset": 176,
+     "bytes": 16
+    }
+   ],
+   "policy": "strict_cap1.5",
+   "bits": "1",
+   "saq_srand_seed": 20260917,
+   "packed_sha256": "e48f76aa0e8ffcb60d8f12b2d03dc4e27ed1f24ac475e08d172a0a9813674a6c",
+   "parameters_sha256": "4ffa0e63ca7875e439fdc2eef2aaaea712b5a83c73c5e0fb715a2299ae9b1b99",
+   "packed_file_bytes": 611941704
+  },
+  "strict_cap1.5__saq_b2": {
+   "official_saq_commit": "2163ebcedd0ad9c9f4de326e6ca7a860f9eafe52",
+   "implementation": "official_source_plus_onebit_code_transfer_fix",
+   "N": 4635922,
+   "D": 768,
+   "L": 4096,
+   "average_bits_requested": 2,
+   "native_record_bytes": 280,
+   "packed_record_bytes_with_ID": 236,
+   "document_ID_bytes": 4,
+   "packed_roundtrip_mismatches": 0,
+   "serialized_all_bytes_equal": true,
+   "reloaded_estimator_samples": 32,
+   "reloaded_estimator_max_error": 0,
+   "nonfinite_long_factor_fields": 0,
+   "pruning_used": false,
+   "plan": [
+    [
+     64,
+     5
+    ],
+    [
+     384,
+     3
+    ],
+    [
+     320,
+     0
+    ]
+   ],
+   "sections": [
+    {
+     "offset": 0,
+     "bytes": 24
+    },
+    {
+     "offset": 64,
+     "bytes": 56
+    },
+    {
+     "offset": 128,
+     "bytes": 128
+    },
+    {
+     "offset": 256,
+     "bytes": 24
+    }
+   ],
+   "policy": "strict_cap1.5",
+   "bits": "2",
+   "saq_srand_seed": 20260917,
+   "packed_sha256": "facbba072d4013fd1e095bdac37841b1bbbe288949e5c517e6d54ee2d40c4381",
+   "parameters_sha256": "738d54337f2937b8fe738dad703f925ebb00c2a5a30efc54ffab498386a37564",
+   "packed_file_bytes": 1094077592
+  },
+  "raw__saq_b2": {
+   "official_saq_commit": "2163ebcedd0ad9c9f4de326e6ca7a860f9eafe52",
+   "implementation": "official_source_plus_onebit_code_transfer_fix",
+   "N": 4635922,
+   "D": 768,
+   "L": 4096,
+   "average_bits_requested": 2,
+   "native_record_bytes": 280,
+   "packed_record_bytes_with_ID": 236,
+   "document_ID_bytes": 4,
+   "packed_roundtrip_mismatches": 0,
+   "serialized_all_bytes_equal": true,
+   "reloaded_estimator_samples": 32,
+   "reloaded_estimator_max_error": 0,
+   "nonfinite_long_factor_fields": 0,
+   "pruning_used": false,
+   "plan": [
+    [
+     64,
+     5
+    ],
+    [
+     384,
+     3
+    ],
+    [
+     320,
+     0
+    ]
+   ],
+   "sections": [
+    {
+     "offset": 0,
+     "bytes": 24
+    },
+    {
+     "offset": 64,
+     "bytes": 56
+    },
+    {
+     "offset": 128,
+     "bytes": 128
+    },
+    {
+     "offset": 256,
+     "bytes": 24
+    }
+   ],
+   "policy": "raw",
+   "bits": "2",
+   "saq_srand_seed": 20260917,
+   "packed_sha256": "bd22757c23fe437f1bfefe4736b9d299b084adb1a9b2508eb5220736a3d4fb45",
+   "parameters_sha256": "738d54337f2937b8fe738dad703f925ebb00c2a5a30efc54ffab498386a37564",
+   "packed_file_bytes": 1094077592
+  }
+ },
+ "configs": [
+  "strict_cap1.5__saq_b1__p1",
+  "strict_cap1.5__saq_b1__p4",
+  "strict_cap1.5__saq_b1__p16",
+  "strict_cap1.5__saq_b1__p32",
+  "strict_cap1.5__saq_b1__p64",
+  "strict_cap1.5__saq_b1__p100",
+  "strict_cap1.5__saq_b1__p128",
+  "strict_cap1.5__saq_b1__p256",
+  "strict_cap1.5__saq_b1__p512",
+  "strict_cap1.5__saq_b2__p1",
+  "strict_cap1.5__saq_b2__p4",
+  "strict_cap1.5__saq_b2__p16",
+  "strict_cap1.5__saq_b2__p32",
+  "strict_cap1.5__saq_b2__p64",
+  "strict_cap1.5__saq_b2__p100",
+  "strict_cap1.5__saq_b2__p128",
+  "strict_cap1.5__saq_b2__p256",
+  "strict_cap1.5__saq_b2__p512",
+  "raw__saq_b2__p64",
+  "raw__saq_b2__p128"
+ ],
+ "saq_candidates_sha256": "48827655c4d2b5635f9c3ce2fd595e072caa3733e1ed3e9daddcc642d7ce6170",
+ "finished": 1790836354.834671
+}

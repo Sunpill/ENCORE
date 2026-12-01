@@ -1,0 +1,7 @@
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]Loading weights: 100%|██████████| 134/134 [00:00<00:00, 13120.05it/s]
+{"shard": 0, "chunk": 0, "done": 25000, "docs_per_second": 502.2}
+{"shard": 0, "chunk": 1, "done": 50000, "docs_per_second": 501.2}
+{"shard": 0, "chunk": 2, "done": 75000, "docs_per_second": 495.2}
+{"shard": 0, "chunk": 3, "done": 100000, "docs_per_second": 493.9}
+{"shard": 0, "chunk": 4, "done": 125000, "docs_per_second": 496.6}
+{"shard": 0, "complete": true, "documents": 125000}

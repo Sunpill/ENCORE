@@ -1,0 +1,26 @@
+{
+ "snapshot": "/encore/base/hf_cache/hub/models--lightonai--DenseOn/snapshots/cb9947ebccb33862d24e3c7ca2edb25e51acd887",
+ "checkpoint_sha256": "09485a8757d3e031d7ab9c9c0e77d2f958339b58ce510feafbe5b6d22164d7f2",
+ "output_dtype": "float32",
+ "model_dtype": "torch.float32",
+ "autocast": false,
+ "tf32": false,
+ "max_seq_length": 512,
+ "pooling": "CLS",
+ "normalize_embeddings": true,
+ "batch_size": 64,
+ "prompts": {
+  "query": "query: ",
+  "document": "document: "
+ },
+ "checkpoint_all_tensors_equal": true,
+ "versions": {
+  "torch": "2.11.0+cu126",
+  "transformers": "5.3.0",
+  "sentence-transformers": "5.3.0"
+ },
+ "script_sha256": "d494eb6859b79661921160ffd65ecbfb3bebe2ec4952977ef8d268cc856e57a4",
+ "chunk_rows": 25000,
+ "gpu_uuid": "GPU-2e66e161-cfbb-9bba-06d6-f272f37dbc68",
+ "gpu_name": "NVIDIA L40S"
+}

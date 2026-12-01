@@ -1,0 +1,36 @@
+{
+ "workload": "climate-fever",
+ "regenerated_inputs": "identical",
+ "seeds": [
+  {
+   "seed": 1,
+   "queries": 400,
+   "top10_list_differs": 9,
+   "top32_set_differs": 14,
+   "top32_list_differs": 14,
+   "top100_list_differs": 33,
+   "private_short_lists": 0,
+   "exact_short_lists": 0
+  },
+  {
+   "seed": 2,
+   "queries": 400,
+   "top10_list_differs": 16,
+   "top32_set_differs": 26,
+   "top32_list_differs": 26,
+   "top100_list_differs": 64,
+   "private_short_lists": 0,
+   "exact_short_lists": 0
+  },
+  {
+   "seed": 3,
+   "queries": 400,
+   "top10_list_differs": 14,
+   "top32_set_differs": 26,
+   "top32_list_differs": 26,
+   "top100_list_differs": 53,
+   "private_short_lists": 0,
+   "exact_short_lists": 0
+  }
+ ]
+}

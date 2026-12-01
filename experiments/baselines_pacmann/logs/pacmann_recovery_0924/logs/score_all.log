@@ -1,0 +1,23 @@
+pub192 own {"ndcg_at10": 41.9375386626139, "mrr_at10": 37.959325396825385} crec 70.625
+pub768 own {"ndcg_at10": 48.883050231893705, "mrr_at10": 44.883829365079364} crec 75.04166666666667
+fixed192 own {"ndcg_at10": 43.91648310360692, "mrr_at10": 39.972123015872995} crec 73.5
+fixed768 own {"ndcg_at10": 49.82188799533498, "mrr_at10": 45.58105158730159} crec 77.16666666666667
+nonpriv192 own {"ndcg_at10": 43.91648310360692, "mrr_at10": 39.972123015872995} crec 73.5
+nonpriv768 own {"ndcg_at10": 49.94017039288416, "mrr_at10": 45.66438492063491} crec 77.41666666666667
+texts 21739 in 7s
+device cuda:0 NVIDIA L40S
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/44 [00:00<?, ?it/s]Loading weights: 100%|██████████| 44/44 [00:00<00:00, 10063.22it/s]
+pub192 ce17m {"ndcg_at10": 52.29590986828644, "mrr_at10": 49.257341269841284}
+pub768 ce17m {"ndcg_at10": 54.03835604609663, "mrr_at10": 50.975297619047616}
+fixed192 ce17m {"ndcg_at10": 54.59172431646109, "mrr_at10": 51.563194444444456}
+fixed768 ce17m {"ndcg_at10": 55.36173924016055, "mrr_at10": 51.92331349206349}
+nonpriv192 ce17m {"ndcg_at10": 54.59172431646109, "mrr_at10": 51.563194444444456}
+nonpriv768 ce17m {"ndcg_at10": 55.560711816013715, "mrr_at10": 52.17331349206349}
+WROTE /encore/runs/pacmann_recovery_0924/quality/ARMS.json
+pub192       own 37.96/41.94  crec 70.62  +CE 49.26/52.30
+pub768       own 44.88/48.88  crec 75.04  +CE 50.98/54.04
+fixed192     own 39.97/43.92  crec 73.50  +CE 51.56/54.59
+fixed768     own 45.58/49.82  crec 77.17  +CE 51.92/55.36
+nonpriv192   own 39.97/43.92  crec 73.50  +CE 51.56/54.59
+nonpriv768   own 45.66/49.94  crec 77.42  +CE 52.17/55.56

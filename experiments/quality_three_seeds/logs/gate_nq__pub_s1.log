@@ -1,0 +1,70 @@
+{
+ "dataset": "nq",
+ "tag": "pub_s1",
+ "status": "PASS",
+ "failures": [],
+ "table2": {
+  "Exhaustive": {
+   "measured": 57.809907349583526,
+   "measured_2dp": "57.81",
+   "published": "57.81",
+   "ok": true
+  },
+  "Esti-only": {
+   "measured": 54.34836876788254,
+   "measured_2dp": "54.35",
+   "published": "54.35",
+   "ok": true
+  },
+  "FP32 CE": {
+   "measured": 61.76277066610578,
+   "measured_2dp": "61.76",
+   "published": "61.76",
+   "ok": true
+  },
+  "SAQ1 CE": {
+   "measured": 61.306836631964345,
+   "measured_2dp": "61.31",
+   "published": "61.31",
+   "ok": true
+  },
+  "SAQ2 CE": {
+   "measured": 61.65463601856606,
+   "measured_2dp": "61.65",
+   "published": "61.65",
+   "ok": true
+  },
+  "FP32 CE MRR": {
+   "measured": 58.034523809523805,
+   "measured_2dp": "58.03",
+   "published": "58.03",
+   "ok": true
+  },
+  "SAQ1 CE MRR": {
+   "measured": 57.955257936507934,
+   "measured_2dp": "57.96",
+   "published": "57.96",
+   "ok": true
+  },
+  "SAQ2 CE MRR": {
+   "measured": 57.922420634920634,
+   "measured_2dp": "57.92",
+   "published": "57.92",
+   "ok": true
+  }
+ },
+ "extra": {
+  "candidate_recall_at32": 84.5,
+  "ann_recall_at10": 92.475,
+  "ann_top10_agreement": 84.375,
+  "fp32_bounded_minus_unbounded_ndcg_pp": 0.030184659467558106,
+  "saq2_bounded_minus_unbounded_ndcg_pp": 0.25890559364687427
+ },
+ "cells": 4,
+ "worst": 0.0,
+ "pair_counts": {
+  "new": 0,
+  "own": 0,
+  "published": 16614
+ }
+}

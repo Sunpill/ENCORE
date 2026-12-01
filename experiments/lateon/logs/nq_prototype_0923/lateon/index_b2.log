@@ -1,0 +1,10 @@
+{"phase": "index", "chunk": 0, "done": 25000, "tokens": 2434175, "waited_seconds": 46.0, "index_bytes": 211239457, "seconds": 139.4}
+WARNING:pylate.indexes.fast_plaid:Adding documents to existing index. This uses fast-plaid's update method which does not recompute centroids and may result in slightly lower accuracy.
+{"phase": "index", "chunk": 1, "done": 50000, "tokens": 4954283, "waited_seconds": 0.0, "index_bytes": 438259102, "seconds": 169.1}
+WARNING:pylate.indexes.fast_plaid:Adding documents to existing index. This uses fast-plaid's update method which does not recompute centroids and may result in slightly lower accuracy.
+{"phase": "index", "chunk": 2, "done": 75000, "tokens": 7540839, "waited_seconds": 0.0, "index_bytes": 666336259, "seconds": 203.3}
+WARNING:pylate.indexes.fast_plaid:Adding documents to existing index. This uses fast-plaid's update method which does not recompute centroids and may result in slightly lower accuracy.
+{"phase": "index", "chunk": 3, "done": 100000, "tokens": 10099594, "waited_seconds": 0.0, "index_bytes": 892103339, "seconds": 248.7}
+WARNING:pylate.indexes.fast_plaid:Adding documents to existing index. This uses fast-plaid's update method which does not recompute centroids and may result in slightly lower accuracy.
+{"phase": "index", "chunk": 4, "done": 125000, "tokens": 12560062, "waited_seconds": 0.0, "index_bytes": 1109029286, "seconds": 300.9}
+WARNING:pylate.indexes.fast_plaid:Adding documents to existing index. This uses fast-plaid's update method which does not recompute centroids and may result in slightly lower accuracy.

@@ -1,0 +1,20 @@
+{
+  "dataset": "msmarco",
+  "run": 2,
+  "seed": 20260916,
+  "documents": 8841823,
+  "tokens": 596847412,
+  "published_tokens": 596847412,
+  "chunks": 1080,
+  "cells": 262144,
+  "max_cell_tokens": 57488,
+  "empty_cells": 0,
+  "codec_sha256": "bf0fd70160d87a854cb27be2fbd08b8e33b1bdae2000c9dffaf688a079973168",
+  "codec_equals_published": false,
+  "token_counts_and_doclens_equal_published_every_chunk": true,
+  "chunks_with_packer_cross_check": 12,
+  "chunks_compared_with_published_bytes": 0,
+  "chunks_byte_identical_to_published": 0,
+  "chunks_not_identical": [],
+  "elapsed_s": 135.75780057907104
+}

@@ -1,0 +1,211 @@
+{
+  "seed": 20260923,
+  "draws": 10000,
+  "datasets": {
+    "nq": {
+      "dataset": "nq",
+      "NQ": 3452,
+      "selection_queries": 400,
+      "held_out": 3052,
+      "p": 128,
+      "saq2_ce": 60.4937517876612,
+      "saq2_ce_mrr": 56.30081020434431,
+      "saq2_ce_heldout": 60.34160444416111,
+      "fp32_ce": 60.608888237706644,
+      "fp32_ce_mrr": 56.332572329820195,
+      "fp32_ce_heldout": 60.457658561638496,
+      "esti_only": 56.097804937816115,
+      "esti_only_mrr": 51.69257757177791,
+      "esti_only_heldout": 56.327088839511106,
+      "exhaustive": 59.23336749912621,
+      "exhaustive_mrr": 54.2338235023633,
+      "exhaustive_heldout": 59.41992846236888,
+      "candidate_recall": 85.62427578215527,
+      "ann_agreement": 83.9860950173837,
+      "retention_pct": 99.81003372047698,
+      "quantization_interval": [
+        -0.33566529277579216,
+        0.10263210075252382
+      ],
+      "reranker_interval": [
+        3.407735860180281,
+        5.377389318592782
+      ],
+      "exhaustive_interval": [
+        0.1519808522325708,
+        2.3602528504257405
+      ]
+    },
+    "hotpotqa": {
+      "dataset": "hotpotqa",
+      "NQ": 7405,
+      "selection_queries": 400,
+      "held_out": 7005,
+      "p": 128,
+      "saq2_ce": 75.1987828126853,
+      "saq2_ce_mrr": 89.82504849790463,
+      "saq2_ce_heldout": 75.13863250850272,
+      "fp32_ce": 75.50027420321878,
+      "fp32_ce_mrr": 89.97697823221108,
+      "fp32_ce_heldout": 75.44037094984772,
+      "esti_only": 68.97150126817579,
+      "esti_only_mrr": 84.62757896316286,
+      "esti_only_heldout": 68.92074374154689,
+      "exhaustive": 74.50329040053528,
+      "exhaustive_mrr": 89.69199811367254,
+      "exhaustive_heldout": 74.47501140883668,
+      "candidate_recall": 75.54355165428764,
+      "ann_agreement": 78.87508440243062,
+      "retention_pct": 99.60067510520295,
+      "quantization_interval": [
+        -0.43213977574704426,
+        -0.17736029299493733
+      ],
+      "reranker_interval": [
+        5.878160603227975,
+        6.58519990492164
+      ],
+      "exhaustive_interval": [
+        0.1719721664818602,
+        1.2169798425223513
+      ]
+    },
+    "msmarco": {
+      "dataset": "msmarco",
+      "NQ": 6980,
+      "selection_queries": 400,
+      "held_out": 6580,
+      "p": 64,
+      "saq2_ce": 41.92078895619696,
+      "saq2_ce_mrr": 35.989192477372995,
+      "saq2_ce_heldout": 41.91840769236048,
+      "fp32_ce": 41.93997221109721,
+      "fp32_ce_mrr": 35.98615659253197,
+      "fp32_ce_heldout": 41.94039654726413,
+      "esti_only": 40.36234948013425,
+      "esti_only_mrr": 34.279960885978134,
+      "esti_only_heldout": 40.25072227000354,
+      "exhaustive": 43.59888731772703,
+      "exhaustive_mrr": 36.83266816755355,
+      "exhaustive_heldout": 43.56202106291578,
+      "candidate_recall": 74.32306590257882,
+      "ann_agreement": 83.29512893982698,
+      "retention_pct": 99.95426021075144,
+      "quantization_interval": [
+        -0.12127258418057293,
+        0.08209338854940322
+      ],
+      "reranker_interval": [
+        0.9667173566530477,
+        2.165836324435497
+      ],
+      "exhaustive_interval": [
+        -2.3889804888017867,
+        -0.9555841519410764
+      ]
+    },
+    "fever": {
+      "dataset": "fever",
+      "NQ": 6666,
+      "selection_queries": 400,
+      "held_out": 6266,
+      "p": 128,
+      "saq2_ce": 88.92148108861369,
+      "saq2_ce_mrr": 90.75458736349819,
+      "saq2_ce_heldout": 88.91929900808104,
+      "fp32_ce": 88.87659683116794,
+      "fp32_ce_mrr": 90.66035174946062,
+      "fp32_ce_heldout": 88.86608834148572,
+      "esti_only": 86.7064436700525,
+      "esti_only_mrr": 88.37773658318207,
+      "esti_only_heldout": 86.70390835191851,
+      "exhaustive": 90.68062489783573,
+      "exhaustive_mrr": 92.314630272551,
+      "exhaustive_heldout": 90.66419285034121,
+      "candidate_recall": 92.20091652022344,
+      "ann_agreement": 79.17041704170454,
+      "retention_pct": 100.05050177329699,
+      "quantization_interval": [
+        -0.019583141774438054,
+        0.10887970747497393
+      ],
+      "reranker_interval": [
+        1.8798636164106253,
+        2.543572889548579
+      ],
+      "exhaustive_interval": [
+        -2.326671734276188,
+        -1.1871257613292956
+      ]
+    },
+    "climate-fever": {
+      "dataset": "climate-fever",
+      "NQ": 1535,
+      "selection_queries": 400,
+      "held_out": 1135,
+      "p": 64,
+      "saq2_ce": 42.290356155070505,
+      "saq2_ce_mrr": 55.49113282663781,
+      "saq2_ce_heldout": 42.97960839594143,
+      "fp32_ce": 42.448624646519455,
+      "fp32_ce_mrr": 55.67287110283864,
+      "fp32_ce_heldout": 43.03099527054641,
+      "esti_only": 36.950920217468386,
+      "esti_only_mrr": 48.379504679179014,
+      "esti_only_heldout": 37.184653401099794,
+      "exhaustive": 37.50385670745967,
+      "exhaustive_mrr": 49.12949175327029,
+      "exhaustive_heldout": 37.759779660705604,
+      "candidate_recall": 54.50922909880563,
+      "ann_agreement": 80.49511400651426,
+      "retention_pct": 99.62715284001096,
+      "quantization_interval": [
+        -0.4955740154431993,
+        0.1948704976311321
+      ],
+      "reranker_interval": [
+        4.30770603129119,
+        6.366762666208206
+      ],
+      "exhaustive_interval": [
+        3.685421307368736,
+        5.898604297233075
+      ]
+    },
+    "dbpedia": {
+      "dataset": "dbpedia",
+      "NQ": 400,
+      "selection_queries": 400,
+      "held_out": 0,
+      "p": 128,
+      "saq2_ce": 42.130007055503995,
+      "saq2_ce_mrr": 73.67728174603175,
+      "saq2_ce_heldout": null,
+      "fp32_ce": 42.030535554039304,
+      "fp32_ce_mrr": 74.51339285714285,
+      "fp32_ce_heldout": null,
+      "esti_only": 39.95989279967988,
+      "esti_only_mrr": 72.02896825396822,
+      "esti_only_heldout": null,
+      "exhaustive": 44.55427179423351,
+      "exhaustive_mrr": 76.17718253968252,
+      "exhaustive_heldout": null,
+      "candidate_recall": 34.42830369958409,
+      "ann_agreement": 75.37500000000007,
+      "retention_pct": 100.23666484415074,
+      "quantization_interval": [
+        -0.37036138931559975,
+        0.5587178486868268
+      ],
+      "reranker_interval": [
+        0.9792882665809618,
+        3.337826030941626
+      ],
+      "exhaustive_interval": [
+        -4.483953469266484,
+        -0.5081156074554746
+      ]
+    }
+  },
+  "scope": "complete evaluation splits; the 400 operating-point queries are a subset, so the split mean is not independent of that choice"
+}

@@ -1,0 +1,3 @@
+{"dataset": "climate-fever", "encoder": "denseon", "tag": "pub_s1", "s": 395, "leaf_pairs": {"pub_s1_B64_r128": 91263469, "pub_s1_B16_r128": 135081207, "pub_s1_B16_r8": 135081207}}
+{"dataset": "climate-fever", "encoder": "denseon", "tag": "leg_s2", "s": 789, "leaf_pairs": {"leg_s2_B64_r128": 91225483, "leg_s2_B16_r128": 135010836, "leg_s2_B16_r8": 135010836}}
+{"dataset": "climate-fever", "encoder": "denseon", "tag": "leg_s3", "s": 1163, "leaf_pairs": {"leg_s3_B64_r128": 91307719, "leg_s3_B16_r128": 135114558, "leg_s3_B16_r8": 135114558}}

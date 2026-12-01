@@ -1,0 +1,20 @@
+\begin{table}[!t]
+\centering\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\caption{Final nDCG@10 ($\times100$) at the selected $p$ and $R=32$, 400 queries per corpus (MIRACL: 799).}%
+\label{tab:eval_quality}
+\begin{tabular}{@{}lrr rr rrr@{}}
+\toprule
+ & & & \multicolumn{2}{c}{Without CE} & \multicolumn{3}{c}{With CE} \\ \cmidrule(lr){4-5}\cmidrule(l){6-8} Corpus & $N$ & $p$ & Exhaustive & Estimator & FP32 & SAQ1 & SAQ2 \\
+\midrule
+NQ & 2.68M & 128 & 57.81 & 53.97 & 61.28 & 60.54 & 61.24 \\
+HotpotQA & 5.23M & 128 & 75.00 & 70.05 & 76.56 & 75.73 & 76.31 \\
+MS MARCO & 8.84M & 64 & 44.21 & 41.58 & 41.47 & 40.11 & 41.49 \\
+FEVER & 5.42M & 128 & 90.94 & 87.55 & 89.41 & 89.33 & 89.33 \\
+Climate-FEVER & 5.42M & 64 & 36.78 & 36.65 & 40.53 & 40.26 & 40.20 \\
+DBpedia & 4.64M & 128 & 44.55 & 40.65 & 42.79 & 42.80 & 42.81 \\
+MIRACL & 32.89M & 128 & 54.50 & 49.32 & 54.54 & 54.00 & 54.39 \\
+\bottomrule
+\end{tabular}
+
+\end{table}

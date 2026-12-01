@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "queries": 20,
+  "max_abs_error": 1.0244548320770264e-06,
+  "tolerance": 2e-05,
+  "model_snapshot": "/encore/base/hf_cache/hub/models--lightonai--DenseOn/snapshots/cb9947ebccb33862d24e3c7ca2edb25e51acd887",
+  "checkpoint_sha256": "09485a8757d3e031d7ab9c9c0e77d2f958339b58ce510feafbe5b6d22164d7f2",
+  "dtype": "torch.float32",
+  "tf32": false,
+  "autocast": false,
+  "max_seq_length": 512,
+  "scope": "Fresh actual FP32 query encoding compared with independently produced original 20 query embeddings"
+}

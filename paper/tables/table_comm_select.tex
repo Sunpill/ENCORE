@@ -1,0 +1,26 @@
+\begin{table}[!t]
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Communication (MiB/search) and client storage (GiB) as designed, with PACMANN and PILLAR on Piano. Adaptations with CE.}
+\label{tab:eval_comm}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{NQ} & \multicolumn{2}{c}{MS~MARCO} & \multicolumn{2}{c}{MIRACL} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+System & MiB & GiB & MiB & GiB & MiB & GiB \\
+\midrule
+\emph{Released} \\
+Tiptoe~\cite{henzinger2023private} & \textbf{48.93} & \textbf{\boldmath$<$0.01} & \textbf{52.87} & \textbf{\boldmath$<$0.01} & \textbf{61.31} & \textbf{\boldmath$<$0.01} \\
+PACMANN~\cite{zhou2025pacmann} & 66.83 & 0.52 & 107.78 & 1.02 & 186.73 & 2.13 \\
+PILLAR$^\dagger$~\cite{nguyen2026pillar} & 98.42 & 4.55 & 134.33 & 8.07 & 287.21 & 17.25 \\
+\midrule
+\emph{Our adaptations} \\
+\cite{henzinger2023private} + CE & 60.85 & \textbf{\boldmath$<$0.01} & 67.04 & \textbf{\boldmath$<$0.01} & 79.80 & \textbf{\boldmath$<$0.01} \\
+\cite{zhou2025pacmann} + CE & 121.37 & 0.52 & 176.44 & 1.02 & 285.20 & 2.13 \\
+\cite{nguyen2026pillar} + CE & 59.54 & 30.92 & 81.00 & 49.39 & 143.25 & 123.86 \\
+\midrule
+Ours SAQ1 & 158.06 & 0.04 & 180.56 & 0.11 & 329.06 & 0.41 \\
+Ours SAQ2 & 218.81 & 0.04 & 286.31 & 0.11 & 527.06 & 0.41 \\
+\bottomrule
+\end{tabular}
+\end{table}

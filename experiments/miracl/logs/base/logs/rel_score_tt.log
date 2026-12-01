@@ -1,0 +1,14 @@
+tiptoe_s1 own {"ndcg_at10": 14.931568750708962, "mrr_at10": 19.74417426545085, "judged_at10": 9.073842302878607} crec 22.964920978062416
+tiptoe_s2 own {"ndcg_at10": 13.573276713959116, "mrr_at10": 17.71013369886961, "judged_at10": 8.886107634543189} crec 21.625033636923508
+tiptoe_s3 own {"ndcg_at10": 13.739190340552424, "mrr_at10": 18.068518187416803, "judged_at10": 8.4105131414268} crec 21.93944179864081
+texts 43811 in 90s
+device cuda:0 NVIDIA L40S
+Loading weights:   0%|          | 0/44 [00:00<?, ?it/s]Loading weights: 100%|██████████| 44/44 [00:00<00:00, 11925.65it/s]
+ce params 16797440 sentence_transformers 5.7.0
+tiptoe_s1 ce17m {"ndcg_at10": 20.619166832464963, "mrr_at10": 28.783946202594507, "judged_at10": 11.439299123904883}
+tiptoe_s2 ce17m {"ndcg_at10": 19.111700903341028, "mrr_at10": 26.496761825297497, "judged_at10": 11.689612015018765}
+tiptoe_s3 ce17m {"ndcg_at10": 18.94732303830674, "mrr_at10": 26.213024216778912, "judged_at10": 10.951188986232793}
+WROTE /encore/archive/miracl/base/rel/quality_tt/ARMS.json
+tiptoe_s1    own 19.74/14.93  crec 22.96  +CE 28.78/20.62
+tiptoe_s2    own 17.71/13.57  crec 21.63  +CE 26.50/19.11
+tiptoe_s3    own 18.07/13.74  crec 21.94  +CE 26.21/18.95

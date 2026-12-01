@@ -1,0 +1,29 @@
+{
+ "dataset": "miracl",
+ "N": 32893221,
+ "model": "/encore/base/hf_cache/hub/models--sentence-transformers--msmarco-MiniLM-L-6-v3/snapshots/fea93b3df3924e5649a4e322c345f951239d2c13",
+ "pca_fit": 100000,
+ "dim": 192,
+ "encode_s": 16433.74882888794,
+ "kmeans": {
+  "1": {
+   "obj": 268523.1859087348,
+   "splits": 0,
+   "max": 30065,
+   "empty": 0
+  },
+  "2": {
+   "obj": 268474.9617417455,
+   "splits": 0,
+   "max": 29208,
+   "empty": 0
+  },
+  "3": {
+   "obj": 268379.07344579697,
+   "splits": 0,
+   "max": 28657,
+   "empty": 0
+  }
+ },
+ "seconds": 16539.094653844833
+}

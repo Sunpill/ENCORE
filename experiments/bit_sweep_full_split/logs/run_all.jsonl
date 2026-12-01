@@ -1,0 +1,80 @@
+{"time": "2026-10-29T07:57:10", "event": "launch", "gpus": ["GPU-c31444b5-df45-f5d6-341c-a3a2ba21c625", "GPU-044b7ef2-7bca-5f9f-f195-1fe391e7c57b", "GPU-83e09a0c-9f4d-4c2c-e224-c56893d4796e", "GPU-2e66e161-cfbb-9bba-06d6-f272f37dbc68", "GPU-5f7b28a5-501a-06c6-f0c2-8deef48d2abe", "GPU-224a38c7-fbb9-b46a-e2a0-1ecc8926c528", "GPU-4ed2b07d-8b87-040c-7d41-069f56a7e760"], "pid": 2128888}
+{"time": "2026-10-29T07:57:10", "event": "start", "task": "full__msmarco__pub_s1", "cores": "0-7", "gpu": "GPU-c31444b5-df45-f5d6-341c-a3a2ba21c625"}
+{"time": "2026-10-29T07:57:10", "event": "start", "task": "full__msmarco__leg_s2", "cores": "8-15", "gpu": "GPU-044b7ef2-7bca-5f9f-f195-1fe391e7c57b"}
+{"time": "2026-10-29T07:57:10", "event": "start", "task": "full__msmarco__leg_s3", "cores": "16-23", "gpu": "GPU-83e09a0c-9f4d-4c2c-e224-c56893d4796e"}
+{"time": "2026-10-29T07:57:10", "event": "start", "task": "full__hotpotqa__pub_s1", "cores": "24-31", "gpu": "GPU-2e66e161-cfbb-9bba-06d6-f272f37dbc68"}
+{"time": "2026-10-29T07:57:10", "event": "start", "task": "full__hotpotqa__leg_s3", "cores": "40-47", "gpu": "GPU-224a38c7-fbb9-b46a-e2a0-1ecc8926c528"}
+{"time": "2026-10-29T07:57:10", "event": "start", "task": "full__hotpotqa__leg_s2", "cores": "32-39", "gpu": "GPU-5f7b28a5-501a-06c6-f0c2-8deef48d2abe"}
+{"time": "2026-10-29T07:57:10", "event": "start", "task": "full__fever__pub_s1", "cores": "48-55", "gpu": "GPU-4ed2b07d-8b87-040c-7d41-069f56a7e760"}
+{"time": "2026-10-29T07:57:10", "event": "start", "task": "bits_search__msmarco__pub_s1", "cores": "64-67", "gpu": ""}
+{"time": "2026-10-29T07:57:10", "event": "start", "task": "bits_search__msmarco__leg_s3", "cores": "72-75", "gpu": ""}
+{"time": "2026-10-29T07:57:10", "event": "start", "task": "bits_search__msmarco__leg_s2", "cores": "68-71", "gpu": ""}
+{"time": "2026-10-29T07:57:10", "event": "start", "task": "bits_search__hotpotqa__pub_s1", "cores": "76-79", "gpu": ""}
+{"time": "2026-10-29T07:57:10", "event": "start", "task": "bits_search__hotpotqa__leg_s2", "cores": "80-83", "gpu": ""}
+{"time": "2026-10-29T07:57:10", "event": "start", "task": "bits_search__hotpotqa__leg_s3", "cores": "84-87", "gpu": ""}
+{"time": "2026-10-29T07:57:10", "event": "start", "task": "bits_search__fever__pub_s1", "cores": "88-91", "gpu": ""}
+{"time": "2026-10-29T07:57:10", "event": "start", "task": "bits_search__fever__leg_s2", "cores": "92-95", "gpu": ""}
+{"time": "2026-10-29T07:57:10", "event": "start", "task": "bits_search__fever__leg_s3", "cores": "96-99", "gpu": ""}
+{"time": "2026-10-29T08:01:40", "event": "end", "task": "bits_search__fever__leg_s3", "code": 0}
+{"time": "2026-10-29T08:01:40", "event": "start", "task": "bits_search__nq__pub_s1", "cores": "96-99", "gpu": ""}
+{"time": "2026-10-29T08:01:47", "event": "end", "task": "bits_search__hotpotqa__leg_s3", "code": 0}
+{"time": "2026-10-29T08:01:47", "event": "start", "task": "bits_search__nq__leg_s2", "cores": "84-87", "gpu": ""}
+{"time": "2026-10-29T08:01:58", "event": "end", "task": "bits_search__hotpotqa__pub_s1", "code": 0}
+{"time": "2026-10-29T08:01:58", "event": "start", "task": "bits_search__nq__leg_s3", "cores": "76-79", "gpu": ""}
+{"time": "2026-10-29T08:02:04", "event": "end", "task": "bits_search__hotpotqa__leg_s2", "code": 0}
+{"time": "2026-10-29T08:02:04", "event": "start", "task": "bits_search__climate-fever__pub_s1", "cores": "80-83", "gpu": ""}
+{"time": "2026-10-29T08:02:04", "event": "end", "task": "bits_search__climate-fever__pub_s1", "code": 0}
+{"time": "2026-10-29T08:02:04", "event": "start", "task": "bits_search__climate-fever__leg_s2", "cores": "80-83", "gpu": ""}
+{"time": "2026-10-29T08:02:17", "event": "end", "task": "bits_search__fever__leg_s2", "code": 0}
+{"time": "2026-10-29T08:02:17", "event": "start", "task": "bits_search__climate-fever__leg_s3", "cores": "92-95", "gpu": ""}
+{"time": "2026-10-29T08:02:18", "event": "end", "task": "bits_search__fever__pub_s1", "code": 0}
+{"time": "2026-10-29T08:02:18", "event": "start", "task": "bits_search__dbpedia__pub_s1", "cores": "88-91", "gpu": ""}
+{"time": "2026-10-29T08:02:23", "event": "end", "task": "full__fever__pub_s1", "code": 0}
+{"time": "2026-10-29T08:02:23", "event": "start", "task": "full__fever__leg_s2", "cores": "48-55", "gpu": "GPU-4ed2b07d-8b87-040c-7d41-069f56a7e760"}
+{"time": "2026-10-29T08:02:42", "event": "end", "task": "full__hotpotqa__leg_s3", "code": 0}
+{"time": "2026-10-29T08:02:42", "event": "start", "task": "full__fever__leg_s3", "cores": "40-47", "gpu": "GPU-224a38c7-fbb9-b46a-e2a0-1ecc8926c528"}
+{"time": "2026-10-29T08:02:44", "event": "end", "task": "full__hotpotqa__leg_s2", "code": 0}
+{"time": "2026-10-29T08:02:44", "event": "start", "task": "full__nq__pub_s1", "cores": "32-39", "gpu": "GPU-5f7b28a5-501a-06c6-f0c2-8deef48d2abe"}
+{"time": "2026-10-29T08:03:23", "event": "end", "task": "full__hotpotqa__pub_s1", "code": 0}
+{"time": "2026-10-29T08:03:23", "event": "start", "task": "full__nq__leg_s2", "cores": "24-31", "gpu": "GPU-2e66e161-cfbb-9bba-06d6-f272f37dbc68"}
+{"time": "2026-10-29T08:03:39", "event": "end", "task": "bits_search__nq__pub_s1", "code": 0}
+{"time": "2026-10-29T08:03:39", "event": "start", "task": "bits_search__dbpedia__leg_s2", "cores": "96-99", "gpu": ""}
+{"time": "2026-10-29T08:03:52", "event": "end", "task": "bits_search__nq__leg_s2", "code": 0}
+{"time": "2026-10-29T08:03:52", "event": "start", "task": "bits_search__dbpedia__leg_s3", "cores": "84-87", "gpu": ""}
+{"time": "2026-10-29T08:04:06", "event": "end", "task": "bits_search__nq__leg_s3", "code": 0}
+{"time": "2026-10-29T08:04:10", "event": "end", "task": "full__nq__pub_s1", "code": 0}
+{"time": "2026-10-29T08:04:10", "event": "start", "task": "full__nq__leg_s3", "cores": "32-39", "gpu": "GPU-5f7b28a5-501a-06c6-f0c2-8deef48d2abe"}
+{"time": "2026-10-29T08:04:46", "event": "end", "task": "full__msmarco__pub_s1", "code": 0}
+{"time": "2026-10-29T08:04:46", "event": "start", "task": "full__climate-fever__pub_s1", "cores": "0-7", "gpu": "GPU-c31444b5-df45-f5d6-341c-a3a2ba21c625"}
+{"time": "2026-10-29T08:04:46", "event": "end", "task": "full__climate-fever__pub_s1", "code": 0}
+{"time": "2026-10-29T08:04:46", "event": "start", "task": "full__climate-fever__leg_s2", "cores": "0-7", "gpu": "GPU-c31444b5-df45-f5d6-341c-a3a2ba21c625"}
+{"time": "2026-10-29T08:04:54", "event": "end", "task": "full__msmarco__leg_s2", "code": 0}
+{"time": "2026-10-29T08:04:54", "event": "start", "task": "full__climate-fever__leg_s3", "cores": "8-15", "gpu": "GPU-044b7ef2-7bca-5f9f-f195-1fe391e7c57b"}
+{"time": "2026-10-29T08:05:04", "event": "end", "task": "full__msmarco__leg_s3", "code": 0}
+{"time": "2026-10-29T08:05:04", "event": "start", "task": "bits_score__hotpotqa", "cores": "16-23", "gpu": "GPU-83e09a0c-9f4d-4c2c-e224-c56893d4796e"}
+{"time": "2026-10-29T08:05:21", "event": "end", "task": "full__nq__leg_s2", "code": 0}
+{"time": "2026-10-29T08:05:21", "event": "start", "task": "bits_score__fever", "cores": "24-31", "gpu": "GPU-2e66e161-cfbb-9bba-06d6-f272f37dbc68"}
+{"time": "2026-10-29T08:05:30", "event": "end", "task": "bits_score__hotpotqa", "code": 0}
+{"time": "2026-10-29T08:05:30", "event": "start", "task": "bits_score__nq", "cores": "16-23", "gpu": "GPU-83e09a0c-9f4d-4c2c-e224-c56893d4796e"}
+{"time": "2026-10-29T08:05:39", "event": "end", "task": "full__nq__leg_s3", "code": 0}
+{"time": "2026-10-29T08:05:40", "event": "end", "task": "bits_search__msmarco__pub_s1", "code": 0}
+{"time": "2026-10-29T08:05:45", "event": "end", "task": "bits_search__msmarco__leg_s3", "code": 0}
+{"time": "2026-10-29T08:05:46", "event": "end", "task": "bits_score__nq", "code": 0}
+{"time": "2026-10-29T08:05:46", "event": "end", "task": "bits_score__fever", "code": 0}
+{"time": "2026-10-29T08:05:52", "event": "end", "task": "full__fever__leg_s2", "code": 0}
+{"time": "2026-10-29T08:05:58", "event": "end", "task": "bits_search__dbpedia__pub_s1", "code": 0}
+{"time": "2026-10-29T08:05:58", "event": "end", "task": "bits_search__msmarco__leg_s2", "code": 0}
+{"time": "2026-10-29T08:06:09", "event": "start", "task": "bits_score__msmarco", "cores": "32-39", "gpu": "GPU-5f7b28a5-501a-06c6-f0c2-8deef48d2abe"}
+{"time": "2026-10-29T08:06:10", "event": "end", "task": "full__fever__leg_s3", "code": 0}
+{"time": "2026-10-29T08:06:28", "event": "end", "task": "bits_search__climate-fever__leg_s3", "code": 0}
+{"time": "2026-10-29T08:06:32", "event": "end", "task": "bits_score__msmarco", "code": 0}
+{"time": "2026-10-29T08:06:40", "event": "end", "task": "bits_search__climate-fever__leg_s2", "code": 0}
+{"time": "2026-10-29T08:06:44", "event": "end", "task": "bits_search__dbpedia__leg_s2", "code": 0}
+{"time": "2026-10-29T08:06:46", "event": "start", "task": "bits_score__climate-fever", "cores": "16-23", "gpu": "GPU-83e09a0c-9f4d-4c2c-e224-c56893d4796e"}
+{"time": "2026-10-29T08:06:50", "event": "end", "task": "full__climate-fever__leg_s3", "code": 0}
+{"time": "2026-10-29T08:06:50", "event": "end", "task": "full__climate-fever__leg_s2", "code": 0}
+{"time": "2026-10-29T08:07:06", "event": "end", "task": "bits_score__climate-fever", "code": 0}
+{"time": "2026-10-29T08:07:11", "event": "end", "task": "bits_search__dbpedia__leg_s3", "code": 0}
+{"time": "2026-10-29T08:07:16", "event": "start", "task": "bits_score__dbpedia", "cores": "24-31", "gpu": "GPU-2e66e161-cfbb-9bba-06d6-f272f37dbc68"}
+{"time": "2026-10-29T08:07:35", "event": "end", "task": "bits_score__dbpedia", "code": 0}
+{"time": "2026-10-29T08:07:40", "event": "all_done"}

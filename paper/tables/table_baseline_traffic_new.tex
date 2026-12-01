@@ -1,0 +1,24 @@
+\begin{table}[!htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\caption{NQ communication accounting (MiB/search). Online is query-dependent; Pre. is per-search precomputable material; Epoch is recurring hint streaming. Totals use unrounded counters. Both document-retrieval endpoints are composed from measured message shapes, not integrated baseline timings.}
+\label{tab:supp_baseline_traffic}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+System & Online & Pre. & Epoch & Total \\
+\midrule
+Tiptoe & 7.36 & 41.57 & 0.00 & 48.93 \\
+Tiptoe + CE & 16.18 & 44.66 & 0.00 & 60.85 \\
+PACMANN PCA-192 & 52.21 & 1.41 & 55.84 & 109.45 \\
+PACMANN PCA-192 + CE & 61.03 & 4.50 & 55.84 & 121.37 \\
+PACMANN 768 & 119.71 & 1.41 & 199.43 & 320.54 \\
+PACMANN 768 + CE & 128.53 & 4.50 & 199.43 & 332.46 \\
+\ours{} SAQ1 & 135.56 & 22.50 & -- & 158.06 \\
+\ours{} SAQ2 & 196.31 & 22.50 & -- & 218.81 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{\columnwidth}\footnotesize
+SAQ2 minus baseline + CE nDCG (points): Tiptoe $+29.85$; PACMANN PCA-192 $+7.03$; PACMANN 768 $+5.49$.
+\end{minipage}
+\end{table}

@@ -1,0 +1,31 @@
+{
+  "index": "/encore/runs/lateon_pir_b_0924/work/index_nq",
+  "nbits": 2,
+  "documents_sampled": 512,
+  "seed": 20260924,
+  "check1_doclens": {
+    "documents_with_matching_token_count": 512,
+    "documents_sampled": 512,
+    "all_equal": true
+  },
+  "check2_codes": {
+    "tokens": 49875,
+    "nearest_centroid_agrees": 49871,
+    "agreement_rate": 0.9999197994987469
+  },
+  "check3_cosine_fresh_vs_decompressed": {
+    "mean": 0.9977107048034668,
+    "minimum": 0.9564478993415833,
+    "p01": 0.9861791729927063,
+    "median": 0.9985353946685791
+  },
+  "check4_cosine_fresh_vs_centroid_only": {
+    "mean": 0.9891131520271301,
+    "minimum": 0.9192774295806885,
+    "median": 0.9906287789344788
+  },
+  "codec": "../work/codec/codec.npz",
+  "codec_sha256": "4a581a8cfce16b982c4f0c74dd295dff980c05ce822c6135d1feb9417b59d498",
+  "elapsed_s": 8.33004903793335,
+  "scope": "Deterministic document sample re-encoded with a fresh LateOn model and compared against the codes and residuals the store actually holds. Not a retrieval-quality measurement."
+}

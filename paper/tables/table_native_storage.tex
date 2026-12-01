@@ -1,0 +1,20 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Stored representation volumes, in GiB. Native ColBERTv2 counts unpadded centroid IDs and packed residuals; \ours{} counts SAQ2 entries with capacity padding. Native posting lists, document offsets, and codec parameters are excluded. Neither column includes text, PBC replication, or cryptographic expansion. This is not a complete-index or PIR-latency comparison.}
+\label{tab:eval_native_storage}
+\begin{tabular}{lrrrr}
+\toprule
+& Stored tokens & \multicolumn{2}{c}{Native payload} & \ours{} \\
+Corpus & per document & 1-bit & 2-bit & SAQ2 \\
+\midrule
+NQ & 92.5 & 4.62 & 8.32 & 0.91 \\
+HotpotQA & 59.4 & 5.79 & 10.42 & 1.78 \\
+MS~MARCO & 67.5 & 11.12 & 20.01 & 3.01 \\
+FEVER & 93.7 & 9.46 & 17.02 & 1.85 \\
+Climate-FEVER & 93.7 & 9.46 & 17.02 & 1.85 \\
+DBpedia & 64.2 & 5.54 & 9.98 & 1.53 \\
+\bottomrule
+\end{tabular}
+\end{table}

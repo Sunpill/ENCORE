@@ -1,0 +1,18 @@
+\begin{table}[!htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{nDCG@10 ($\times100$) on all 26{,}438 evaluation queries, with the settings of Table~\ref{tab:eval_quality}; $\Delta_{CE}$ is SAQ2 CE minus estimator-only. The last column drops the 400 queries that fixed $p$ and $R$, which leaves no DBpedia query. MS~MARCO uses development judgments.}
+\label{tab:eval_fullsplit}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Corpus & Queries & FP32 CE & SAQ2 CE & $\Delta_{CE}$ & SAQ2 CE$^{\dagger}$ \\
+\midrule
+NQ & 3{,}452 & 60.84 & 60.74 & +4.33 & 60.68 \\
+HotpotQA & 7{,}405 & 75.42 & 75.07 & +6.17 & 75.00 \\
+MS~MARCO & 6{,}980 & 42.23 & 42.17 & +1.63 & 42.21 \\
+FEVER & 6{,}666 & 88.71 & 88.74 & +2.16 & 88.70 \\
+Climate-FEVER & 1{,}535 & 42.42 & 42.46 & +5.16 & 43.26 \\
+DBpedia & 400 & 42.79 & 42.81 & +2.16 & -- \\
+\bottomrule
+\end{tabular}
+\end{table}

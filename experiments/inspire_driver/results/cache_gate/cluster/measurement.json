@@ -1,0 +1,61 @@
+{
+  "specs": {
+    "label": "COURIER isolated real-record 15-bit byte parity gate",
+    "inputDatabaseSizeMb": 6.573247909545898,
+    "inputNumItems": 47,
+    "inputItemSizeBits": 1173200,
+    "polyLen": 2048,
+    "modulusBits": 56,
+    "ptModulus": 65535,
+    "protocolType": "SimplePIR",
+    "secondLevelPackingMask": "NoPacking",
+    "secondLevelPackingBody": "NoPacking",
+    "gamma0": 2048,
+    "gamma1": 0,
+    "gamma2": 0,
+    "interpolateDegree": 1,
+    "resizedDbFirstDim": 2048,
+    "resizedDbSecondDim": 1,
+    "resizedItemSizeBits": 1179648,
+    "resizedDatabaseSizeMb": 288.0,
+    "onlineOnly": false
+  },
+  "offline": {
+    "uploadBytes": 0,
+    "downloadBytes": 0,
+    "encodeTimeMs": 14284,
+    "serverTimeMs": 85494,
+    "clientTimeMs": 0,
+    "simplepirPrepTimeMs": 6232,
+    "simplepirHintBytes": 0,
+    "doublepirHintBytes": 0
+  },
+  "online": {
+    "uploadBytes": 186368,
+    "uploadKeys": 86016,
+    "uploadQuery": 100352,
+    "downloadBytes": 442368,
+    "totalBytes": 628736,
+    "simplepirQueryBytes": 0,
+    "doublepirQueryBytes": 0,
+    "simplepirRespBytes": 0,
+    "doublepirRespBytes": 0,
+    "serverTimeMs": 730,
+    "clientQueryGenTimeMs": 77,
+    "clientDecodeTimeMs": 13,
+    "firstPassTimeUs": 94673,
+    "secondPassTimeUs": 0,
+    "firstPackTimeUs": 624502,
+    "rgswTimeUs": 8570,
+    "packingKeyRotationsTimeUs": 75882,
+    "packingMaskOnlineTimeUs": 0,
+    "packingBodyOnlineTimeUs": 0,
+    "totalRingPackingTimeMs": 0,
+    "sqrtNBytes": 0,
+    "allServerTimesMs": [
+      730
+    ],
+    "stdDevServerTimeMs": 0.0,
+    "noiseWidth": 0.0
+  }
+}

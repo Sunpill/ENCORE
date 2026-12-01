@@ -1,0 +1,19 @@
+[
+  "/encore/runs/followup_0917/client_cost_v2/compile_preflight_v1/inspire_actor",
+  "--socket",
+  "/tmp/bcpu_2462457_hotpotqa_text10.sock",
+  "--record-count",
+  "979859",
+  "--record-bytes",
+  "2048",
+  "--dim0",
+  "32768",
+  "--warmup-trials",
+  "1",
+  "--out",
+  "/encore/runs/inspire_swap_1119/out/hotpotqa_text10",
+  "--role",
+  "client",
+  "--target-records",
+  "0,108873,217746,326619,435492,544366,653239,762112,870985,979858"
+]

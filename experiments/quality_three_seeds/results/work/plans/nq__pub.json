@@ -1,0 +1,13 @@
+{
+ "dataset": "nq",
+ "out": "/encore/runs/quality_seeds_0930/work/builds/nq",
+ "builds": [
+  {
+   "tag": "pub_s1",
+   "centroids": "/encore/runs/campaign_0915/quality/nq/quantizer_raw.npz",
+   "perm_seed": 0,
+   "check_seed": 20260915,
+   "system_seed": 1
+  }
+ ]
+}

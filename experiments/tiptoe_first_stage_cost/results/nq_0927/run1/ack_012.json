@@ -1,0 +1,50 @@
+{
+  "all_threads_on_cpus": true,
+  "cmd": {
+    "name": "k8_repeat_a2",
+    "cpus": [
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "gomaxprocs": 8,
+    "warmup": [
+      399
+    ],
+    "queries": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "exit": false
+  },
+  "gomaxprocs": 8,
+  "gomaxprocs_before": 64,
+  "masks": {
+    "56-63": 65
+  },
+  "t": 1790534080.1329818,
+  "threads": 65
+}

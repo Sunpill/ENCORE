@@ -1,0 +1,29 @@
+{
+ "dataset": "msmarco",
+ "N": 8841823,
+ "model": "/encore/base/hf_cache/hub/models--sentence-transformers--msmarco-MiniLM-L-6-v3/snapshots/fea93b3df3924e5649a4e322c345f951239d2c13",
+ "pca_fit": 100000,
+ "dim": 192,
+ "encode_s": 2835.3634560108185,
+ "kmeans": {
+  "1": {
+   "obj": 260534.22074627876,
+   "splits": 1,
+   "max": 7110,
+   "empty": 0
+  },
+  "2": {
+   "obj": 260504.1685923934,
+   "splits": 0,
+   "max": 7063,
+   "empty": 0
+  },
+  "3": {
+   "obj": 260452.72682976723,
+   "splits": 0,
+   "max": 7768,
+   "empty": 0
+  }
+ },
+ "seconds": 2843.9643745422363
+}

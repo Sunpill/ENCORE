@@ -1,0 +1,782 @@
+{
+  "status": "PASS",
+  "finished": 1790206896.0239246,
+  "cases": [
+    {
+      "plan": {
+        "stage": "cluster",
+        "batch": 128,
+        "buckets": 192,
+        "bucket": 157,
+        "records": 88,
+        "width": 239612,
+        "dim0": 2048,
+        "manifest_sha256": "de3ca71c9277201f6def87ba42ae40e75f7c12f6f7f1baa1f86af9203748d5ef",
+        "source_store_sha256": "2bf13bfa0e32c9d93504c36b8b9d0759c5e0cea82c6228912f8f812cd29a2eeb",
+        "directory_sha256": "4d78e090e711277a54cd75bcd366aaa8f8d837faa762cbe42706b423fba0f663"
+      },
+      "cpu": {
+        "timeline": {
+          "server_launch": 1790206446.053469,
+          "server_ready": 1790206708.4138243,
+          "client_launch": 1790206708.42156,
+          "client_exit": 1790206751.2937143,
+          "server_exit": 1790206752.359064
+        },
+        "sample_interval_s": 0.01,
+        "cpu_source": "/proc/<pid>/task/*/schedstat field 0 (ns on-CPU), summed over threads",
+        "server_setup_cpu_s": 903.046362543,
+        "server_setup_wall_s": 262.36035537719727,
+        "server_whole_process_cpu_s": 936.702031564,
+        "server_whole_process_cpu_s_from_proc_stat": 936.69,
+        "client_whole_process_cpu_s": 9.314585451,
+        "per_trial": [
+          {
+            "trial": 0,
+            "warmup": true,
+            "interval_s": 6.855252027511597,
+            "cpu_server_s": 1.7223976708286133,
+            "cpu_client_s": 5.126985978116637
+          },
+          {
+            "trial": 1,
+            "warmup": false,
+            "interval_s": 1.2850086688995361,
+            "cpu_server_s": 1.1478984387314453,
+            "cpu_client_s": 0.13730561241552353
+          },
+          {
+            "trial": 2,
+            "warmup": false,
+            "interval_s": 1.2600083351135254,
+            "cpu_server_s": 1.1245173609294434,
+            "cpu_client_s": 0.1361058521218605
+          },
+          {
+            "trial": 3,
+            "warmup": false,
+            "interval_s": 1.2070081233978271,
+            "cpu_server_s": 1.0695482601049804,
+            "cpu_client_s": 0.13804336361888314
+          },
+          {
+            "trial": 4,
+            "warmup": false,
+            "interval_s": 1.1980080604553223,
+            "cpu_server_s": 1.0617105739428712,
+            "cpu_client_s": 0.13712674392556476
+          },
+          {
+            "trial": 5,
+            "warmup": false,
+            "interval_s": 1.1970081329345703,
+            "cpu_server_s": 1.0608922478084717,
+            "cpu_client_s": 0.1368787540869007
+          },
+          {
+            "trial": 6,
+            "warmup": false,
+            "interval_s": 1.1970078945159912,
+            "cpu_server_s": 1.059197325472168,
+            "cpu_client_s": 0.13885381101735975
+          },
+          {
+            "trial": 7,
+            "warmup": false,
+            "interval_s": 1.1940078735351562,
+            "cpu_server_s": 1.0572587549300536,
+            "cpu_client_s": 0.13653287229626845
+          },
+          {
+            "trial": 8,
+            "warmup": false,
+            "interval_s": 1.1960082054138184,
+            "cpu_server_s": 1.0614407902561036,
+            "cpu_client_s": 0.13675673433639718
+          },
+          {
+            "trial": 9,
+            "warmup": false,
+            "interval_s": 1.2420082092285156,
+            "cpu_server_s": 1.1059459708668213,
+            "cpu_client_s": 0.13981861125994588
+          },
+          {
+            "trial": 10,
+            "warmup": false,
+            "interval_s": 1.2240080833435059,
+            "cpu_server_s": 1.0899349902487794,
+            "cpu_client_s": 0.13675941397594643
+          },
+          {
+            "trial": 11,
+            "warmup": false,
+            "interval_s": 1.2340083122253418,
+            "cpu_server_s": 1.094960582579956,
+            "cpu_client_s": 0.13909118923065186
+          },
+          {
+            "trial": 12,
+            "warmup": false,
+            "interval_s": 1.1920080184936523,
+            "cpu_server_s": 1.0538890373221435,
+            "cpu_client_s": 0.13887324176025675
+          },
+          {
+            "trial": 13,
+            "warmup": false,
+            "interval_s": 1.1900079250335693,
+            "cpu_server_s": 1.052570861795288,
+            "cpu_client_s": 0.13761103101435662
+          },
+          {
+            "trial": 14,
+            "warmup": false,
+            "interval_s": 1.1890079975128174,
+            "cpu_server_s": 1.0520272520999756,
+            "cpu_client_s": 0.137820124158288
+          },
+          {
+            "trial": 15,
+            "warmup": false,
+            "interval_s": 1.1910078525543213,
+            "cpu_server_s": 1.0526427712921143,
+            "cpu_client_s": 0.13931258232826804
+          },
+          {
+            "trial": 16,
+            "warmup": false,
+            "interval_s": 1.1880080699920654,
+            "cpu_server_s": 1.0511610863579102,
+            "cpu_client_s": 0.1381619236127281
+          },
+          {
+            "trial": 17,
+            "warmup": false,
+            "interval_s": 1.1890079975128174,
+            "cpu_server_s": 1.0514320918669433,
+            "cpu_client_s": 0.13837530918457508
+          },
+          {
+            "trial": 18,
+            "warmup": false,
+            "interval_s": 1.1950080394744873,
+            "cpu_server_s": 1.0567482239780273,
+            "cpu_client_s": 0.1387790019910755
+          },
+          {
+            "trial": 19,
+            "warmup": false,
+            "interval_s": 1.1910078525543213,
+            "cpu_server_s": 1.0538354593012695,
+            "cpu_client_s": 0.13808192992158413
+          },
+          {
+            "trial": 20,
+            "warmup": false,
+            "interval_s": 1.1900079250335693,
+            "cpu_server_s": 1.0531575950194092,
+            "cpu_client_s": 0.13808963923241044
+          },
+          {
+            "trial": 21,
+            "warmup": false,
+            "interval_s": 1.1830079555511475,
+            "cpu_server_s": 1.0450631307796632,
+            "cpu_client_s": 0.1384001294506588
+          },
+          {
+            "trial": 22,
+            "warmup": false,
+            "interval_s": 1.1750078201293945,
+            "cpu_server_s": 1.0375649891875,
+            "cpu_client_s": 0.13871469172028827
+          },
+          {
+            "trial": 23,
+            "warmup": false,
+            "interval_s": 1.1830079555511475,
+            "cpu_server_s": 1.0441201763269043,
+            "cpu_client_s": 0.139545574316576
+          },
+          {
+            "trial": 24,
+            "warmup": false,
+            "interval_s": 1.1790080070495605,
+            "cpu_server_s": 1.0405206922940673,
+            "cpu_client_s": 0.13930272649358272
+          },
+          {
+            "trial": 25,
+            "warmup": false,
+            "interval_s": 1.1770076751708984,
+            "cpu_server_s": 1.0402588263519288,
+            "cpu_client_s": 0.13792097004999734
+          },
+          {
+            "trial": 26,
+            "warmup": false,
+            "interval_s": 1.1770079135894775,
+            "cpu_server_s": 1.0386136267749024,
+            "cpu_client_s": 0.13919856765658187
+          },
+          {
+            "trial": 27,
+            "warmup": false,
+            "interval_s": 1.1760079860687256,
+            "cpu_server_s": 1.0390060740544433,
+            "cpu_client_s": 0.13753150949793433
+          },
+          {
+            "trial": 28,
+            "warmup": false,
+            "interval_s": 1.1740078926086426,
+            "cpu_server_s": 1.0368901644978028,
+            "cpu_client_s": 0.1380724318134308
+          },
+          {
+            "trial": 29,
+            "warmup": false,
+            "interval_s": 1.1800076961517334,
+            "cpu_server_s": 1.0432891914046631,
+            "cpu_client_s": 0.13766533683037757
+          },
+          {
+            "trial": 30,
+            "warmup": false,
+            "interval_s": 1.216008186340332,
+            "cpu_server_s": 1.1014561024627685,
+            "cpu_client_s": 0.13861726511933709
+          }
+        ],
+        "measured_server_cpu_s": {
+          "mean": 1.062585088301294,
+          "median": 1.0534965271603394,
+          "minimum": 1.0368901644978028,
+          "maximum": 1.1478984387314453,
+          "n": 30
+        },
+        "measured_client_cpu_s": {
+          "mean": 0.138111564814587,
+          "median": 0.13808578457699727,
+          "minimum": 0.1361058521218605,
+          "maximum": 0.13981861125994588,
+          "n": 30
+        },
+        "measured_interval_s": {
+          "mean": 1.1989746888478596,
+          "median": 1.1910078525543213,
+          "minimum": 1.1740078926086426,
+          "maximum": 1.2850086688995361,
+          "n": 30
+        },
+        "note": "Per-trial CPU differences the cumulative trace over the interval between consecutive trial-artefact mtimes, so a trial includes writing its own artefact. Setup is the server interval from launch to READY.json."
+      },
+      "mean_and_median_seconds": {
+        "client_bytes_decode_s": {
+          "mean": 0.0002836008,
+          "median": 0.00028529399999999996,
+          "minimum": 0.00026161,
+          "maximum": 0.000306847
+        },
+        "client_decrypt_s": {
+          "mean": 0.0167438226,
+          "median": 0.016757424,
+          "minimum": 0.0165288,
+          "maximum": 0.017031813
+        },
+        "client_init_s": {
+          "mean": 8.037746666666666e-05,
+          "median": 8.10445e-05,
+          "minimum": 6.9652e-05,
+          "maximum": 9.0034e-05
+        },
+        "client_query_generate_with_fresh_keys_s": {
+          "mean": 0.03413401036666667,
+          "median": 0.034086464999999996,
+          "minimum": 0.033849554,
+          "maximum": 0.034660474
+        },
+        "client_request_serialize_s": {
+          "mean": 0.06720239363333333,
+          "median": 0.067243175,
+          "minimum": 0.066676553,
+          "maximum": 0.067681352
+        },
+        "client_request_write_until_response_received_s": {
+          "mean": 1.0618051991,
+          "median": 1.0536281980000002,
+          "minimum": 1.03693052,
+          "maximum": 1.148174839
+        },
+        "client_response_recover_ciphertext_s": {
+          "mean": 0.0066928025333333335,
+          "median": 0.006686565,
+          "minimum": 0.00567977,
+          "maximum": 0.00754672
+        },
+        "warm_single_bucket_wall_s": {
+          "mean": 1.1869429706666668,
+          "median": 1.179073147,
+          "minimum": 1.161513606,
+          "maximum": 1.2726436300000001
+        },
+        "server_request_deserialize_s": {
+          "mean": 0.0275905132,
+          "median": 0.0243282695,
+          "minimum": 0.023649957,
+          "maximum": 0.068761802
+        },
+        "server_evaluate_and_response_encode_s": {
+          "mean": 1.0328261461666668,
+          "median": 1.027552148,
+          "minimum": 1.011868709,
+          "maximum": 1.113878325
+        },
+        "server_response_write_s": {
+          "mean": 0.0008357434666666667,
+          "median": 0.0008365515,
+          "minimum": 0.00079105,
+          "maximum": 0.000892279
+        }
+      },
+      "payload_bytes": {
+        "request_bytes": {
+          "mean": 311296,
+          "minimum": 311296,
+          "maximum": 311296
+        },
+        "key_bytes": {
+          "mean": 98304,
+          "minimum": 98304,
+          "maximum": 98304
+        },
+        "response_bytes": {
+          "mean": 774144,
+          "minimum": 774144,
+          "maximum": 774144
+        }
+      },
+      "server_setup": {
+        "database_dependent_offline_s": 243.932554528,
+        "matrix_s": 0.385311178,
+        "memory_kib": {
+          "AnonHugePages": 0,
+          "Anonymous": 22395520,
+          "FilePmdMapped": 0,
+          "KSM": 0,
+          "LazyFree": 0,
+          "Locked": 0,
+          "Private_Clean": 1292,
+          "Private_Dirty": 22395520,
+          "Private_Hugetlb": 0,
+          "Pss": 22396859,
+          "Pss_Anon": 22395520,
+          "Pss_Dirty": 22395520,
+          "Pss_File": 1339,
+          "Pss_Shmem": 0,
+          "Referenced": 22399240,
+          "Rss": 22399240,
+          "Shared_Clean": 2428,
+          "Shared_Dirty": 0,
+          "Shared_Hugetlb": 0,
+          "ShmemPmdMapped": 0,
+          "Swap": 0,
+          "SwapPss": 0
+        },
+        "pid": 198086,
+        "scope": "This bucket only is resident. No database-dependent state is sent to the client.",
+        "server_context_s": 17.794860134
+      }
+    },
+    {
+      "plan": {
+        "stage": "text",
+        "batch": 32,
+        "buckets": 48,
+        "bucket": 46,
+        "records": 164995,
+        "width": 2048,
+        "dim0": 16384,
+        "manifest_sha256": "de3ca71c9277201f6def87ba42ae40e75f7c12f6f7f1baa1f86af9203748d5ef",
+        "source_store_sha256": "062a44cb8beb58c566ea4b511d280bec187f68f1dc88652ee220252c2d49255e",
+        "directory_sha256": "f4f1c1a457e8126cefd4d44f135c72ecbfa450b51c01882e36dd35ce18c4b6b2"
+      },
+      "cpu": {
+        "timeline": {
+          "server_launch": 1790206771.375,
+          "server_ready": 1790206872.5564437,
+          "client_launch": 1790206872.5744178,
+          "client_exit": 1790206895.1187623,
+          "server_exit": 1790206895.4831252
+        },
+        "sample_interval_s": 0.01,
+        "cpu_source": "/proc/<pid>/task/*/schedstat field 0 (ns on-CPU), summed over threads",
+        "server_setup_cpu_s": 265.552752143,
+        "server_setup_wall_s": 101.18144369125366,
+        "server_whole_process_cpu_s": 279.578886412,
+        "server_whole_process_cpu_s_from_proc_stat": 279.57,
+        "client_whole_process_cpu_s": 8.601463065,
+        "per_trial": [
+          {
+            "trial": 0,
+            "warmup": true,
+            "interval_s": 5.835485458374023,
+            "cpu_server_s": 0.7480192255927735,
+            "cpu_client_s": 5.086258199886355
+          },
+          {
+            "trial": 1,
+            "warmup": false,
+            "interval_s": 0.5660037994384766,
+            "cpu_server_s": 0.45086681888467406,
+            "cpu_client_s": 0.1160704590097952
+          },
+          {
+            "trial": 2,
+            "warmup": false,
+            "interval_s": 0.5630037784576416,
+            "cpu_server_s": 0.45066689111917113,
+            "cpu_client_s": 0.11284429043869018
+          },
+          {
+            "trial": 3,
+            "warmup": false,
+            "interval_s": 0.5530035495758057,
+            "cpu_server_s": 0.43854126340838623,
+            "cpu_client_s": 0.1158481160817175
+          },
+          {
+            "trial": 4,
+            "warmup": false,
+            "interval_s": 0.5490038394927979,
+            "cpu_server_s": 0.4354983282381592,
+            "cpu_client_s": 0.11412039679852676
+          },
+          {
+            "trial": 5,
+            "warmup": false,
+            "interval_s": 0.5480036735534668,
+            "cpu_server_s": 0.4342115170267334,
+            "cpu_client_s": 0.11466368809682369
+          },
+          {
+            "trial": 6,
+            "warmup": false,
+            "interval_s": 0.5490036010742188,
+            "cpu_server_s": 0.4370780740432434,
+            "cpu_client_s": 0.1128437067953205
+          },
+          {
+            "trial": 7,
+            "warmup": false,
+            "interval_s": 0.5510036945343018,
+            "cpu_server_s": 0.4346790688905945,
+            "cpu_client_s": 0.11672734582357121
+          },
+          {
+            "trial": 8,
+            "warmup": false,
+            "interval_s": 0.5520036220550537,
+            "cpu_server_s": 0.43824408930770875,
+            "cpu_client_s": 0.1142337210926857
+          },
+          {
+            "trial": 9,
+            "warmup": false,
+            "interval_s": 0.5530037879943848,
+            "cpu_server_s": 0.43950590317819216,
+            "cpu_client_s": 0.11457083666721153
+          },
+          {
+            "trial": 10,
+            "warmup": false,
+            "interval_s": 0.5510036945343018,
+            "cpu_server_s": 0.4338989974802246,
+            "cpu_client_s": 0.1174524603620367
+          },
+          {
+            "trial": 11,
+            "warmup": false,
+            "interval_s": 0.5480036735534668,
+            "cpu_server_s": 0.43546492197994996,
+            "cpu_client_s": 0.11379970324822235
+          },
+          {
+            "trial": 12,
+            "warmup": false,
+            "interval_s": 0.5480036735534668,
+            "cpu_server_s": 0.43194858652227786,
+            "cpu_client_s": 0.11638354694214535
+          },
+          {
+            "trial": 13,
+            "warmup": false,
+            "interval_s": 0.5470035076141357,
+            "cpu_server_s": 0.43107563973336793,
+            "cpu_client_s": 0.11605254768577195
+          },
+          {
+            "trial": 14,
+            "warmup": false,
+            "interval_s": 0.5470037460327148,
+            "cpu_server_s": 0.4322756745697632,
+            "cpu_client_s": 0.1158619195117979
+          },
+          {
+            "trial": 15,
+            "warmup": false,
+            "interval_s": 0.5510036945343018,
+            "cpu_server_s": 0.4359199931124878,
+            "cpu_client_s": 0.11510815358361436
+          },
+          {
+            "trial": 16,
+            "warmup": false,
+            "interval_s": 0.5480036735534668,
+            "cpu_server_s": 0.43233240018896485,
+            "cpu_client_s": 0.11701324412564182
+          },
+          {
+            "trial": 17,
+            "warmup": false,
+            "interval_s": 0.5510036945343018,
+            "cpu_server_s": 0.43656951743533323,
+            "cpu_client_s": 0.11444559107898235
+          },
+          {
+            "trial": 18,
+            "warmup": false,
+            "interval_s": 0.5500035285949707,
+            "cpu_server_s": 0.43388112850808713,
+            "cpu_client_s": 0.11706940864630604
+          },
+          {
+            "trial": 19,
+            "warmup": false,
+            "interval_s": 0.5510036945343018,
+            "cpu_server_s": 0.4349173333258972,
+            "cpu_client_s": 0.11699001495795441
+          },
+          {
+            "trial": 20,
+            "warmup": false,
+            "interval_s": 0.5500037670135498,
+            "cpu_server_s": 0.4348155878458557,
+            "cpu_client_s": 0.11670526136226558
+          },
+          {
+            "trial": 21,
+            "warmup": false,
+            "interval_s": 0.5520036220550537,
+            "cpu_server_s": 0.4373594004283447,
+            "cpu_client_s": 0.11580008925517654
+          },
+          {
+            "trial": 22,
+            "warmup": false,
+            "interval_s": 0.5940039157867432,
+            "cpu_server_s": 0.4810970340620117,
+            "cpu_client_s": 0.11495414436262608
+          },
+          {
+            "trial": 23,
+            "warmup": false,
+            "interval_s": 0.5500037670135498,
+            "cpu_server_s": 0.434198897383728,
+            "cpu_client_s": 0.11660968525806523
+          },
+          {
+            "trial": 24,
+            "warmup": false,
+            "interval_s": 0.5590038299560547,
+            "cpu_server_s": 0.44320189278930666,
+            "cpu_client_s": 0.1159595488351307
+          },
+          {
+            "trial": 25,
+            "warmup": false,
+            "interval_s": 0.5570037364959717,
+            "cpu_server_s": 0.43961400120819094,
+            "cpu_client_s": 0.11826167784953212
+          },
+          {
+            "trial": 26,
+            "warmup": false,
+            "interval_s": 0.5550036430358887,
+            "cpu_server_s": 0.4401461735848389,
+            "cpu_client_s": 0.1160773666626873
+          },
+          {
+            "trial": 27,
+            "warmup": false,
+            "interval_s": 0.5810039043426514,
+            "cpu_server_s": 0.4665516859296875,
+            "cpu_client_s": 0.11696655649615288
+          },
+          {
+            "trial": 28,
+            "warmup": false,
+            "interval_s": 0.5830037593841553,
+            "cpu_server_s": 0.4676819866322022,
+            "cpu_client_s": 0.11721702605613422
+          },
+          {
+            "trial": 29,
+            "warmup": false,
+            "interval_s": 0.5580039024353027,
+            "cpu_server_s": 0.4427490344642944,
+            "cpu_client_s": 0.11656825965572262
+          },
+          {
+            "trial": 30,
+            "warmup": false,
+            "interval_s": 0.5560035705566406,
+            "cpu_server_s": 0.44278562819104006,
+            "cpu_client_s": 0.11554325706182861
+          }
+        ],
+        "measured_server_cpu_s": {
+          "mean": 0.44092591564909056,
+          "median": 0.4368237957392883,
+          "minimum": 0.43107563973336793,
+          "maximum": 0.4810970340620117,
+          "n": 30
+        },
+        "measured_client_cpu_s": {
+          "mean": 0.11575873412673791,
+          "median": 0.11600604826045133,
+          "minimum": 0.1128437067953205,
+          "maximum": 0.11826167784953212,
+          "n": 30
+        },
+        "measured_interval_s": {
+          "mean": 0.5557037115097045,
+          "median": 0.5510036945343018,
+          "minimum": 0.5470035076141357,
+          "maximum": 0.5940039157867432,
+          "n": 30
+        },
+        "note": "Per-trial CPU differences the cumulative trace over the interval between consecutive trial-artefact mtimes, so a trial includes writing its own artefact. Setup is the server interval from launch to READY.json."
+      },
+      "mean_and_median_seconds": {
+        "client_bytes_decode_s": {
+          "mean": 1.1437433333333333e-05,
+          "median": 1.1354e-05,
+          "minimum": 6.965e-06,
+          "maximum": 1.5911e-05
+        },
+        "client_decrypt_s": {
+          "mean": 0.0009810668000000001,
+          "median": 0.0009819995,
+          "minimum": 0.000905342,
+          "maximum": 0.001005272
+        },
+        "client_init_s": {
+          "mean": 7.14233e-05,
+          "median": 7.16175e-05,
+          "minimum": 5.701e-05,
+          "maximum": 8.9143e-05
+        },
+        "client_query_generate_with_fresh_keys_s": {
+          "mean": 0.0359236822,
+          "median": 0.0359015475,
+          "minimum": 0.035586332,
+          "maximum": 0.036515762
+        },
+        "client_request_serialize_s": {
+          "mean": 0.06687046423333333,
+          "median": 0.066830446,
+          "minimum": 0.066461726,
+          "maximum": 0.06744293
+        },
+        "client_request_write_until_response_received_s": {
+          "mean": 0.44026695256666665,
+          "median": 0.436095879,
+          "minimum": 0.431664844,
+          "maximum": 0.478743186
+        },
+        "client_response_recover_ciphertext_s": {
+          "mean": 0.00028094696666666665,
+          "median": 0.00027325950000000004,
+          "minimum": 0.000270777,
+          "maximum": 0.000306919
+        },
+        "warm_single_bucket_wall_s": {
+          "mean": 0.5444070656,
+          "median": 0.5402711245,
+          "minimum": 0.535558137,
+          "maximum": 0.583094124
+        },
+        "server_request_deserialize_s": {
+          "mean": 0.0281518794,
+          "median": 0.024305254999999998,
+          "minimum": 0.022917235,
+          "maximum": 0.070281855
+        },
+        "server_evaluate_and_response_encode_s": {
+          "mean": 0.41121608876666665,
+          "median": 0.41014898499999997,
+          "minimum": 0.406453065,
+          "maximum": 0.439737757
+        },
+        "server_response_write_s": {
+          "mean": 1.44964e-05,
+          "median": 1.4652000000000001e-05,
+          "minimum": 9.782e-06,
+          "maximum": 1.7315e-05
+        }
+      },
+      "payload_bytes": {
+        "request_bytes": {
+          "mean": 425984,
+          "minimum": 425984,
+          "maximum": 425984
+        },
+        "key_bytes": {
+          "mean": 98304,
+          "minimum": 98304,
+          "maximum": 98304
+        },
+        "response_bytes": {
+          "mean": 12288,
+          "minimum": 12288,
+          "maximum": 12288
+        }
+      },
+      "server_setup": {
+        "database_dependent_offline_s": 69.19747928,
+        "matrix_s": 2.284079059,
+        "memory_kib": {
+          "AnonHugePages": 0,
+          "Anonymous": 5974304,
+          "FilePmdMapped": 0,
+          "KSM": 0,
+          "LazyFree": 0,
+          "Locked": 0,
+          "Private_Clean": 1264,
+          "Private_Dirty": 5974304,
+          "Private_Hugetlb": 0,
+          "Pss": 5975616,
+          "Pss_Anon": 5974304,
+          "Pss_Dirty": 5974304,
+          "Pss_File": 1312,
+          "Pss_Shmem": 0,
+          "Referenced": 5977996,
+          "Rss": 5977996,
+          "Shared_Clean": 2428,
+          "Shared_Dirty": 0,
+          "Shared_Hugetlb": 0,
+          "ShmemPmdMapped": 0,
+          "Swap": 0,
+          "SwapPss": 0
+        },
+        "pid": 199695,
+        "scope": "This bucket only is resident. No database-dependent state is sent to the client.",
+        "server_context_s": 29.555837676
+      }
+    }
+  ],
+  "cores": "server 24-27, client 28-31, four RAYON/OMP threads each, inside the common 24-31 allocation",
+  "scope": "One maximum-occupancy bucket per public shape, one server preprocessing, min(records,distinct) fixed distinct targets with fresh keys, one discarded warmup. Per-bucket measurements, not full-search latency."
+}

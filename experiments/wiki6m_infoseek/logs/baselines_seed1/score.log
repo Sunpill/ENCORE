@@ -1,0 +1,31 @@
+`Qwen2VLRotaryEmbedding` can now be fully parameterized by passing the model config through the `config` argument. All other arguments will be removed in v4.46
+Some weights of the model checkpoint at /encore/base/hf_cache/hub/models--jinaai--jina-reranker-m0/snapshots/94bfe0aeb2d4dd7978362699cddd5893d4e0adc8 were not used when initializing JinaVLForRanking: ['lm_head.weight']
+- This IS expected if you are initializing JinaVLForRanking from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing JinaVLForRanking from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+{"done": 16, "of": 8782}
+{"done": 816, "of": 8782}
+{"done": 1616, "of": 8782}
+{"done": 2416, "of": 8782}
+{"done": 3216, "of": 8782}
+{"done": 4016, "of": 8782}
+{"done": 4816, "of": 8782}
+{"done": 5616, "of": 8782}
+{"done": 6416, "of": 8782}
+{"done": 7216, "of": 8782}
+{"done": 8016, "of": 8782}
+{
+ "tiptoe": {
+  "ndcg10": 0.07163026458446028,
+  "mrr10": 0.05837301587301587,
+  "hit10": 0.115,
+  "crecall32": 0.16
+ },
+ "tiptoe_ce": {
+  "ndcg10": 0.1015252622726733,
+  "mrr10": 0.08620238095238095,
+  "hit10": 0.15,
+  "crecall32": 0.16
+ },
+ "new_ce_pairs": 8782,
+ "finished": 1793654964.9017358
+}

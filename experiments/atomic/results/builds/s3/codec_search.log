@@ -1,0 +1,20 @@
+{"label": "encode", "code": 0, "seconds": 81.51181292533875, "output": ["saq_srand_seed 20260917"]}
+{"label": "test_strict_cap1.5__saq_b2__p1", "code": 0, "seconds": 1.9850687980651855, "output": []}
+{"label": "test_strict_cap1.5__saq_b2__p4", "code": 0, "seconds": 2.0308024883270264, "output": []}
+{"label": "test_strict_cap1.5__saq_b2__p16", "code": 0, "seconds": 2.1045899391174316, "output": []}
+{"label": "test_strict_cap1.5__saq_b2__p32", "code": 0, "seconds": 2.3387794494628906, "output": []}
+{"label": "test_strict_cap1.5__saq_b2__p64", "code": 0, "seconds": 2.8080646991729736, "output": []}
+{"label": "test_strict_cap1.5__saq_b2__p100", "code": 0, "seconds": 3.3402624130249023, "output": []}
+{"label": "test_strict_cap1.5__saq_b2__p128", "code": 0, "seconds": 3.7748641967773438, "output": []}
+{"label": "test_strict_cap1.5__saq_b2__p256", "code": 0, "seconds": 5.638065338134766, "output": []}
+{"label": "test_strict_cap1.5__saq_b2__p512", "code": 0, "seconds": 9.461461544036865, "output": []}
+{"label": "encode", "code": 0, "seconds": 152.24169397354126, "output": ["saq_srand_seed 20260917"]}
+{"label": "test_strict_cap1.5__saq_b1__p1", "code": 0, "seconds": 1.1836063861846924, "output": []}
+{"label": "test_strict_cap1.5__saq_b1__p4", "code": 0, "seconds": 1.192453384399414, "output": []}
+{"label": "test_strict_cap1.5__saq_b1__p16", "code": 0, "seconds": 1.2698755264282227, "output": []}
+{"label": "test_strict_cap1.5__saq_b1__p32", "code": 0, "seconds": 1.4372413158416748, "output": []}
+{"label": "test_strict_cap1.5__saq_b1__p64", "code": 0, "seconds": 1.8055784702301025, "output": []}
+{"label": "test_strict_cap1.5__saq_b1__p100", "code": 0, "seconds": 2.1932997703552246, "output": []}
+{"label": "test_strict_cap1.5__saq_b1__p128", "code": 0, "seconds": 2.4696149826049805, "output": []}
+{"label": "test_strict_cap1.5__saq_b1__p256", "code": 0, "seconds": 3.809680461883545, "output": []}
+{"label": "test_strict_cap1.5__saq_b1__p512", "code": 0, "seconds": 6.575363636016846, "output": []}

@@ -1,0 +1,14 @@
+{"job":"bitsweep","dataset":"nq","pid":2884539,"gpu":0,"cores":"0,1,2,3"}
+{"job":"bitsweep","dataset":"hotpotqa","pid":2884540,"gpu":1,"cores":"4,5,6,7"}
+{"job":"bitsweep","dataset":"msmarco","pid":2884541,"gpu":2,"cores":"8,9,10,11"}
+{"job":"bitsweep","dataset":"fever","pid":2884542,"gpu":3,"cores":"12,13,14,15"}
+{"job":"bitsweep","dataset":"climate-fever","pid":2884543,"gpu":4,"cores":"16,17,18,19"}
+{"job":"bitsweep","dataset":"dbpedia","pid":2884544,"gpu":5,"cores":"20,21,22,23"}
+{"job":"docround_k10","pid":2884545,"cores":"24-31 (inside run_case)"}
+{"job":"bitsweep","dataset":"nq","pid":2887313,"gpu":0,"cores":"0,1,2,3","search_ld":"/encore/runs/campaign_0915/codec_deps/usr/lib/x86_64-linux-gnu"}
+{"job":"bitsweep","dataset":"hotpotqa","pid":2887314,"gpu":1,"cores":"4,5,6,7","search_ld":"/encore/runs/campaign_0915/codec_deps/usr/lib/x86_64-linux-gnu"}
+{"job":"bitsweep","dataset":"msmarco","pid":2887315,"gpu":2,"cores":"8,9,10,11","search_ld":"/encore/runs/campaign_0915/codec_deps/usr/lib/x86_64-linux-gnu"}
+{"job":"bitsweep","dataset":"fever","pid":2887316,"gpu":3,"cores":"12,13,14,15","search_ld":"/encore/runs/campaign_0915/codec_deps/usr/lib/x86_64-linux-gnu"}
+{"job":"bitsweep","dataset":"climate-fever","pid":2887317,"gpu":4,"cores":"16,17,18,19","search_ld":"/encore/runs/campaign_0915/codec_deps/usr/lib/x86_64-linux-gnu"}
+{"job":"bitsweep","dataset":"dbpedia","pid":2887318,"gpu":5,"cores":"20,21,22,23","search_ld":"/encore/runs/campaign_0915/codec_deps/usr/lib/x86_64-linux-gnu"}
+{"job":"bitsweep_rerun_fresh_arm","dataset":"hotpotqa","reason":"first run used legacy_hotpotqa; data.json sources fresh_hotpotqa"}

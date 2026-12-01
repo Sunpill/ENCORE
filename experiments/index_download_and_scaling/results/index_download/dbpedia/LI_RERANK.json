@@ -1,0 +1,58 @@
+{
+ "dataset": "dbpedia",
+ "R": 32,
+ "selected_p": 128,
+ "model": "/encore/base/hf_cache/hub/models--lightonai--LateOn/snapshots/62911e105059585d244384c7d17826e35f669c17",
+ "document_length": 300,
+ "query_length": 32,
+ "docs_encoded": 17592,
+ "runs": {
+  "courier": {
+   "pub_s1": {
+    "ndcg_at10": 0.4232814455362778,
+    "mrr_at10": 0.7318422619047618,
+    "qrels_candidate_recall": 0.344283036995841
+   },
+   "leg_s2": {
+    "ndcg_at10": 0.43888215304404,
+    "mrr_at10": 0.755610119047619,
+    "qrels_candidate_recall": 0.35629013902799983
+   },
+   "leg_s3": {
+    "ndcg_at10": 0.4314219718703471,
+    "mrr_at10": 0.7516865079365079,
+    "qrels_candidate_recall": 0.3485616756640054
+   }
+  },
+  "exhaustive": {
+   "pub_s1": {
+    "ndcg_at10": 0.4646435392907904,
+    "mrr_at10": 0.7761150793650793,
+    "qrels_candidate_recall": 0.39043511561090627
+   },
+   "leg_s2": {
+    "ndcg_at10": 0.4659437605907488,
+    "mrr_at10": 0.7785605158730158,
+    "qrels_candidate_recall": 0.3958014969413435
+   },
+   "leg_s3": {
+    "ndcg_at10": 0.4637058372858424,
+    "mrr_at10": 0.7801130952380951,
+    "qrels_candidate_recall": 0.39046589513910457
+   }
+  }
+ },
+ "means": {
+  "courier": {
+   "ndcg_at10": 0.4311951901502216,
+   "mrr_at10": 0.7463796296296296,
+   "qrels_candidate_recall": 0.34971161722928207
+  },
+  "exhaustive": {
+   "ndcg_at10": 0.4647643790557939,
+   "mrr_at10": 0.7782628968253967,
+   "qrels_candidate_recall": 0.39223416923045146
+  }
+ },
+ "elapsed_s": 40.60056257247925
+}

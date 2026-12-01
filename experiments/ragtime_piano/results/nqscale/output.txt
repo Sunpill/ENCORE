@@ -1,0 +1,32 @@
+Every Local Set Size 8216 bytes
+Every Local Backup Set Size 8200 bytes
+Local Set Num 159744, Local Backup Set Num 73472
+Local Storage Size 2400.77734375 MB
+Per query communication cost 13.125 kb
+Every Local Set Size 8216 bytes
+Every Local Backup Set Size 8200 bytes
+Local Set Num 159744, Local Backup Set Num 73472
+Local Storage Size 2400.77734375 MB
+Per query communication cost 13.125 kb
+Finish Setup Phase, store 159744 local sets, 73472 backup sets
+Local Storage Size 2400.77734375 MB
+Setup Phase took 45869 ms, amortized time 2293.45 ms per query
+Setup Phase Comm Cost 20948.96875 MB, amortized cost 885.0459608878621 KB per queryNum of local miss elements 0
+Finish Online Phase with 20 queries
+Online Phase took 43 ms, amortized time 2.15 ms
+Per query upload cost 5.125 kb
+Per query download cost 8 kb
+End to end amortized time 4.042441620595759 msEnd to end amortized comm cost 898.1709608878621 kb---------------breakdown-------------------------End to end amortized time 4.042441620595759 msAverage Online Time 2.1504908 msAverage Network Latency 0.29284765 msAverage Server Time 1.43678675 msAverage Client Time 0.4208563999999999 msAverage Find Hint Time 0.3176252 ms-------------------------------------------------Every Local Set Size 8216 bytes
+Every Local Backup Set Size 8200 bytes
+Local Set Num 159744, Local Backup Set Num 73472
+Local Storage Size 2400.77734375 MB
+Per query communication cost 13.125 kb
+Finish Setup Phase, store 159744 local sets, 73472 backup sets
+Local Storage Size 2400.77734375 MB
+Setup Phase took 47258 ms, amortized time 2362.9 ms per query
+Setup Phase Comm Cost 20948.96875 MB, amortized cost 885.0459608878621 KB per queryNum of local miss elements 0
+Finish Online Phase with 20 queries
+Online Phase took 64 ms, amortized time 3.2 ms
+Per query upload cost 5.125 kb
+Per query download cost 8 kb
+End to end amortized time 5.149748329070055 msEnd to end amortized comm cost 898.1709608878621 kb---------------breakdown-------------------------End to end amortized time 5.149748329070055 msAverage Online Time 3.22473785 msAverage Network Latency 0.37197284999999997 msAverage Server Time 2.4324658500000003 msAverage Client Time 0.4202991499999999 msAverage Find Hint Time 0.30121375 ms-------------------------------------------------

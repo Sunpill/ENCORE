@@ -1,0 +1,23 @@
+exact_s1 own {"ndcg_at10": 63.9113611735077, "mrr_at10": 64.19404761904762} crec 71.25
+priv_s1 own {"ndcg_at10": 63.91357385021713, "mrr_at10": 64.19404761904762} crec 71.25
+exact_s2 own {"ndcg_at10": 65.35501865980672, "mrr_at10": 65.7468253968254} crec 73.0
+priv_s2 own {"ndcg_at10": 65.35723133651615, "mrr_at10": 65.7468253968254} crec 73.0
+exact_s3 own {"ndcg_at10": 63.259312219861734, "mrr_at10": 63.71696428571429} crec 70.45833333333334
+priv_s3 own {"ndcg_at10": 62.884312219861734, "mrr_at10": 63.383630952380955} crec 69.95833333333334
+texts 14503 in 17s
+device cuda:0 NVIDIA L40S
+Loading weights:   0%|          | 0/44 [00:00<?, ?it/s]Loading weights: 100%|██████████| 44/44 [00:00<00:00, 10705.96it/s]
+ce params 16797440 sentence_transformers 5.7.0
+exact_s1 ce17m {"ndcg_at10": 68.5200545809674, "mrr_at10": 69.5625}
+priv_s1 ce17m {"ndcg_at10": 68.5200545809674, "mrr_at10": 69.5625}
+exact_s2 ce17m {"ndcg_at10": 70.38685938679743, "mrr_at10": 71.67708333333333}
+priv_s2 ce17m {"ndcg_at10": 70.2945918251903, "mrr_at10": 71.55208333333333}
+exact_s3 ce17m {"ndcg_at10": 68.08482625936587, "mrr_at10": 69.47083333333333}
+priv_s3 ce17m {"ndcg_at10": 67.71100681433111, "mrr_at10": 69.09583333333333}
+WROTE /encore/runs/pacmann_exact_1119/quality/fever/ARMS.json
+exact_s1     own 64.19/63.91  crec 71.25  +CE 69.56/68.52
+priv_s1      own 64.19/63.91  crec 71.25  +CE 69.56/68.52
+exact_s2     own 65.75/65.36  crec 73.00  +CE 71.68/70.39
+priv_s2      own 65.75/65.36  crec 73.00  +CE 71.55/70.29
+exact_s3     own 63.72/63.26  crec 70.46  +CE 69.47/68.08
+priv_s3      own 63.38/62.88  crec 69.96  +CE 69.10/67.71

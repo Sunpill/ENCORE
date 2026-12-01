@@ -1,0 +1,97 @@
+{
+ "arms": {
+  "exact_s1": {
+   "own": {
+    "ndcg10": 0.11198925790634293,
+    "mrr10": 0.0935376984126984,
+    "hit10": 0.17,
+    "crecall32": 0.2725
+   },
+   "ce": {
+    "ndcg10": 0.1751057727785588,
+    "mrr10": 0.15072420634920636,
+    "hit10": 0.25,
+    "crecall32": 0.2725
+   }
+  },
+  "priv_s1": {
+   "own": {
+    "ndcg10": 0.11521191997213766,
+    "mrr10": 0.09628769841269841,
+    "hit10": 0.175,
+    "crecall32": 0.275
+   },
+   "ce": {
+    "ndcg10": 0.1763557727785588,
+    "mrr10": 0.15155753968253968,
+    "hit10": 0.2525,
+    "crecall32": 0.275
+   }
+  },
+  "exact_s2": {
+   "own": {
+    "ndcg10": 0.11126088949441257,
+    "mrr10": 0.09197123015873014,
+    "hit10": 0.1725,
+    "crecall32": 0.27
+   },
+   "ce": {
+    "ndcg10": 0.1655117305580857,
+    "mrr10": 0.1389186507936508,
+    "hit10": 0.2475,
+    "crecall32": 0.27
+   }
+  },
+  "priv_s2": {
+   "own": {
+    "ndcg10": 0.11126088949441257,
+    "mrr10": 0.09197123015873014,
+    "hit10": 0.1725,
+    "crecall32": 0.27
+   },
+   "ce": {
+    "ndcg10": 0.1655117305580857,
+    "mrr10": 0.1389186507936508,
+    "hit10": 0.2475,
+    "crecall32": 0.27
+   }
+  },
+  "exact_s3": {
+   "own": {
+    "ndcg10": 0.11181993878439692,
+    "mrr10": 0.09343353174603174,
+    "hit10": 0.17,
+    "crecall32": 0.2625
+   },
+   "ce": {
+    "ndcg10": 0.16237330322820293,
+    "mrr10": 0.13803968253968255,
+    "hit10": 0.2375,
+    "crecall32": 0.2625
+   }
+  },
+  "priv_s3": {
+   "own": {
+    "ndcg10": 0.11181993878439692,
+    "mrr10": 0.09343353174603174,
+    "hit10": 0.17,
+    "crecall32": 0.2625
+   },
+   "ce": {
+    "ndcg10": 0.16237330322820293,
+    "mrr10": 0.13803968253968255,
+    "hit10": 0.2375,
+    "crecall32": 0.2625
+   }
+  }
+ },
+ "rankings": [
+  "exact_s1=/encore/runs/pacmann_exact_1119/out/wiki6m/s1/rankings.txt",
+  "priv_s1=/encore/runs/seeds_pacimg_1103/imgquery/pacmann_runs/pac192_s1/rankings.txt",
+  "exact_s2=/encore/runs/pacmann_exact_1119/out/wiki6m/s2/rankings.txt",
+  "priv_s2=/encore/runs/seeds_pacimg_1103/imgquery/pacmann_runs/pac192_s2/rankings.txt",
+  "exact_s3=/encore/runs/pacmann_exact_1119/out/wiki6m/s3/rankings.txt",
+  "priv_s3=/encore/runs/seeds_pacimg_1103/imgquery/pacmann_runs/pac192_s3/rankings.txt"
+ ],
+ "finished": 1795026633.3073618
+}

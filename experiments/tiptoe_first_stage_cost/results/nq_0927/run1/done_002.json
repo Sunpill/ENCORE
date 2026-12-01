@@ -1,0 +1,42 @@
+{
+  "all_threads_on_cpus_throughout": true,
+  "cmd": {
+    "name": "k1_a1",
+    "cpus": [
+      56
+    ],
+    "gomaxprocs": 1,
+    "warmup": [
+      399
+    ],
+    "queries": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "exit": false
+  },
+  "masks_end": {
+    "56": 40
+  },
+  "t_end": 1790518901.3834496,
+  "t_start": 1790518640.2366047,
+  "threads_end": 40
+}

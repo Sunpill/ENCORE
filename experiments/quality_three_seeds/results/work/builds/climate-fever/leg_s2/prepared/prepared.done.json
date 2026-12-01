@@ -1,0 +1,134 @@
+{
+  "dataset": "climate-fever",
+  "tag": "leg_s2",
+  "N": 5416593,
+  "full_N": 5416593,
+  "NQ": 400,
+  "D": 768,
+  "L": 4096,
+  "gate": false,
+  "perm_seed": 1,
+  "check_seed": 20260916,
+  "centroids_source": "/encore/runs/quality_seeds_0930/work/kmeans/climate-fever__legacy__seed2/centroids.npy",
+  "centroids_sha256": "5dc179d9b67603f1af21a9f84c52358daa9864cc2605203f756136745502091e",
+  "capacity": 1984,
+  "assignment": {
+    "raw": {
+      "N": 5416593,
+      "L": 4096,
+      "max": 9114,
+      "min": 2,
+      "mean": 1322.410400390625,
+      "cap": null,
+      "cells_at_cap": null,
+      "overflowing_cells": 657,
+      "spill_fraction": 0.0,
+      "fallback_count": 0,
+      "max_over_mean": 6.891960315275672
+    },
+    "strict_cap1.5": {
+      "N": 5416593,
+      "L": 4096,
+      "max": 1984,
+      "min": 2,
+      "mean": 1322.410400390625,
+      "cap": 1984,
+      "cells_at_cap": 928,
+      "overflowing_cells": 0,
+      "spill_fraction": 0.07988508643717554,
+      "fallback_count": 0,
+      "max_over_mean": 1.5002906808763368
+    },
+    "rotation_check": {
+      "check_seed": 20260916,
+      "cosine_error": 1.4901161193847656e-07,
+      "distance_error": 2.384185791015625e-07
+    }
+  },
+  "exhaustive_control": {
+    "identical_lists": 400,
+    "identical_sets": 400,
+    "queries": 400,
+    "published": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_climate-fever/sweep_prepared/exact_top10.json",
+    "published_sha256": "c4fff7e57c26b326cd46dad9e0a2a8a3788111e6fa36c5b0e9b6f7d2e4fe1cc4"
+  },
+  "probe_stride": 512,
+  "grid": [
+    1,
+    4,
+    16,
+    32,
+    64,
+    100,
+    128,
+    256,
+    512
+  ],
+  "gpu_uuid": "GPU-4ed2b07d-8b87-040c-7d41-069f56a7e760",
+  "torch": "2.11.0+cu126",
+  "numpy": "2.4.6",
+  "script_sha256": "d070d5664ecfd5b7cf8da6e13f72943b21f3490c1c1230ca001c7bcd238a864c",
+  "reused_seed_independent": [
+    "vectors_pca.f32",
+    "variance.f32",
+    "queries_pca.f32",
+    "queries.npy",
+    "doc_ids.json",
+    "query_ids.json",
+    "query_texts.json",
+    "qrels.json",
+    "pca.npz",
+    "global_row_ids.npy"
+  ],
+  "finished": 1790842708.414241,
+  "artifacts": {
+    "assignment_raw.npy": {
+      "bytes": 21666500,
+      "sha256": "56b085a83120ef18418543a4caefc4679aaa0f298e0602c65a62eb7eb7f967c3"
+    },
+    "assignment_raw.u32": {
+      "bytes": 21666372,
+      "sha256": "628affd62e1fdbc39d20f9a03ae2f29ae3cb8fcd5d06ee4adf96eba7a39ac84c"
+    },
+    "assignment_stats.json": {
+      "bytes": 576,
+      "sha256": "0e2fb2a9f27b27d9beed67021bf0f7af69cbcd4bc8d7e7ca2930798eb061212d"
+    },
+    "assignment_strict_cap1.5.npy": {
+      "bytes": 21666500,
+      "sha256": "d3a63272e03a95426d5bc3027a5ddff7878d90b5a6448374a2c1f827b4389aed"
+    },
+    "assignment_strict_cap1.5.u32": {
+      "bytes": 21666372,
+      "sha256": "21d634e399809f35abaf90decc0ed899ec85a32236a1d6b295336a6db59a8162"
+    },
+    "centroids.npy": {
+      "bytes": 12583040,
+      "sha256": "961547fa9a5139cc86edd35c31010ec9ca279f00fdf0a3b4cddb2bd4ce5579d2"
+    },
+    "centroids_pca.f32": {
+      "bytes": 12582912,
+      "sha256": "6be1742bd71c7abbea3f7064f26b07f26aae0b74a69e2c3e6fa8e280621bcc93"
+    },
+    "exact_candidates.json": {
+      "bytes": 67220581,
+      "sha256": "f00c743108a110f76ecdce47b250d682d2bc98263607e950004e2bcfa02859f2"
+    },
+    "exact_top10.json": {
+      "bytes": 131288,
+      "sha256": "c4fff7e57c26b326cd46dad9e0a2a8a3788111e6fa36c5b0e9b6f7d2e4fe1cc4"
+    },
+    "pool_metrics.json": {
+      "bytes": 561857,
+      "sha256": "af6e65022cb10eecf9210e257188300cb21d0f74e8efbbe35b0cc535f5b46c4d"
+    },
+    "probes.u32": {
+      "bytes": 819200,
+      "sha256": "2a20156614d492d12f3f1f5a3230ad9a78f14a974b249fb8863ae1eb390565c3"
+    },
+    "qcells.npy": {
+      "bytes": 819328,
+      "sha256": "0b8586f6e613fdd9f4c6fcc05d5e7d1ddb64dbd250af11ee8e6c762f57e9116e"
+    }
+  }
+}

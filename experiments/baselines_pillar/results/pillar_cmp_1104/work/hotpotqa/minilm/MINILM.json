@@ -1,0 +1,29 @@
+{
+ "dataset": "hotpotqa",
+ "N": 5233329,
+ "model": "/encore/base/hf_cache/hub/models--sentence-transformers--msmarco-MiniLM-L-6-v3/snapshots/fea93b3df3924e5649a4e322c345f951239d2c13",
+ "pca_fit": 100000,
+ "dim": 192,
+ "encode_s": 1294.683153629303,
+ "kmeans": {
+  "1": {
+   "obj": 256014.48753666878,
+   "splits": 0,
+   "max": 5839,
+   "empty": 0
+  },
+  "2": {
+   "obj": 256033.79720008373,
+   "splits": 0,
+   "max": 4799,
+   "empty": 0
+  },
+  "3": {
+   "obj": 256063.68382298946,
+   "splits": 0,
+   "max": 5609,
+   "empty": 0
+  }
+ },
+ "seconds": 1303.683426618576
+}

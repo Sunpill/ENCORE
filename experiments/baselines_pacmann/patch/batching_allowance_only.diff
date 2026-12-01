@@ -1,0 +1,41 @@
+Written for the artifact release; it is not part of any measured pipeline.
+Reconstructed from the as-run source trees.
+PACMANN, https://github.com/wuwuz/Pacmann, commit ac59599146e24dce6b75ddcff26ea3389bd36798.
+File pianopir/batch-pir.go. The functional change of the batching correction alone: in SimpleBatchPianoPIR.Query the
+per-partition allowance becomes len(idx) instead of len(idx)/PartitionNum, and the epoch budget is charged as before.
+Obtained by running the as-run script src/pacmann_recovery_0924/patch_fix.py on the unmodified file
+(sha256 a13f17597ec23c72466a3290b5b112a2ee8d034d2597a12a22058a046dd7f07a); the patched file has
+sha256 99af5b33ed30c9c1731ca7ee792e42243bc8618d3808b04bcc6db32523d4e0f3.
+No binary behind a number of the paper was compiled from this diff alone: the corrected binary also contains the
+instrumentation of series/1_cpu_accounting.diff and series/2_delivery_counters.diff (see README.md in this folder).
+Apply in the root of the checkout:  patch -p1 < batching_allowance_only.diff
+
+--- a/pianopir/batch-pir.go
++++ b/pianopir/batch-pir.go
+@@ -172,7 +172,14 @@
+ 	// first identify in average how many queries in each partition we need to make
+ 
+ 	// this is different from the default
+-	queryNumToMake := len(idx) / int(p.config.PartitionNum)
++	// FIX(record-delivery): the per-partition allowance has to be big enough that no
++	// requested index is dropped. len(idx)/PartitionNum only suffices for a perfectly
++	// balanced placement, but the partitions are contiguous id ranges and graph
++	// neighbour lists are clustered in id space, so real batches overflow and the
++	// overflow was zero-filled below without an error. len(idx) is the worst case, and
++	// every partition still issues exactly the same number of sub-PIR queries, so the
++	// access pattern stays index-independent.
++	queryNumToMake := len(idx)
+ 
+ 	// first arrange the queries into the partitions
+ 	partitionQueries := make([][]uint64, p.config.PartitionNum)
+@@ -241,7 +248,9 @@
+ 		p.Preprocessing()
+ 	} else {
+ 		p.FinishedBatchNum += uint64(len(idx) / int(p.config.BatchSize))
+-		p.QueriesMadeInPartition += uint64(queryNumToMake)
++		// budget accounting charges only the real queries, i.e. the old queryNumToMake,
++		// so the epoch cadence is unchanged from the published run.
++		p.QueriesMadeInPartition += uint64(len(idx) / int(p.config.PartitionNum))
+ 	}
+ 
+ 	return ret, nil

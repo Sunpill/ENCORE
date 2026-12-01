@@ -1,0 +1,233 @@
+{
+ "dataset": "msmarco",
+ "tag": "leg_s2",
+ "system_seed": 2,
+ "saq_srand_seed": 20260916,
+ "encoder_sha256": "8ad2c5021f6ec0b6b86d1b408048241891360f363d9ed8b5d132dead541b9b72",
+ "search_sha256": "ff4316475194d4f56687840d88d8191631230a99a0c978b13157a9fba6616f9b",
+ "codecs": {
+  "saq_b0.5": {
+   "official_saq_commit": "2163ebcedd0ad9c9f4de326e6ca7a860f9eafe52",
+   "implementation": "official_source_plus_onebit_code_transfer_fix",
+   "N": 8841823,
+   "D": 768,
+   "L": 4096,
+   "average_bits_requested": 0.5,
+   "native_record_bytes": 168,
+   "packed_record_bytes_with_ID": 84,
+   "document_ID_bytes": 4,
+   "packed_roundtrip_mismatches": 0,
+   "serialized_all_bytes_equal": true,
+   "reloaded_estimator_samples": 32,
+   "reloaded_estimator_max_error": 0,
+   "nonfinite_long_factor_fields": 0,
+   "pruning_used": false,
+   "plan": [
+    [
+     192,
+     2
+    ],
+    [
+     576,
+     0
+    ]
+   ],
+   "sections": [
+    {
+     "offset": 0,
+     "bytes": 16
+    },
+    {
+     "offset": 64,
+     "bytes": 24
+    },
+    {
+     "offset": 128,
+     "bytes": 24
+    },
+    {
+     "offset": 152,
+     "bytes": 16
+    }
+   ],
+   "policy": "strict_cap1.5",
+   "bits": "0.5",
+   "saq_srand_seed": 20260916,
+   "packed_sha256": "d6c94f986ebcef766ba1a6cad8b06b732d49b881f23fc09de6c6877d000a0361",
+   "parameters_sha256": "1634aed962c357604c0e4aa950997a5309af1dac1c342f3762c4f9ce3f6fc418"
+  },
+  "saq_b1.5": {
+   "official_saq_commit": "2163ebcedd0ad9c9f4de326e6ca7a860f9eafe52",
+   "implementation": "official_source_plus_onebit_code_transfer_fix",
+   "N": 8841823,
+   "D": 768,
+   "L": 4096,
+   "average_bits_requested": 1.5,
+   "native_record_bytes": 232,
+   "packed_record_bytes_with_ID": 188,
+   "document_ID_bytes": 4,
+   "packed_roundtrip_mismatches": 0,
+   "serialized_all_bytes_equal": true,
+   "reloaded_estimator_samples": 32,
+   "reloaded_estimator_max_error": 0,
+   "nonfinite_long_factor_fields": 0,
+   "pruning_used": false,
+   "plan": [
+    [
+     192,
+     3
+    ],
+    [
+     256,
+     2
+    ],
+    [
+     320,
+     0
+    ]
+   ],
+   "sections": [
+    {
+     "offset": 0,
+     "bytes": 24
+    },
+    {
+     "offset": 64,
+     "bytes": 56
+    },
+    {
+     "offset": 128,
+     "bytes": 80
+    },
+    {
+     "offset": 208,
+     "bytes": 24
+    }
+   ],
+   "policy": "strict_cap1.5",
+   "bits": "1.5",
+   "saq_srand_seed": 20260916,
+   "packed_sha256": "bd0f1b9287f5064fa3e854fc36afe922aadd37b5dcbd477a241376cacacaa78b",
+   "parameters_sha256": "09aa7779f416f313982ae183f9f9f63b4e0f163ff86b0623e3d205e0b146ffd9"
+  },
+  "saq_b3": {
+   "official_saq_commit": "2163ebcedd0ad9c9f4de326e6ca7a860f9eafe52",
+   "implementation": "official_source_plus_onebit_code_transfer_fix",
+   "N": 8841823,
+   "D": 768,
+   "L": 4096,
+   "average_bits_requested": 3,
+   "native_record_bytes": 424,
+   "packed_record_bytes_with_ID": 332,
+   "document_ID_bytes": 4,
+   "packed_roundtrip_mismatches": 0,
+   "serialized_all_bytes_equal": true,
+   "reloaded_estimator_samples": 32,
+   "reloaded_estimator_max_error": 0,
+   "nonfinite_long_factor_fields": 0,
+   "pruning_used": false,
+   "plan": [
+    [
+     256,
+     5
+    ],
+    [
+     320,
+     3
+    ],
+    [
+     192,
+     0
+    ]
+   ],
+   "sections": [
+    {
+     "offset": 0,
+     "bytes": 24
+    },
+    {
+     "offset": 64,
+     "bytes": 72
+    },
+    {
+     "offset": 192,
+     "bytes": 208
+    },
+    {
+     "offset": 400,
+     "bytes": 24
+    }
+   ],
+   "policy": "strict_cap1.5",
+   "bits": "3",
+   "saq_srand_seed": 20260916,
+   "packed_sha256": "22c829808fe52d8716d0df5bf83e5e40369725daa1c5263cf9dc26d9b9e8a4d2",
+   "parameters_sha256": "447b4addfed41d8e5ed72c78cc927848e34996f54c37a130ad03db72d72b6730"
+  },
+  "saq_b4": {
+   "official_saq_commit": "2163ebcedd0ad9c9f4de326e6ca7a860f9eafe52",
+   "implementation": "official_source_plus_onebit_code_transfer_fix",
+   "N": 8841823,
+   "D": 768,
+   "L": 4096,
+   "average_bits_requested": 4,
+   "native_record_bytes": 512,
+   "packed_record_bytes_with_ID": 436,
+   "document_ID_bytes": 4,
+   "packed_roundtrip_mismatches": 0,
+   "serialized_all_bytes_equal": true,
+   "reloaded_estimator_samples": 32,
+   "reloaded_estimator_max_error": 0,
+   "nonfinite_long_factor_fields": 0,
+   "pruning_used": false,
+   "plan": [
+    [
+     128,
+     7
+    ],
+    [
+     256,
+     5
+    ],
+    [
+     256,
+     3
+    ],
+    [
+     128,
+     0
+    ]
+   ],
+   "sections": [
+    {
+     "offset": 0,
+     "bytes": 32
+    },
+    {
+     "offset": 64,
+     "bytes": 80
+    },
+    {
+     "offset": 192,
+     "bytes": 288
+    },
+    {
+     "offset": 480,
+     "bytes": 32
+    }
+   ],
+   "policy": "strict_cap1.5",
+   "bits": "4",
+   "saq_srand_seed": 20260916,
+   "packed_sha256": "53e376b1c1bb3fd35dce36f6a75d2fe93a668bc6a2c8856f14b9489b857384d1",
+   "parameters_sha256": "4150fc77544c3eeefb6c5c121bbcc318aa2f75adfca085b6f2d427b1affad410"
+  }
+ },
+ "configs": [
+  "strict_cap1.5__saq_b0.5__p64",
+  "strict_cap1.5__saq_b1.5__p64",
+  "strict_cap1.5__saq_b3__p64",
+  "strict_cap1.5__saq_b4__p64"
+ ],
+ "finished": 1793228758.4405673
+}

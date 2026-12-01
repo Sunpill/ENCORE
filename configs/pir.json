@@ -1,0 +1,35 @@
+{
+  "_comment": "PIR and batching parameters of the measurements. Values as set in experiments/inspire_driver/src (function params_rgswpir_given_input_size_and_dim0 of the driver) and in the shape plans of experiments/pir_cost_same_backend.",
+  "inspire": {
+    "library": "github.com/google/private-membership, research/InsPIRe, commit 037b451d7bb05e016d444f4fe98e0b3565a7fae1",
+    "security": "parameters chosen by the InsPIRe authors for 128-bit security (lattice estimator); not re-estimated by us",
+    "ring_dimension": 2048,
+    "ciphertext_modulus": "268369921 * 249561089 (about 2^56)",
+    "plaintext_modulus": 65535,
+    "packed_modulus_bits": 28,
+    "gadget_t_exp": 3,
+    "packing": "InspiRING",
+    "record_encoding": "15-bit limbs per plaintext slot (injective; self-tested at start-up)",
+    "dim0_rule": "limbs = (8 * record_bytes + 14) // 15; dim0 = next power of two of max(2048, min(records, isqrt(records * limbs - 1) + 1))",
+    "keys": "fresh secret and packing keys in every request, serialized into the request (98,304 bytes per request); public packing parameters cached",
+    "warmup_trials": 1
+  },
+  "batching": {
+    "scheme": "probabilistic batch code with three public hash functions (cuckoo-style placement by maximum matching)",
+    "buckets_for_B_indices": "ceil(1.5 B) = (3 B + 1) // 2",
+    "copies_per_record": 3,
+    "dummy_requests": "every bucket is queried once per stage, with a real or a dummy index; a failed placement drops the unplaceable indices and still queries every bucket",
+    "bucket_shape": "all buckets of a database are padded to the same number of records. Series A of docs/MEASUREMENT.md measures the fullest bucket with random records of the exact width (above 40 million rows: a bucket of mean load plus four standard deviations); series B measures real NQ buckets"
+  },
+  "encore_stage_records": {
+    "stage1": "one record per cluster: capacity * entry bytes + 4 (entry = SAQ code + document index + metadata; SAQ2 244 bytes, 236 on DBpedia)",
+    "stage2": "first 2,048 bytes of the document text (UTF-8, cut on a character boundary)"
+  },
+  "bucket_queries_per_search": {
+    "encore_stage1": "ceil(1.5 p): 192 at p = 128, 96 at p = 64",
+    "encore_stage2": "ceil(1.5 R): 48 at R = 32",
+    "baselines_final_round": "ceil(1.5 K): 15 at K = 10",
+    "pacmann": "144 per graph step, 20 steps (2,880), plus the final round",
+    "pillar_tree_c3": "per level: (3 * lookups + 1) // 2 with lookups = 2 * 8 * min(400, nodes of the level); embedding blocks 384; plus the final round"
+  }
+}

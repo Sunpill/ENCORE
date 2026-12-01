@@ -1,0 +1,29 @@
+{
+ "dataset": "dbpedia",
+ "N": 4635922,
+ "model": "/encore/base/hf_cache/hub/models--sentence-transformers--msmarco-MiniLM-L-6-v3/snapshots/fea93b3df3924e5649a4e322c345f951239d2c13",
+ "pca_fit": 100000,
+ "dim": 192,
+ "encode_s": 1153.7336912155151,
+ "kmeans": {
+  "1": {
+   "obj": 221093.05231761932,
+   "splits": 0,
+   "max": 4289,
+   "empty": 0
+  },
+  "2": {
+   "obj": 220990.02473205328,
+   "splits": 0,
+   "max": 6209,
+   "empty": 0
+  },
+  "3": {
+   "obj": 221138.24216246605,
+   "splits": 0,
+   "max": 4601,
+   "empty": 0
+  }
+ },
+ "seconds": 1160.0689017772675
+}

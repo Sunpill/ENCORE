@@ -1,0 +1,194 @@
+{
+  "index": "/encore/runs/colbert_x3_0930/work/climate-fever/r1/index",
+  "dataset": "climate-fever",
+  "elapsed_s": 1175.7243220806122,
+  "means": {
+    "b1_p2_r256": {
+      "ndcg_at10": 17.19651774205348,
+      "mrr_at10": 23.923511904761902,
+      "candidate_recall": 43.145833333333336
+    },
+    "b1_p2_r1024": {
+      "ndcg_at10": 16.911642925257006,
+      "mrr_at10": 23.618253968253967,
+      "candidate_recall": 53.708333333333336
+    },
+    "b1_p2_r8192": {
+      "ndcg_at10": 16.942834234259337,
+      "mrr_at10": 23.679761904761904,
+      "candidate_recall": 70.40833333333333
+    },
+    "b1_p2_r32768": {
+      "ndcg_at10": 16.879462075313548,
+      "mrr_at10": 23.639484126984126,
+      "candidate_recall": 79.86666666666666
+    },
+    "b2_p2_r256": {
+      "ndcg_at10": 18.25010653459279,
+      "mrr_at10": 25.82549603174603,
+      "candidate_recall": 45.3875
+    },
+    "b2_p2_r1024": {
+      "ndcg_at10": 18.141052937632416,
+      "mrr_at10": 25.838194444444447,
+      "candidate_recall": 55.345833333333324
+    },
+    "b2_p2_r8192": {
+      "ndcg_at10": 18.169370497285616,
+      "mrr_at10": 26.221825396825395,
+      "candidate_recall": 70.95833333333333
+    },
+    "b2_p2_r32768": {
+      "ndcg_at10": 18.205324413143945,
+      "mrr_at10": 26.213888888888885,
+      "candidate_recall": 80.75
+    }
+  },
+  "comparison": {
+    "b1_p2_r256": {
+      "queries_different": {
+        "ndcg_at10": 0,
+        "mrr_at10": 0,
+        "recall_at10": 0,
+        "candidate_recall": 0,
+        "top10": 0,
+        "actual_candidates": 0,
+        "selected_cells": 0,
+        "selected_tokens": 0,
+        "pool_documents": 0
+      },
+      "all_equal": true,
+      "mine_ndcg": 17.19651774205348,
+      "published_ndcg": 17.19651774205348,
+      "mine_mrr": 23.923511904761902,
+      "published_mrr": 23.923511904761902
+    },
+    "b1_p2_r1024": {
+      "queries_different": {
+        "ndcg_at10": 0,
+        "mrr_at10": 0,
+        "recall_at10": 0,
+        "candidate_recall": 0,
+        "top10": 0,
+        "actual_candidates": 0,
+        "selected_cells": 0,
+        "selected_tokens": 0,
+        "pool_documents": 0
+      },
+      "all_equal": true,
+      "mine_ndcg": 16.911642925257006,
+      "published_ndcg": 16.911642925257006,
+      "mine_mrr": 23.618253968253967,
+      "published_mrr": 23.618253968253967
+    },
+    "b1_p2_r8192": {
+      "queries_different": {
+        "ndcg_at10": 0,
+        "mrr_at10": 0,
+        "recall_at10": 0,
+        "candidate_recall": 0,
+        "top10": 0,
+        "actual_candidates": 0,
+        "selected_cells": 0,
+        "selected_tokens": 0,
+        "pool_documents": 0
+      },
+      "all_equal": true,
+      "mine_ndcg": 16.942834234259337,
+      "published_ndcg": 16.942834234259337,
+      "mine_mrr": 23.679761904761904,
+      "published_mrr": 23.679761904761904
+    },
+    "b1_p2_r32768": {
+      "queries_different": {
+        "ndcg_at10": 0,
+        "mrr_at10": 0,
+        "recall_at10": 0,
+        "candidate_recall": 0,
+        "top10": 0,
+        "actual_candidates": 0,
+        "selected_cells": 0,
+        "selected_tokens": 0,
+        "pool_documents": 0
+      },
+      "all_equal": true,
+      "mine_ndcg": 16.879462075313548,
+      "published_ndcg": 16.879462075313548,
+      "mine_mrr": 23.639484126984126,
+      "published_mrr": 23.639484126984126
+    },
+    "b2_p2_r256": {
+      "queries_different": {
+        "ndcg_at10": 0,
+        "mrr_at10": 0,
+        "recall_at10": 0,
+        "candidate_recall": 0,
+        "top10": 0,
+        "actual_candidates": 0,
+        "selected_cells": 0,
+        "selected_tokens": 0,
+        "pool_documents": 0
+      },
+      "all_equal": true,
+      "mine_ndcg": 18.25010653459279,
+      "published_ndcg": 18.25010653459279,
+      "mine_mrr": 25.82549603174603,
+      "published_mrr": 25.82549603174603
+    },
+    "b2_p2_r1024": {
+      "queries_different": {
+        "ndcg_at10": 0,
+        "mrr_at10": 0,
+        "recall_at10": 0,
+        "candidate_recall": 0,
+        "top10": 0,
+        "actual_candidates": 0,
+        "selected_cells": 0,
+        "selected_tokens": 0,
+        "pool_documents": 0
+      },
+      "all_equal": true,
+      "mine_ndcg": 18.141052937632416,
+      "published_ndcg": 18.141052937632416,
+      "mine_mrr": 25.838194444444447,
+      "published_mrr": 25.838194444444447
+    },
+    "b2_p2_r8192": {
+      "queries_different": {
+        "ndcg_at10": 0,
+        "mrr_at10": 0,
+        "recall_at10": 0,
+        "candidate_recall": 0,
+        "top10": 0,
+        "actual_candidates": 0,
+        "selected_cells": 0,
+        "selected_tokens": 0,
+        "pool_documents": 0
+      },
+      "all_equal": true,
+      "mine_ndcg": 18.169370497285616,
+      "published_ndcg": 18.169370497285616,
+      "mine_mrr": 26.221825396825395,
+      "published_mrr": 26.221825396825395
+    },
+    "b2_p2_r32768": {
+      "queries_different": {
+        "ndcg_at10": 0,
+        "mrr_at10": 0,
+        "recall_at10": 0,
+        "candidate_recall": 0,
+        "top10": 0,
+        "actual_candidates": 0,
+        "selected_cells": 0,
+        "selected_tokens": 0,
+        "pool_documents": 0
+      },
+      "all_equal": true,
+      "mine_ndcg": 18.205324413143945,
+      "published_ndcg": 18.205324413143945,
+      "mine_mrr": 26.213888888888885,
+      "published_mrr": 26.213888888888885
+    }
+  },
+  "compared_with": "/encore/runs/eval_0916/fast_native_parallel_run_1789555608/completed/climate-fever/search/RESULTS.json"
+}

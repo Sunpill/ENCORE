@@ -1,0 +1,3 @@
+{"order": ["dbpedia", "hotpotqa", "fever", "climate-fever", "msmarco"],
+ "batches": {"dbpedia": [256, 128], "hotpotqa": [256, 128], "fever": [256, 128],
+             "climate-fever": [128, 256, 64], "msmarco": [128, 256]}}

@@ -1,0 +1,140 @@
+{
+  "case": {
+    "stage": "text",
+    "batch": 32,
+    "buckets": 48,
+    "bucket": 28,
+    "real_records": 164205,
+    "cap": 164995,
+    "width": 2048,
+    "dim0": 16384,
+    "changed_record_id": 0,
+    "changed_record_position": 0,
+    "changed_record_old_sha256": "e71989a8eca3121bb2195115796806b6cf664aaf2841b0cf8ff8379ceb2c8053",
+    "changed_record_new_sha256": "804bb21318505e8056111b2567a4edb84fde47eb698b82444221973e71d5f214",
+    "directory_sha256": "598888bf2ac59144a452916410bed51ae201c0ce15b145ea014a43f70ba48266",
+    "source_store_sha256": "062a44cb8beb58c566ea4b511d280bec187f68f1dc88652ee220252c2d49255e"
+  },
+  "runs": [
+    {
+      "rep": 0,
+      "warmup": true,
+      "wall_s": 115.80373978614807,
+      "database_dependent_offline_s": 72.527064496,
+      "matrix_s": 2.23236774,
+      "server_context_s": 31.774488226,
+      "total_server_setup_s": 106.533920462,
+      "loadavg_before": [
+        3.72,
+        3.92,
+        3.85
+      ],
+      "loadavg_after": [
+        3.26,
+        3.58,
+        3.73
+      ],
+      "parity_pass": true,
+      "record_byte_parity": true,
+      "input_sha256": "f9bc94874ae96dbf93f3e3a64f201193957ce0580ebfcc12ced71b42f62d30c0"
+    },
+    {
+      "rep": 1,
+      "warmup": false,
+      "wall_s": 116.31319546699524,
+      "database_dependent_offline_s": 72.545239478,
+      "matrix_s": 2.228620953,
+      "server_context_s": 32.200541024,
+      "total_server_setup_s": 106.974401455,
+      "loadavg_before": [
+        3.26,
+        3.58,
+        3.73
+      ],
+      "loadavg_after": [
+        3.36,
+        3.42,
+        3.64
+      ],
+      "parity_pass": true,
+      "record_byte_parity": true,
+      "input_sha256": "f9bc94874ae96dbf93f3e3a64f201193957ce0580ebfcc12ced71b42f62d30c0"
+    },
+    {
+      "rep": 2,
+      "warmup": false,
+      "wall_s": 116.52031755447388,
+      "database_dependent_offline_s": 73.131796416,
+      "matrix_s": 2.228136646,
+      "server_context_s": 32.148570649,
+      "total_server_setup_s": 107.508503711,
+      "loadavg_before": [
+        3.36,
+        3.42,
+        3.64
+      ],
+      "loadavg_after": [
+        3.27,
+        3.27,
+        3.56
+      ],
+      "parity_pass": true,
+      "record_byte_parity": true,
+      "input_sha256": "f9bc94874ae96dbf93f3e3a64f201193957ce0580ebfcc12ced71b42f62d30c0"
+    },
+    {
+      "rep": 3,
+      "warmup": false,
+      "wall_s": 116.40635085105896,
+      "database_dependent_offline_s": 73.043552594,
+      "matrix_s": 2.230457122,
+      "server_context_s": 32.074490366,
+      "total_server_setup_s": 107.348500082,
+      "loadavg_before": [
+        3.27,
+        3.27,
+        3.56
+      ],
+      "loadavg_after": [
+        3.46,
+        3.2,
+        3.49
+      ],
+      "parity_pass": true,
+      "record_byte_parity": true,
+      "input_sha256": "f9bc94874ae96dbf93f3e3a64f201193957ce0580ebfcc12ced71b42f62d30c0"
+    }
+  ],
+  "measured": {
+    "database_dependent_offline_s": {
+      "min": 72.545239478,
+      "mean": 72.90686282933333,
+      "max": 73.131796416,
+      "n": 3
+    },
+    "matrix_s": {
+      "min": 2.228136646,
+      "mean": 2.2290715736666664,
+      "max": 2.230457122,
+      "n": 3
+    },
+    "server_context_s": {
+      "min": 32.074490366,
+      "mean": 32.14120067966667,
+      "max": 32.200541024,
+      "n": 3
+    },
+    "total_server_setup_s": {
+      "min": 106.974401455,
+      "mean": 107.27713508266667,
+      "max": 107.508503711,
+      "n": 3
+    },
+    "wall_s": {
+      "min": 116.31319546699524,
+      "mean": 116.41328795750935,
+      "max": 116.52031755447388,
+      "n": 3
+    }
+  }
+}

@@ -1,0 +1,34 @@
+Working directory:  /encore/scratch/pacmann_exact/climate-fever
+Data name:  pacmann_documents
+Dataset name:  pacmann_documents_5416593_192_32
+2026/11/19 03:03:26 Loading vectors from file: /encore/scratch/pacmann_exact/climate-fever/pacmann_documents.fvecs
+2026/11/19 03:03:36 Loading graph from file /encore/scratch/pacmann_exact/climate-fever/pacmann_documents_5416593_192_32_graph.npy
+2026/11/19 03:03:40 Loading queries from file: /encore/runs/beir4_baselines_1103/climate-fever/inputs_pac192/pacmann_queries.fvecs
+DBEntryByteNum:  896
+DB Entry Number:  5416593
+The raw DB has size (GB):  4.519957423210144
+DB size:  606658416
+-----------BatchPIR config --------
+DB size in MB = 4628.4364013671875
+DBSize: 5416593, DBEntryByteNum: 896, BatchSize: 32, PartitionNum: 16, PartitionSize: 338538, ThreadNum: 1, FailureProbLog2: 8
+max query num = 3704
+max query per chunk = 136
+total storage = 829.828125 MB
+comm cost per batch = 49 KB
+amortized preprocessing comm cost = 1279.5677308315335 KB
+total amortized comm cost = 1328.5677308315335 KB
+-----------------------------
+2026/11/19 03:04:03 Preprocessing time = 13.228067826s
+2026/11/19 03:04:03 Preprocessing time:  22.95545551s
+2026/11/19 03:04:03 Processing query 0
+2026/11/19 03:04:03 Processing query 100
+2026/11/19 03:04:03 Processing query 200
+2026/11/19 03:04:03 Processing query 300
+2026/11/19 03:04:04 Total Online time:  1.106276209s
+2026/11/19 03:04:04 Average search time:  0.0027656905225  seconds per query
+2026/11/19 03:04:04 Average maintainence time:  0  seconds per query
+2026/11/19 03:04:04 Total query number:  768000
+2026/11/19 03:04:04 Successful query number:  0
+2026/11/19 03:04:04 Success rate:  0
+2026/11/19 03:04:04 Writing answers to the output file:  /encore/runs/pacmann_exact_1119/out/climate-fever/s1/rankings.txt
+2026/11/19 03:04:04 Writing the report to the file: /encore/runs/pacmann_exact_1119/out/climate-fever/s1/cost_report.txt

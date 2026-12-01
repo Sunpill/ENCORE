@@ -1,0 +1,10 @@
+{
+  "bits": 5,
+  "cpu_server_preprocess_s": 3100.241219597,
+  "database_setup_seconds": 2770.966171188,
+  "dims": 192,
+  "pid": 2396181,
+  "queries_available": 400,
+  "scope": "Setup identical to TestMatchedBaseline; not timed as a phase.",
+  "server_hint_serialized_mib": 1098.1373205184937
+}

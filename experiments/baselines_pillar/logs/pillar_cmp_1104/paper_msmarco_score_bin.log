@@ -1,0 +1,15 @@
+Loading weights:   0%|          | 0/44 [00:00<?, ?it/s]Loading weights: 100%|██████████| 44/44 [00:00<00:00, 8673.25it/s]
+/encore/runs/pillar_cmp_1104/src/pl_score.py:84: DeprecationWarning: The `max_length` property was renamed and is now deprecated. Please use `max_seq_length` instead.
+  assert ce.max_length == identity['max_length']
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]Loading weights: 100%|██████████| 134/134 [00:00<00:00, 9448.54it/s]
+{"phase": "scored", "dataset": "msmarco", "pairs": 30511, "cached17": 22820}
+{"dataset": "msmarco", "variant": "bin_beta3_t1000", "runs": 1, "pool": 2484.5275, "own_ndcg": 29.66, "crec": 50.25, "ce17": 31.3, "ce150": 33.86}
+{"dataset": "msmarco", "variant": "bin_beta3_t1500", "runs": 1, "pool": 3666.27, "own_ndcg": 31.1, "crec": 55.12, "ce17": 33.58, "ce150": 36.06}
+{"dataset": "msmarco", "variant": "bin_beta3_t2000", "runs": 1, "pool": 4820.525, "own_ndcg": 32.51, "crec": 59.0, "ce17": 35.55, "ce150": 37.7}
+{"dataset": "msmarco", "variant": "bin_beta3_t250", "runs": 1, "pool": 644.375, "own_ndcg": 19.67, "crec": 31.87, "ce17": 21.24, "ce150": 22.34}
+{"dataset": "msmarco", "variant": "bin_beta3_t2500", "runs": 1, "pool": 5948.11, "own_ndcg": 32.95, "crec": 60.25, "ce17": 36.46, "ce150": 38.85}
+{"dataset": "msmarco", "variant": "bin_code14_t1000", "runs": 1, "pool": 3189.75, "own_ndcg": 31.88, "crec": 55.75, "ce17": 34.53, "ce150": 37.23}
+{"dataset": "msmarco", "variant": "bin_code14_t1500", "runs": 1, "pool": 4713.5675, "own_ndcg": 33.52, "crec": 60.12, "ce17": 37.0, "ce150": 39.5}
+{"dataset": "msmarco", "variant": "bin_code14_t2000", "runs": 1, "pool": 6205.03, "own_ndcg": 34.92, "crec": 63.62, "ce17": 38.48, "ce150": 40.81}
+{"dataset": "msmarco", "variant": "bin_code14_t250", "runs": 1, "pool": 825.76, "own_ndcg": 21.24, "crec": 34.62, "ce17": 22.76, "ce150": 23.92}
+{"dataset": "msmarco", "variant": "bin_code14_t2500", "runs": 1, "pool": 7665.2, "own_ndcg": 35.24, "crec": 64.62, "ce17": 39.37, "ce150": 42.13}

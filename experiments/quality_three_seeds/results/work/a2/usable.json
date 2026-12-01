@@ -1,0 +1,44 @@
+[
+ {
+  "dataset": "nq",
+  "legacy_core": true,
+  "legacy_extended": true,
+  "centroid_gate": true,
+  "usable": true
+ },
+ {
+  "dataset": "hotpotqa",
+  "legacy_core": true,
+  "legacy_extended": true,
+  "centroid_gate": true,
+  "usable": true
+ },
+ {
+  "dataset": "msmarco",
+  "legacy_core": true,
+  "legacy_extended": true,
+  "centroid_gate": true,
+  "usable": true
+ },
+ {
+  "dataset": "fever",
+  "legacy_core": true,
+  "legacy_extended": true,
+  "centroid_gate": true,
+  "usable": true
+ },
+ {
+  "dataset": "climate-fever",
+  "legacy_core": true,
+  "legacy_extended": true,
+  "centroid_gate": true,
+  "usable": true
+ },
+ {
+  "dataset": "dbpedia",
+  "legacy_core": true,
+  "legacy_extended": true,
+  "centroid_gate": true,
+  "usable": true
+ }
+]

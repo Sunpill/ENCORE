@@ -1,0 +1,189 @@
+Written for the artifact release; it is not part of any measured pipeline.
+Reconstructed from the as-run source trees.
+PACMANN, https://github.com/wuwuz/Pacmann, commit ac59599146e24dce6b75ddcff26ea3389bd36798.
+Step 2 of 3 (after 1_cpu_accounting.diff). Instrumentation only: counters of requested, issued, served and missing
+records and of the sub-query error classes in pianopir/batch-pir.go, the new file pianopir/diag.go, and one call in
+private-search.go that writes them to the file named by PACMANN_DIAG_REPORT. As-run script:
+src/pacmann_recovery_0924/diag/patch_diag.py with diag.go.
+Apply in the root of the checkout:  patch -p1 < 2_delivery_counters.diff
+
+--- a/pianopir/batch-pir.go
++++ b/pianopir/batch-pir.go
+@@ -186,6 +186,39 @@
+ 	// we make a map from index to their responses
+ 	responses := make(map[uint64][]uint64)
+ 
++	// ---- DIAG (counting only) ----
++	DiagCalls++
++	DiagTotalIdx += uint64(len(idx))
++	DiagCap = uint64(queryNumToMake)
++	{
++		seen := make(map[uint64]bool, len(idx))
++		for _, v := range idx {
++			seen[v] = true
++		}
++		DiagDistinctIdx += uint64(len(seen))
++		for i := uint64(0); i < p.config.PartitionNum; i++ {
++			load := len(partitionQueries[i])
++			if uint64(load) > DiagMaxLoad {
++				DiagMaxLoad = uint64(load)
++			}
++			if load < diagHistMax {
++				DiagLoadHist[load]++
++			}
++			if load > queryNumToMake {
++				DiagOverflow += uint64(load - queryNumToMake)
++			}
++			for c := 0; c < diagHistMax; c++ {
++				if load < c {
++					DiagServedIfCap[c] += uint64(load)
++				} else {
++					DiagServedIfCap[c] += uint64(c)
++				}
++			}
++		}
++		DiagReqTotal += uint64(len(idx))
++	}
++	// ---- end DIAG ----
++
+ 	for i := uint64(0); i < p.config.PartitionNum; i++ {
+ 		//start := i * p.config.PartitionSize
+ 		//end := min((i+1)*p.config.PartitionSize, p.config.DBSize)
+@@ -200,9 +233,13 @@
+ 		// now we make queryNumToMake queries to the sub PIR
+ 		for j := uint64(0); j < uint64(queryNumToMake); j++ {
+ 			if partitionQueries[i][j] == DefaultValue {
+-				_, _ = p.subPIR[i].Query(0, false) // just make a dummy query
++				_, __derr := p.subPIR[i].Query(0, false) // just make a dummy query
++				DiagDummyIssued++
++				DiagClassify(__derr)
+ 			} else {
+-				query, _ := p.subPIR[i].Query(partitionQueries[i][j]-i*p.config.PartitionSize, true)
++				query, __rerr := p.subPIR[i].Query(partitionQueries[i][j]-i*p.config.PartitionSize, true)
++				DiagRealIssued++
++				DiagClassify(__rerr)
+ 				//if err != nil {
+ 
+ 				//log.Printf("the queries to this sub pir is: %v, the offset is %v\n", partitionQueries[i], partitionQueries[i][j]-i*p.config.PartitionSize)
+@@ -224,8 +261,10 @@
+ 	ret := make([][]uint64, len(idx))
+ 	for i := 0; i < len(idx); i++ {
+ 		if response, ok := responses[idx[i]]; ok {
++			DiagOutServed++
+ 			ret[i] = response
+ 		} else {
++			DiagOutMissing++
+ 			// otherwise just make a zero response
+ 			ret[i] = make([]uint64, p.config.DBEntrySize)
+ 			for j := uint64(0); j < p.config.DBEntrySize; j++ {
+--- /dev/null
++++ b/pianopir/diag.go
+@@ -0,0 +1,98 @@
++package pianopir
++
++// Diagnostic-only accounting for the batch-PIR placement/capacity behaviour.
++// Nothing here changes what the protocol does; it only counts.
++
++import (
++	"encoding/json"
++	"os"
++	"strconv"
++	"strings"
++)
++
++const diagHistMax = 200
++
++var (
++	DiagCalls       uint64
++	DiagTotalIdx    uint64
++	DiagDistinctIdx uint64
++	DiagCap         uint64
++	DiagMaxLoad     uint64
++	DiagOverflow    uint64 // requested slots never issued to a sub-PIR
++	DiagOutServed   uint64 // output slots that got a real response
++	DiagOutMissing  uint64 // output slots zero-filled
++	DiagRealIssued  uint64
++	DiagDummyIssued uint64
++
++	DiagErrExceedMax uint64
++	DiagErrChunk     uint64
++	DiagErrRange     uint64
++	DiagErrNoHint    uint64
++	DiagErrOther     uint64
++	DiagErrNone      uint64
++
++	DiagLoadHist    [diagHistMax]uint64
++	DiagServedIfCap [diagHistMax]uint64
++	DiagReqTotal    uint64
++)
++
++func DiagClassify(err error) {
++	if err == nil {
++		DiagErrNone++
++		return
++	}
++	s := err.Error()
++	switch {
++	case strings.Contains(s, "exceed the maximum number of queries"):
++		DiagErrExceedMax++
++	case strings.Contains(s, "too many queries in chunk"):
++		DiagErrChunk++
++	case strings.Contains(s, "out of range"):
++		DiagErrRange++
++	case strings.Contains(s, "no hit hint"):
++		DiagErrNoHint++
++	default:
++		DiagErrOther++
++	}
++}
++
++func DiagDump(path string) {
++	if path == "" {
++		return
++	}
++	hist := map[string]uint64{}
++	for i, v := range DiagLoadHist {
++		if v != 0 {
++			hist[strconv.Itoa(i)] = v
++		}
++	}
++	served := map[string]uint64{}
++	for i, v := range DiagServedIfCap {
++		if v != 0 {
++			served[strconv.Itoa(i)] = v
++		}
++	}
++	out := map[string]interface{}{
++		"calls":              DiagCalls,
++		"total_idx":          DiagTotalIdx,
++		"distinct_idx":       DiagDistinctIdx,
++		"cap_per_partition":  DiagCap,
++		"max_partition_load": DiagMaxLoad,
++		"overflow_slots":     DiagOverflow,
++		"out_served":         DiagOutServed,
++		"out_missing":        DiagOutMissing,
++		"real_issued":        DiagRealIssued,
++		"dummy_issued":       DiagDummyIssued,
++		"err_exceed_max":     DiagErrExceedMax,
++		"err_chunk":          DiagErrChunk,
++		"err_range":          DiagErrRange,
++		"err_no_hint":        DiagErrNoHint,
++		"err_other":          DiagErrOther,
++		"err_none":           DiagErrNone,
++		"partition_load_hist": hist,
++		"served_if_cap":       served,
++		"requested_slots":     DiagReqTotal,
++	}
++	b, _ := json.MarshalIndent(out, "", "  ")
++	_ = os.WriteFile(path, b, 0644)
++}
+--- a/private-search.go
++++ b/private-search.go
+@@ -276,6 +276,7 @@
+ 	log.Println("Total query number: ", queryEngine.totalQueryNum)
+ 	log.Println("Successful query number: ", queryEngine.succQueryNum)
+ 	log.Println("Success rate: ", float32(queryEngine.succQueryNum)/float32(queryEngine.totalQueryNum))
++	pianopir.DiagDump(os.Getenv("PACMANN_DIAG_REPORT"))
+ 
+ 	if *outputFile == "" {
+ 		// we use the default output file name

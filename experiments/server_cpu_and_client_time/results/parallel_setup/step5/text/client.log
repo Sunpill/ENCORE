@@ -1,0 +1,8 @@
+round 0 threads 1 gen 2.878s decode 0.020s io 6.000s
+round 1 threads 4 gen 0.926s decode 0.008s io 6.012s
+round 2 threads 1 gen 2.766s decode 0.020s io 6.021s
+round 3 threads 4 gen 0.862s decode 0.007s io 6.015s
+round 4 threads 1 gen 2.742s decode 0.019s io 6.010s
+round 5 threads 4 gen 0.816s decode 0.007s io 6.009s
+round 6 threads 1 gen 2.763s decode 0.020s io 6.017s
+round 7 threads 4 gen 0.833s decode 0.011s io 6.007s

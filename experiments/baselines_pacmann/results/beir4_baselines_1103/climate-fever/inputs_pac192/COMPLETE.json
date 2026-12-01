@@ -1,0 +1,29 @@
+{
+  "documents": 5416593,
+  "queries": 400,
+  "dimension": 192,
+  "source": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_climate-fever/sweep_prepared",
+  "transform": "PCA 768->192 fitted on the corpus and applied to documents and queries, as in Pacmann's own embedding pipeline; no quantization",
+  "variance_kept": 0.6461107117714215,
+  "doc_norm_mean": 0.7694414854049683,
+  "query_norm_mean": 0.727484941482544,
+  "files": {
+    "pacmann_documents.fvecs": {
+      "bytes": 4181609796,
+      "sha256": "4bbb2b2a67bdfa3c2f9debee9f8f04f441f4b52bcc8a4aea7bbb2e60488161ef"
+    },
+    "pacmann_queries.fvecs": {
+      "bytes": 308800,
+      "sha256": "ee45443662ab8ca0c9b3116f704f187b68cee54f3bd2736e26451f524e766370"
+    },
+    "pca_components.npy": {
+      "bytes": 589952,
+      "sha256": "15bfa3eb223e99728fa0830d27d5201ef36eb24455584ee81e7a3cb9242a5bf0"
+    },
+    "pca_mean.npy": {
+      "bytes": 3200,
+      "sha256": "75c23c4c47d6f1324a8d0c81f2b529f9ca00e4d252e73c65f1f2ebecbd502fa6"
+    }
+  },
+  "elapsed_s": 52.9990508556366
+}

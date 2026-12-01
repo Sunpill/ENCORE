@@ -1,0 +1,18 @@
+\begin{table}[!htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Candidate-budget control: SAQ2 at fixed $p=128$, 400 queries. Scores are nDCG@10; $\Delta$ is $R=32$ minus $R=256$ (points). The main setting instead uses $p=64$ on MS~MARCO and Climate-FEVER.}
+\label{tab:eval_followup_quality}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Corpus & $R=256$ & $R=32$ & $\Delta$ \\
+\midrule
+NQ & 60.59 & 61.24 & +0.65 \\
+HotpotQA & 78.96 & 76.31 & -2.65 \\
+MS~MARCO & 41.36 & 42.41 & +1.05 \\
+FEVER & 88.40 & 89.33 & +0.93 \\
+Climate-FEVER & 38.04 & 40.48 & +2.44 \\
+DBpedia & 41.33 & 42.81 & +1.48 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,36 @@
+{
+ "workload": "dbpedia",
+ "regenerated_inputs": "identical",
+ "seeds": [
+  {
+   "seed": 1,
+   "queries": 400,
+   "top10_list_differs": 16,
+   "top32_set_differs": 40,
+   "top32_list_differs": 40,
+   "top100_list_differs": 71,
+   "private_short_lists": 0,
+   "exact_short_lists": 0
+  },
+  {
+   "seed": 2,
+   "queries": 400,
+   "top10_list_differs": 12,
+   "top32_set_differs": 31,
+   "top32_list_differs": 31,
+   "top100_list_differs": 52,
+   "private_short_lists": 0,
+   "exact_short_lists": 0
+  },
+  {
+   "seed": 3,
+   "queries": 400,
+   "top10_list_differs": 13,
+   "top32_set_differs": 24,
+   "top32_list_differs": 24,
+   "top100_list_differs": 46,
+   "private_short_lists": 0,
+   "exact_short_lists": 0
+  }
+ ]
+}

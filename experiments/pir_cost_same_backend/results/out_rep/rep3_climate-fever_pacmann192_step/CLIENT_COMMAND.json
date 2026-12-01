@@ -1,0 +1,19 @@
+[
+  "/encore/runs/followup_0917/client_cost_v2/compile_preflight_v1/inspire_actor",
+  "--socket",
+  "/tmp/bcpu_2502929_rep3_climate-fever_pacmann192_step.sock",
+  "--record-count",
+  "112968",
+  "--record-bytes",
+  "896",
+  "--dim0",
+  "8192",
+  "--warmup-trials",
+  "1",
+  "--out",
+  "/encore/runs/inspire_swap_1119/out_rep/rep3_climate-fever_pacmann192_step",
+  "--role",
+  "client",
+  "--target-records",
+  "0,12552,25104,37656,50208,62759,75311,87863,100415,112967"
+]

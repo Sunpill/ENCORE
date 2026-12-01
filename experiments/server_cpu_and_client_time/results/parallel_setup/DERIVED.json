@@ -1,0 +1,737 @@
+{
+ "setup": {
+  "cluster_k1": {
+   "label": "measured per job; throughput and degradation are arithmetic over measured means",
+   "per_job_total_setup_s": {
+    "min": 257.608321558,
+    "mean": 261.071507336,
+    "max": 262.993649516,
+    "n": 3,
+    "sd": 2.453779510877961
+   },
+   "per_job_offline_s": {
+    "min": 239.406916091,
+    "mean": 242.88111980733333,
+    "max": 244.868737666,
+    "n": 3,
+    "sd": 2.4651337845297205
+   },
+   "per_job_cpu_core_s": {
+    "min": 884.086975471,
+    "mean": 891.0444235993333,
+    "max": 899.417140835,
+    "n": 3,
+    "sd": 6.338019275584769
+   },
+   "active_ghz": {
+    "min": 3.164659076848249,
+    "mean": 3.1661880331436487,
+    "max": 3.169002809796438,
+    "n": 3,
+    "sd": 0.001992821195341394
+   },
+   "wave_wall_s": {
+    "min": 257.79929876327515,
+    "mean": 261.24767955144245,
+    "max": 263.1612868309021,
+    "n": 3,
+    "sd": 2.443273255507404
+   },
+   "peak_concurrent_rss_gib": {
+    "min": 25.175254821777344,
+    "mean": 25.406084696451824,
+    "max": 25.549781799316406,
+    "n": 3,
+    "sd": 0.16484680599189233
+   },
+   "per_job_peak_rss_gib": {
+    "min": 25.54863739013672,
+    "mean": 25.642261505126953,
+    "max": 25.82794189453125,
+    "n": 3,
+    "sd": 0.13129742264039704
+   },
+   "ready_rss_gib": {
+    "min": 21.299232482910156,
+    "mean": 21.299279530843098,
+    "max": 21.299339294433594,
+    "n": 3,
+    "sd": 4.4522962951689644e-05
+   },
+   "degradation": 1.0,
+   "cpu_growth": 1.0,
+   "throughput_vs_one_job": 1.0,
+   "parity": "3/3"
+  },
+  "cluster_k4": {
+   "label": "measured per job; throughput and degradation are arithmetic over measured means",
+   "per_job_total_setup_s": {
+    "min": 296.22149973300003,
+    "mean": 298.906467323,
+    "max": 302.37293584400004,
+    "n": 12,
+    "sd": 2.2113199515774453
+   },
+   "per_job_offline_s": {
+    "min": 277.929297237,
+    "mean": 280.7036988609167,
+    "max": 284.140160232,
+    "n": 12,
+    "sd": 2.16712017546479
+   },
+   "per_job_cpu_core_s": {
+    "min": 1016.476432101,
+    "mean": 1040.46568495875,
+    "max": 1061.080545832,
+    "n": 12,
+    "sd": 14.876458937337043
+   },
+   "active_ghz": {
+    "min": 3.1616292035472977,
+    "mean": 3.168843492763272,
+    "max": 3.172977148989899,
+    "n": 12,
+    "sd": 0.0030612435848978384
+   },
+   "wave_wall_s": {
+    "min": 302.5962164402008,
+    "mean": 302.62781778971356,
+    "max": 302.66286158561707,
+    "n": 3,
+    "sd": 0.027316438027357427
+   },
+   "peak_concurrent_rss_gib": {
+    "min": 99.95062637329102,
+    "mean": 100.07568613688152,
+    "max": 100.13821792602539,
+    "n": 3,
+    "sd": 0.08843060690213848
+   },
+   "per_job_peak_rss_gib": {
+    "min": 25.54863739013672,
+    "mean": 25.548990567525227,
+    "max": 25.55169677734375,
+    "n": 12,
+    "sd": 0.0008455005754910941
+   },
+   "ready_rss_gib": {
+    "min": 21.29922103881836,
+    "mean": 21.299272219340008,
+    "max": 21.29935073852539,
+    "n": 12,
+    "sd": 4.4088459800978246e-05
+   },
+   "degradation": 1.1449218276366953,
+   "cpu_growth": 1.1676922692090215,
+   "throughput_vs_one_job": 3.4936883055646257,
+   "parity": "12/12"
+  },
+  "cluster_k8": {
+   "label": "measured per job; throughput and degradation are arithmetic over measured means",
+   "per_job_total_setup_s": {
+    "min": 377.901934284,
+    "mean": 391.43125677020834,
+    "max": 404.32847805800003,
+    "n": 24,
+    "sd": 7.588298118981849
+   },
+   "per_job_offline_s": {
+    "min": 359.024856058,
+    "mean": 372.7301231362917,
+    "max": 385.596562095,
+    "n": 24,
+    "sd": 7.551248624884287
+   },
+   "per_job_cpu_core_s": {
+    "min": 1360.060814686,
+    "mean": 1411.3437241889999,
+    "max": 1466.206468418,
+    "n": 24,
+    "sd": 29.644996610766334
+   },
+   "active_ghz": {
+    "min": 3.173321315226876,
+    "mean": 3.1768795384795636,
+    "max": 3.1816686035683204,
+    "n": 24,
+    "sd": 0.002157846515840198
+   },
+   "wave_wall_s": {
+    "min": 390.9535403251648,
+    "mean": 399.41662605603534,
+    "max": 404.5582549571991,
+    "n": 3,
+    "sd": 6.030263767502306
+   },
+   "peak_concurrent_rss_gib": {
+    "min": 196.6208724975586,
+    "mean": 198.12031936645508,
+    "max": 199.33879852294922,
+    "n": 3,
+    "sd": 1.127234850251823
+   },
+   "per_job_peak_rss_gib": {
+    "min": 25.54863739013672,
+    "mean": 25.59956439336141,
+    "max": 25.922191619873047,
+    "n": 24,
+    "sd": 0.09851883074231145
+   },
+   "ready_rss_gib": {
+    "min": 21.299217224121094,
+    "mean": 21.299278100331623,
+    "max": 21.299427032470703,
+    "n": 24,
+    "sd": 4.574296536230681e-05
+   },
+   "degradation": 1.4993258389795667,
+   "cpu_growth": 1.583920719112905,
+   "throughput_vs_one_job": 5.335731428096215,
+   "parity": "24/24"
+  },
+  "cluster_k16": {
+   "label": "measured per job; throughput and degradation are arithmetic over measured means",
+   "per_job_total_setup_s": {
+    "min": 703.3583910460001,
+    "mean": 729.2928373732917,
+    "max": 753.695225282,
+    "n": 48,
+    "sd": 15.883125316977022
+   },
+   "per_job_offline_s": {
+    "min": 683.792584297,
+    "mean": 709.340462359625,
+    "max": 733.730416371,
+    "n": 48,
+    "sd": 16.024879592124734
+   },
+   "per_job_cpu_core_s": {
+    "min": 2616.2605597,
+    "mean": 2739.006159924271,
+    "max": 2853.631759403,
+    "n": 48,
+    "sd": 68.56585907990535
+   },
+   "active_ghz": {
+    "min": 3.1506637989985697,
+    "mean": 3.1752260740558795,
+    "max": 3.19045993735711,
+    "n": 48,
+    "sd": 0.011791632659704076
+   },
+   "wave_wall_s": {
+    "min": 743.2285208702087,
+    "mean": 750.3259941736857,
+    "max": 753.931049823761,
+    "n": 3,
+    "sd": 5.01888216636267
+   },
+   "peak_concurrent_rss_gib": {
+    "min": 393.185115814209,
+    "mean": 394.16705958048504,
+    "max": 395.4696731567383,
+    "n": 3,
+    "sd": 0.9598341551536381
+   },
+   "per_job_peak_rss_gib": {
+    "min": 25.544971466064453,
+    "mean": 25.557796637217205,
+    "max": 25.91857147216797,
+    "n": 48,
+    "sd": 0.05637776055396486
+   },
+   "ready_rss_gib": {
+    "min": 14.032283782958984,
+    "mean": 17.060235102971394,
+    "max": 21.29936981201172,
+    "n": 48,
+    "sd": 3.582651162992505
+   },
+   "degradation": 2.7934600938075143,
+   "cpu_growth": 3.073927727262105,
+   "throughput_vs_one_job": 5.727663708340948,
+   "parity": "48/48"
+  },
+  "text_k1": {
+   "label": "measured per job; throughput and degradation are arithmetic over measured means",
+   "per_job_total_setup_s": {
+    "min": 101.216963968,
+    "mean": 101.78366082366666,
+    "max": 102.16019750199999,
+    "n": 3,
+    "sd": 0.40787501737510345
+   },
+   "per_job_offline_s": {
+    "min": 68.322878228,
+    "mean": 68.484116372,
+    "max": 68.794554836,
+    "n": 3,
+    "sd": 0.2195681477350115
+   },
+   "per_job_cpu_core_s": {
+    "min": 262.512058412,
+    "mean": 264.39888829333336,
+    "max": 265.791326624,
+    "n": 3,
+    "sd": 1.3836466927619007
+   },
+   "active_ghz": {
+    "min": 3.12550125660066,
+    "mean": 3.1333021263832266,
+    "max": 3.1440639387254903,
+    "n": 3,
+    "sd": 0.00786208952498171
+   },
+   "wave_wall_s": {
+    "min": 101.33829832077026,
+    "mean": 101.90587019920349,
+    "max": 102.2908182144165,
+    "n": 3,
+    "sd": 0.40974556618391694
+   },
+   "peak_concurrent_rss_gib": {
+    "min": 8.086856842041016,
+    "mean": 8.138804117838541,
+    "max": 8.231315612792969,
+    "n": 3,
+    "sd": 0.06558036300930414
+   },
+   "per_job_peak_rss_gib": {
+    "min": 8.417778015136719,
+    "mean": 8.479771931966146,
+    "max": 8.603759765625,
+    "n": 3,
+    "sd": 0.08767263796480544
+   },
+   "ready_rss_gib": {
+    "min": 5.8538360595703125,
+    "mean": 5.853894551595052,
+    "max": 5.853996276855469,
+    "n": 3,
+    "sd": 7.219985741464432e-05
+   },
+   "degradation": 1.0,
+   "cpu_growth": 1.0,
+   "throughput_vs_one_job": 1.0,
+   "parity": "3/3"
+  },
+  "text_k16": {
+   "label": "measured per job; throughput and degradation are arithmetic over measured means",
+   "per_job_total_setup_s": {
+    "min": 197.321487336,
+    "mean": 204.6177336244375,
+    "max": 208.42988595399999,
+    "n": 48,
+    "sd": 2.4061127143976018
+   },
+   "per_job_offline_s": {
+    "min": 162.178678258,
+    "mean": 168.81641605241666,
+    "max": 174.811229742,
+    "n": 48,
+    "sd": 3.8786964591015867
+   },
+   "per_job_cpu_core_s": {
+    "min": 643.519803811,
+    "mean": 665.9861879671041,
+    "max": 689.966079855,
+    "n": 48,
+    "sd": 12.745339768647058
+   },
+   "active_ghz": {
+    "min": 3.1091873689279734,
+    "mean": 3.144744157957073,
+    "max": 3.172507932598039,
+    "n": 48,
+    "sd": 0.02086218407896666
+   },
+   "wave_wall_s": {
+    "min": 205.0204815864563,
+    "mean": 207.1628745396932,
+    "max": 208.64420008659363,
+    "n": 3,
+    "sd": 1.551470598894202
+   },
+   "peak_concurrent_rss_gib": {
+    "min": 121.13768005371094,
+    "mean": 121.39421081542969,
+    "max": 121.6035385131836,
+    "n": 3,
+    "sd": 0.19309259091829664
+   },
+   "per_job_peak_rss_gib": {
+    "min": 8.417362213134766,
+    "mean": 8.511958996454874,
+    "max": 8.977256774902344,
+    "n": 48,
+    "sd": 0.14931770777980685
+   },
+   "ready_rss_gib": {
+    "min": 5.8538055419921875,
+    "mean": 5.853879451751709,
+    "max": 5.854015350341797,
+    "n": 48,
+    "sd": 4.794763010208658e-05
+   },
+   "degradation": 2.0103200451683887,
+   "cpu_growth": 2.5188690930811926,
+   "throughput_vs_one_job": 7.958931732514166,
+   "parity": "48/48"
+  },
+  "rebuild_on_this_machine": {
+   "1": {
+    "k": 1,
+    "cluster_waves": 192,
+    "cluster_s": 50159.55447387695,
+    "cluster_packed_lower_s": 50125.72940851201,
+    "text_waves": 48,
+    "text_s": 4891.481769561768,
+    "text_packed_lower_s": 4885.615719536,
+    "rebuild_s": 55051.03624343872,
+    "rebuild_h": 15.291954512066312,
+    "formula": "ceil(192/1) x mean cluster wave wall + ceil(48/1) x mean text wave wall (waves of 1 concurrent jobs, measured wave walls)"
+   },
+   "4": {
+    "k": 4,
+    "cluster_waves": 48,
+    "cluster_s": 14526.13525390625,
+    "cluster_packed_lower_s": 14347.510431504
+   },
+   "8": {
+    "k": 8,
+    "cluster_waves": 24,
+    "cluster_s": 9585.999025344849,
+    "cluster_packed_lower_s": 9394.350162485
+   },
+   "16": {
+    "k": 16,
+    "cluster_waves": 12,
+    "cluster_s": 9003.911930084229,
+    "cluster_packed_lower_s": 8751.514048479501,
+    "text_waves": 3,
+    "text_s": 621.4886236190796,
+    "text_packed_lower_s": 613.8532008733125,
+    "rebuild_s": 9625.400553703308,
+    "rebuild_h": 2.673722376028697,
+    "formula": "ceil(192/16) x mean cluster wave wall + ceil(48/16) x mean text wave wall (waves of 16 concurrent jobs, measured wave walls)"
+   }
+  },
+  "sequential_k1_s": {
+   "value": 55011.34512804801,
+   "formula": "192 x mean cluster(k=1) + 48 x mean text(k=1)"
+  },
+  "one_worker_per_bucket_lower_bound_s": {
+   "uncontended": 262.993649516,
+   "formula": "slowest single measured bucket at k=1 (each worker alone on its own 4 cores)"
+  },
+  "one_worker_per_bucket_at_k16_contention_s": {
+   "value": 753.695225282,
+   "formula": "slowest single measured cluster bucket at k=16 (16 workers share one such machine)"
+  }
+ },
+ "online": {
+  "cluster_k1": {
+   "label": "measured per answer (server deserialize + evaluate/encode + write)",
+   "answer_s": {
+    "min": 1.0262564659999998,
+    "mean": 1.0563459278555556,
+    "max": 1.0913467150000002,
+    "n": 90,
+    "sd": 0.013624396626701377
+   },
+   "eval_s": {
+    "min": 1.001357841,
+    "mean": 1.032248517788889,
+    "max": 1.067898017,
+    "n": 90,
+    "sd": 0.013717360708360087
+   },
+   "server_cpu_s": {
+    "min": 1.0239129737313233,
+    "mean": 1.0619144648221028,
+    "max": 1.0995992943425292,
+    "n": 90,
+    "sd": 0.01572435082855826
+   },
+   "slowest_bucket_mean_s": 1.0563459278555556,
+   "slowest_single_answer_s": 1.0913467150000002,
+   "degradation": {
+    "answer_s": 1.0,
+    "server_evaluate_and_response_encode_s": 1.0,
+    "server_cpu_s": 1.0
+   },
+   "parity": "1/1",
+   "trials": 90
+  },
+  "cluster_k8": {
+   "label": "measured per answer (server deserialize + evaluate/encode + write)",
+   "answer_s": {
+    "min": 1.065099122,
+    "mean": 1.1440661055083334,
+    "max": 1.174216726,
+    "n": 720,
+    "sd": 0.01898730591432291
+   },
+   "eval_s": {
+    "min": 1.040422161,
+    "mean": 1.1183060343138889,
+    "max": 1.147817176,
+    "n": 720,
+    "sd": 0.018814173648910453
+   },
+   "server_cpu_s": {
+    "min": 1.0873992951833495,
+    "mean": 1.1450948059101078,
+    "max": 1.177287673268799,
+    "n": 720,
+    "sd": 0.01885011358635906
+   },
+   "slowest_bucket_mean_s": 1.1643500672444445,
+   "slowest_single_answer_s": 1.174216726,
+   "degradation": {
+    "answer_s": 1.0830411471655454,
+    "server_evaluate_and_response_encode_s": 1.0833689901626966,
+    "server_cpu_s": 1.078330547180125
+   },
+   "parity": "8/8",
+   "trials": 720
+  },
+  "cluster_k16": {
+   "label": "measured per answer (server deserialize + evaluate/encode + write)",
+   "answer_s": {
+    "min": 1.0768154490000001,
+    "mean": 1.3352978450284723,
+    "max": 1.406327785,
+    "n": 1440,
+    "sd": 0.03261073039831901
+   },
+   "eval_s": {
+    "min": 1.051133083,
+    "mean": 1.3058851397395834,
+    "max": 1.377650727,
+    "n": 1440,
+    "sd": 0.03230189355352109
+   },
+   "server_cpu_s": {
+    "min": 1.1009532050981445,
+    "mean": 1.336288613532703,
+    "max": 1.4087802499228517,
+    "n": 1440,
+    "sd": 0.03192707934866538
+   },
+   "slowest_bucket_mean_s": 1.3882643626888889,
+   "slowest_single_answer_s": 1.406327785,
+   "degradation": {
+    "answer_s": 1.2640725067584684,
+    "server_evaluate_and_response_encode_s": 1.2650879291518222,
+    "server_cpu_s": 1.2583768823193917
+   },
+   "parity": "16/16",
+   "trials": 1440
+  },
+  "text_k1": {
+   "label": "measured per answer (server deserialize + evaluate/encode + write)",
+   "answer_s": {
+    "min": 0.426061851,
+    "mean": 0.4310407285444444,
+    "max": 0.44083193700000006,
+    "n": 90,
+    "sd": 0.003004639145368452
+   },
+   "eval_s": {
+    "min": 0.402005524,
+    "mean": 0.4066388568666667,
+    "max": 0.417660374,
+    "n": 90,
+    "sd": 0.0030908752332123924
+   },
+   "server_cpu_s": {
+    "min": 0.417132534276062,
+    "mean": 0.43208926862990554,
+    "max": 0.45057408456256104,
+    "n": 90,
+    "sd": 0.005073167528544635
+   },
+   "slowest_bucket_mean_s": 0.4310407285444444,
+   "slowest_single_answer_s": 0.44083193700000006,
+   "degradation": {
+    "answer_s": 1.0,
+    "server_evaluate_and_response_encode_s": 1.0,
+    "server_cpu_s": 1.0
+   },
+   "parity": "1/1",
+   "trials": 90
+  },
+  "text_k8": {
+   "label": "measured per answer (server deserialize + evaluate/encode + write)",
+   "answer_s": {
+    "min": 0.451951336,
+    "mean": 0.46455826326527777,
+    "max": 0.481235276,
+    "n": 720,
+    "sd": 0.005654185647389631
+   },
+   "eval_s": {
+    "min": 0.427065448,
+    "mean": 0.4396979334680556,
+    "max": 0.455416582,
+    "n": 720,
+    "sd": 0.005362849084213415
+   },
+   "server_cpu_s": {
+    "min": 0.4456188220112305,
+    "mean": 0.4657326791443117,
+    "max": 0.49320510561737063,
+    "n": 720,
+    "sd": 0.008991052617182235
+   },
+   "slowest_bucket_mean_s": 0.4752836936777778,
+   "slowest_single_answer_s": 0.481235276,
+   "degradation": {
+    "answer_s": 1.0777595537990499,
+    "server_evaluate_and_response_encode_s": 1.0812983708839923,
+    "server_cpu_s": 1.077862175612657
+   },
+   "parity": "8/8",
+   "trials": 720
+  },
+  "text_k16": {
+   "label": "measured per answer (server deserialize + evaluate/encode + write)",
+   "answer_s": {
+    "min": 0.44944998700000005,
+    "mean": 0.5336978213847222,
+    "max": 0.584748814,
+    "n": 1440,
+    "sd": 0.008755874046943899
+   },
+   "eval_s": {
+    "min": 0.424866511,
+    "mean": 0.5049942710347223,
+    "max": 0.559621097,
+    "n": 1440,
+    "sd": 0.008919744776623594
+   },
+   "server_cpu_s": {
+    "min": 0.461947380539917,
+    "mean": 0.534957528568771,
+    "max": 0.5838439559058838,
+    "n": 1440,
+    "sd": 0.010079894666997163
+   },
+   "slowest_bucket_mean_s": 0.5482004604888888,
+   "slowest_single_answer_s": 0.584748814,
+   "degradation": {
+    "answer_s": 1.2381610043833546,
+    "server_evaluate_and_response_encode_s": 1.2418741163250553,
+    "server_cpu_s": 1.2380717768461278
+   },
+   "parity": "16/16",
+   "trials": 1440
+  },
+  "per_search": {
+   "1": {
+    "this_machine_k_slots_s": 223.50837311840002,
+    "this_machine_formula": "ceil(192/1) x mean cluster answer(k=1) + ceil(48/1) x mean text answer(k=1); requires all 240 preprocessed buckets resident at once",
+    "fully_parallel_lower_bound_s": 1.5321786520000003,
+    "fully_parallel_formula": "slowest cluster answer + slowest text answer measured at k=1 (stage 1 and stage 2 are sequential; 240 workers)",
+    "fully_parallel_mean_based_s": 1.4873866564
+   },
+   "8": {
+    "this_machine_k_slots_s": 30.24493611179167,
+    "this_machine_formula": "ceil(192/8) x mean cluster answer(k=8) + ceil(48/8) x mean text answer(k=8); requires all 240 preprocessed buckets resident at once",
+    "fully_parallel_lower_bound_s": 1.655452002,
+    "fully_parallel_formula": "slowest cluster answer + slowest text answer measured at k=8 (stage 1 and stage 2 are sequential; 240 workers)",
+    "fully_parallel_mean_based_s": 1.6396337609222222
+   },
+   "16": {
+    "this_machine_k_slots_s": 17.624667604495833,
+    "this_machine_formula": "ceil(192/16) x mean cluster answer(k=16) + ceil(48/16) x mean text answer(k=16); requires all 240 preprocessed buckets resident at once",
+    "fully_parallel_lower_bound_s": 1.991076599,
+    "fully_parallel_formula": "slowest cluster answer + slowest text answer measured at k=16 (stage 1 and stage 2 are sequential; 240 workers)",
+    "fully_parallel_mean_based_s": 1.9364648231777777
+   },
+   "sequential_k1": {
+    "value": 223.50837311840002,
+    "formula": "192 x mean cluster answer(k=1) + 48 x mean text answer(k=1)"
+   }
+  }
+ },
+ "state": {
+  "per_bucket_structural_bytes": {
+   "cluster": 13745930240,
+   "text": 4831150080
+  },
+  "per_bucket_structural_gib": {
+   "cluster": 12.801895141601562,
+   "text": 4.499359130859375
+  },
+  "total_240_structural_gib": 2673.93310546875,
+  "formula": "192 x cluster + 48 x text structural bytes (code-derived sizes of every retained array)",
+  "rss_after_trim_gib": {
+   "cluster": 12.80865478515625,
+   "text": 4.513267517089844
+  },
+  "rss_before_trim_gib": {
+   "cluster": 13.907142639160156,
+   "text": 7.169269561767578
+  },
+  "malloc_in_use_gib": {
+   "cluster": 12.803819060325623,
+   "text": 4.500905260443687
+  },
+  "breakdown": {
+   "cluster": {
+    "cdks_precomp_placeholders": 2064384,
+    "db_interpolated_u16": 528482304,
+    "offline_packing_keys": 201326592,
+    "packing_params_sets": 335642624,
+    "precomp_inspir_vec": 12678414336,
+    "total": 13745930240
+   },
+   "text": {
+    "cdks_precomp_placeholders": 524288,
+    "db_interpolated_u16": 1073741824,
+    "offline_packing_keys": 201326592,
+    "packing_params_sets": 335642624,
+    "precomp_inspir_vec": 3219914752,
+    "total": 4831150080
+   }
+  }
+ },
+ "client": {
+  "label": "arithmetic over measured stage walls: Stage 1 (192 cluster buckets) + Stage 2 (48 text buckets), excluding server time, transport, SAQ ranking and the one-time public context",
+  "by_threads": {
+   "1": {
+    "client_wall_s": 17.603115222,
+    "client_process_cpu_s": 17.59977342,
+    "components_core_s": {
+     "init": 0.005506121666689919,
+     "keygen": 7.207803691666655,
+     "rgsw_encrypt": 0.5972555163333225,
+     "query_encrypt": 0.16318068500001237,
+     "pack": 0.008836880333352504,
+     "serialize": 5.366232185000005,
+     "recover": 0.8935268683333435,
+     "decrypt": 3.1963901199999794,
+     "decode": 0.0678753100000374
+    }
+   },
+   "4": {
+    "client_wall_s": 5.068668302666667,
+    "client_process_cpu_s": 19.89574545266667,
+    "components_core_s": {
+     "init": 0.006667650666681661,
+     "keygen": 8.176343998666683,
+     "rgsw_encrypt": 0.6025553239999717,
+     "query_encrypt": 0.1635306339999998,
+     "pack": 0.008889001666697371,
+     "serialize": 6.581357870000005,
+     "recover": 0.9027284100000028,
+     "decrypt": 3.193237754000004,
+     "decode": 0.06816668200001211
+    }
+   }
+  },
+  "speedup_4_over_1": 3.4729270433298747
+ }
+}

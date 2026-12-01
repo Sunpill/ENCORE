@@ -1,0 +1,11 @@
+{"elapsed": 335.9, "phase": "near", "seed": 1}
+{"elapsed": 364.7, "phase": "assignment", "seed": 1, "spill": 0.050882359720785586, "fallbacks": 0}
+{"elapsed": 378.1, "phase": "near", "seed": 2}
+{"elapsed": 407.1, "phase": "assignment", "seed": 2, "spill": 0.053934667864333555, "fallbacks": 0}
+{"elapsed": 418.6, "phase": "near", "seed": 3}
+{"elapsed": 447.3, "phase": "assignment", "seed": 3, "spill": 0.05293958673232417, "fallbacks": 0}
+{"elapsed": 474.9, "phase": "sweep", "done": 1}
+{"elapsed": 476.3, "phase": "sweep", "done": 21}
+{"elapsed": 477.7, "phase": "sweep", "done": 41}
+{"elapsed": 479.1, "phase": "sweep", "done": 61}
+{"elapsed": 480.3, "phase": "qset_done", "qset": "test"}

@@ -1,0 +1,29 @@
+{
+  "documents": 5416568,
+  "queries": 400,
+  "dimension": 192,
+  "source": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_fever/sweep_prepared",
+  "transform": "PCA 768->192 fitted on the corpus and applied to documents and queries, as in Pacmann's own embedding pipeline; no quantization",
+  "variance_kept": 0.6461113797305358,
+  "doc_norm_mean": 0.7694411873817444,
+  "query_norm_mean": 0.8001567125320435,
+  "files": {
+    "pacmann_documents.fvecs": {
+      "bytes": 4181590496,
+      "sha256": "8eb921bf2985f070057a4e990652350a4f4b9dae14f1890d0da2ca6265508e8a"
+    },
+    "pacmann_queries.fvecs": {
+      "bytes": 308800,
+      "sha256": "9d5cdfd612d82dccc385fb16b0493d7147ad211ca033c6d12db35c4286b3e5fb"
+    },
+    "pca_components.npy": {
+      "bytes": 589952,
+      "sha256": "b678e4014b779843cff0f75caa304012e0c7dc2d3a6a7a7987cb0246b72d6507"
+    },
+    "pca_mean.npy": {
+      "bytes": 3200,
+      "sha256": "dc7d202a1e75ebd00cd5c220a7d3280a1caad35d70a3ad5bd4b52c5f8af2774d"
+    }
+  },
+  "elapsed_s": 92.70249938964844
+}

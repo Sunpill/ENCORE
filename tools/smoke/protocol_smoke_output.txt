@@ -1,0 +1,37 @@
+ENCORE protocol smoke test: plaintext data flow of Fig. 3 on a synthetic corpus
+N = 16,384 documents, 64 dimensions, L = 4,096 clusters, capacity c = ceil(1.5 N / L) = 6, p = 128, R = 32, K = 10, 16 queries
+as-run code executed (sha256 of the file in this repository):
+  experiments/placement_audit/src/pbc_layout_audit.py  [372ee830ab2a205b]  the whole module
+  experiments/inspire_driver/src/run_inspire_nq_batch.py  [993fcdd3fbbe062f]  require, build_directory, plan_requests, assemble_payload
+  experiments/miracl/src/build.py  [ec7da420c381f6d3]  strict_cap
+  experiments/pir_buckets_nq/src/client_lowbudget.py  [481cdbdec4b72eaa]  route
+  experiments/pir_cost_same_backend/src/warm_minimal.py  [450fe6734a614d87]  encode15
+  experiments/pir_cost_same_backend/src/shape_cpu.py  [7899978fe1db5515]  dim0_of
+  experiments/quality_three_seeds/src/three_seeds/score_seed.py  [336928c2bdd1053d]  text_prefix, metrics
+  experiments/placement_audit/src/pbc_delta_sim.py  [da56ad3ea4a414d6]  has_perfect_matching
+SETUP
+  Embed      STAND-IN: unit vectors with entries +-1/8 around 512 random topics
+  k-means    STAND-IN: 4,096 documents taken as unit centroids
+  as-run loop of prepare_seed.py main(): experiments/quality_three_seeds/src/three_seeds/prepare_seed.py [99854ee8c561bc39]
+  capacity-constrained assignment (as-run strict_cap and the prepare_seed.py loop, identical: True): largest cluster 6 <= c = 6, 26.20% of the documents leave their nearest centroid, 0 fallbacks; nearest-centroid assignment would need clusters of 31 (7.8 times the mean)
+  Quant      STAND-IN: 4-byte sign code per document; padded cluster records of 4 + 6 x 8 = 52 B
+  documents  16,384 text records of 2,048 B (as-run text_prefix, zero padded)
+  BatchPIR.Setup (as-run build_directory): stage 1 192 buckets = ceil(1.5 p), fullest 88 records; stage 2 48 buckets = ceil(1.5 R), fullest 1053 records; every record sits in each of its distinct hash buckets
+  InsPIRe shape of a stage 1 bucket by the driver's size rule (not measured): dim0 2048, request 311,296 B, response 12,288 B, 59.25 MiB per stage
+  InsPIRe shape of a stage 2 bucket by the driver's size rule (not measured): dim0 2048, request 311,296 B, response 12,288 B, 14.81 MiB per stage
+  record codec (as-run encode15): 152 records round-trip through 15-bit limbs < 65,535: True
+SEARCHES
+  16 searches: every stage-1 and stage-2 payload assembled from the bucket answers equals the requested records in order; stage 1 selected the candidates the plaintext scan of the same clusters selects; the final top 10 equals the plaintext reranking
+  bucket queries per search: 192 + 48, of which 64 + 16 dummies (buckets that received no index)
+  metrics (as-run metrics(), mean over the queries): nDCG@10 84.49 after the reranker, 69.49 in estimator order; MRR@10 100.00; Crecall@32 75.00; ANN recall of the exhaustive top 10 among the 32 candidates 63.75
+  as-run placement audit (summarize_requests): stage 1 0 infeasible of 16, 1024 dummy of 3072 bucket queries; stage 2 0 infeasible, 256 dummy of 768
+  as-run self test of pbc_layout_audit.py: PASS, 512 small graphs against an exhaustive matching
+THE PUBLIC LAYOUTS OF THE MEASURED NQ BUCKETS (Tables 7 and S19, experiments/pir_buckets_nq/results/lowbudget_costs)
+  cluster_64: as-run build_directory gives bucket 61 of 96 as the fullest, 147 records, dim0 2048; bucket, size, dim0 and sha256 of its record ids equal the run's plan: True
+  cluster_128: as-run build_directory gives bucket 157 of 192 as the fullest, 88 records, dim0 2048; bucket, size, dim0 and sha256 of its record ids equal the run's plan: True
+  text_32: as-run build_directory gives bucket 46 of 48 as the fullest, 164,995 records, dim0 16384; bucket, size, dim0 and sha256 of its record ids equal the run's plan: True
+A BATCH THAT CANNOT BE PLACED
+  records [2, 10, 23, 26]: their hash choices among 6 buckets cover at most three buckets, so maximum_matching places 3 of 4; summarize_requests reports 1 infeasible query; has_perfect_matching agrees (placeable: False)
+  plan_requests would stop here (require: 'PBC matching failed: stop without dropping targets'). The paper's protocol drops the unplaced index and still queries every bucket with dummies; no program of this repository implements that path
+  2,000 random batches of 10 indices in 15 buckets: the two as-run matchings agree on all of them (5 cannot be placed)
+PASS

@@ -1,0 +1,76 @@
+{
+ "note": "Written for the artifact release by tools/figures/atomic_examples_check.py from the released ranking files.",
+ "queries": 74,
+ "candidates_in_selection_record": 15,
+ "selection": {
+  "pacmann_piano_client": {
+   "qualifying_queries": 15,
+   "differs_from_selection_record": {},
+   "holds_in_all_12_runs": [
+    "projected-00011185-022",
+    "projected-00017727-001",
+    "projected-00028151-002",
+    "projected-19653842-002",
+    "projected-20903754-001"
+   ],
+   "displayed_images_confirmed": 20,
+   "displayed_images": 20,
+   "consistency": {
+    "projected-00000012-018": 9,
+    "projected-00001178-001": 11,
+    "projected-00011185-022": 12,
+    "projected-00012448-002": 10,
+    "projected-00012569-005": 7,
+    "projected-00017727-001": 12,
+    "projected-00021244-001": 10,
+    "projected-00027712-001": 9,
+    "projected-00028151-002": 12,
+    "projected-00080381-001": 9,
+    "projected-00080381-004": 8,
+    "projected-00142586-010": 10,
+    "projected-05042951-001": 8,
+    "projected-19653842-002": 12,
+    "projected-20903754-001": 12
+   }
+  },
+  "pacmann_every_record_delivered": {
+   "qualifying_queries": 15,
+   "differs_from_selection_record": {},
+   "holds_in_all_12_runs": [
+    "projected-00011185-022",
+    "projected-00017727-001",
+    "projected-00028151-002",
+    "projected-19653842-002",
+    "projected-20903754-001"
+   ],
+   "displayed_images_confirmed": 20,
+   "displayed_images": 20,
+   "consistency": {
+    "projected-00000012-018": 9,
+    "projected-00001178-001": 11,
+    "projected-00011185-022": 12,
+    "projected-00012448-002": 10,
+    "projected-00012569-005": 7,
+    "projected-00017727-001": 12,
+    "projected-00021244-001": 10,
+    "projected-00027712-001": 9,
+    "projected-00028151-002": 12,
+    "projected-00080381-001": 9,
+    "projected-00080381-004": 8,
+    "projected-00142586-010": 10,
+    "projected-05042951-001": 8,
+    "projected-19653842-002": 12,
+    "projected-20903754-001": 12
+   }
+  }
+ },
+ "relevant_image_first_in_at_least_2_of_3_runs": {
+  "ENCORE SAQ2 p=128": 20,
+  "ENCORE SAQ2 p=64": 20,
+  "PILLAR": 20,
+  "PACMANN, every record delivered": 7,
+  "PACMANN, Piano client": 7,
+  "Tiptoe": 8,
+  "both ENCORE p=128 and PILLAR": 9
+ }
+}

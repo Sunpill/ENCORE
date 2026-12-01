@@ -1,0 +1,22 @@
+[2026-11-19 03:04:21] launch pid 2201079
+[2026-11-19 03:06:59] image scoring: launch pid 2206428
+[2026-11-19 03:19:51] start nq
+[2026-11-19 03:20:34] ok nq
+[2026-11-19 03:20:34] start hotpotqa
+[2026-11-19 03:21:20] ok hotpotqa
+[2026-11-19 03:21:20] start fever
+[2026-11-19 03:22:17] ok fever
+[2026-11-19 03:22:17] start climate-fever
+[2026-11-19 03:23:15] ok climate-fever
+[2026-11-19 03:23:15] start dbpedia
+[2026-11-19 03:23:58] ok dbpedia
+[2026-11-19 03:23:58] start msmarco
+[2026-11-19 03:24:49] ok msmarco
+[2026-11-19 03:24:49] start miracl
+[2026-11-19 03:27:50] ok miracl
+[2026-11-19 03:27:50] TEXT_DONE
+[2026-11-19 03:27:59] start wiki6m
+[2026-11-19 03:30:33] ok wiki6m
+[2026-11-19 03:30:33] start atomic
+[2026-11-19 03:30:43] ok atomic
+[2026-11-19 03:30:43] IMG_DONE

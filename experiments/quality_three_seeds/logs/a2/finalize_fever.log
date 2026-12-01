@@ -1,0 +1,1 @@
+{"dataset": "fever", "N": 5416568, "chunks": 217, "rows": 5416568, "missing": 0, "first_missing": [], "batch_sizes_used": [256], "verified": "per-chunk sha256 == input_manifest.json at write time", "reverified_all_chunks": true, "status": "PASS", "identical_chunks": 217}

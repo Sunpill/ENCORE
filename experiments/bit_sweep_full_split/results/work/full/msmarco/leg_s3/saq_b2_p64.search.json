@@ -1,0 +1,143 @@
+{
+  "status": "complete",
+  "N": 8841823,
+  "NQ": 6980,
+  "p": 64,
+  "chunk_size": 400,
+  "chunks": [
+    {
+      "begin": 0,
+      "end": 400,
+      "pool": 53553487,
+      "retained": 102400,
+      "search_sha256": "d675fb68db5eef5df702a7ceb8bf966316fb2851ec9e49c56740b177ca99d3a1"
+    },
+    {
+      "begin": 400,
+      "end": 800,
+      "pool": 53004993,
+      "retained": 102400,
+      "search_sha256": "563fb3523f7728950021ce62d4711e02d57e3d8294b87624e837f73009490ff4"
+    },
+    {
+      "begin": 800,
+      "end": 1200,
+      "pool": 52879888,
+      "retained": 102400,
+      "search_sha256": "69497def2c075e93eb342d4bae58bbf4b982b4ff264e716942433fe337b1234d"
+    },
+    {
+      "begin": 1200,
+      "end": 1600,
+      "pool": 54415299,
+      "retained": 102400,
+      "search_sha256": "67434ae2f9fd8fc2a6348e3fb8104d41c9418623d8b95800cff761f12bbcec1a"
+    },
+    {
+      "begin": 1600,
+      "end": 2000,
+      "pool": 56102399,
+      "retained": 102400,
+      "search_sha256": "3503d0ad2cfde6c7d02dfcf581147f5e9285665d6c720b4044e19a327c94b549"
+    },
+    {
+      "begin": 2000,
+      "end": 2400,
+      "pool": 56189870,
+      "retained": 102400,
+      "search_sha256": "0f733bfdb9a1ba00dc45b742c82cd23ffe765c2367d5af018466078944b80d5c"
+    },
+    {
+      "begin": 2400,
+      "end": 2800,
+      "pool": 57163870,
+      "retained": 102400,
+      "search_sha256": "f0153e2d23076a58774e3f6f610a26b2cad0600d087e2e905c9838a945789373"
+    },
+    {
+      "begin": 2800,
+      "end": 3200,
+      "pool": 54589213,
+      "retained": 102400,
+      "search_sha256": "b79906a101cc4aaf18fb5cbd5f52203ec3830826d3c87aa237ea9396471065af"
+    },
+    {
+      "begin": 3200,
+      "end": 3600,
+      "pool": 57488031,
+      "retained": 102400,
+      "search_sha256": "3e92a8778cfeda299bd97d98cd8c135d9840be91e0410ff38c0019ae982f3c71"
+    },
+    {
+      "begin": 3600,
+      "end": 4000,
+      "pool": 54710732,
+      "retained": 102400,
+      "search_sha256": "0d9bd2522a6a66d0a2c7be53a831f0fd551d84a1b40724b9f8a2ad966e082516"
+    },
+    {
+      "begin": 4000,
+      "end": 4400,
+      "pool": 56382164,
+      "retained": 102400,
+      "search_sha256": "441560679a8513693624e1f3a7d95a830d41c070111b4edde22b76d06c942f47"
+    },
+    {
+      "begin": 4400,
+      "end": 4800,
+      "pool": 54309204,
+      "retained": 102400,
+      "search_sha256": "ef8f7d12a8395fd41d00b0fb63071b1168ad4e84843cbf3a524020deb338503b"
+    },
+    {
+      "begin": 4800,
+      "end": 5200,
+      "pool": 53515679,
+      "retained": 102400,
+      "search_sha256": "27c3bcbf3ee8e9d7c89b5ab524a0ccdf83164ac29fbfcea69145ed0871350953"
+    },
+    {
+      "begin": 5200,
+      "end": 5600,
+      "pool": 51358958,
+      "retained": 102400,
+      "search_sha256": "d720597f0b84c06333695fc72334bb2866954e451afbd44b43b9ad36853aab47"
+    },
+    {
+      "begin": 5600,
+      "end": 6000,
+      "pool": 53598405,
+      "retained": 102400,
+      "search_sha256": "447fae713f5017a3e45e7e8b640ef9c4545dd837d10d6f621878bdc9a960b719"
+    },
+    {
+      "begin": 6000,
+      "end": 6400,
+      "pool": 53484900,
+      "retained": 102400,
+      "search_sha256": "0298b1e941208902a237e19a6baf850da6742d327edfe1cb9912bb5213ba6ff0"
+    },
+    {
+      "begin": 6400,
+      "end": 6800,
+      "pool": 52659630,
+      "retained": 102400,
+      "search_sha256": "a1418c974422d597bbcdc6a97abffb575f0ea590d9762a1467500945dede3e1a"
+    },
+    {
+      "begin": 6800,
+      "end": 6980,
+      "pool": 24029226,
+      "retained": 46080,
+      "search_sha256": "b27dfc3431bd5550c8545613d61311814d3f1257df940e5e2565d460b7a559cc"
+    }
+  ],
+  "candidate_rows": 1786880,
+  "binary": "/encore/runs/eval_0916/quality_source_1789487068/search",
+  "binary_sha256": "ff4316475194d4f56687840d88d8191631230a99a0c978b13157a9fba6616f9b",
+  "codec_prefix": "/encore/runs/bits_full_1029/work/full/msmarco/leg_s3/codec_b2",
+  "candidates_sha256": "28d4520f675a68fd0d1a890f604ed824b5bfb66ad894b5a9414e231798893048",
+  "scope": "unmodified campaign search binary, run per 400-query chunk",
+  "started": 1793228512.6081145,
+  "finished": 1793228617.5538406
+}

@@ -1,0 +1,82 @@
+{
+  "unique_cases": [
+    {
+      "id": "native_b1_p2_R256_document",
+      "labels": [
+        "native_b1_p2_R256_document"
+      ],
+      "stage": "document",
+      "manifest": "/encore/runs/pir_completion_0916/inputs/native_b1/EXPORT_COMPLETE.json",
+      "manifest_sha256": "a12f51439f05fbc38fa491ffac5c110418922d3dfcc8d804b3cc71ec08ae624b",
+      "store_path": "/encore/runs/eval_0916/native_export_recovery_run_1789512353/nq/pages_b1/export/document.bin",
+      "store_recorded_sha256": "285011f1a2dc2714392399f8b4313cf6adae5a9f711a0c67bf412b225d7ca508",
+      "full_store_rehashed": false,
+      "selected_input_sha256": "6620d5b43f3b86b3ae65a85c17c920067fb18cde32fedcd7974af38f7e83471c",
+      "directory_sha256": "736ede5bcd358090e25e154911450c6701452e0d247f39f00e1981467b003183",
+      "buckets": 384,
+      "bucket": 382,
+      "records": 21277,
+      "record_bytes": 6004,
+      "dim0": 16384,
+      "distinct_targets": 30,
+      "repetitions": 3,
+      "excluded_warmups": 1,
+      "system": "native_b1",
+      "nprobe": 2,
+      "candidates": 256,
+      "source_store_stat": {
+        "bytes": 16099533872,
+        "mtime_ns": 1789512962954375728
+      }
+    },
+    {
+      "id": "native_b2_p2_R256_document",
+      "labels": [
+        "native_b2_p2_R256_document"
+      ],
+      "stage": "document",
+      "manifest": "/encore/runs/pir_completion_0916/inputs/native_b2/EXPORT_COMPLETE.json",
+      "manifest_sha256": "5110744f774a108295f6c0a761daf6e061baa9e998d33487dea7f41a8b61ee21",
+      "store_path": "/encore/runs/pir_completion_0916/inputs/native_b2/document.bin",
+      "store_recorded_sha256": "5ae69345f681cd9f0f6dea897e945677a01e866326d3de84770beb297ede9d5f",
+      "full_store_rehashed": false,
+      "selected_input_sha256": "b9ab2e540d6cf34e15c952ab1b76c9749817d410eac862602074151ba14fc0d8",
+      "directory_sha256": "736ede5bcd358090e25e154911450c6701452e0d247f39f00e1981467b003183",
+      "buckets": 384,
+      "bucket": 382,
+      "records": 21277,
+      "record_bytes": 10804,
+      "dim0": 16384,
+      "distinct_targets": 30,
+      "repetitions": 3,
+      "excluded_warmups": 1,
+      "system": "native_b2",
+      "nprobe": 2,
+      "candidates": 256,
+      "source_store_stat": {
+        "bytes": 28970580272,
+        "mtime_ns": 1789566551304852290
+      }
+    }
+  ],
+  "label_mapping": {
+    "native_b1_p2_R256_document": "native_b1_p2_R256_document",
+    "native_b2_p2_R256_document": "native_b2_p2_R256_document"
+  },
+  "manifest_hashes": {
+    "/encore/runs/pir_completion_0916/inputs/native_b1/EXPORT_COMPLETE.json": "a12f51439f05fbc38fa491ffac5c110418922d3dfcc8d804b3cc71ec08ae624b",
+    "/encore/runs/pir_completion_0916/inputs/native_b2/EXPORT_COMPLETE.json": "5110744f774a108295f6c0a761daf6e061baa9e998d33487dea7f41a8b61ee21"
+  },
+  "binary": "/encore/runs/followup_0917/client_cost_v2/compile_preflight_v1/inspire_actor",
+  "binary_sha256": "6e6010abc7b8499e205a0e2f0084e86af2e110ea10a6f0d7b6cc149cda9c87c8",
+  "actor_source_sha256": "0db623003e887318c860f114d05b0f0427baf377000fd3b8f58ffae84479dd96",
+  "source_hashes": {
+    "/encore/runs/colbert_r256_0923/run_actor_bench.py": "c9e66aa1c105c0b3a4409c0c6b2b5235c735a4d362f5ac83090f70692da1819f",
+    "/encore/runs/colbert_r256_0923/memory_monitor.py": "3f298b7fb5673f992a5f86bb0cce4a536d97e617b42d6cc9c065f700c8feb5bb",
+    "/encore/runs/colbert_r256_0923/inspire_actor.rs": "0db623003e887318c860f114d05b0f0427baf377000fd3b8f58ffae84479dd96"
+  },
+  "status": "PLANNED",
+  "full_database_executed": false,
+  "neural_models_included": false,
+  "scope": "R=256 Stage-2 document per-bucket warm PIR measurement only. Stage-1 cluster and Stage-3 text are R-independent and their existing R=8192 measurements are reused."
+}

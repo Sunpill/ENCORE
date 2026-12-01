@@ -1,0 +1,201 @@
+[2026-11-06 01:25:41] patch start (1 GB)
+[2026-11-06 01:25:41] patch done
+[2026-11-06 01:27:47] launch pid 1556732
+[2026-11-06 01:27:47] ad_prep_s1 start (180 GB)
+[2026-11-06 01:27:47] ad_pac_prep start (40 GB)
+[2026-11-06 01:27:47] tasb_6 start (4 GB)
+[2026-11-06 01:27:47] tasb_3 start (4 GB)
+[2026-11-06 01:27:47] tasb_1 start (4 GB)
+[2026-11-06 01:27:47] tasb_7 start (4 GB)
+[2026-11-06 01:27:47] tasb_4 start (4 GB)
+[2026-11-06 01:27:47] tasb_0 start (4 GB)
+[2026-11-06 01:27:47] tasb_5 start (4 GB)
+[2026-11-06 01:27:47] tasb_2 start (4 GB)
+[2026-11-06 01:27:47] tasb_8 start (4 GB)
+[2026-11-06 01:27:47] tasb_10 start (4 GB)
+[2026-11-06 01:27:47] tasb_9 start (4 GB)
+[2026-11-06 01:27:47] tasb_11 start (4 GB)
+[2026-11-06 01:32:16] pillar launch pid 1567330
+[2026-11-06 01:32:16] pl_patch start (1 GB)
+[2026-11-06 01:32:16] pl_patch done
+[2026-11-06 01:32:16] pl_pca192 start (30 GB)
+[2026-11-06 01:32:16] pl_index waiting for 60 GB of RAM
+[2026-11-06 01:32:16] pl_minilm waiting for 50 GB of RAM
+[2026-11-06 01:36:17] pl_pca192 done
+[2026-11-06 01:37:16] pl_index start (60 GB)
+[2026-11-06 01:38:11] ad_pac_prep done
+[2026-11-06 01:38:11] ad_pac_graph waiting for 70 GB of RAM
+[2026-11-06 01:38:16] pl_minilm start (50 GB)
+[2026-11-06 01:39:51] pl_index done
+[2026-11-06 02:07:17] pl_tree_denseon192_pub_s1 start (60 GB)
+[2026-11-06 02:07:17] pl_tree_denseon192_leg_s2 waiting for 60 GB of RAM
+[2026-11-06 02:07:17] pl_tree_denseon192_leg_s3 waiting for 60 GB of RAM
+[2026-11-06 02:11:12] ad_pac_graph start (70 GB)
+[2026-11-06 02:38:53] mscale launch pid 1673374
+[2026-11-06 02:38:53] mscale_s2 start (8 GB)
+[2026-11-06 02:38:53] mscale_s3 start (8 GB)
+[2026-11-06 02:38:53] mscale_s1 start (8 GB)
+[2026-11-06 02:42:53] mscale_s3_encode (priority) waiting for 8 GB of RAM
+[2026-11-06 02:42:58] mscale_s1_encode (priority) waiting for 8 GB of RAM
+[2026-11-06 02:42:59] mscale_s2_encode (priority) waiting for 8 GB of RAM
+[2026-11-06 03:10:33] ledger recalibrated to measured anon RSS: tasb_* 4->1, pl_minilm 50->30, ad_pac_graph 70->90 (at 67 GB and growing)
+[2026-11-06 03:21:04] tasb_5 done
+[2026-11-06 03:21:44] tasb_6 done
+[2026-11-06 03:22:03] tasb_4 done
+[2026-11-06 03:22:21] tasb_9 done
+[2026-11-06 03:22:31] tasb_7 done
+[2026-11-06 03:22:40] tasb_8 done
+[2026-11-06 03:23:14] tasb_3 done
+[2026-11-06 03:24:39] tasb_2 done
+[2026-11-06 03:29:01] mscale_s1_encode (priority) waiting for 20 GB of RAM
+[2026-11-06 03:29:32] mscale_s3_encode (priority) waiting for 20 GB of RAM
+[2026-11-06 03:31:10] mscale_s2_encode (priority) waiting for 20 GB of RAM
+[2026-11-06 03:32:01] mscale_s1_encode (priority) waiting for 20 GB of RAM
+[2026-11-06 03:33:06] mscale_s3_encode (priority) waiting for 20 GB of RAM
+[2026-11-06 03:33:50] mscale_s2_size (priority) waiting for 15 GB of RAM
+[2026-11-06 03:34:56] tasb_1 done
+[2026-11-06 03:35:13] tasb_0 done
+[2026-11-06 03:43:29] ad_pac_graph done
+[2026-11-06 03:43:29] ad_pac_s1 waiting for 150 GB of RAM
+[2026-11-06 03:43:29] ad_pac_s2 waiting for 150 GB of RAM
+[2026-11-06 03:43:29] ad_pac_s3 waiting for 150 GB of RAM
+[2026-11-06 03:44:19] pl_tree_denseon192_leg_s2 start (60 GB)
+[2026-11-06 03:44:41] pl_tree_denseon192_pub_s1 done
+[2026-11-06 03:45:19] pl_tree_denseon192_leg_s3 start (60 GB)
+[2026-11-06 03:47:18] mscale_s3_encode (priority) waiting for 35 GB of RAM
+[2026-11-06 03:49:22] mscale_s2_encode (priority) waiting for 35 GB of RAM
+[2026-11-06 03:51:14] mscale_s1_encode (priority) waiting for 35 GB of RAM
+[2026-11-06 03:52:17] tasb_11 done
+[2026-11-06 03:52:54] mscale_s3_encode (priority) waiting for 35 GB of RAM
+[2026-11-06 03:53:21] mscale_s2_size (priority) waiting for 27 GB of RAM
+[2026-11-06 03:55:07] tasb_10 done
+[2026-11-06 03:55:07] tasb_verify start (2 GB)
+[2026-11-06 03:55:10] mscale_s1_size (priority) waiting for 27 GB of RAM
+[2026-11-06 03:55:17] tasb_verify done
+[2026-11-06 03:55:17] rel_prep_s1 waiting for 230 GB of RAM
+[2026-11-06 04:26:19] mscale_s1_encode (priority) waiting for 65 GB of RAM
+[2026-11-06 04:27:01] mscale_s2_encode (priority) waiting for 65 GB of RAM
+[2026-11-06 04:27:26] mscale_s3_encode (priority) waiting for 65 GB of RAM
+[2026-11-06 04:49:01] mscale restarted with one-at-a-time priority grants + build hold shrunk after the cap pass; ledger recalibrated: ad_prep_s1 180->165 (anon 158), pl_tree 60->45 (anon 34), pl_minilm 30->25 (anon 19)
+[2026-11-06 04:49:01] mscale launch pid 1889422
+[2026-11-06 04:49:01] mscale_s2 start (8 GB)
+[2026-11-06 04:49:01] mscale_s3 start (8 GB)
+[2026-11-06 04:49:01] mscale_s1 start (8 GB)
+[2026-11-06 05:12:28] pl_tree_denseon192_leg_s2 done
+[2026-11-06 05:13:32] ad_prep_s1 done
+[2026-11-06 05:13:32] ad_prep_s2 start (180 GB)
+[2026-11-06 05:13:48] ad_tt_s1 waiting for 180 GB of RAM
+[2026-11-06 05:14:21] pl_tree_denseon192_leg_s3 done
+[2026-11-06 05:14:21] pl_merge_denseon192 start (8 GB)
+[2026-11-06 05:14:24] pl_merge_denseon192 done
+[2026-11-06 05:14:24] pl_score_denseon192 start (40 GB)
+[2026-11-06 05:26:10] mscale_s2_build (priority) waiting for 49 GB of RAM
+[2026-11-06 05:32:40] pl_score_denseon192 done
+[2026-11-06 06:14:00] pl_minilm done
+[2026-11-06 06:14:01] pl_tree_minilm_s1 waiting for 60 GB of RAM
+[2026-11-06 06:14:01] pl_tree_minilm_s2 waiting for 60 GB of RAM
+[2026-11-06 06:14:01] pl_tree_minilm_s3 waiting for 60 GB of RAM
+[2026-11-06 06:14:18] mscale_s3_encode (priority) waiting for 116 GB of RAM
+[2026-11-06 06:20:01] mscale_s1_encode (priority) waiting for 116 GB of RAM
+[2026-11-06 06:26:01] pl_tree_minilm_s1 start (60 GB)
+[2026-11-06 06:31:01] pl_tree_minilm_s2 start (60 GB)
+[2026-11-06 06:31:01] pl_tree_minilm_s3 start (60 GB)
+[2026-11-06 06:38:40] mscale_s2_encode (priority) waiting for 116 GB of RAM
+[2026-11-06 06:41:56] mscale_s1_build (priority) waiting for 49 GB of RAM
+[2026-11-06 06:44:10] mscale_s3_encode (priority) waiting for 116 GB of RAM
+[2026-11-06 06:48:00] mscale_s1_encode (priority) waiting for 116 GB of RAM
+[2026-11-06 07:06:53] pl_tree_minilm_s1 done
+[2026-11-06 07:07:35] ledger recalibrated: ad_prep_s2 180->165 (anon 158), pl_tree_minilm 60->40 (anon 34, s1 max RSS 37.6 GB)
+[2026-11-06 07:12:56] pl_tree_minilm_s2 done
+[2026-11-06 07:13:17] pl_tree_minilm_s3 done
+[2026-11-06 07:13:17] pl_merge_minilm start (8 GB)
+[2026-11-06 07:13:19] pl_merge_minilm done
+[2026-11-06 07:13:20] pl_score_minilm waiting for 40 GB of RAM
+[2026-11-06 07:18:43] mscale_s3 done
+[2026-11-06 07:18:49] ad_tt_s1 start (180 GB)
+[2026-11-06 07:19:20] pl_score_minilm start (40 GB)
+[2026-11-06 07:24:15] mscale_s1 done
+[2026-11-06 07:24:36] mscale_s2 done
+[2026-11-06 07:24:36] mscale_score start (30 GB)
+[2026-11-06 07:30:13] pl_score_minilm done
+[2026-11-06 07:30:13] pillar ALL DONE
+[2026-11-06 07:39:26] mscale_score done
+[2026-11-06 07:39:26] mscale ALL DONE
+[2026-11-06 09:13:25] ad_prep_s2 done
+[2026-11-06 09:13:25] ad_prep_s3 start (180 GB)
+[2026-11-06 09:13:48] ad_tt_s2 waiting for 180 GB of RAM
+[2026-11-06 12:06:25] ad_tt_s1 done
+[2026-11-06 12:06:25] ad_tt_s1_rank start (2 GB)
+[2026-11-06 12:06:25] ad_tt_s1_rank done
+[2026-11-06 12:06:35] ad_pac_s3 start (150 GB)
+[2026-11-06 12:26:01] ad_prep_s3 done
+[2026-11-06 12:26:23] rel_prep_s1 start (230 GB)
+[2026-11-06 12:26:49] ad_tt_s3 waiting for 180 GB of RAM
+[2026-11-06 13:01:01] ad_pac_s3 done
+[2026-11-06 13:01:36] ad_pac_s1 start (150 GB)
+[2026-11-06 13:57:42] ad_pac_s1 done
+[2026-11-06 13:57:50] ad_tt_s3 start (180 GB)
+[2026-11-06 15:30:02] ours_score_150m start (30 GB)
+[2026-11-06 15:37:39] ours_score_150m done
+[2026-11-06 16:29:13] rel_prep_s1 done
+[2026-11-06 16:29:13] rel_prep_s2 start (230 GB)
+[2026-11-06 16:29:49] rel_tt_s1 waiting for 180 GB of RAM
+[2026-11-06 16:29:49] rel_pac_graph waiting for 70 GB of RAM
+[2026-11-06 16:38:06] pillar counts launch pid 3116914
+[2026-11-06 16:38:06] pl_counts_denseon waiting for 80 GB of RAM
+[2026-11-06 16:38:06] pl_counts_minilm waiting for 95 GB of RAM
+[2026-11-06 18:41:44] ad_tt_s3 done
+[2026-11-06 18:41:44] ad_tt_s3_rank start (2 GB)
+[2026-11-06 18:41:44] ad_tt_s3_rank done
+[2026-11-06 18:41:51] rel_tt_s1 start (180 GB)
+[2026-11-06 20:04:29] rel_prep_s2 done
+[2026-11-06 20:04:29] rel_prep_s3 start (230 GB)
+[2026-11-06 20:04:50] rel_tt_s2 waiting for 180 GB of RAM
+[2026-11-06 20:54:07] prio_ad launch pid 3595844
+[2026-11-06 20:54:07] ad_tt_s2 (priority) waiting for 180 GB of RAM
+[2026-11-06 20:54:07] ad_pac_s2 (priority) waiting for 150 GB of RAM
+[2026-11-06 23:32:14] rel_tt_s1 done
+[2026-11-06 23:32:14] rel_tt_s1_rank waiting for 2 GB of RAM
+[2026-11-06 23:32:41] ad_tt_s2 start (180 GB)
+[2026-11-06 23:40:10] rel_prep_s3 done
+[2026-11-06 23:40:11] pl_counts_denseon start (80 GB)
+[2026-11-06 23:40:11] ad_pac_s2 start (150 GB)
+[2026-11-06 23:40:15] rel_tt_s1_rank start (2 GB)
+[2026-11-06 23:40:15] rel_tt_s1_rank done
+[2026-11-06 23:40:51] rel_tt_s3 waiting for 180 GB of RAM
+[2026-11-07 00:37:36] ad_pac_s2 done
+[2026-11-07 00:37:51] ad_score_pac start (20 GB)
+[2026-11-07 00:37:55] rel_pac_graph start (70 GB)
+[2026-11-07 00:38:12] pl_counts_minilm start (95 GB)
+[2026-11-07 00:40:55] ad_score_pac done
+[2026-11-07 02:13:29] pl_counts_denseon done
+[2026-11-07 02:19:53] rel_pac_graph done
+[2026-11-07 02:19:53] rel_pac_s3 start (150 GB)
+[2026-11-07 02:19:53] rel_pac_s1 waiting for 150 GB of RAM
+[2026-11-07 02:19:53] rel_pac_s2 waiting for 150 GB of RAM
+[2026-11-07 02:36:03] pl_counts_minilm done
+[2026-11-07 02:36:03] pillar counts ALL DONE
+[2026-11-07 02:38:25] rel_pac_s3 done
+[2026-11-07 02:38:53] rel_tt_s3 start (180 GB)
+[2026-11-07 04:43:52] ad_tt_s2 done
+[2026-11-07 04:43:52] ad_tt_s2_rank start (2 GB)
+[2026-11-07 04:43:52] ad_tt_s2_rank done
+[2026-11-07 04:43:52] prio_ad ALL DONE
+[2026-11-07 04:43:55] rel_pac_s2 start (150 GB)
+[2026-11-07 04:44:51] ad_score_tt start (20 GB)
+[2026-11-07 04:47:16] ad_score_tt done
+[2026-11-07 05:01:47] rel_pac_s2 done
+[2026-11-07 05:01:55] rel_pac_s1 start (150 GB)
+[2026-11-07 05:19:25] rel_pac_s1 done
+[2026-11-07 05:19:52] rel_score_pac start (20 GB)
+[2026-11-07 05:19:57] rel_tt_s2 start (180 GB)
+[2026-11-07 05:21:57] rel_score_pac done
+[2026-11-07 07:45:00] rel_tt_s3 done
+[2026-11-07 07:45:00] rel_tt_s3_rank start (2 GB)
+[2026-11-07 07:45:00] rel_tt_s3_rank done
+[2026-11-07 10:24:53] rel_tt_s2 done
+[2026-11-07 10:24:53] rel_tt_s2_rank start (2 GB)
+[2026-11-07 10:24:53] rel_tt_s2_rank done
+[2026-11-07 10:25:52] rel_score_tt start (20 GB)
+[2026-11-07 10:27:58] rel_score_tt done
+[2026-11-07 10:27:58] ALL DONE

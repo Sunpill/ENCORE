@@ -1,0 +1,16 @@
+{
+ "system_seed": 2,
+ "sample_seed": 1,
+ "kmeans_seed": 2,
+ "N": 11019202,
+ "training_points": 400000,
+ "niter": 20,
+ "L": 4096,
+ "threads": 4,
+ "faiss": "1.14.3",
+ "sample_index_sha256": "d9e83dd75f478ad803fb939fb2646744f98acdd2f85981e9806fe6a6f0860199",
+ "centroids_sha256": "c013684907657d28856da0ad964575df9671399366ada19be2a069dd93f8d0df",
+ "obj_final": 74639.875,
+ "load_s": 181.84220266342163,
+ "train_s": 403.3313322067261
+}

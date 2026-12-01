@@ -1,0 +1,20 @@
+{
+  "nq": {
+    "gpu_uuid": "GPU-2e66e161-cfbb-9bba-06d6-f272f37dbc68",
+    "cpu": 67,
+    "mode": "adopt already running frozen v2 dataset parent, stop only its serial supervisor"
+  },
+  "hotpotqa": {
+    "gpu_uuid": "GPU-c31444b5-df45-f5d6-341c-a3a2ba21c625",
+    "cpu": 66
+  },
+  "climate-fever": {
+    "gpu_uuid": "GPU-5f7b28a5-501a-06c6-f0c2-8deef48d2abe",
+    "cpu": 70
+  },
+  "combined_host_RSS_budget_bytes": 25769803776,
+  "per_pipeline_child_RSS_budget_bytes": 7516192768,
+  "existing_query_selection_policy_unchanged": true,
+  "no_repetition_of_completed_climate_p512": true,
+  "new_query_set_sha256": "3d43ab9b04885128067cfd175c4a80178ab7f71a0300b41fc16960889a52c040"
+}

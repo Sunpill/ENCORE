@@ -1,0 +1,51 @@
+{
+ "system_seed": 2,
+ "saq_srand_seed": 20260916,
+ "codec": {
+  "official_saq_commit": "2163ebcedd0ad9c9f4de326e6ca7a860f9eafe52",
+  "implementation": "official_source_plus_onebit_code_transfer_fix",
+  "N": 6084491,
+  "D": 768,
+  "L": 4096,
+  "average_bits_requested": 1,
+  "native_record_bytes": 216,
+  "packed_record_bytes_with_ID": 132,
+  "document_ID_bytes": 4,
+  "packed_roundtrip_mismatches": 0,
+  "serialized_all_bytes_equal": true,
+  "reloaded_estimator_samples": 32,
+  "reloaded_estimator_max_error": 0,
+  "nonfinite_long_factor_fields": 0,
+  "pruning_used": false,
+  "plan": [
+   [
+    192,
+    4
+   ],
+   [
+    576,
+    0
+   ]
+  ],
+  "sections": [
+   {
+    "offset": 0,
+    "bytes": 16
+   },
+   {
+    "offset": 64,
+    "bytes": 24
+   },
+   {
+    "offset": 128,
+    "bytes": 72
+   },
+   {
+    "offset": 200,
+    "bytes": 16
+   }
+  ]
+ },
+ "packed_sha256": "13c8fd844eb198cdb8882ed900a7981f748ba7ff84d5b2191cc29c0f5c9e2005",
+ "finished": 1793683231.7246878
+}

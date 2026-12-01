@@ -1,0 +1,277 @@
+{
+  "allocation": "eight physical cores 24-31 (Xeon Gold 6448H, core_id 24..31, SMT siblings 88-95 left unpinned) for every system; baselines single process with GOMAXPROCS=8; ours server 24-27 and client 28-31 with four RAYON/OMP threads each",
+  "cpu_definition": "measured on-CPU time in core-seconds: CLOCK_PROCESS_CPUTIME_ID for the Go baselines, /proc/<pid>/task/*/schedstat for the two Rust actor processes. Never wall-clock multiplied by cores allocated.",
+  "gpu": "none used; CUDA_VISIBLE_DEVICES empty on every launch",
+  "rows": {
+    "Tiptoe PCA-192/5bit": {
+      "server_cpu": {
+        "mean": 15.332521320055,
+        "median": 15.324525124,
+        "minimum": 14.840094736,
+        "maximum": 16.909397691,
+        "n": 400
+      },
+      "client_cpu": {
+        "mean": 5.3207836294025,
+        "median": 5.325258413,
+        "minimum": 4.762049993000001,
+        "maximum": 5.405592701,
+        "n": 400
+      },
+      "wall": {
+        "mean": 3.641767851055,
+        "median": 3.6341733165,
+        "minimum": 3.5345178840000004,
+        "maximum": 3.9417895069999997,
+        "n": 400
+      },
+      "split": {
+        "hint_token_server_cpu": 15.1937045327875,
+        "hint_token_client_cpu": 5.2986419816675,
+        "hint_token_wall": 3.4972234016875,
+        "online_server_cpu": 0.1388167872675,
+        "online_client_cpu": 0.022141647735,
+        "online_wall": 0.1445444493675
+      },
+      "preprocessing": {
+        "kind": "one-time per corpus, server side",
+        "cpu_core_s": 817.797770636,
+        "wall_s": 763.139243258,
+        "recurring_cpu_per_search_s": 0.0
+      },
+      "client_one_time": {
+        "cpu_core_s": 0.938694166,
+        "wall_s": 0.12044429
+      },
+      "cross_check": {
+        "accounted_cpu_s": 9080.810449059001,
+        "whole_process_cpu_s": 9461.270163525
+      },
+      "label": "MEASURED, 400 queries"
+    },
+    "Pacmann PCA-192": {
+      "server_cpu": {
+        "mean": 0.03328400928083333,
+        "minimum": 0.020407413,
+        "maximum": 0.134571547,
+        "runs": 3
+      },
+      "client_cpu": {
+        "mean": 0.05198570019333334,
+        "minimum": 0.02183854,
+        "maximum": 0.186701957,
+        "runs": 3
+      },
+      "wall": {
+        "mean": 0.0824046308475,
+        "minimum": 0.052158169,
+        "maximum": 0.192153888,
+        "runs": 3
+      },
+      "split": {
+        "server_pir_calls_per_search": 1471.7691666666667
+      },
+      "preprocessing": {
+        "kind": "recurring, once per epoch of 41.03 searches, entirely client side in Piano",
+        "recurring_event_cpu_core_s": {
+          "mean": 5.464704474533333,
+          "minimum": 4.899495762,
+          "maximum": 6.281227445,
+          "n": 30
+        },
+        "recurring_event_server_cpu_core_s": {
+          "mean": 0,
+          "maximum": 0
+        },
+        "searches_per_epoch": 41.03333333333333,
+        "amortized_client_cpu_per_search_s": 0.1331772008415922,
+        "amortized_client_cpu_per_search_s_from_first_epoch": 0.1350628715759545,
+        "one_time_server_db_layout_cpu_core_s": 5.256944499,
+        "server_offline_cpu": "UNMEASURED by design: the Piano offline phase is the server streaming the raw database; the reference implementation has the client read it in process, so no server offline computation exists to measure. The bytes are already Table S9 Epoch."
+      },
+      "record_recovery": 0.7192374131944445,
+      "cross_check": {
+        "whole_process_cpu_s": [
+          106.139935286,
+          105.340913943,
+          106.972036558
+        ]
+      },
+      "label": "MEASURED, 400 queries x 3 independent runs"
+    },
+    "Pacmann full-768": {
+      "server_cpu": {
+        "mean": 0.09202487086375,
+        "minimum": 0.065382933,
+        "maximum": 0.282991645,
+        "runs": 2
+      },
+      "client_cpu": {
+        "mean": 0.057548314725,
+        "minimum": 0.032498831,
+        "maximum": 0.085722935,
+        "runs": 2
+      },
+      "wall": {
+        "mean": 0.14934843783375001,
+        "minimum": 0.098590173,
+        "maximum": 0.363551876,
+        "runs": 2
+      },
+      "split": {
+        "server_pir_calls_per_search": 1497.2825
+      },
+      "preprocessing": {
+        "kind": "recurring, once per epoch of 41.03 searches, entirely client side in Piano",
+        "recurring_event_cpu_core_s": {
+          "mean": 19.370441993,
+          "minimum": 17.841765243,
+          "maximum": 20.890632407,
+          "n": 20
+        },
+        "recurring_event_server_cpu_core_s": {
+          "mean": 0,
+          "maximum": 0
+        },
+        "searches_per_epoch": 41.03333333333333,
+        "amortized_client_cpu_per_search_s": 0.4720660112022746,
+        "amortized_client_cpu_per_search_s_from_first_epoch": 0.4562070258935825,
+        "one_time_server_db_layout_cpu_core_s": 17.515922990500002,
+        "server_offline_cpu": "UNMEASURED by design: the Piano offline phase is the server streaming the raw database; the reference implementation has the client read it in process, so no server offline computation exists to measure. The bytes are already Table S9 Epoch."
+      },
+      "record_recovery": 0.6702337239583334,
+      "cross_check": {
+        "whole_process_cpu_s": [
+          300.742338722,
+          305.920551585
+        ]
+      },
+      "label": "MEASURED, 400 queries x 2 independent runs"
+    },
+    "ours SAQ2 p=128 R=32": {
+      "server_cpu": {
+        "mean": 225.1807809050048,
+        "label": "ARITHMETIC: 192*cluster + 48*candidate measured means"
+      },
+      "client_cpu": {
+        "mean": 32.07383968248413,
+        "label": "ARITHMETIC: same weights"
+      },
+      "wall": {
+        "mean": 256.8769184112549,
+        "label": "ARITHMETIC, strictly sequential buckets"
+      },
+      "per_bucket": {
+        "cluster_128": {
+          "server_cpu": {
+            "mean": 1.062585088301294,
+            "median": 1.0534965271603394,
+            "minimum": 1.0368901644978028,
+            "maximum": 1.1478984387314453,
+            "n": 30
+          },
+          "client_cpu": {
+            "mean": 0.138111564814587,
+            "median": 0.13808578457699727,
+            "minimum": 0.1361058521218605,
+            "maximum": 0.13981861125994588,
+            "n": 30
+          },
+          "wall": {
+            "mean": 1.1989746888478596,
+            "median": 1.1910078525543213,
+            "minimum": 1.1740078926086426,
+            "maximum": 1.2850086688995361,
+            "n": 30
+          },
+          "records": 88,
+          "width": 239612,
+          "dim0": 2048,
+          "setup_cpu_core_s": 903.046362543,
+          "setup_wall_s": 262.36035537719727
+        },
+        "text_32": {
+          "server_cpu": {
+            "mean": 0.44092591564909056,
+            "median": 0.4368237957392883,
+            "minimum": 0.43107563973336793,
+            "maximum": 0.4810970340620117,
+            "n": 30
+          },
+          "client_cpu": {
+            "mean": 0.11575873412673791,
+            "median": 0.11600604826045133,
+            "minimum": 0.1128437067953205,
+            "maximum": 0.11826167784953212,
+            "n": 30
+          },
+          "wall": {
+            "mean": 0.5557037115097045,
+            "median": 0.5510036945343018,
+            "minimum": 0.5470035076141357,
+            "maximum": 0.5940039157867432,
+            "n": 30
+          },
+          "records": 164995,
+          "width": 2048,
+          "dim0": 16384,
+          "setup_cpu_core_s": 265.552752143,
+          "setup_wall_s": 101.18144369125366
+        }
+      },
+      "preprocessing": {
+        "kind": "one-time per corpus, server side, per bucket",
+        "cpu_core_s": 186131.43371112,
+        "wall_s": 55229.89752960205,
+        "wall_h": 15.341638202667236,
+        "recurring_cpu_per_search_s": 0.0,
+        "label": "ARITHMETIC: 192*cluster_setup + 48*candidate_setup, sequential, over the whole corpus not per search"
+      },
+      "label": "per-bucket parts MEASURED (30 targets after one discarded warmup), per-search figure ARITHMETIC"
+    }
+  },
+  "per_search_totals": {
+    "Tiptoe PCA-192/5bit": {
+      "server_cpu": 15.332521320055,
+      "client_cpu": 5.3207836294025,
+      "both": 20.6533049494575,
+      "wall": 3.641767851055
+    },
+    "Pacmann PCA-192": {
+      "server_cpu": 0.03328400928083333,
+      "client_cpu": 0.18516290103492555,
+      "both": 0.21844691031575889,
+      "wall": 0.0824046308475
+    },
+    "Pacmann full-768": {
+      "server_cpu": 0.09202487086375,
+      "client_cpu": 0.5296143259272746,
+      "both": 0.6216391967910246,
+      "wall": 0.14934843783375001
+    },
+    "ours SAQ2 p=128 R=32": {
+      "server_cpu": 225.1807809050048,
+      "client_cpu": 32.07383968248413,
+      "both": 257.25462058748894,
+      "wall": 256.8769184112549
+    }
+  },
+  "ours_over_baseline": {
+    "Tiptoe PCA-192/5bit": {
+      "server_cpu_x": 14.68648086016143,
+      "both_cpu_x": 12.455857366026363,
+      "wall_x": 70.53632436697993
+    },
+    "Pacmann PCA-192": {
+      "server_cpu_x": 6765.434386375912,
+      "both_cpu_x": 1177.652822901613,
+      "wall_x": 3117.2631412746396
+    },
+    "Pacmann full-768": {
+      "server_cpu_x": 2446.9556848213624,
+      "both_cpu_x": 413.83268930831235,
+      "wall_x": 1719.9839659334248
+    }
+  },
+  "excluded": "The composed K=10 text-return round that Table IV charges to the baselines in bytes is NOT included in any baseline computation figure here (UNMEASURED). Query embedding by the shared DenseOn encoder is excluded for every system. The +CE rows are not measured here."
+}

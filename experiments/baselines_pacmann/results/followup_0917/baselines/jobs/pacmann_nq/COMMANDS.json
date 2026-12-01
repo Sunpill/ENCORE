@@ -1,0 +1,47 @@
+[
+  {
+    "command": [
+      "/encore/runs/followup_0917/baselines/bin/pacmann",
+      "-n",
+      "2681468",
+      "-d",
+      "192",
+      "-m",
+      "32",
+      "-k",
+      "100",
+      "-q",
+      "400",
+      "-input",
+      "/encore/runs/followup_0917/baselines/inputs/nq/pacmann_documents.fvecs",
+      "-query",
+      "/encore/runs/followup_0917/baselines/inputs/nq/pacmann_queries.fvecs",
+      "-output",
+      "/encore/runs/followup_0917/baselines/results/pacmann_nq/rankings.txt",
+      "-report",
+      "/encore/runs/followup_0917/baselines/results/pacmann_nq/cost_report.txt",
+      "-step",
+      "20",
+      "-parallel",
+      "3",
+      "-rtt",
+      "0"
+    ],
+    "cwd": "/encore/runs/followup_0917/baselines"
+  },
+  {
+    "command": [
+      "/encore/base/micromamba/envs/encbench/bin/python",
+      "/encore/runs/followup_0917/baselines/source_v13/collect_quality.py",
+      "--root",
+      "/encore/runs/followup_0917/baselines",
+      "--dataset",
+      "nq",
+      "--system",
+      "pacmann",
+      "--output",
+      "/encore/runs/followup_0917/baselines/results/pacmann_nq"
+    ],
+    "cwd": "/encore/runs/followup_0917/baselines"
+  }
+]

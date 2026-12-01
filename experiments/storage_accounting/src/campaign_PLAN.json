@@ -1,0 +1,60 @@
+{
+  "sequence": [
+    [
+      "fresh_fp32_gate",
+      "nq",
+      "/encore/runs/eval_0916/encoder_gate_1789486253/nq",
+      "--encoded"
+    ],
+    [
+      "legacy_nq",
+      "nq",
+      "/encore/runs/campaign_0915/quality/protocol_aligned/datasets/nq/prepared",
+      "--prepared"
+    ],
+    [
+      "legacy_hotpotqa",
+      "hotpotqa",
+      "/encore/runs/campaign_0915/quality/protocol_aligned/datasets/hotpotqa/prepared",
+      "--prepared"
+    ],
+    [
+      "fresh_nq",
+      "nq",
+      "/encore/runs/eval_0916/encoder_full_run_1789486361/nq",
+      "--encoded"
+    ],
+    [
+      "fresh_hotpotqa",
+      "hotpotqa",
+      "/encore/runs/eval_0916/encoder_full_run_1789486361/hotpotqa",
+      "--encoded"
+    ],
+    [
+      "fresh_msmarco",
+      "msmarco",
+      "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco",
+      "--encoded"
+    ],
+    [
+      "fresh_fever",
+      "fever",
+      "/encore/runs/eval_0916/encoder_full_run_1789486361/fever",
+      "--encoded"
+    ],
+    [
+      "fresh_climate-fever",
+      "climate-fever",
+      "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever",
+      "--encoded"
+    ],
+    [
+      "fresh_dbpedia",
+      "dbpedia",
+      "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia",
+      "--encoded"
+    ]
+  ],
+  "source": "/encore/runs/eval_0916/quality_source_1789487068",
+  "scope": "Finite A1/A2 experiment chain, not a recurring monitor. Fresh full six datasets plus two inherited-input controls."
+}

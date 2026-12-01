@@ -1,0 +1,19 @@
+\begin{table}[!t]
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Cost per search: communication (MiB) and server computation (core-s). Adaptations without CE.}
+\label{tab:eval_swap}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{NQ} & \multicolumn{2}{c}{MS~MARCO} & \multicolumn{2}{c}{MIRACL} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+System & MiB & core-s & MiB & core-s & MiB & core-s \\
+\midrule
+Tiptoe~\cite{henzinger2023private} & \textbf{48.93} & \textbf{21.0} & \textbf{52.87} & \textbf{37.2} & \textbf{61.31} & \textbf{102.1} \\
+PACMANN~\cite{zhou2025pacmann} & 1{,}031.89 & 571.9 & 1{,}215.64 & 556.6 & 1{,}583.32 & 1{,}105.1 \\
+PILLAR~\cite{nguyen2026pillar} & 6{,}151.39 & 3{,}291.5 & 6{,}338.24 & 3{,}442.6 & 7{,}250.04 & 3{,}861.0 \\
+\midrule
+Ours SAQ2 & 218.81 & 232.4 & 286.31 & 422.2 & 527.06 & 753.5 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,38 @@
+Working directory:  /encore/archive/miracl/base/ad/pac192
+Data name:  pacmann_documents
+Dataset name:  pacmann_documents_32893221_192_32
+2026/11/19 03:14:06 Loading vectors from file: /encore/archive/miracl/base/ad/pac192/pacmann_documents.fvecs
+2026/11/19 03:15:19 Loading graph from file /encore/archive/miracl/base/ad/pac192/pacmann_documents_32893221_192_32_graph.npy
+2026/11/19 03:15:50 Loading queries from file: /encore/archive/miracl/base/ad/pac192/pacmann_queries.fvecs
+DBEntryByteNum:  896
+DB Entry Number:  32893221
+The raw DB has size (GB):  27.44824254512787
+DB size:  3684040752
+-----------BatchPIR config --------
+DB size in MB = 28107.000366210938
+DBSize: 32893221, DBEntryByteNum: 896, BatchSize: 32, PartitionNum: 16, PartitionSize: 2055827, ThreadNum: 1, FailureProbLog2: 8
+max query num = 10421
+max query per chunk = 128
+total storage = 2178.75 MB
+comm cost per batch = 91 KB
+amortized preprocessing comm cost = 2761.8816212455617 KB
+total amortized comm cost = 2852.8816212455617 KB
+-----------------------------
+2026/11/19 03:19:09 Preprocessing time = 2m7.101297034s
+2026/11/19 03:19:09 Preprocessing time:  3m18.590583625s
+2026/11/19 03:19:09 Processing query 0
+2026/11/19 03:19:09 Processing query 100
+2026/11/19 03:19:10 Processing query 200
+2026/11/19 03:19:11 Processing query 300
+2026/11/19 03:19:11 Processing query 400
+2026/11/19 03:19:12 Processing query 500
+2026/11/19 03:19:12 Processing query 600
+2026/11/19 03:19:13 Processing query 700
+2026/11/19 03:19:14 Total Online time:  4.956626378s
+2026/11/19 03:19:14 Average search time:  0.006203537394242804  seconds per query
+2026/11/19 03:19:14 Average maintainence time:  0  seconds per query
+2026/11/19 03:19:14 Total query number:  1534080
+2026/11/19 03:19:14 Successful query number:  0
+2026/11/19 03:19:14 Success rate:  0
+2026/11/19 03:19:14 Writing answers to the output file:  /encore/runs/pacmann_exact_1119/out/miracl/s3/rankings.txt
+2026/11/19 03:19:14 Writing the report to the file: /encore/runs/pacmann_exact_1119/out/miracl/s3/cost_report.txt

@@ -1,0 +1,67 @@
+/encore/base/hf_cache/modules/transformers_modules/jinaai/jina-clip-implementation/39e6a55ae971b59bea6e44675d237c99762e7ee2/modeling_clip.py:140: UserWarning: Flash attention is not installed. Check https://github.com/Dao-AILab/flash-attention?tab=readme-ov-file#installation-and-features for installation instructions, disabling
+  warnings.warn(
+/encore/base/hf_cache/modules/transformers_modules/jinaai/jina-clip-implementation/39e6a55ae971b59bea6e44675d237c99762e7ee2/modeling_clip.py:175: UserWarning: xFormers is not installed. Check https://github.com/facebookresearch/xformers?tab=readme-ov-file#installing-xformers for installation instructions, disabling
+  warnings.warn(
+{"fused_attention_modules": 24}
+{"check_vs_unfused_encode_image_max_abs_diff": 0.003699272871017456, "check_min_cos": 0.9976020455360413}
+{"worker": 0, "shard": 0, "docs": 30525, "failed": 0, "sec": 462, "img_per_s": 66.1}
+{"worker": 0, "shard": 6, "docs": 61050, "failed": 0, "sec": 936, "img_per_s": 65.2}
+{"worker": 0, "shard": 12, "docs": 91575, "failed": 0, "sec": 1396, "img_per_s": 65.6}
+{"worker": 0, "shard": 18, "docs": 122100, "failed": 0, "sec": 1857, "img_per_s": 65.8}
+{"worker": 0, "shard": 24, "docs": 152625, "failed": 0, "sec": 2316, "img_per_s": 65.9}
+{"worker": 0, "shard": 30, "docs": 183150, "failed": 0, "sec": 2777, "img_per_s": 65.9}
+{"worker": 0, "shard": 36, "docs": 213675, "failed": 0, "sec": 3237, "img_per_s": 66.0}
+{"worker": 0, "shard": 42, "docs": 244199, "failed": 0, "sec": 3699, "img_per_s": 66.0}
+{"worker": 0, "shard": 48, "docs": 274723, "failed": 0, "sec": 4159, "img_per_s": 66.1}
+{"worker": 0, "shard": 54, "docs": 305247, "failed": 0, "sec": 4620, "img_per_s": 66.1}
+{"worker": 0, "shard": 60, "docs": 335771, "failed": 0, "sec": 5081, "img_per_s": 66.1}
+{"worker": 0, "shard": 66, "docs": 366295, "failed": 0, "sec": 5543, "img_per_s": 66.1}
+{"worker": 0, "shard": 72, "docs": 396819, "failed": 0, "sec": 6004, "img_per_s": 66.1}
+{"worker": 0, "shard": 78, "docs": 427343, "failed": 0, "sec": 6465, "img_per_s": 66.1}
+{"worker": 0, "shard": 84, "docs": 457867, "failed": 0, "sec": 6925, "img_per_s": 66.1}
+{"worker": 0, "shard": 90, "docs": 488391, "failed": 0, "sec": 7386, "img_per_s": 66.1}
+{"worker": 0, "shard": 96, "docs": 518915, "failed": 0, "sec": 7847, "img_per_s": 66.1}
+{"worker": 0, "shard": 102, "docs": 549439, "failed": 0, "sec": 8307, "img_per_s": 66.1}
+{"worker": 0, "shard": 108, "docs": 579963, "failed": 0, "sec": 8766, "img_per_s": 66.2}
+{"worker": 0, "shard": 114, "docs": 610487, "failed": 0, "sec": 9227, "img_per_s": 66.2}
+{"worker": 0, "shard": 120, "docs": 641011, "failed": 0, "sec": 9687, "img_per_s": 66.2}
+{"worker": 0, "shard": 126, "docs": 671535, "failed": 0, "sec": 10148, "img_per_s": 66.2}
+{"worker": 0, "shard": 132, "docs": 702059, "failed": 0, "sec": 10609, "img_per_s": 66.2}
+{"worker": 0, "shard": 138, "docs": 732583, "failed": 0, "sec": 11070, "img_per_s": 66.2}
+{"worker": 0, "shard": 144, "docs": 763107, "failed": 0, "sec": 11531, "img_per_s": 66.2}
+{"worker": 0, "shard": 150, "docs": 793631, "failed": 0, "sec": 11992, "img_per_s": 66.2}
+{"worker": 0, "shard": 156, "docs": 824155, "failed": 0, "sec": 12453, "img_per_s": 66.2}
+{"worker": 0, "shard": 162, "docs": 854679, "failed": 0, "sec": 12915, "img_per_s": 66.2}
+{"worker": 0, "shard": 168, "docs": 885203, "failed": 0, "sec": 13377, "img_per_s": 66.2}
+{"worker": 0, "shard": 174, "docs": 915727, "failed": 0, "sec": 13839, "img_per_s": 66.2}
+{"worker": 0, "shard": 180, "docs": 946251, "failed": 0, "sec": 14301, "img_per_s": 66.2}
+{"worker": 0, "shard": 186, "docs": 976775, "failed": 0, "sec": 14763, "img_per_s": 66.2}
+{"worker": 0, "shard": 192, "docs": 1007299, "failed": 0, "sec": 15225, "img_per_s": 66.2}
+{"worker": 0, "shard": 198, "docs": 1037823, "failed": 0, "sec": 15686, "img_per_s": 66.2}
+{"worker": 0, "shard": 204, "docs": 1068347, "failed": 0, "sec": 16148, "img_per_s": 66.2}
+{"worker": 0, "shard": 210, "docs": 1098871, "failed": 0, "sec": 16609, "img_per_s": 66.2}
+{"worker": 0, "shard": 216, "docs": 1129395, "failed": 0, "sec": 17070, "img_per_s": 66.2}
+{"worker": 0, "shard": 222, "docs": 1159919, "failed": 0, "sec": 17531, "img_per_s": 66.2}
+{"worker": 0, "shard": 228, "docs": 1190443, "failed": 0, "sec": 17993, "img_per_s": 66.2}
+{"worker": 0, "shard": 234, "docs": 1220967, "failed": 0, "sec": 18455, "img_per_s": 66.2}
+{"worker": 0, "shard": 240, "docs": 1251491, "failed": 0, "sec": 18916, "img_per_s": 66.2}
+{"worker": 0, "shard": 246, "docs": 1282015, "failed": 0, "sec": 19377, "img_per_s": 66.2}
+{"worker": 0, "shard": 252, "docs": 1312539, "failed": 0, "sec": 19839, "img_per_s": 66.2}
+{"worker": 0, "shard": 258, "docs": 1343063, "failed": 0, "sec": 20300, "img_per_s": 66.2}
+{"worker": 0, "shard": 264, "docs": 1373587, "failed": 0, "sec": 20762, "img_per_s": 66.2}
+{"worker": 0, "shard": 270, "docs": 1404111, "failed": 0, "sec": 21224, "img_per_s": 66.2}
+{"worker": 0, "shard": 276, "docs": 1434635, "failed": 0, "sec": 21686, "img_per_s": 66.2}
+{"worker": 0, "shard": 282, "docs": 1465159, "failed": 0, "sec": 22148, "img_per_s": 66.2}
+{"worker": 0, "shard": 288, "docs": 1495683, "failed": 0, "sec": 22609, "img_per_s": 66.2}
+{"worker": 0, "shard": 294, "docs": 1526207, "failed": 0, "sec": 23071, "img_per_s": 66.2}
+{"worker": 0, "shard": 300, "docs": 1556731, "failed": 0, "sec": 23532, "img_per_s": 66.2}
+{"worker": 0, "shard": 306, "docs": 1587255, "failed": 0, "sec": 23993, "img_per_s": 66.2}
+{"worker": 0, "shard": 312, "docs": 1617779, "failed": 0, "sec": 24455, "img_per_s": 66.2}
+{"worker": 0, "shard": 318, "docs": 1648303, "failed": 0, "sec": 24916, "img_per_s": 66.2}
+{"worker": 0, "shard": 324, "docs": 1678827, "failed": 0, "sec": 25378, "img_per_s": 66.2}
+{"worker": 0, "shard": 330, "docs": 1709351, "failed": 0, "sec": 25840, "img_per_s": 66.2}
+{"worker": 0, "shard": 336, "docs": 1739875, "failed": 0, "sec": 26301, "img_per_s": 66.2}
+{"worker": 0, "shard": 342, "docs": 1770399, "failed": 0, "sec": 26762, "img_per_s": 66.2}
+{"worker": 0, "shard": 348, "docs": 1800923, "failed": 0, "sec": 27223, "img_per_s": 66.2}
+{"worker": 0, "shard": 354, "docs": 1831447, "failed": 0, "sec": 27686, "img_per_s": 66.2}
+{"worker": 0, "shard": 360, "docs": 1861971, "failed": 0, "sec": 28150, "img_per_s": 66.1}

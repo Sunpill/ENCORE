@@ -1,0 +1,174 @@
+{
+ "dataset": "nq",
+ "tag": "leg_s1",
+ "status": "PASS",
+ "failures": [],
+ "checks": {
+  "centroids_bit_identical": {
+   "ok": true,
+   "rows_identical": 4096,
+   "max_abs_diff": 0.0
+  },
+  "file_centroids_pca.f32": {
+   "ok": true,
+   "sha256": "03dbeb5eb559fd755d95ff2ce3e47b4665e20f9652dca5870bf0d2a16c3c2f60"
+  },
+  "file_assignment_raw.u32": {
+   "ok": true,
+   "sha256": "cb18b9197368feb9c2791de28ec9346d1bf036bae4a77bb08544e54b34bf804f"
+  },
+  "file_assignment_strict_cap1.5.u32": {
+   "ok": true,
+   "sha256": "94cf3b945d4f8c64fa4504db0f99b3989588fd354c00790ea4a65b470b083883"
+  },
+  "probes_512": {
+   "ok": true,
+   "sha256": "c8a986c0bb2e9ccc30286e5870b517c13a5b5273733e1dbd134391862b899954"
+  },
+  "spill_fraction": {
+   "ok": true,
+   "mine": 0.050824026242341884,
+   "published": 0.050824026242341884,
+   "fallback": 0,
+   "published_fallback": 0
+  },
+  "content_exact_top10.json": {
+   "ok": true
+  },
+  "content_pool_metrics.json": {
+   "ok": true
+  },
+  "content_exact_candidates.json": {
+   "ok": true
+  },
+  "codec_b1_packed": {
+   "ok": true,
+   "sha256": "4be693f6d859c1012cfad32b21c16275e6ef8996973e7267bac362286e3cc6f4"
+  },
+  "codec_b1_parameters": {
+   "ok": true,
+   "sha256": "e4eb0ddfa3c1ef9c397183976936b3401b2d1a68372ba8004b8672c23d82d962"
+  },
+  "codec_b2_packed": {
+   "ok": true,
+   "sha256": "df1f1d8a69382dd5665754353e01319d837319865df2812a4c63d4adad136ec5"
+  },
+  "codec_b2_parameters": {
+   "ok": true,
+   "sha256": "8fa62911a1a0e0d52522f1c13f37f48552812aa16214667e81939e063eecbcb9"
+  },
+  "saq_candidate_lists": {
+   "ok": true,
+   "compared": 11
+  },
+  "per_query_metrics_equal_published": {
+   "ok": true,
+   "cells": 4,
+   "worst_abs_difference": 0.0
+  }
+ },
+ "table2": {
+  "Exhaustive": {
+   "measured": 57.809907349583526,
+   "measured_2dp": "57.81",
+   "published": "57.81",
+   "ok": true
+  },
+  "Esti-only": {
+   "measured": 54.34836876788254,
+   "measured_2dp": "54.35",
+   "published": "54.35",
+   "ok": true
+  },
+  "FP32 CE": {
+   "measured": 61.76277066610578,
+   "measured_2dp": "61.76",
+   "published": "61.76",
+   "ok": true
+  },
+  "SAQ1 CE": {
+   "measured": 61.306836631964345,
+   "measured_2dp": "61.31",
+   "published": "61.31",
+   "ok": true
+  },
+  "SAQ2 CE": {
+   "measured": 61.65463601856606,
+   "measured_2dp": "61.65",
+   "published": "61.65",
+   "ok": true
+  },
+  "FP32 CE MRR": {
+   "measured": 58.034523809523805,
+   "measured_2dp": "58.03",
+   "published": "58.03",
+   "ok": true
+  },
+  "SAQ1 CE MRR": {
+   "measured": 57.955257936507934,
+   "measured_2dp": "57.96",
+   "published": "57.96",
+   "ok": true
+  },
+  "SAQ2 CE MRR": {
+   "measured": 57.922420634920634,
+   "measured_2dp": "57.92",
+   "published": "57.92",
+   "ok": true
+  }
+ },
+ "cell_checks": [
+  {
+   "config": "strict_cap1.5__exact_fp32__p128",
+   "R": 32,
+   "max_abs_per_query_difference": 0.0,
+   "ndcg": 61.76277066610578,
+   "published_ndcg": 61.76277066610578,
+   "mrr": 58.034523809523805,
+   "published_mrr": 58.034523809523805,
+   "source": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_nq/A1/results.json"
+  },
+  {
+   "config": "strict_cap1.5__saq_b1__p128",
+   "R": 32,
+   "max_abs_per_query_difference": 0.0,
+   "ndcg": 61.306836631964345,
+   "published_ndcg": 61.306836631964345,
+   "mrr": 57.955257936507934,
+   "published_mrr": 57.955257936507934,
+   "source": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_nq/A1/results.json"
+  },
+  {
+   "config": "strict_cap1.5__saq_b2__p128",
+   "R": 32,
+   "max_abs_per_query_difference": 0.0,
+   "ndcg": 61.65463601856606,
+   "published_ndcg": 61.65463601856606,
+   "mrr": 57.922420634920634,
+   "published_mrr": 57.922420634920634,
+   "source": "/encore/runs/r32_sweep_0922/bitsweep/nq/R32/results.json"
+  },
+  {
+   "config": "raw__exact_fp32__p128",
+   "R": 32,
+   "max_abs_per_query_difference": 0.0,
+   "ndcg": 61.73258600663822,
+   "published_ndcg": 61.73258600663822,
+   "mrr": 58.00982142857143,
+   "published_mrr": 58.00982142857143,
+   "source": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_nq/A1/results.json"
+  }
+ ],
+ "extra": {
+  "candidate_recall_at32": 84.5,
+  "ann_recall_at10": 92.475,
+  "ann_top10_agreement": 84.375,
+  "fp32_bounded_minus_unbounded_ndcg_pp": 0.030184659467558106,
+  "saq2_bounded_minus_unbounded_ndcg_pp": 0.25890559364687427
+ },
+ "pair_counts": {
+  "new": 25,
+  "own": 21097,
+  "published": 769
+ }
+}

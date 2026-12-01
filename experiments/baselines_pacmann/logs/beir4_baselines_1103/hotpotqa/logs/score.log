@@ -1,0 +1,26 @@
+pac192_s1 own {"ndcg_at10": 38.63579471326421, "mrr_at10": 50.362003968253966} crec 46.375
+pac192_s2 own {"ndcg_at10": 39.69256500591163, "mrr_at10": 51.953670634920634} crec 47.75
+pac192_s3 own {"ndcg_at10": 41.85933478548089, "mrr_at10": 54.28978174603174} crec 49.375
+pac768_s1 own {"ndcg_at10": 51.32569781805768, "mrr_at10": 65.59613095238093} crec 55.125
+pac768_s2 own {"ndcg_at10": 48.83683254991543, "mrr_at10": 62.38363095238093} crec 52.75
+pac768_s3 own {"ndcg_at10": 50.601259760362026, "mrr_at10": 64.40892857142856} crec 54.75
+tiptoe own {"ndcg_at10": 22.00530100074623, "mrr_at10": 30.001289682539692} crec 26.375
+texts 36305 in 12s
+device cuda:0 NVIDIA L40S
+Loading weights:   0%|          | 0/44 [00:00<?, ?it/s]Loading weights: 100%|██████████| 44/44 [00:00<00:00, 4914.24it/s]
+ce params 16797440 sentence_transformers 5.7.0
+pac192_s1 ce17m {"ndcg_at10": 47.94616680494253, "mrr_at10": 61.598611111111104}
+pac192_s2 ce17m {"ndcg_at10": 49.240093999409694, "mrr_at10": 63.36527777777778}
+pac192_s3 ce17m {"ndcg_at10": 50.97309282070823, "mrr_at10": 65.28194444444443}
+pac768_s1 ce17m {"ndcg_at10": 55.54260858188225, "mrr_at10": 70.71249999999999}
+pac768_s2 ce17m {"ndcg_at10": 53.146905544068666, "mrr_at10": 67.87777777777778}
+pac768_s3 ce17m {"ndcg_at10": 55.09357530504368, "mrr_at10": 70.22499999999998}
+tiptoe ce17m {"ndcg_at10": 28.38979744556278, "mrr_at10": 40.21071428571429}
+WROTE /encore/runs/beir4_baselines_1103/hotpotqa/quality/ARMS.json
+pac192_s1    own 50.36/38.64  crec 46.38  +CE 61.60/47.95
+pac192_s2    own 51.95/39.69  crec 47.75  +CE 63.37/49.24
+pac192_s3    own 54.29/41.86  crec 49.38  +CE 65.28/50.97
+pac768_s1    own 65.60/51.33  crec 55.12  +CE 70.71/55.54
+pac768_s2    own 62.38/48.84  crec 52.75  +CE 67.88/53.15
+pac768_s3    own 64.41/50.60  crec 54.75  +CE 70.22/55.09
+tiptoe       own 30.00/22.01  crec 26.38  +CE 40.21/28.39

@@ -1,0 +1,185 @@
+{
+  "unique_cases": [
+    {
+      "id": "lateon_b2_p1_cluster",
+      "labels": [
+        "lateon_b2_p1_cluster"
+      ],
+      "stage": "cluster",
+      "manifest": "/encore/runs/lateon_pir_b_0924/work/pages_nq_b2/EXPORT_COMPLETE.json",
+      "manifest_sha256": "59564ffa505e7b480b6eb08d364e2583f4e110bbf3522f93c5479d4874e15420",
+      "store_path": "/encore/runs/lateon_pir_b_0924/work/pages_nq_b2/cluster_pages.bin",
+      "store_recorded_sha256": "95729273d20963bfa40112dba1d842cde169f0b198ccd93b81fc3704fab01bc5",
+      "full_store_rehashed": false,
+      "buckets": 749,
+      "bucket": 702,
+      "records": 1034,
+      "record_bytes": 65536,
+      "dim0": 2048,
+      "directory_sha256": "d722b40996cd9c2ed29736b98c659c5dd957239595d737e318fcb838584cb36f",
+      "occupancy": {
+        "max": 1034,
+        "min": 860,
+        "mean": 938.9826435246996
+      },
+      "pbc_batch": 499,
+      "pbc_rule": "buckets = ceil(1.5 * batch)",
+      "dim0_rule": "parallel_pir.public_dim0(bucket_records, record_bytes)",
+      "distinct_targets": 30,
+      "repetitions": 3,
+      "excluded_warmups": 1,
+      "system": "lateon_b2",
+      "nbits": 2,
+      "nprobe": 1,
+      "fixed_page_batch": 499,
+      "max_selected_unique_cells": 32,
+      "batch_source": "public fixed_page_batch(query_maxlen, nprobe)",
+      "selected_input_sha256": "33086b615e9770066f1e69b6e1410755cf0e4d3c5c6a0d2994c9ae9432902677",
+      "source_store_stat": {
+        "bytes": 15383527424,
+        "mtime_ns": 1790224442364141886
+      }
+    },
+    {
+      "id": "lateon_b2_p2_cluster",
+      "labels": [
+        "lateon_b2_p2_cluster"
+      ],
+      "stage": "cluster",
+      "manifest": "/encore/runs/lateon_pir_b_0924/work/pages_nq_b2/EXPORT_COMPLETE.json",
+      "manifest_sha256": "59564ffa505e7b480b6eb08d364e2583f4e110bbf3522f93c5479d4874e15420",
+      "store_path": "/encore/runs/lateon_pir_b_0924/work/pages_nq_b2/cluster_pages.bin",
+      "store_recorded_sha256": "95729273d20963bfa40112dba1d842cde169f0b198ccd93b81fc3704fab01bc5",
+      "full_store_rehashed": false,
+      "buckets": 1200,
+      "bucket": 1013,
+      "records": 668,
+      "record_bytes": 65536,
+      "dim0": 2048,
+      "directory_sha256": "ecc60f186496024cd655a202fa3de4578333a93148938f68df1fdfe9e987a3d7",
+      "occupancy": {
+        "max": 668,
+        "min": 511,
+        "mean": 586.3541666666666
+      },
+      "pbc_batch": 800,
+      "pbc_rule": "buckets = ceil(1.5 * batch)",
+      "dim0_rule": "parallel_pir.public_dim0(bucket_records, record_bytes)",
+      "distinct_targets": 30,
+      "repetitions": 3,
+      "excluded_warmups": 1,
+      "system": "lateon_b2",
+      "nbits": 2,
+      "nprobe": 2,
+      "fixed_page_batch": 800,
+      "max_selected_unique_cells": 64,
+      "batch_source": "public fixed_page_batch(query_maxlen, nprobe)",
+      "selected_input_sha256": "3283882926d4e63feb331548c0656c941675b7215a48313bccc38c9ceced1afc",
+      "source_store_stat": {
+        "bytes": 15383527424,
+        "mtime_ns": 1790224442364141886
+      }
+    },
+    {
+      "id": "lateon_b2_p4_cluster",
+      "labels": [
+        "lateon_b2_p4_cluster"
+      ],
+      "stage": "cluster",
+      "manifest": "/encore/runs/lateon_pir_b_0924/work/pages_nq_b2/EXPORT_COMPLETE.json",
+      "manifest_sha256": "59564ffa505e7b480b6eb08d364e2583f4e110bbf3522f93c5479d4874e15420",
+      "store_path": "/encore/runs/lateon_pir_b_0924/work/pages_nq_b2/cluster_pages.bin",
+      "store_recorded_sha256": "95729273d20963bfa40112dba1d842cde169f0b198ccd93b81fc3704fab01bc5",
+      "full_store_rehashed": false,
+      "buckets": 1968,
+      "bucket": 1376,
+      "records": 419,
+      "record_bytes": 65536,
+      "dim0": 2048,
+      "directory_sha256": "a90c8ba9b47cf6abf459df4e6eb3a93ae87f0275999f74b398bcbd6660fb7e0f",
+      "occupancy": {
+        "max": 419,
+        "min": 291,
+        "mean": 357.645325203252
+      },
+      "pbc_batch": 1312,
+      "pbc_rule": "buckets = ceil(1.5 * batch)",
+      "dim0_rule": "parallel_pir.public_dim0(bucket_records, record_bytes)",
+      "distinct_targets": 30,
+      "repetitions": 3,
+      "excluded_warmups": 1,
+      "system": "lateon_b2",
+      "nbits": 2,
+      "nprobe": 4,
+      "fixed_page_batch": 1312,
+      "max_selected_unique_cells": 128,
+      "batch_source": "public fixed_page_batch(query_maxlen, nprobe)",
+      "selected_input_sha256": "25c363cc88f53663064823749bed49379978184e761c7efa4e72e4fb05e3cfbb",
+      "source_store_stat": {
+        "bytes": 15383527424,
+        "mtime_ns": 1790224442364141886
+      }
+    },
+    {
+      "id": "lateon_b2_p8_cluster",
+      "labels": [
+        "lateon_b2_p8_cluster"
+      ],
+      "stage": "cluster",
+      "manifest": "/encore/runs/lateon_pir_b_0924/work/pages_nq_b2/EXPORT_COMPLETE.json",
+      "manifest_sha256": "59564ffa505e7b480b6eb08d364e2583f4e110bbf3522f93c5479d4874e15420",
+      "store_path": "/encore/runs/lateon_pir_b_0924/work/pages_nq_b2/cluster_pages.bin",
+      "store_recorded_sha256": "95729273d20963bfa40112dba1d842cde169f0b198ccd93b81fc3704fab01bc5",
+      "full_store_rehashed": false,
+      "buckets": 3336,
+      "bucket": 1623,
+      "records": 261,
+      "record_bytes": 65536,
+      "dim0": 2048,
+      "directory_sha256": "938dad234e7ed03c512b1f96af218a9eee66f869003c2914f9c340dfc5b807d9",
+      "occupancy": {
+        "max": 261,
+        "min": 160,
+        "mean": 211.02098321342925
+      },
+      "pbc_batch": 2224,
+      "pbc_rule": "buckets = ceil(1.5 * batch)",
+      "dim0_rule": "parallel_pir.public_dim0(bucket_records, record_bytes)",
+      "distinct_targets": 30,
+      "repetitions": 3,
+      "excluded_warmups": 1,
+      "system": "lateon_b2",
+      "nbits": 2,
+      "nprobe": 8,
+      "fixed_page_batch": 2224,
+      "max_selected_unique_cells": 256,
+      "batch_source": "public fixed_page_batch(query_maxlen, nprobe)",
+      "selected_input_sha256": "5dd5e122e3bb845b6cf40eededa7c149691f975c1f82741a81911140f609fe77",
+      "source_store_stat": {
+        "bytes": 15383527424,
+        "mtime_ns": 1790224442364141886
+      }
+    }
+  ],
+  "label_mapping": {
+    "lateon_b2_p1_cluster": "lateon_b2_p1_cluster",
+    "lateon_b2_p2_cluster": "lateon_b2_p2_cluster",
+    "lateon_b2_p4_cluster": "lateon_b2_p4_cluster",
+    "lateon_b2_p8_cluster": "lateon_b2_p8_cluster"
+  },
+  "manifest_hashes": {
+    "/encore/runs/lateon_pir_b_0924/work/pages_nq_b2/EXPORT_COMPLETE.json": "59564ffa505e7b480b6eb08d364e2583f4e110bbf3522f93c5479d4874e15420"
+  },
+  "binary": "/encore/runs/followup_0917/client_cost_v2/compile_preflight_v1/inspire_actor",
+  "binary_sha256": "6e6010abc7b8499e205a0e2f0084e86af2e110ea10a6f0d7b6cc149cda9c87c8",
+  "actor_source_sha256": "0db623003e887318c860f114d05b0f0427baf377000fd3b8f58ffae84479dd96",
+  "source_hashes": {
+    "/encore/runs/lateon_pir_b_0924/scripts/run_actor_bench.py": "c9e66aa1c105c0b3a4409c0c6b2b5235c735a4d362f5ac83090f70692da1819f",
+    "/encore/runs/lateon_pir_b_0924/scripts/memory_monitor.py": "3f298b7fb5673f992a5f86bb0cce4a536d97e617b42d6cc9c065f700c8feb5bb",
+    "/encore/runs/lateon_pir_b_0924/scripts/inspire_actor.rs": "0db623003e887318c860f114d05b0f0427baf377000fd3b8f58ffae84479dd96"
+  },
+  "status": "PLANNED",
+  "full_database_executed": false,
+  "neural_models_included": false,
+  "scope": "LateOn NQ nbits=2: per-bucket warm PIR measurement for the padded 64 KiB page layout. One maximum-occupancy bucket per distinct public shape."
+}

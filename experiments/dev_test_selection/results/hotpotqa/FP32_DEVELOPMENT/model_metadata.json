@@ -1,0 +1,40 @@
+{
+  "model_identity": {
+    "model": "cross-encoder/ettin-reranker-17m-v1",
+    "revision": "9e4aa35321a6dd1a43ca313f500c4b4f7cfb5cc6",
+    "cached_revision": "9e4aa35321a6dd1a43ca313f500c4b4f7cfb5cc6",
+    "snapshot": "/encore/base/hf_cache/hub/models--cross-encoder--ettin-reranker-17m-v1/snapshots/9e4aa35321a6dd1a43ca313f500c4b4f7cfb5cc6",
+    "model_files_sha256": {
+      "1_Pooling/config.json": "343d502263e29ac81758d9d8f250e52d9420ecc3dfc771303e7d91f56bad5ef2",
+      "2_Dense/config.json": "acea183be3358e74570d01645bf1688fea67bd54cb3043b46c4a898950f43462",
+      "2_Dense/model.safetensors": "85e9596d9250a871deb159fb5db6979e910b4cf181d05c806733c49bc43d47c8",
+      "3_LayerNorm/config.json": "d0db57df3d6d4cce730fd010f7dadbd6b3ad36277c9e66cb2077ebcbe68f8b75",
+      "3_LayerNorm/model.safetensors": "de99fa351fb4badb74b56e85fa70b5bbd3fcf4d0e74de79eb749dba1e9e28b4a",
+      "4_Dense/config.json": "b6e9ce4b52d9801d2d2dcc9da7bbcfbb75aae11aefe616af75d1f58f8cc2482b",
+      "4_Dense/model.safetensors": "654827171b89c76d19d663162243f38d63d1ba812ac1ec9c1b36512f1a8e9ce8",
+      "README.md": "49ba569c156baeafdbe0ca6c902f0eee796bf8f597e607c4c16c1405f99d1a65",
+      "config.json": "f83c222e8684701525bfa5e0aaa2371724974dc7fb728174cca02e280feda1ad",
+      "config_sentence_transformers.json": "58704a86e4fe20f511de172ce623498c68991abfa7b330740d642d8e049affb7",
+      "model.safetensors": "f970cbb7ae7f14082852ca6fb91a3171b346bdd9c78e871e1e8a0fdbde98ceb3",
+      "modules.json": "d8394ab6c24cb0fb80229dafb886fac022ff489e757e3e6ed7d69603d5ae5942",
+      "sentence_bert_config.json": "3084164002c0bca01b0259c5327123803fce32e660a57feb93184ffead186fc8",
+      "tokenizer.json": "28c5e078e4c52aa37cf0e6de1a212878f3dbd58dd1c70466298efe0b6b86db35",
+      "tokenizer_config.json": "2b85302525d8c528a9e1fbaea2733472bd00d4755eae881441c8c52b90e2d600"
+    },
+    "dtype": "torch.float32",
+    "max_length": 7999,
+    "tokenizer_max_length": 7999,
+    "query_sha256": "682c5f5d8c2056cbcab3d83befa1987a1489486211d4960faf81214b6bfc363b",
+    "prefix_mode": "title+space+body UTF-8 prefix",
+    "special_tokens": "tokenizer native; model-native truncation after text prefix"
+  },
+  "source_model_metadata_sha256": "530eff6657c6c166c2c51e82ef50c6c18865451f01ec82903b5b3d9dc2c6d5cd",
+  "query_file_sha256": "682c5f5d8c2056cbcab3d83befa1987a1489486211d4960faf81214b6bfc363b",
+  "text_hashes_sha256": "7013dccb927b70b9afe66db2dbd16bbdc63f903f4fdece4fc49e2836973f66ef",
+  "candidates_sha256": "3b5c74fe6f7b476ad33beb2ed58b78e8bdef50d94730bfa2fc7dadb6735ef4c3",
+  "source_caches": [],
+  "batch_size": 64,
+  "script_sha256": "09d4cdbdd775db5fdc1e9820f8791ad748a2d357299ad410a10a5291b81505c9",
+  "pinned_snapshot_loaded": true,
+  "scope": "New protocol-aligned candidates; exact2KiB inputs, native7999 tokens, no client timing claim"
+}

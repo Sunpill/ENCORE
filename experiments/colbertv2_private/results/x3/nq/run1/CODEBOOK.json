@@ -1,0 +1,14 @@
+{
+  "sample_docs": 26200,
+  "sample_tokens": 2418173,
+  "heldout_tokens": 50000,
+  "estimated_total_tokens": 247490592.28870228,
+  "centroids": 131072,
+  "formula": "floor power of two of 16 * sqrt(estimated corpus tokens)",
+  "kmeans_iterations": 20,
+  "seed": 20260915,
+  "codec_sha256": "fcd8ea0f9a3c0692f4deb1d6be76c58ef43c4b7f35e979dd4a2fc47bf9872b00",
+  "dtype": "normalized fp16 document input, fp16 centroids, fp16 reconstruction weights",
+  "cutoffs": "global heldout residual quantiles, np.searchsorted side=left",
+  "sample_doc_rows_sha256": "218a5332158e7b1393a25244f92bd7181949cc151d9f2554fdb755e8e8b38e8a"
+}

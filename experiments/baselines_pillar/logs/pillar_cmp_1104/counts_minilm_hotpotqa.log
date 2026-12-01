@@ -1,0 +1,3 @@
+{"dataset": "hotpotqa", "encoder": "minilm", "tag": "s1", "s": 299, "leaf_pairs": {"s1_B64_r128": 69063168, "s1_B16_r128": 92727617, "s1_B16_r8": 92727617}}
+{"dataset": "hotpotqa", "encoder": "minilm", "tag": "s2", "s": 611, "leaf_pairs": {"s2_B64_r128": 69069503, "s2_B16_r128": 92742476, "s2_B16_r8": 92742476}}
+{"dataset": "hotpotqa", "encoder": "minilm", "tag": "s3", "s": 917, "leaf_pairs": {"s3_B64_r128": 69065788, "s3_B16_r128": 92749163, "s3_B16_r8": 92749163}}

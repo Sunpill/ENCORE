@@ -1,0 +1,22 @@
+{
+  "remote": "/encore/runs/followon_pbc_0916",
+  "command": [
+    "/encore/base/micromamba/envs/ce_eval/bin/python",
+    "-u",
+    "/encore/runs/followon_pbc_0916/pbc_layout_audit.py",
+    "--out",
+    "/encore/runs/followon_pbc_0916/PBC.json",
+    "--core",
+    "48",
+    "--study",
+    "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_nq",
+    "--study",
+    "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_hotpotqa",
+    "--backend-source",
+    "/encore/runs/campaign_0915/native_colbertv2_20260915_221131/fresh_backend_1789481491/fetch_stage_fresh_keys.rs"
+  ],
+  "files_sha256": {
+    "pbc_layout_audit.py": "372ee830ab2a205b2a8789060d65c480c6c993aeb8e8575073b80023b1511527"
+  },
+  "authorized_scope": "follow-on experiment; isolated outputs"
+}

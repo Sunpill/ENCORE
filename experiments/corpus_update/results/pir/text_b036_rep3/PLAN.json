@@ -1,0 +1,69 @@
+{
+  "server_command": [
+    "taskset",
+    "-c",
+    "24-27",
+    "/encore/runs/followup_0917/client_cost_v2/compile_preflight_v1/inspire_actor",
+    "--socket",
+    "/encore/runs/corpus_update_0924/pir/text_b036_rep3/actor.sock",
+    "--record-count",
+    "164995",
+    "--record-bytes",
+    "2048",
+    "--dim0",
+    "16384",
+    "--warmup-trials",
+    "1",
+    "--out",
+    "/encore/runs/corpus_update_0924/pir/text_b036_rep3",
+    "--role",
+    "server",
+    "--record-file",
+    "/encore/runs/corpus_update_0924/pir/text_b036_rep3/records.bin",
+    "--query-count",
+    "3"
+  ],
+  "client_command": [
+    "taskset",
+    "-c",
+    "28-31",
+    "/encore/runs/followup_0917/client_cost_v2/compile_preflight_v1/inspire_actor",
+    "--socket",
+    "/encore/runs/corpus_update_0924/pir/text_b036_rep3/actor.sock",
+    "--record-count",
+    "164995",
+    "--record-bytes",
+    "2048",
+    "--dim0",
+    "16384",
+    "--warmup-trials",
+    "1",
+    "--out",
+    "/encore/runs/corpus_update_0924/pir/text_b036_rep3",
+    "--role",
+    "client",
+    "--target-records",
+    "0,82497,164994"
+  ],
+  "input_sha256": "3c32b5b534f817314d51ea7702fc56e7a315da1b72cd8c11516258e474ca4eb8",
+  "targets": [
+    0,
+    82497,
+    164994
+  ],
+  "server_threads": 4,
+  "client_threads": 4,
+  "server_cpus": [
+    24,
+    25,
+    26,
+    27
+  ],
+  "client_cpus": [
+    28,
+    29,
+    30,
+    31
+  ],
+  "source_scope": "Actual public-hash maximum occupancy bucket; padded store bytes."
+}

@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "cells": 72,
+  "comparisons": 144000,
+  "results_sha256": "601d80d02a7e1614f05eb75c688a3e252b78dcc6afd41b9d8974f62e3ca4ff57",
+  "raw_scores_sha256": "a40e7e312739360d498c57885c00bc56fbab0d5f2785dbd3ea4fdca0a0eeb2d4",
+  "candidates_sha256": "32bb1d32e2a3b549b4f984e94c477c97b2e682eaeefeb7d26feb679a469fb34f",
+  "finished": 1789598894.4700913
+}

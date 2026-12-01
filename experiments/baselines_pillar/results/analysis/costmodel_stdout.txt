@@ -1,0 +1,544 @@
+PACMANN check nq             192  storage 534.0938 = 534.0938 MiB  offline/Q 57179.941 = 57179.941 KB  online/Q 2910 = 2910 KB
+PACMANN check nq             768  storage 1893.0938 = 1893.0938 MiB  offline/Q 204214.102 = 204214.102 KB  online/Q 7230 = 7230 KB
+PACMANN check hotpotqa       192  storage 799.8125 = 799.8125 MiB  offline/Q 75667.793 = 75667.793 KB  online/Q 2880 = 2880 KB
+PACMANN check hotpotqa       768  storage 2833.8125 = 2833.8125 MiB  offline/Q 270242.109 = 270242.109 KB  online/Q 7200 = 7200 KB
+PACMANN check msmarco        192  storage 1039.9375 = 1039.9375 MiB  offline/Q 94463.906 = 94463.906 KB  online/Q 3720 = 3720 KB
+PACMANN check msmarco        768  storage 3685.9375 = 3685.9375 MiB  offline/Q 337371.094 = 337371.094 KB  online/Q 8040 = 8040 KB
+PACMANN check fever          192  storage 829.8281 = 829.8281 MiB  offline/Q 76773.691 = 76773.691 KB  online/Q 2940 = 2940 KB
+PACMANN check fever          768  storage 2940.3281 = 2940.3281 MiB  offline/Q 274191.797 = 274191.797 KB  online/Q 7260 = 7260 KB
+PACMANN check climate-fever  192  storage 829.8281 = 829.8281 MiB  offline/Q 76774.043 = 76774.043 KB  online/Q 2940 = 2940 KB
+PACMANN check climate-fever  768  storage 2940.3281 = 2940.3281 MiB  offline/Q 274193.027 = 274193.027 KB  online/Q 7260 = 7260 KB
+PACMANN check dbpedia        192  storage 771.5625 = 771.5625 MiB  offline/Q 71922.539 = 71922.539 KB  online/Q 2760 = 2760 KB
+PACMANN check dbpedia        768  storage 2733.5625 = 2733.5625 MiB  offline/Q 256866.211 = 256866.211 KB  online/Q 7080 = 7080 KB
+InsPIRe check nq_cluster_saq2_p128: rule 180.7500 + 18.0000 MiB, measured 180.7500 + 18.0000 MiB, dim0 2048 vs 2048
+InsPIRe check nq_text_10: rule 6.7383 + 1.4062 MiB, measured 6.7383 + 1.4062 MiB, dim0 32768 vs 32768
+InsPIRe check nq_text_32: rule 15.5625 + 4.5000 MiB, measured 15.5625 + 4.5000 MiB, dim0 16384 vs 16384
+nq             bin1_t250_denseon      storage    245.45 GiB  online     10.27  epoch     326.96 MiB/search  requests     14  DB    716.19 GiB
+nq             bin2_t250_denseon      storage      9.96 GiB  online      2.31  epoch      21.53 MiB/search  requests    774  DB      8.60 GiB
+nq             bin1_t1000_denseon     storage    981.81 GiB  online     41.08  epoch    1307.85 MiB/search  requests     14  DB   2864.75 GiB
+nq             bin2_t1000_denseon     storage     18.14 GiB  online      9.07  epoch      52.05 MiB/search  requests   3024  DB     11.40 GiB
+nq             bin1_t1500_denseon     storage   1472.71 GiB  online     61.61  epoch    1961.77 MiB/search  requests     14  DB   4297.12 GiB
+nq             bin2_t1500_denseon     storage     18.93 GiB  online     18.09  epoch     102.94 MiB/search  requests   6024  DB     13.26 GiB
+nq             bin1_t2000_denseon     storage   1963.62 GiB  online     82.15  epoch    2615.70 MiB/search  requests     14  DB   5729.50 GiB
+nq             bin2_t2000_denseon     storage     19.72 GiB  online     18.14  epoch     104.11 MiB/search  requests   6024  DB     15.12 GiB
+nq             bin1_t2500_denseon     storage   2454.52 GiB  online    102.68  epoch    3269.62 MiB/search  requests     14  DB   7161.87 GiB
+nq             bin2_t2500_denseon     storage     20.52 GiB  online     18.18  epoch     105.27 MiB/search  requests   6024  DB     16.98 GiB
+nq             tree_C1_denseon        storage     15.21 GiB  online      6.75  epoch      41.31 MiB/search  requests    448  DB     11.63 GiB
+nq             treecode_C1_denseon    storage     14.55 GiB  online      6.47  epoch      40.68 MiB/search  requests    240  DB      9.21 GiB
+nq             tree_C2_denseon        storage     15.21 GiB  online      7.39  epoch      42.97 MiB/search  requests    896  DB     11.63 GiB
+nq             treecode_C2_denseon    storage     14.55 GiB  online      6.74  epoch      41.26 MiB/search  requests    480  DB      9.21 GiB
+nq             tree_C3_denseon        storage     13.41 GiB  online     26.00  epoch     103.34 MiB/search  requests  13248  DB     13.95 GiB
+nq             treecode_C3_denseon    storage     12.64 GiB  online     13.21  epoch      69.73 MiB/search  requests   6752  DB     10.14 GiB
+nq             tree_C4_denseon        storage      9.85 GiB  online     18.05  epoch      73.70 MiB/search  requests  11968  DB     12.37 GiB
+nq             treecode_C4_denseon    storage      9.11 GiB  online      9.77  epoch      46.58 MiB/search  requests   6112  DB      9.21 GiB
+nq             tree_C5_denseon        storage     15.02 GiB  online     45.14  epoch     105.00 MiB/search  requests  25472  DB     11.95 GiB
+nq             treecode_C5_denseon    storage     14.43 GiB  online     25.53  epoch      85.61 MiB/search  requests  12864  DB      8.74 GiB
+nq             bin1_t250_minilm       storage     61.61 GiB  online      2.58  epoch      82.06 MiB/search  requests     14  DB    179.75 GiB
+nq             bin2_t250_minilm       storage      2.82 GiB  online      0.66  epoch       5.82 MiB/search  requests    774  DB      2.85 GiB
+nq             bin1_t1000_minilm      storage    246.41 GiB  online     10.31  epoch     328.24 MiB/search  requests     14  DB    718.98 GiB
+nq             bin2_t1000_minilm      storage      5.78 GiB  online      2.48  epoch      14.76 MiB/search  requests   3024  DB      5.64 GiB
+nq             bin1_t1500_minilm      storage    369.62 GiB  online     15.47  epoch     492.36 MiB/search  requests     14  DB   1078.47 GiB
+nq             bin2_t1500_minilm      storage      6.57 GiB  online      4.91  epoch      28.36 MiB/search  requests   6024  DB      7.51 GiB
+nq             bin1_t2000_minilm      storage    492.82 GiB  online     20.62  epoch     656.47 MiB/search  requests     14  DB   1437.96 GiB
+nq             bin2_t2000_minilm      storage      7.36 GiB  online      4.95  epoch      29.53 MiB/search  requests   6024  DB      9.37 GiB
+nq             bin1_t2500_minilm      storage    616.03 GiB  online     25.78  epoch     820.59 MiB/search  requests     14  DB   1797.45 GiB
+nq             bin2_t2500_minilm      storage      8.16 GiB  online      5.00  epoch      30.69 MiB/search  requests   6024  DB     11.23 GiB
+nq             tree_C1_minilm         storage      4.79 GiB  online      2.18  epoch      12.06 MiB/search  requests    448  DB      6.22 GiB
+nq             treecode_C1_minilm     storage      4.01 GiB  online      2.00  epoch      11.42 MiB/search  requests    240  DB      3.58 GiB
+nq             tree_C2_minilm         storage      4.79 GiB  online      2.76  epoch      13.79 MiB/search  requests    896  DB      6.22 GiB
+nq             treecode_C2_minilm     storage      4.01 GiB  online      2.31  epoch      12.01 MiB/search  requests    480  DB      3.58 GiB
+nq             tree_C3_minilm         storage      4.54 GiB  online     23.00  epoch      67.28 MiB/search  requests  13248  DB      8.74 GiB
+nq             treecode_C3_minilm     storage      3.76 GiB  online      7.52  epoch      32.29 MiB/search  requests   6752  DB      4.60 GiB
+nq             tree_C4_minilm         storage      3.52 GiB  online     14.61  epoch      50.36 MiB/search  requests  11968  DB      7.03 GiB
+nq             treecode_C4_minilm     storage      2.65 GiB  online      8.15  epoch      22.10 MiB/search  requests   6112  DB      3.58 GiB
+nq             tree_C5_minilm         storage      4.52 GiB  online     36.64  epoch      47.44 MiB/search  requests  25472  DB      6.59 GiB
+nq             treecode_C5_minilm     storage      3.88 GiB  online     17.87  epoch      27.29 MiB/search  requests  12864  DB      3.08 GiB
+nq             bin1_t250_denseon192   storage     61.61 GiB  online      2.58  epoch      82.06 MiB/search  requests     14  DB    179.75 GiB
+nq             bin2_t250_denseon192   storage      2.82 GiB  online      0.66  epoch       5.82 MiB/search  requests    774  DB      2.85 GiB
+nq             bin1_t1000_denseon192  storage    246.41 GiB  online     10.31  epoch     328.24 MiB/search  requests     14  DB    718.98 GiB
+nq             bin2_t1000_denseon192  storage      5.78 GiB  online      2.48  epoch      14.76 MiB/search  requests   3024  DB      5.64 GiB
+nq             bin1_t1500_denseon192  storage    369.62 GiB  online     15.47  epoch     492.36 MiB/search  requests     14  DB   1078.47 GiB
+nq             bin2_t1500_denseon192  storage      6.57 GiB  online      4.91  epoch      28.36 MiB/search  requests   6024  DB      7.51 GiB
+nq             bin1_t2000_denseon192  storage    492.82 GiB  online     20.62  epoch     656.47 MiB/search  requests     14  DB   1437.96 GiB
+nq             bin2_t2000_denseon192  storage      7.36 GiB  online      4.95  epoch      29.53 MiB/search  requests   6024  DB      9.37 GiB
+nq             bin1_t2500_denseon192  storage    616.03 GiB  online     25.78  epoch     820.59 MiB/search  requests     14  DB   1797.45 GiB
+nq             bin2_t2500_denseon192  storage      8.16 GiB  online      5.00  epoch      30.69 MiB/search  requests   6024  DB     11.23 GiB
+nq             tree_C1_denseon192     storage      4.66 GiB  online      2.25  epoch      12.00 MiB/search  requests    448  DB      5.88 GiB
+nq             treecode_C1_denseon192 storage      4.00 GiB  online      1.97  epoch      11.37 MiB/search  requests    240  DB      3.46 GiB
+nq             tree_C2_denseon192     storage      4.66 GiB  online      2.89  epoch      13.66 MiB/search  requests    896  DB      5.88 GiB
+nq             treecode_C2_denseon192 storage      4.00 GiB  online      2.24  epoch      11.95 MiB/search  requests    480  DB      3.46 GiB
+nq             tree_C3_denseon192     storage      4.44 GiB  online     21.50  epoch      65.21 MiB/search  requests  13248  DB      8.20 GiB
+nq             treecode_C3_denseon192 storage      3.67 GiB  online      8.71  epoch      31.60 MiB/search  requests   6752  DB      4.39 GiB
+nq             tree_C4_denseon192     storage      3.39 GiB  online     15.80  epoch      48.78 MiB/search  requests  11968  DB      6.61 GiB
+nq             treecode_C4_denseon192 storage      2.65 GiB  online      7.52  epoch      21.67 MiB/search  requests   6112  DB      3.46 GiB
+nq             tree_C5_denseon192     storage      4.48 GiB  online     36.14  epoch      46.37 MiB/search  requests  25472  DB      6.20 GiB
+nq             treecode_C5_denseon192 storage      3.88 GiB  online     16.53  epoch      26.99 MiB/search  requests  12864  DB      2.99 GiB
+hotpotqa       bin1_t250_denseon      storage    245.45 GiB  online     10.27  epoch     326.96 MiB/search  requests     14  DB    716.19 GiB
+hotpotqa       bin2_t250_denseon      storage     11.77 GiB  online      2.39  epoch      27.82 MiB/search  requests    774  DB     15.90 GiB
+hotpotqa       bin1_t1000_denseon     storage    981.81 GiB  online     41.08  epoch    1307.85 MiB/search  requests     14  DB   2864.75 GiB
+hotpotqa       bin2_t1000_denseon     storage     24.33 GiB  online      9.21  epoch      66.22 MiB/search  requests   3024  DB     18.70 GiB
+hotpotqa       bin1_t1500_denseon     storage   1472.71 GiB  online     61.61  epoch    1961.77 MiB/search  requests     14  DB   4297.12 GiB
+hotpotqa       bin2_t1500_denseon     storage     25.13 GiB  online     18.36  epoch     131.27 MiB/search  requests   6024  DB     20.56 GiB
+hotpotqa       bin1_t2000_denseon     storage   1963.62 GiB  online     82.15  epoch    2615.70 MiB/search  requests     14  DB   5729.50 GiB
+hotpotqa       bin2_t2000_denseon     storage     25.92 GiB  online     18.41  epoch     132.43 MiB/search  requests   6024  DB     22.42 GiB
+hotpotqa       bin1_t2500_denseon     storage   2454.52 GiB  online    102.68  epoch    3269.62 MiB/search  requests     14  DB   7161.87 GiB
+hotpotqa       bin2_t2500_denseon     storage     26.71 GiB  online     18.46  epoch     133.60 MiB/search  requests   6024  DB     24.29 GiB
+hotpotqa       tree_C1_denseon        storage     23.45 GiB  online      6.81  epoch      53.16 MiB/search  requests    456  DB     21.51 GiB
+hotpotqa       treecode_C1_denseon    storage     22.54 GiB  online      6.48  epoch      52.38 MiB/search  requests    244  DB     17.69 GiB
+hotpotqa       tree_C2_denseon        storage     23.45 GiB  online      7.47  epoch      55.19 MiB/search  requests    912  DB     21.51 GiB
+hotpotqa       treecode_C2_denseon    storage     22.54 GiB  online      6.77  epoch      53.12 MiB/search  requests    488  DB     17.69 GiB
+hotpotqa       tree_C3_denseon        storage     18.06 GiB  online     29.12  epoch     126.99 MiB/search  requests  13392  DB     24.13 GiB
+hotpotqa       treecode_C3_denseon    storage     17.04 GiB  online     12.96  epoch      89.68 MiB/search  requests   6824  DB     18.77 GiB
+hotpotqa       tree_C4_denseon        storage     14.40 GiB  online     19.59  epoch      99.46 MiB/search  requests  13152  DB     22.33 GiB
+hotpotqa       treecode_C4_denseon    storage     13.41 GiB  online     10.56  epoch      63.29 MiB/search  requests   6704  DB     17.69 GiB
+hotpotqa       tree_C5_denseon        storage     22.98 GiB  online     50.77  epoch     131.20 MiB/search  requests  27344  DB     20.23 GiB
+hotpotqa       treecode_C5_denseon    storage     22.19 GiB  online     31.14  epoch     109.54 MiB/search  requests  13800  DB     16.29 GiB
+hotpotqa       bin1_t250_minilm       storage     61.61 GiB  online      2.58  epoch      82.06 MiB/search  requests     14  DB    179.75 GiB
+hotpotqa       bin2_t250_minilm       storage      3.27 GiB  online      0.74  epoch       7.39 MiB/search  requests    774  DB      4.67 GiB
+hotpotqa       bin1_t1000_minilm      storage    246.41 GiB  online     10.31  epoch     328.24 MiB/search  requests     14  DB    718.98 GiB
+hotpotqa       bin2_t1000_minilm      storage      7.34 GiB  online      2.62  epoch      18.30 MiB/search  requests   3024  DB      7.47 GiB
+hotpotqa       bin1_t1500_minilm      storage    369.62 GiB  online     15.47  epoch     492.36 MiB/search  requests     14  DB   1078.47 GiB
+hotpotqa       bin2_t1500_minilm      storage      8.13 GiB  online      5.18  epoch      35.44 MiB/search  requests   6024  DB      9.33 GiB
+hotpotqa       bin1_t2000_minilm      storage    492.82 GiB  online     20.62  epoch     656.47 MiB/search  requests     14  DB   1437.96 GiB
+hotpotqa       bin2_t2000_minilm      storage      8.93 GiB  online      5.23  epoch      36.61 MiB/search  requests   6024  DB     11.19 GiB
+hotpotqa       bin1_t2500_minilm      storage    616.03 GiB  online     25.78  epoch     820.59 MiB/search  requests     14  DB   1797.45 GiB
+hotpotqa       bin2_t2500_minilm      storage      9.72 GiB  online      5.27  epoch      37.77 MiB/search  requests   6024  DB     13.06 GiB
+hotpotqa       tree_C1_minilm         storage      7.19 GiB  online      2.46  epoch      15.63 MiB/search  requests    456  DB     11.42 GiB
+hotpotqa       treecode_C1_minilm     storage      6.32 GiB  online      1.94  epoch      14.80 MiB/search  requests    244  DB      6.90 GiB
+hotpotqa       tree_C2_minilm         storage      7.19 GiB  online      3.26  epoch      17.84 MiB/search  requests    912  DB     11.42 GiB
+hotpotqa       treecode_C2_minilm     storage      6.32 GiB  online      2.17  epoch      15.60 MiB/search  requests    488  DB      6.90 GiB
+hotpotqa       tree_C3_minilm         storage      6.14 GiB  online     29.32  epoch      83.32 MiB/search  requests  13392  DB     14.69 GiB
+hotpotqa       treecode_C3_minilm     storage      4.99 GiB  online      9.74  epoch      42.20 MiB/search  requests   6824  DB      8.29 GiB
+hotpotqa       tree_C4_minilm         storage      5.00 GiB  online     20.96  epoch      71.71 MiB/search  requests  13152  DB     12.45 GiB
+hotpotqa       treecode_C4_minilm     storage      4.04 GiB  online      6.73  epoch      32.11 MiB/search  requests   6704  DB      6.90 GiB
+hotpotqa       tree_C5_minilm         storage      6.74 GiB  online     49.77  epoch      58.64 MiB/search  requests  27344  DB     10.14 GiB
+hotpotqa       treecode_C5_minilm     storage      5.87 GiB  online     26.44  epoch      34.94 MiB/search  requests  13800  DB      5.34 GiB
+hotpotqa       bin1_t250_denseon192   storage     61.61 GiB  online      2.58  epoch      82.06 MiB/search  requests     14  DB    179.75 GiB
+hotpotqa       bin2_t250_denseon192   storage      3.27 GiB  online      0.74  epoch       7.39 MiB/search  requests    774  DB      4.67 GiB
+hotpotqa       bin1_t1000_denseon192  storage    246.41 GiB  online     10.31  epoch     328.24 MiB/search  requests     14  DB    718.98 GiB
+hotpotqa       bin2_t1000_denseon192  storage      7.34 GiB  online      2.62  epoch      18.30 MiB/search  requests   3024  DB      7.47 GiB
+hotpotqa       bin1_t1500_denseon192  storage    369.62 GiB  online     15.47  epoch     492.36 MiB/search  requests     14  DB   1078.47 GiB
+hotpotqa       bin2_t1500_denseon192  storage      8.13 GiB  online      5.18  epoch      35.44 MiB/search  requests   6024  DB      9.33 GiB
+hotpotqa       bin1_t2000_denseon192  storage    492.82 GiB  online     20.62  epoch     656.47 MiB/search  requests     14  DB   1437.96 GiB
+hotpotqa       bin2_t2000_denseon192  storage      8.93 GiB  online      5.23  epoch      36.61 MiB/search  requests   6024  DB     11.19 GiB
+hotpotqa       bin1_t2500_denseon192  storage    616.03 GiB  online     25.78  epoch     820.59 MiB/search  requests     14  DB   1797.45 GiB
+hotpotqa       bin2_t2500_denseon192  storage      9.72 GiB  online      5.27  epoch      37.77 MiB/search  requests   6024  DB     13.06 GiB
+hotpotqa       tree_C1_denseon192     storage      7.10 GiB  online      2.31  epoch      15.46 MiB/search  requests    456  DB     10.28 GiB
+hotpotqa       treecode_C1_denseon192 storage      6.19 GiB  online      1.98  epoch      14.68 MiB/search  requests    244  DB      6.46 GiB
+hotpotqa       tree_C2_denseon192     storage      7.10 GiB  online      2.97  epoch      17.49 MiB/search  requests    912  DB     10.28 GiB
+hotpotqa       treecode_C2_denseon192 storage      6.19 GiB  online      2.27  epoch      15.42 MiB/search  requests    488  DB      6.46 GiB
+hotpotqa       tree_C3_denseon192     storage      5.93 GiB  online     24.62  epoch      77.64 MiB/search  requests  13392  DB     12.90 GiB
+hotpotqa       treecode_C3_denseon192 storage      4.91 GiB  online      8.46  epoch      40.33 MiB/search  requests   6824  DB      7.54 GiB
+hotpotqa       tree_C4_denseon192     storage      4.91 GiB  online     17.34  epoch      67.03 MiB/search  requests  13152  DB     11.10 GiB
+hotpotqa       treecode_C4_denseon192 storage      3.92 GiB  online      8.31  epoch      30.85 MiB/search  requests   6704  DB      6.46 GiB
+hotpotqa       tree_C5_denseon192     storage      6.63 GiB  online     41.77  epoch      55.80 MiB/search  requests  27344  DB      9.01 GiB
+hotpotqa       treecode_C5_denseon192 storage      5.84 GiB  online     22.14  epoch      34.13 MiB/search  requests  13800  DB      5.06 GiB
+msmarco        bin1_t250_denseon      storage    245.45 GiB  online     10.27  epoch     326.96 MiB/search  requests     14  DB    716.19 GiB
+msmarco        bin2_t250_denseon      storage     21.08 GiB  online      2.37  epoch      34.09 MiB/search  requests    774  DB     26.23 GiB
+msmarco        bin1_t1000_denseon     storage    981.81 GiB  online     41.08  epoch    1307.85 MiB/search  requests     14  DB   2864.75 GiB
+msmarco        bin2_t1000_denseon     storage     36.75 GiB  online      9.16  epoch      80.12 MiB/search  requests   3024  DB     29.02 GiB
+msmarco        bin1_t1500_denseon     storage   1472.71 GiB  online     61.61  epoch    1961.77 MiB/search  requests     14  DB   4297.12 GiB
+msmarco        bin2_t1500_denseon     storage     37.54 GiB  online     18.27  epoch     159.08 MiB/search  requests   6024  DB     30.88 GiB
+msmarco        bin1_t2000_denseon     storage   1963.62 GiB  online     82.15  epoch    2615.70 MiB/search  requests     14  DB   5729.50 GiB
+msmarco        bin2_t2000_denseon     storage     38.33 GiB  online     18.32  epoch     160.24 MiB/search  requests   6024  DB     32.75 GiB
+msmarco        bin1_t2500_denseon     storage   2454.52 GiB  online    102.68  epoch    3269.62 MiB/search  requests     14  DB   7161.87 GiB
+msmarco        bin2_t2500_denseon     storage     39.13 GiB  online     18.36  epoch     161.41 MiB/search  requests   6024  DB     34.61 GiB
+msmarco        tree_C1_denseon        storage     31.90 GiB  online      7.15  epoch      64.49 MiB/search  requests    472  DB     33.17 GiB
+msmarco        treecode_C1_denseon    storage     31.06 GiB  online      6.47  epoch      63.66 MiB/search  requests    252  DB     28.34 GiB
+msmarco        tree_C2_denseon        storage     31.90 GiB  online      8.17  epoch      66.70 MiB/search  requests    944  DB     33.17 GiB
+msmarco        treecode_C2_denseon    storage     31.06 GiB  online      6.75  epoch      64.42 MiB/search  requests    504  DB     28.34 GiB
+msmarco        tree_C3_denseon        storage     25.94 GiB  online     30.87  epoch     151.99 MiB/search  requests  13616  DB     37.64 GiB
+msmarco        treecode_C3_denseon    storage     24.87 GiB  online     16.84  epoch     107.53 MiB/search  requests   6936  DB     30.13 GiB
+msmarco        tree_C4_denseon        storage     16.38 GiB  online     28.73  epoch     115.64 MiB/search  requests  13216  DB     34.66 GiB
+msmarco        treecode_C4_denseon    storage     15.42 GiB  online     10.15  epoch      73.86 MiB/search  requests   6736  DB     28.34 GiB
+msmarco        tree_C5_denseon        storage     31.72 GiB  online     55.30  epoch     161.09 MiB/search  requests  28352  DB     33.94 GiB
+msmarco        treecode_C5_denseon    storage     30.67 GiB  online     42.45  epoch     134.35 MiB/search  requests  14304  DB     27.46 GiB
+msmarco        bin1_t250_minilm       storage     61.61 GiB  online      2.58  epoch      82.06 MiB/search  requests     14  DB    179.75 GiB
+msmarco        bin2_t250_minilm       storage      5.63 GiB  online      0.72  epoch       8.96 MiB/search  requests    774  DB      7.26 GiB
+msmarco        bin1_t1000_minilm      storage    246.41 GiB  online     10.31  epoch     328.24 MiB/search  requests     14  DB    718.98 GiB
+msmarco        bin2_t1000_minilm      storage     10.48 GiB  online      2.57  epoch      21.78 MiB/search  requests   3024  DB     10.05 GiB
+msmarco        bin1_t1500_minilm      storage    369.62 GiB  online     15.47  epoch     492.36 MiB/search  requests     14  DB   1078.47 GiB
+msmarco        bin2_t1500_minilm      storage     11.28 GiB  online      5.09  epoch      42.39 MiB/search  requests   6024  DB     11.91 GiB
+msmarco        bin1_t2000_minilm      storage    492.82 GiB  online     20.62  epoch     656.47 MiB/search  requests     14  DB   1437.96 GiB
+msmarco        bin2_t2000_minilm      storage     12.07 GiB  online      5.13  epoch      43.56 MiB/search  requests   6024  DB     13.77 GiB
+msmarco        bin1_t2500_minilm      storage    616.03 GiB  online     25.78  epoch     820.59 MiB/search  requests     14  DB   1797.45 GiB
+msmarco        bin2_t2500_minilm      storage     12.86 GiB  online      5.18  epoch      44.73 MiB/search  requests   6024  DB     15.64 GiB
+msmarco        tree_C1_minilm         storage      9.30 GiB  online      2.74  epoch      18.43 MiB/search  requests    472  DB     14.86 GiB
+msmarco        treecode_C1_minilm     storage      8.43 GiB  online      2.00  epoch      17.58 MiB/search  requests    252  DB      9.62 GiB
+msmarco        tree_C2_minilm         storage      9.30 GiB  online      3.84  epoch      20.73 MiB/search  requests    944  DB     14.86 GiB
+msmarco        treecode_C2_minilm     storage      8.43 GiB  online      2.30  epoch      18.37 MiB/search  requests    504  DB      9.62 GiB
+msmarco        tree_C3_minilm         storage      8.04 GiB  online     28.35  epoch      94.08 MiB/search  requests  13616  DB     19.69 GiB
+msmarco        treecode_C3_minilm     storage      6.99 GiB  online     13.17  epoch      47.87 MiB/search  requests   6936  DB     11.56 GiB
+msmarco        tree_C4_minilm         storage      5.52 GiB  online     28.63  epoch      78.00 MiB/search  requests  13216  DB     16.49 GiB
+msmarco        treecode_C4_minilm     storage      4.52 GiB  online      8.50  epoch      34.52 MiB/search  requests   6736  DB      9.62 GiB
+msmarco        tree_C5_minilm         storage      9.11 GiB  online     49.96  epoch      70.20 MiB/search  requests  28352  DB     15.69 GiB
+msmarco        treecode_C5_minilm     storage      8.02 GiB  online     36.05  epoch      42.47 MiB/search  requests  14304  DB      8.67 GiB
+msmarco        bin1_t250_denseon192   storage     61.61 GiB  online      2.58  epoch      82.06 MiB/search  requests     14  DB    179.75 GiB
+msmarco        bin2_t250_denseon192   storage      5.63 GiB  online      0.72  epoch       8.96 MiB/search  requests    774  DB      7.26 GiB
+msmarco        bin1_t1000_denseon192  storage    246.41 GiB  online     10.31  epoch     328.24 MiB/search  requests     14  DB    718.98 GiB
+msmarco        bin2_t1000_denseon192  storage     10.48 GiB  online      2.57  epoch      21.78 MiB/search  requests   3024  DB     10.05 GiB
+msmarco        bin1_t1500_denseon192  storage    369.62 GiB  online     15.47  epoch     492.36 MiB/search  requests     14  DB   1078.47 GiB
+msmarco        bin2_t1500_denseon192  storage     11.28 GiB  online      5.09  epoch      42.39 MiB/search  requests   6024  DB     11.91 GiB
+msmarco        bin1_t2000_denseon192  storage    492.82 GiB  online     20.62  epoch     656.47 MiB/search  requests     14  DB   1437.96 GiB
+msmarco        bin2_t2000_denseon192  storage     12.07 GiB  online      5.13  epoch      43.56 MiB/search  requests   6024  DB     13.77 GiB
+msmarco        bin1_t2500_denseon192  storage    616.03 GiB  online     25.78  epoch     820.59 MiB/search  requests     14  DB   1797.45 GiB
+msmarco        bin2_t2500_denseon192  storage     12.86 GiB  online      5.18  epoch      44.73 MiB/search  requests   6024  DB     15.64 GiB
+msmarco        tree_C1_denseon192     storage      9.22 GiB  online      2.65  epoch      18.34 MiB/search  requests    472  DB     14.20 GiB
+msmarco        treecode_C1_denseon192 storage      8.39 GiB  online      1.97  epoch      17.51 MiB/search  requests    252  DB      9.37 GiB
+msmarco        tree_C2_denseon192     storage      9.22 GiB  online      3.67  epoch      20.56 MiB/search  requests    944  DB     14.20 GiB
+msmarco        treecode_C2_denseon192 storage      8.39 GiB  online      2.25  epoch      18.27 MiB/search  requests    504  DB      9.37 GiB
+msmarco        tree_C3_denseon192     storage      8.01 GiB  online     26.37  epoch      91.37 MiB/search  requests  13616  DB     18.66 GiB
+msmarco        treecode_C3_denseon192 storage      6.94 GiB  online     12.34  epoch      46.91 MiB/search  requests   6936  DB     11.15 GiB
+msmarco        tree_C4_denseon192     storage      5.44 GiB  online     26.48  epoch      75.63 MiB/search  requests  13216  DB     15.69 GiB
+msmarco        treecode_C4_denseon192 storage      4.48 GiB  online      7.90  epoch      33.84 MiB/search  requests   6736  DB      9.37 GiB
+msmarco        tree_C5_denseon192     storage      9.04 GiB  online     46.30  epoch      68.80 MiB/search  requests  28352  DB     14.97 GiB
+msmarco        treecode_C5_denseon192 storage      8.00 GiB  online     33.45  epoch      42.05 MiB/search  requests  14304  DB      8.49 GiB
+fever          bin1_t250_denseon      storage    245.45 GiB  online     10.27  epoch     326.96 MiB/search  requests     14  DB    716.19 GiB
+fever          bin2_t250_denseon      storage     12.29 GiB  online      2.40  epoch      28.18 MiB/search  requests    774  DB     16.43 GiB
+fever          bin1_t1000_denseon     storage    981.81 GiB  online     41.08  epoch    1307.85 MiB/search  requests     14  DB   2864.75 GiB
+fever          bin2_t1000_denseon     storage     26.40 GiB  online      9.25  epoch      66.84 MiB/search  requests   3024  DB     19.22 GiB
+fever          bin1_t1500_denseon     storage   1472.71 GiB  online     61.61  epoch    1961.77 MiB/search  requests     14  DB   4297.12 GiB
+fever          bin2_t1500_denseon     storage     27.19 GiB  online     18.46  epoch     132.51 MiB/search  requests   6024  DB     21.08 GiB
+fever          bin1_t2000_denseon     storage   1963.62 GiB  online     82.15  epoch    2615.70 MiB/search  requests     14  DB   5729.50 GiB
+fever          bin2_t2000_denseon     storage     27.99 GiB  online     18.50  epoch     133.68 MiB/search  requests   6024  DB     22.95 GiB
+fever          bin1_t2500_denseon     storage   2454.52 GiB  online    102.68  epoch    3269.62 MiB/search  requests     14  DB   7161.87 GiB
+fever          bin2_t2500_denseon     storage     28.78 GiB  online     18.55  epoch     134.85 MiB/search  requests   6024  DB     24.81 GiB
+fever          tree_C1_denseon        storage     25.91 GiB  online      7.17  epoch      54.37 MiB/search  requests    460  DB     25.02 GiB
+fever          treecode_C1_denseon    storage     24.77 GiB  online      6.54  epoch      53.45 MiB/search  requests    246  DB     19.38 GiB
+fever          tree_C2_denseon        storage     25.91 GiB  online      8.18  epoch      56.76 MiB/search  requests    920  DB     25.02 GiB
+fever          treecode_C2_denseon    storage     24.77 GiB  online      6.83  epoch      54.32 MiB/search  requests    492  DB     19.38 GiB
+fever          tree_C3_denseon        storage     19.49 GiB  online     30.75  epoch     139.60 MiB/search  requests  13408  DB     29.32 GiB
+fever          treecode_C3_denseon    storage     18.28 GiB  online     16.85  epoch      94.66 MiB/search  requests   6832  DB     21.11 GiB
+fever          tree_C4_denseon        storage     15.48 GiB  online     28.58  epoch     110.05 MiB/search  requests  13168  DB     26.38 GiB
+fever          treecode_C4_denseon    storage     14.23 GiB  online     10.53  epoch      67.01 MiB/search  requests   6712  DB     19.38 GiB
+fever          tree_C5_denseon        storage     25.47 GiB  online     53.75  epoch     139.60 MiB/search  requests  27408  DB     24.00 GiB
+fever          treecode_C5_denseon    storage     24.34 GiB  online     42.05  epoch     113.06 MiB/search  requests  13832  DB     17.62 GiB
+fever          bin1_t250_minilm       storage     61.61 GiB  online      2.58  epoch      82.06 MiB/search  requests     14  DB    179.75 GiB
+fever          bin2_t250_minilm       storage      3.40 GiB  online      0.75  epoch       7.48 MiB/search  requests    774  DB      4.81 GiB
+fever          bin1_t1000_minilm      storage    246.41 GiB  online     10.31  epoch     328.24 MiB/search  requests     14  DB    718.98 GiB
+fever          bin2_t1000_minilm      storage      7.86 GiB  online      2.66  epoch      18.46 MiB/search  requests   3024  DB      7.60 GiB
+fever          bin1_t1500_minilm      storage    369.62 GiB  online     15.47  epoch     492.36 MiB/search  requests     14  DB   1078.47 GiB
+fever          bin2_t1500_minilm      storage      8.65 GiB  online      5.27  epoch      35.75 MiB/search  requests   6024  DB      9.46 GiB
+fever          bin1_t2000_minilm      storage    492.82 GiB  online     20.62  epoch     656.47 MiB/search  requests     14  DB   1437.96 GiB
+fever          bin2_t2000_minilm      storage      9.45 GiB  online      5.32  epoch      36.92 MiB/search  requests   6024  DB     11.32 GiB
+fever          bin1_t2500_minilm      storage    616.03 GiB  online     25.78  epoch     820.59 MiB/search  requests     14  DB   1797.45 GiB
+fever          bin2_t2500_minilm      storage     10.24 GiB  online      5.36  epoch      38.09 MiB/search  requests   6024  DB     13.19 GiB
+fever          tree_C1_minilm         storage      8.10 GiB  online      2.88  epoch      16.31 MiB/search  requests    460  DB     15.08 GiB
+fever          treecode_C1_minilm     storage      6.92 GiB  online      2.12  epoch      15.34 MiB/search  requests    246  DB      8.41 GiB
+fever          tree_C2_minilm         storage      8.10 GiB  online      4.11  epoch      18.90 MiB/search  requests    920  DB     15.08 GiB
+fever          treecode_C2_minilm     storage      6.92 GiB  online      2.46  epoch      16.26 MiB/search  requests    492  DB      8.41 GiB
+fever          tree_C3_minilm         storage      7.08 GiB  online     24.33  epoch      96.09 MiB/search  requests  13408  DB     20.30 GiB
+fever          treecode_C3_minilm     storage      5.50 GiB  online     14.25  epoch      46.85 MiB/search  requests   6832  DB     10.57 GiB
+fever          tree_C4_minilm         storage      5.59 GiB  online     31.61  epoch      82.69 MiB/search  requests  13168  DB     16.74 GiB
+fever          treecode_C4_minilm     storage      4.29 GiB  online      9.63  epoch      35.66 MiB/search  requests   6712  DB      8.41 GiB
+fever          tree_C5_minilm         storage      7.67 GiB  online     53.59  epoch      66.25 MiB/search  requests  27408  DB     14.03 GiB
+fever          treecode_C5_minilm     storage      6.46 GiB  online     39.21  epoch      37.45 MiB/search  requests  13832  DB      6.41 GiB
+fever          bin1_t250_denseon192   storage     61.61 GiB  online      2.58  epoch      82.06 MiB/search  requests     14  DB    179.75 GiB
+fever          bin2_t250_denseon192   storage      3.40 GiB  online      0.75  epoch       7.48 MiB/search  requests    774  DB      4.81 GiB
+fever          bin1_t1000_denseon192  storage    246.41 GiB  online     10.31  epoch     328.24 MiB/search  requests     14  DB    718.98 GiB
+fever          bin2_t1000_denseon192  storage      7.86 GiB  online      2.66  epoch      18.46 MiB/search  requests   3024  DB      7.60 GiB
+fever          bin1_t1500_denseon192  storage    369.62 GiB  online     15.47  epoch     492.36 MiB/search  requests     14  DB   1078.47 GiB
+fever          bin2_t1500_denseon192  storage      8.65 GiB  online      5.27  epoch      35.75 MiB/search  requests   6024  DB      9.46 GiB
+fever          bin1_t2000_denseon192  storage    492.82 GiB  online     20.62  epoch     656.47 MiB/search  requests     14  DB   1437.96 GiB
+fever          bin2_t2000_denseon192  storage      9.45 GiB  online      5.32  epoch      36.92 MiB/search  requests   6024  DB     11.32 GiB
+fever          bin1_t2500_denseon192  storage    616.03 GiB  online     25.78  epoch     820.59 MiB/search  requests     14  DB   1797.45 GiB
+fever          bin2_t2500_denseon192  storage     10.24 GiB  online      5.36  epoch      38.09 MiB/search  requests   6024  DB     13.19 GiB
+fever          tree_C1_denseon192     storage      7.98 GiB  online      2.67  epoch      16.10 MiB/search  requests    460  DB     13.40 GiB
+fever          treecode_C1_denseon192 storage      6.84 GiB  online      2.04  epoch      15.18 MiB/search  requests    246  DB      7.76 GiB
+fever          tree_C2_denseon192     storage      7.98 GiB  online      3.68  epoch      18.49 MiB/search  requests    920  DB     13.40 GiB
+fever          treecode_C2_denseon192 storage      6.84 GiB  online      2.33  epoch      16.05 MiB/search  requests    492  DB      7.76 GiB
+fever          tree_C3_denseon192     storage      6.57 GiB  online     26.25  epoch      89.59 MiB/search  requests  13408  DB     17.70 GiB
+fever          treecode_C3_denseon192 storage      5.36 GiB  online     12.35  epoch      44.66 MiB/search  requests   6832  DB      9.49 GiB
+fever          tree_C4_denseon192     storage      5.46 GiB  online     26.33  epoch      77.17 MiB/search  requests  13168  DB     14.76 GiB
+fever          treecode_C4_denseon192 storage      4.21 GiB  online      8.28  epoch      34.13 MiB/search  requests   6712  DB      7.76 GiB
+fever          tree_C5_denseon192     storage      7.54 GiB  online     44.75  epoch      63.06 MiB/search  requests  27408  DB     12.38 GiB
+fever          treecode_C5_denseon192 storage      6.41 GiB  online     33.05  epoch      36.52 MiB/search  requests  13832  DB      6.00 GiB
+climate-fever  bin1_t250_denseon      storage    245.45 GiB  online     10.27  epoch     326.96 MiB/search  requests     14  DB    716.19 GiB
+climate-fever  bin2_t250_denseon      storage     12.29 GiB  online      2.40  epoch      28.18 MiB/search  requests    774  DB     16.43 GiB
+climate-fever  bin1_t1000_denseon     storage    981.81 GiB  online     41.08  epoch    1307.85 MiB/search  requests     14  DB   2864.75 GiB
+climate-fever  bin2_t1000_denseon     storage     26.40 GiB  online      9.25  epoch      66.84 MiB/search  requests   3024  DB     19.22 GiB
+climate-fever  bin1_t1500_denseon     storage   1472.71 GiB  online     61.61  epoch    1961.77 MiB/search  requests     14  DB   4297.12 GiB
+climate-fever  bin2_t1500_denseon     storage     27.19 GiB  online     18.46  epoch     132.52 MiB/search  requests   6024  DB     21.08 GiB
+climate-fever  bin1_t2000_denseon     storage   1963.62 GiB  online     82.15  epoch    2615.70 MiB/search  requests     14  DB   5729.50 GiB
+climate-fever  bin2_t2000_denseon     storage     27.99 GiB  online     18.50  epoch     133.68 MiB/search  requests   6024  DB     22.95 GiB
+climate-fever  bin1_t2500_denseon     storage   2454.52 GiB  online    102.68  epoch    3269.62 MiB/search  requests     14  DB   7161.87 GiB
+climate-fever  bin2_t2500_denseon     storage     28.78 GiB  online     18.55  epoch     134.85 MiB/search  requests   6024  DB     24.81 GiB
+climate-fever  tree_C1_denseon        storage     25.84 GiB  online      7.17  epoch      54.37 MiB/search  requests    460  DB     25.03 GiB
+climate-fever  treecode_C1_denseon    storage     24.77 GiB  online      6.54  epoch      53.45 MiB/search  requests    246  DB     19.38 GiB
+climate-fever  tree_C2_denseon        storage     25.84 GiB  online      8.19  epoch      56.76 MiB/search  requests    920  DB     25.03 GiB
+climate-fever  treecode_C2_denseon    storage     24.77 GiB  online      6.83  epoch      54.32 MiB/search  requests    492  DB     19.38 GiB
+climate-fever  tree_C3_denseon        storage     19.49 GiB  online     30.75  epoch     139.61 MiB/search  requests  13408  DB     29.33 GiB
+climate-fever  treecode_C3_denseon    storage     18.28 GiB  online     16.85  epoch      94.67 MiB/search  requests   6832  DB     21.12 GiB
+climate-fever  tree_C4_denseon        storage     15.41 GiB  online     28.58  epoch     110.06 MiB/search  requests  13168  DB     26.39 GiB
+climate-fever  treecode_C4_denseon    storage     14.23 GiB  online     10.53  epoch      67.02 MiB/search  requests   6712  DB     19.38 GiB
+climate-fever  tree_C5_denseon        storage     25.47 GiB  online     53.75  epoch     139.61 MiB/search  requests  27408  DB     24.01 GiB
+climate-fever  treecode_C5_denseon    storage     24.34 GiB  online     42.05  epoch     113.06 MiB/search  requests  13832  DB     17.62 GiB
+climate-fever  bin1_t250_minilm       storage     61.61 GiB  online      2.58  epoch      82.06 MiB/search  requests     14  DB    179.75 GiB
+climate-fever  bin2_t250_minilm       storage      3.40 GiB  online      0.75  epoch       7.48 MiB/search  requests    774  DB      4.81 GiB
+climate-fever  bin1_t1000_minilm      storage    246.41 GiB  online     10.31  epoch     328.24 MiB/search  requests     14  DB    718.98 GiB
+climate-fever  bin2_t1000_minilm      storage      7.86 GiB  online      2.66  epoch      18.46 MiB/search  requests   3024  DB      7.60 GiB
+climate-fever  bin1_t1500_minilm      storage    369.62 GiB  online     15.47  epoch     492.36 MiB/search  requests     14  DB   1078.47 GiB
+climate-fever  bin2_t1500_minilm      storage      8.65 GiB  online      5.27  epoch      35.75 MiB/search  requests   6024  DB      9.46 GiB
+climate-fever  bin1_t2000_minilm      storage    492.82 GiB  online     20.62  epoch     656.47 MiB/search  requests     14  DB   1437.96 GiB
+climate-fever  bin2_t2000_minilm      storage      9.45 GiB  online      5.32  epoch      36.92 MiB/search  requests   6024  DB     11.32 GiB
+climate-fever  bin1_t2500_minilm      storage    616.03 GiB  online     25.78  epoch     820.59 MiB/search  requests     14  DB   1797.45 GiB
+climate-fever  bin2_t2500_minilm      storage     10.24 GiB  online      5.36  epoch      38.09 MiB/search  requests   6024  DB     13.19 GiB
+climate-fever  tree_C1_minilm         storage      8.10 GiB  online      2.88  epoch      16.31 MiB/search  requests    460  DB     15.08 GiB
+climate-fever  treecode_C1_minilm     storage      6.92 GiB  online      2.12  epoch      15.34 MiB/search  requests    246  DB      8.41 GiB
+climate-fever  tree_C2_minilm         storage      8.10 GiB  online      4.11  epoch      18.90 MiB/search  requests    920  DB     15.08 GiB
+climate-fever  treecode_C2_minilm     storage      6.92 GiB  online      2.46  epoch      16.26 MiB/search  requests    492  DB      8.41 GiB
+climate-fever  tree_C3_minilm         storage      7.08 GiB  online     24.33  epoch      96.08 MiB/search  requests  13408  DB     20.29 GiB
+climate-fever  treecode_C3_minilm     storage      5.50 GiB  online     14.25  epoch      46.85 MiB/search  requests   6832  DB     10.56 GiB
+climate-fever  tree_C4_minilm         storage      5.59 GiB  online     31.61  epoch      82.71 MiB/search  requests  13168  DB     16.75 GiB
+climate-fever  treecode_C4_minilm     storage      4.29 GiB  online      9.63  epoch      35.67 MiB/search  requests   6712  DB      8.41 GiB
+climate-fever  tree_C5_minilm         storage      7.67 GiB  online     53.59  epoch      66.25 MiB/search  requests  27408  DB     14.03 GiB
+climate-fever  treecode_C5_minilm     storage      6.46 GiB  online     39.21  epoch      37.45 MiB/search  requests  13832  DB      6.41 GiB
+climate-fever  bin1_t250_denseon192   storage     61.61 GiB  online      2.58  epoch      82.06 MiB/search  requests     14  DB    179.75 GiB
+climate-fever  bin2_t250_denseon192   storage      3.40 GiB  online      0.75  epoch       7.48 MiB/search  requests    774  DB      4.81 GiB
+climate-fever  bin1_t1000_denseon192  storage    246.41 GiB  online     10.31  epoch     328.24 MiB/search  requests     14  DB    718.98 GiB
+climate-fever  bin2_t1000_denseon192  storage      7.86 GiB  online      2.66  epoch      18.46 MiB/search  requests   3024  DB      7.60 GiB
+climate-fever  bin1_t1500_denseon192  storage    369.62 GiB  online     15.47  epoch     492.36 MiB/search  requests     14  DB   1078.47 GiB
+climate-fever  bin2_t1500_denseon192  storage      8.65 GiB  online      5.27  epoch      35.75 MiB/search  requests   6024  DB      9.46 GiB
+climate-fever  bin1_t2000_denseon192  storage    492.82 GiB  online     20.62  epoch     656.47 MiB/search  requests     14  DB   1437.96 GiB
+climate-fever  bin2_t2000_denseon192  storage      9.45 GiB  online      5.32  epoch      36.92 MiB/search  requests   6024  DB     11.32 GiB
+climate-fever  bin1_t2500_denseon192  storage    616.03 GiB  online     25.78  epoch     820.59 MiB/search  requests     14  DB   1797.45 GiB
+climate-fever  bin2_t2500_denseon192  storage     10.24 GiB  online      5.36  epoch      38.09 MiB/search  requests   6024  DB     13.19 GiB
+climate-fever  tree_C1_denseon192     storage      7.91 GiB  online      2.67  epoch      16.10 MiB/search  requests    460  DB     13.41 GiB
+climate-fever  treecode_C1_denseon192 storage      6.84 GiB  online      2.04  epoch      15.19 MiB/search  requests    246  DB      7.76 GiB
+climate-fever  tree_C2_denseon192     storage      7.91 GiB  online      3.69  epoch      18.49 MiB/search  requests    920  DB     13.41 GiB
+climate-fever  treecode_C2_denseon192 storage      6.84 GiB  online      2.33  epoch      16.05 MiB/search  requests    492  DB      7.76 GiB
+climate-fever  tree_C3_denseon192     storage      6.57 GiB  online     26.25  epoch      89.61 MiB/search  requests  13408  DB     17.70 GiB
+climate-fever  treecode_C3_denseon192 storage      5.36 GiB  online     12.35  epoch      44.66 MiB/search  requests   6832  DB      9.49 GiB
+climate-fever  tree_C4_denseon192     storage      5.39 GiB  online     26.33  epoch      77.19 MiB/search  requests  13168  DB     14.77 GiB
+climate-fever  treecode_C4_denseon192 storage      4.21 GiB  online      8.28  epoch      34.14 MiB/search  requests   6712  DB      7.76 GiB
+climate-fever  tree_C5_denseon192     storage      7.54 GiB  online     44.75  epoch      63.07 MiB/search  requests  27408  DB     12.38 GiB
+climate-fever  treecode_C5_denseon192 storage      6.41 GiB  online     33.05  epoch      36.52 MiB/search  requests  13832  DB      6.00 GiB
+dbpedia        bin1_t250_denseon      storage    245.45 GiB  online     10.27  epoch     326.96 MiB/search  requests     14  DB    716.19 GiB
+dbpedia        bin2_t250_denseon      storage     11.26 GiB  online      2.38  epoch      26.55 MiB/search  requests    774  DB     14.19 GiB
+dbpedia        bin1_t1000_denseon     storage    981.81 GiB  online     41.08  epoch    1307.85 MiB/search  requests     14  DB   2864.75 GiB
+dbpedia        bin2_t1000_denseon     storage     24.33 GiB  online      9.21  epoch      63.24 MiB/search  requests   3024  DB     16.99 GiB
+dbpedia        bin1_t1500_denseon     storage   1472.71 GiB  online     61.61  epoch    1961.77 MiB/search  requests     14  DB   4297.12 GiB
+dbpedia        bin2_t1500_denseon     storage     25.13 GiB  online     18.36  epoch     125.31 MiB/search  requests   6024  DB     18.85 GiB
+dbpedia        bin1_t2000_denseon     storage   1963.62 GiB  online     82.15  epoch    2615.70 MiB/search  requests     14  DB   5729.50 GiB
+dbpedia        bin2_t2000_denseon     storage     25.92 GiB  online     18.41  epoch     126.48 MiB/search  requests   6024  DB     20.71 GiB
+dbpedia        bin1_t2500_denseon     storage   2454.52 GiB  online    102.68  epoch    3269.62 MiB/search  requests     14  DB   7161.87 GiB
+dbpedia        bin2_t2500_denseon     storage     26.71 GiB  online     18.46  epoch     127.64 MiB/search  requests   6024  DB     22.58 GiB
+dbpedia        tree_C1_denseon        storage     23.42 GiB  online      6.79  epoch      50.85 MiB/search  requests    456  DB     19.59 GiB
+dbpedia        treecode_C1_denseon    storage     22.53 GiB  online      6.47  epoch      50.07 MiB/search  requests    244  DB     15.89 GiB
+dbpedia        tree_C2_denseon        storage     23.42 GiB  online      7.43  epoch      52.84 MiB/search  requests    912  DB     19.59 GiB
+dbpedia        treecode_C2_denseon    storage     22.53 GiB  online      6.75  epoch      50.81 MiB/search  requests    488  DB     15.89 GiB
+dbpedia        tree_C3_denseon        storage     16.96 GiB  online     28.32  epoch     122.91 MiB/search  requests  13360  DB     22.11 GiB
+dbpedia        treecode_C3_denseon    storage     16.06 GiB  online     12.75  epoch      86.25 MiB/search  requests   6808  DB     16.93 GiB
+dbpedia        tree_C4_denseon        storage     13.67 GiB  online     19.10  epoch      96.41 MiB/search  requests  13152  DB     20.38 GiB
+dbpedia        treecode_C4_denseon    storage     12.69 GiB  online     10.36  epoch      60.99 MiB/search  requests   6704  DB     15.89 GiB
+dbpedia        tree_C5_denseon        storage     22.95 GiB  online     49.33  epoch     126.09 MiB/search  requests  27184  DB     18.35 GiB
+dbpedia        treecode_C5_denseon    storage     22.18 GiB  online     30.55  epoch     104.85 MiB/search  requests  13720  DB     14.53 GiB
+dbpedia        bin1_t250_minilm       storage     61.61 GiB  online      2.58  epoch      82.06 MiB/search  requests     14  DB    179.75 GiB
+dbpedia        bin2_t250_minilm       storage      3.14 GiB  online      0.73  epoch       7.08 MiB/search  requests    774  DB      4.25 GiB
+dbpedia        bin1_t1000_minilm      storage    246.41 GiB  online     10.31  epoch     328.24 MiB/search  requests     14  DB    718.98 GiB
+dbpedia        bin2_t1000_minilm      storage      7.34 GiB  online      2.62  epoch      17.56 MiB/search  requests   3024  DB      7.04 GiB
+dbpedia        bin1_t1500_minilm      storage    369.62 GiB  online     15.47  epoch     492.36 MiB/search  requests     14  DB   1078.47 GiB
+dbpedia        bin2_t1500_minilm      storage      8.13 GiB  online      5.18  epoch      33.95 MiB/search  requests   6024  DB      8.90 GiB
+dbpedia        bin1_t2000_minilm      storage    492.82 GiB  online     20.62  epoch     656.47 MiB/search  requests     14  DB   1437.96 GiB
+dbpedia        bin2_t2000_minilm      storage      8.93 GiB  online      5.23  epoch      35.12 MiB/search  requests   6024  DB     10.77 GiB
+dbpedia        bin1_t2500_minilm      storage    616.03 GiB  online     25.78  epoch     820.59 MiB/search  requests     14  DB   1797.45 GiB
+dbpedia        bin2_t2500_minilm      storage      9.72 GiB  online      5.27  epoch      36.29 MiB/search  requests   6024  DB     12.63 GiB
+dbpedia        tree_C1_minilm         storage      7.21 GiB  online      2.43  epoch      15.02 MiB/search  requests    456  DB     10.70 GiB
+dbpedia        treecode_C1_minilm     storage      6.25 GiB  online      2.04  epoch      14.20 MiB/search  requests    244  DB      6.36 GiB
+dbpedia        tree_C2_minilm         storage      7.21 GiB  online      3.19  epoch      17.18 MiB/search  requests    912  DB     10.70 GiB
+dbpedia        treecode_C2_minilm     storage      6.25 GiB  online      2.39  epoch      14.98 MiB/search  requests    488  DB      6.36 GiB
+dbpedia        tree_C3_minilm         storage      5.83 GiB  online     28.24  epoch      81.20 MiB/search  requests  13360  DB     13.81 GiB
+dbpedia        treecode_C3_minilm     storage      4.70 GiB  online      9.48  epoch      40.96 MiB/search  requests   6808  DB      7.67 GiB
+dbpedia        tree_C4_minilm         storage      4.85 GiB  online     20.08  epoch      69.94 MiB/search  requests  13152  DB     11.68 GiB
+dbpedia        treecode_C4_minilm     storage      3.79 GiB  online      9.55  epoch      31.27 MiB/search  requests   6704  DB      6.36 GiB
+dbpedia        tree_C5_minilm         storage      6.71 GiB  online     47.61  epoch      56.75 MiB/search  requests  27184  DB      9.44 GiB
+dbpedia        treecode_C5_minilm     storage      5.86 GiB  online     25.32  epoch      33.61 MiB/search  requests  13720  DB      4.85 GiB
+dbpedia        bin1_t250_denseon192   storage     61.61 GiB  online      2.58  epoch      82.06 MiB/search  requests     14  DB    179.75 GiB
+dbpedia        bin2_t250_denseon192   storage      3.14 GiB  online      0.73  epoch       7.08 MiB/search  requests    774  DB      4.25 GiB
+dbpedia        bin1_t1000_denseon192  storage    246.41 GiB  online     10.31  epoch     328.24 MiB/search  requests     14  DB    718.98 GiB
+dbpedia        bin2_t1000_denseon192  storage      7.34 GiB  online      2.62  epoch      17.56 MiB/search  requests   3024  DB      7.04 GiB
+dbpedia        bin1_t1500_denseon192  storage    369.62 GiB  online     15.47  epoch     492.36 MiB/search  requests     14  DB   1078.47 GiB
+dbpedia        bin2_t1500_denseon192  storage      8.13 GiB  online      5.18  epoch      33.95 MiB/search  requests   6024  DB      8.90 GiB
+dbpedia        bin1_t2000_denseon192  storage    492.82 GiB  online     20.62  epoch     656.47 MiB/search  requests     14  DB   1437.96 GiB
+dbpedia        bin2_t2000_denseon192  storage      8.93 GiB  online      5.23  epoch      35.12 MiB/search  requests   6024  DB     10.77 GiB
+dbpedia        bin1_t2500_denseon192  storage    616.03 GiB  online     25.78  epoch     820.59 MiB/search  requests     14  DB   1797.45 GiB
+dbpedia        bin2_t2500_denseon192  storage      9.72 GiB  online      5.27  epoch      36.29 MiB/search  requests   6024  DB     12.63 GiB
+dbpedia        tree_C1_denseon192     storage      7.07 GiB  online      2.29  epoch      14.85 MiB/search  requests    456  DB      9.64 GiB
+dbpedia        treecode_C1_denseon192 storage      6.18 GiB  online      1.97  epoch      14.08 MiB/search  requests    244  DB      5.94 GiB
+dbpedia        tree_C2_denseon192     storage      7.07 GiB  online      2.93  epoch      16.85 MiB/search  requests    912  DB      9.64 GiB
+dbpedia        treecode_C2_denseon192 storage      6.18 GiB  online      2.25  epoch      14.82 MiB/search  requests    488  DB      5.94 GiB
+dbpedia        tree_C3_denseon192     storage      5.62 GiB  online     23.82  epoch      75.86 MiB/search  requests  13360  DB     12.16 GiB
+dbpedia        treecode_C3_denseon192 storage      4.72 GiB  online      8.25  epoch      39.20 MiB/search  requests   6808  DB      6.98 GiB
+dbpedia        tree_C4_denseon192     storage      4.71 GiB  online     16.85  epoch      65.49 MiB/search  requests  13152  DB     10.44 GiB
+dbpedia        treecode_C4_denseon192 storage      3.73 GiB  online      8.11  epoch      30.07 MiB/search  requests   6704  DB      5.94 GiB
+dbpedia        tree_C5_denseon192     storage      6.60 GiB  online     40.33  epoch      54.11 MiB/search  requests  27184  DB      8.40 GiB
+dbpedia        treecode_C5_denseon192 storage      5.83 GiB  online     21.55  epoch      32.86 MiB/search  requests  13720  DB      4.59 GiB
+
+### nq
+
+| system | nDCG@10 +150M | online | Pre. | epoch | MiB/search | client state GiB |
+|---|---|---|---|---|---|---|
+| COURIER SAQ2 | 65.73 | 196.31 | 22.50 | 0.00 | 218.81 | 0.04 |
+| Download 2-bit index | 69.16 | 15.56 | 4.50 | 0.00 | 20.06 | 0.61 |
+| PACMANN 768 + CE | 60.32 | 128.53 | 4.50 | 199.43 | 332.46 | 1.85 |
+| PACMANN PCA-192 + CE | 58.07 | 61.03 | 4.50 | 55.84 | 121.37 | 0.52 |
+| Tiptoe + CE | 33.56 | 16.18 | 44.66 | 0.00 | 60.85 | 0.00 |
+| PILLAR-Bin 1-round t=250 DenseOn (beta3 | all terms) | 21.43 / 45.00 | 25.84 | 4.50 | 326.96 | 357.30 | 245.45 |
+| PILLAR-Bin 2-round t=250 DenseOn (beta3 | all terms) | 21.43 / 45.00 | 17.87 | 4.50 | 21.53 | 43.90 | 9.96 |
+| PILLAR-Bin 1-round t=2500 DenseOn (beta3 | all terms) | 40.26 / 63.98 | 118.24 | 4.50 | 3269.62 | 3392.36 | 2454.52 |
+| PILLAR-Bin 2-round t=2500 DenseOn (beta3 | all terms) | 40.26 / 63.98 | 33.74 | 4.50 | 105.27 | 143.52 | 20.52 |
+| PILLAR-Tree C1 DenseOn (q* | all terms) | 6.36 / 46.97 | 22.31 | 4.50 | 41.31 | 68.12 | 15.22 |
+| PILLAR-Tree C2 DenseOn (q* | all terms) | 32.06 / 49.90 | 22.95 | 4.50 | 42.97 | 70.43 | 15.22 |
+| PILLAR-Tree C3 DenseOn (q* | all terms) | 60.88 / 60.93 | 41.56 | 4.50 | 103.34 | 149.40 | 13.42 |
+| PILLAR-Tree C4 DenseOn (q* | all terms) | 61.57 / 62.02 | 33.61 | 4.50 | 73.70 | 111.80 | 9.86 |
+| PILLAR-Tree C5 DenseOn (q* | all terms) | 61.95 / 62.19 | 60.71 | 4.50 | 105.00 | 170.20 | 15.03 |
+| PILLAR-Bin 1-round t=250 MiniLM (beta3 | all terms) | 20.66 / 43.21 | 18.15 | 4.50 | 82.06 | 104.71 | 61.61 |
+| PILLAR-Bin 2-round t=250 MiniLM (beta3 | all terms) | 20.66 / 43.21 | 16.22 | 4.50 | 5.82 | 26.54 | 2.82 |
+| PILLAR-Bin 1-round t=2500 MiniLM (beta3 | all terms) | 37.40 / 57.71 | 41.34 | 4.50 | 820.59 | 866.43 | 616.03 |
+| PILLAR-Bin 2-round t=2500 MiniLM (beta3 | all terms) | 37.40 / 57.71 | 20.56 | 4.50 | 30.69 | 55.75 | 8.16 |
+| PILLAR-Tree C1 MiniLM (q* | all terms) | 6.11 / 42.97 | 17.74 | 4.50 | 12.06 | 34.31 | 4.80 |
+| PILLAR-Tree C2 MiniLM (q* | all terms) | 30.29 / 45.48 | 18.32 | 4.50 | 13.79 | 36.61 | 4.80 |
+| PILLAR-Tree C3 MiniLM (q* | all terms) | 57.13 / 57.20 | 38.56 | 4.50 | 67.28 | 110.34 | 4.55 |
+| PILLAR-Tree C4 MiniLM (q* | all terms) | 56.94 / 57.22 | 30.17 | 4.50 | 50.36 | 85.03 | 3.53 |
+| PILLAR-Tree C5 MiniLM (q* | all terms) | 55.95 / 56.01 | 52.21 | 4.50 | 47.44 | 104.14 | 4.53 |
+
+### hotpotqa
+
+| system | nDCG@10 +150M | online | Pre. | epoch | MiB/search | client state GiB |
+|---|---|---|---|---|---|---|
+| COURIER SAQ2 | 77.27 | 335.06 | 22.50 | 0.00 | 357.56 | 0.07 |
+| Download 2-bit index | 81.82 | 21.56 | 4.50 | 0.00 | 26.06 | 1.19 |
+| PACMANN 768 + CE | 55.00 | 134.06 | 4.50 | 263.91 | 402.47 | 2.77 |
+| PACMANN PCA-192 + CE | 49.91 | 66.56 | 4.50 | 73.89 | 144.96 | 0.78 |
+| Tiptoe + CE | 27.92 | 22.27 | 44.66 | 0.00 | 66.93 | 0.00 |
+| PILLAR-Bin 1-round t=250 DenseOn (beta3 | all terms) | 18.87 / 57.59 | 31.84 | 4.50 | 326.96 | 363.30 | 245.45 |
+| PILLAR-Bin 2-round t=250 DenseOn (beta3 | all terms) | 18.87 / 57.59 | 23.95 | 4.50 | 27.82 | 56.27 | 11.77 |
+| PILLAR-Bin 1-round t=2500 DenseOn (beta3 | all terms) | 34.03 / 78.85 | 124.24 | 4.50 | 3269.62 | 3398.36 | 2454.52 |
+| PILLAR-Bin 2-round t=2500 DenseOn (beta3 | all terms) | 34.03 / 78.85 | 40.02 | 4.50 | 133.60 | 178.12 | 26.71 |
+| PILLAR-Tree C1 DenseOn (q* | all terms) | 16.10 / 60.16 | 28.38 | 4.50 | 53.16 | 86.03 | 23.47 |
+| PILLAR-Tree C2 DenseOn (q* | all terms) | 30.16 / 61.49 | 29.03 | 4.50 | 55.19 | 88.72 | 23.47 |
+| PILLAR-Tree C3 DenseOn (q* | all terms) | 69.27 / 77.01 | 50.68 | 4.50 | 126.99 | 182.17 | 18.08 |
+| PILLAR-Tree C4 DenseOn (q* | all terms) | 68.28 / 76.67 | 41.16 | 4.50 | 99.46 | 145.12 | 14.42 |
+| PILLAR-Tree C5 DenseOn (q* | all terms) | 69.22 / 75.15 | 72.34 | 4.50 | 131.20 | 208.04 | 23.00 |
+| PILLAR-Bin 1-round t=250 MiniLM (beta3 | all terms) | 17.82 / 47.83 | 24.15 | 4.50 | 82.06 | 110.71 | 61.61 |
+| PILLAR-Bin 2-round t=250 MiniLM (beta3 | all terms) | 17.82 / 47.83 | 22.30 | 4.50 | 7.39 | 34.19 | 3.27 |
+| PILLAR-Bin 1-round t=2500 MiniLM (beta3 | all terms) | 29.64 / 58.04 | 47.34 | 4.50 | 820.59 | 872.43 | 616.03 |
+| PILLAR-Bin 2-round t=2500 MiniLM (beta3 | all terms) | 29.64 / 58.04 | 26.83 | 4.50 | 37.77 | 69.11 | 9.72 |
+| PILLAR-Tree C1 MiniLM (q* | all terms) | 16.65 / 47.61 | 24.02 | 4.50 | 15.63 | 44.15 | 7.21 |
+| PILLAR-Tree C2 MiniLM (q* | all terms) | 26.81 / 47.21 | 24.82 | 4.50 | 17.84 | 47.16 | 7.21 |
+| PILLAR-Tree C3 MiniLM (q* | all terms) | 53.28 / 57.68 | 50.88 | 4.50 | 83.32 | 138.71 | 6.16 |
+| PILLAR-Tree C4 MiniLM (q* | all terms) | 53.67 / 58.71 | 42.52 | 4.50 | 71.71 | 118.73 | 5.02 |
+| PILLAR-Tree C5 MiniLM (q* | all terms) | 52.22 / 55.86 | 71.33 | 4.50 | 58.64 | 134.47 | 6.76 |
+
+### msmarco
+
+| system | nDCG@10 +150M | online | Pre. | epoch | MiB/search | client state GiB |
+|---|---|---|---|---|---|---|
+| COURIER SAQ2 | 44.57 | 272.81 | 13.50 | 0.00 | 286.31 | 0.11 |
+| Download 2-bit index | 48.00 | 21.56 | 4.50 | 0.00 | 26.06 | 2.01 |
+| PACMANN 768 + CE | 41.88 | 147.19 | 4.50 | 329.46 | 481.15 | 3.60 |
+| PACMANN PCA-192 + CE | 36.79 | 79.69 | 4.50 | 92.25 | 176.44 | 1.02 |
+| Tiptoe + CE | 24.81 | 22.38 | 44.66 | 0.00 | 67.04 | 0.00 |
+| PILLAR-Bin 1-round t=250 DenseOn (beta3 | all terms) | 17.95 / 24.62 | 31.84 | 4.50 | 326.96 | 363.30 | 245.45 |
+| PILLAR-Bin 2-round t=250 DenseOn (beta3 | all terms) | 17.95 / 24.62 | 23.93 | 4.50 | 34.09 | 62.52 | 21.08 |
+| PILLAR-Bin 1-round t=2500 DenseOn (beta3 | all terms) | 32.40 / 42.35 | 124.24 | 4.50 | 3269.62 | 3398.36 | 2454.52 |
+| PILLAR-Bin 2-round t=2500 DenseOn (beta3 | all terms) | 32.40 / 42.35 | 39.93 | 4.50 | 161.41 | 205.84 | 39.13 |
+| PILLAR-Tree C1 DenseOn (q* | all terms) | 12.32 / 37.75 | 28.71 | 4.50 | 64.49 | 97.70 | 31.93 |
+| PILLAR-Tree C2 DenseOn (q* | all terms) | 33.98 / 40.08 | 29.73 | 4.50 | 66.70 | 100.93 | 31.93 |
+| PILLAR-Tree C3 DenseOn (q* | all terms) | 44.88 / 44.87 | 52.43 | 4.50 | 151.99 | 208.93 | 25.97 |
+| PILLAR-Tree C4 DenseOn (q* | all terms) | 44.79 / 44.83 | 50.29 | 4.50 | 115.64 | 170.44 | 16.41 |
+| PILLAR-Tree C5 DenseOn (q* | all terms) | 45.32 / 45.33 | 76.87 | 4.50 | 161.09 | 242.46 | 31.75 |
+| PILLAR-Bin 1-round t=250 MiniLM (beta3 | all terms) | 17.94 / 23.98 | 24.15 | 4.50 | 82.06 | 110.71 | 61.61 |
+| PILLAR-Bin 2-round t=250 MiniLM (beta3 | all terms) | 17.94 / 23.98 | 22.28 | 4.50 | 8.96 | 35.74 | 5.63 |
+| PILLAR-Bin 1-round t=2500 MiniLM (beta3 | all terms) | 31.65 / 41.69 | 47.34 | 4.50 | 820.59 | 872.43 | 616.03 |
+| PILLAR-Bin 2-round t=2500 MiniLM (beta3 | all terms) | 31.65 / 41.69 | 26.74 | 4.50 | 44.73 | 75.97 | 12.86 |
+| PILLAR-Tree C1 MiniLM (q* | all terms) | 12.35 / 35.94 | 24.30 | 4.50 | 18.43 | 47.23 | 9.33 |
+| PILLAR-Tree C2 MiniLM (q* | all terms) | 30.29 / 37.74 | 25.40 | 4.50 | 20.73 | 50.64 | 9.33 |
+| PILLAR-Tree C3 MiniLM (q* | all terms) | 44.13 / 44.15 | 49.92 | 4.50 | 94.08 | 148.49 | 8.07 |
+| PILLAR-Tree C4 MiniLM (q* | all terms) | 43.90 / 43.93 | 50.19 | 4.50 | 78.00 | 132.70 | 5.55 |
+| PILLAR-Tree C5 MiniLM (q* | all terms) | 44.30 / 44.29 | 71.53 | 4.50 | 70.20 | 146.23 | 9.14 |
+
+### fever
+
+| system | nDCG@10 +150M | online | Pre. | epoch | MiB/search | client state GiB |
+|---|---|---|---|---|---|---|
+| COURIER SAQ2 | 90.27 | 346.31 | 22.50 | 0.00 | 368.81 | 0.07 |
+| Download 2-bit index | 93.97 | 21.56 | 4.50 | 0.00 | 26.06 | 1.23 |
+| PACMANN 768 + CE | 75.84 | 135.00 | 4.50 | 267.77 | 407.27 | 2.87 |
+| PACMANN PCA-192 + CE | 69.19 | 67.50 | 4.50 | 74.97 | 146.97 | 0.81 |
+| Tiptoe + CE | 38.73 | 22.27 | 44.66 | 0.00 | 66.93 | 0.00 |
+| PILLAR-Bin 1-round t=250 DenseOn (beta3 | all terms) | 61.96 / 68.99 | 31.84 | 4.50 | 326.96 | 363.30 | 245.45 |
+| PILLAR-Bin 2-round t=250 DenseOn (beta3 | all terms) | 61.96 / 68.99 | 23.96 | 4.50 | 28.18 | 56.64 | 12.29 |
+| PILLAR-Bin 1-round t=2500 DenseOn (beta3 | all terms) | 83.07 / 89.72 | 124.24 | 4.50 | 3269.62 | 3398.36 | 2454.52 |
+| PILLAR-Bin 2-round t=2500 DenseOn (beta3 | all terms) | 83.07 / 89.72 | 40.11 | 4.50 | 134.85 | 179.46 | 28.78 |
+| PILLAR-Tree C1 DenseOn (q* | all terms) | 59.17 / 68.77 | 28.73 | 4.50 | 54.37 | 87.60 | 25.93 |
+| PILLAR-Tree C2 DenseOn (q* | all terms) | 67.77 / 70.46 | 29.75 | 4.50 | 56.76 | 91.01 | 25.93 |
+| PILLAR-Tree C3 DenseOn (q* | all terms) | 87.21 / 87.94 | 52.31 | 4.50 | 139.60 | 196.41 | 19.51 |
+| PILLAR-Tree C4 DenseOn (q* | all terms) | 86.36 / 87.01 | 50.14 | 4.50 | 110.05 | 164.69 | 15.50 |
+| PILLAR-Tree C5 DenseOn (q* | all terms) | 84.95 / 85.43 | 75.31 | 4.50 | 139.60 | 219.41 | 25.49 |
+| PILLAR-Bin 1-round t=250 MiniLM (beta3 | all terms) | 60.94 / 67.41 | 24.15 | 4.50 | 82.06 | 110.71 | 61.61 |
+| PILLAR-Bin 2-round t=250 MiniLM (beta3 | all terms) | 60.94 / 67.41 | 22.31 | 4.50 | 7.48 | 34.30 | 3.40 |
+| PILLAR-Bin 1-round t=2500 MiniLM (beta3 | all terms) | 78.17 / 82.14 | 47.34 | 4.50 | 820.59 | 872.43 | 616.03 |
+| PILLAR-Bin 2-round t=2500 MiniLM (beta3 | all terms) | 78.17 / 82.14 | 26.93 | 4.50 | 38.09 | 69.51 | 10.24 |
+| PILLAR-Tree C1 MiniLM (q* | all terms) | 65.68 / 68.55 | 24.45 | 4.50 | 16.31 | 45.26 | 8.12 |
+| PILLAR-Tree C2 MiniLM (q* | all terms) | 69.40 / 69.21 | 25.67 | 4.50 | 18.90 | 49.07 | 8.12 |
+| PILLAR-Tree C3 MiniLM (q* | all terms) | 82.45 / 82.74 | 45.89 | 4.50 | 96.09 | 146.47 | 7.10 |
+| PILLAR-Tree C4 MiniLM (q* | all terms) | 81.61 / 82.19 | 53.17 | 4.50 | 82.69 | 140.35 | 5.61 |
+| PILLAR-Tree C5 MiniLM (q* | all terms) | 81.30 / 81.75 | 75.15 | 4.50 | 66.25 | 145.90 | 7.69 |
+
+### climate-fever
+
+| system | nDCG@10 +150M | online | Pre. | epoch | MiB/search | client state GiB |
+|---|---|---|---|---|---|---|
+| COURIER SAQ2 | 43.79 | 183.94 | 13.50 | 0.00 | 197.44 | 0.07 |
+| Download 2-bit index | 44.63 | 21.56 | 4.50 | 0.00 | 26.06 | 1.23 |
+| PACMANN 768 + CE | 42.27 | 135.00 | 4.50 | 267.77 | 407.27 | 2.87 |
+| PACMANN PCA-192 + CE | 38.42 | 67.50 | 4.50 | 74.97 | 146.97 | 0.81 |
+| Tiptoe + CE | 21.03 | 22.27 | 44.66 | 0.00 | 66.93 | 0.00 |
+| PILLAR-Bin 1-round t=250 DenseOn (beta3 | all terms) | 16.57 / 38.52 | 31.84 | 4.50 | 326.96 | 363.30 | 245.45 |
+| PILLAR-Bin 2-round t=250 DenseOn (beta3 | all terms) | 16.57 / 38.52 | 23.96 | 4.50 | 28.18 | 56.64 | 12.29 |
+| PILLAR-Bin 1-round t=2500 DenseOn (beta3 | all terms) | 23.51 / 44.54 | 124.24 | 4.50 | 3269.62 | 3398.36 | 2454.52 |
+| PILLAR-Bin 2-round t=2500 DenseOn (beta3 | all terms) | 23.51 / 44.54 | 40.11 | 4.50 | 134.85 | 179.46 | 28.78 |
+| PILLAR-Tree C1 DenseOn (q* | all terms) | 12.97 / 29.02 | 28.73 | 4.50 | 54.37 | 87.61 | 25.86 |
+| PILLAR-Tree C2 DenseOn (q* | all terms) | 20.55 / 31.27 | 29.75 | 4.50 | 56.76 | 91.01 | 25.86 |
+| PILLAR-Tree C3 DenseOn (q* | all terms) | 34.84 / 40.02 | 52.31 | 4.50 | 139.61 | 196.43 | 19.51 |
+| PILLAR-Tree C4 DenseOn (q* | all terms) | 34.77 / 39.67 | 50.14 | 4.50 | 110.06 | 164.71 | 15.43 |
+| PILLAR-Tree C5 DenseOn (q* | all terms) | 35.89 / 40.16 | 75.31 | 4.50 | 139.61 | 219.42 | 25.49 |
+| PILLAR-Bin 1-round t=250 MiniLM (beta3 | all terms) | 15.63 / 30.85 | 24.15 | 4.50 | 82.06 | 110.71 | 61.61 |
+| PILLAR-Bin 2-round t=250 MiniLM (beta3 | all terms) | 15.63 / 30.85 | 22.31 | 4.50 | 7.48 | 34.30 | 3.40 |
+| PILLAR-Bin 1-round t=2500 MiniLM (beta3 | all terms) | 19.48 / 30.21 | 47.34 | 4.50 | 820.59 | 872.43 | 616.03 |
+| PILLAR-Bin 2-round t=2500 MiniLM (beta3 | all terms) | 19.48 / 30.21 | 26.93 | 4.50 | 38.09 | 69.51 | 10.24 |
+| PILLAR-Tree C1 MiniLM (q* | all terms) | 11.69 / 22.81 | 24.45 | 4.50 | 16.31 | 45.26 | 8.12 |
+| PILLAR-Tree C2 MiniLM (q* | all terms) | 17.19 / 24.88 | 25.67 | 4.50 | 18.90 | 49.08 | 8.12 |
+| PILLAR-Tree C3 MiniLM (q* | all terms) | 28.83 / 32.55 | 45.89 | 4.50 | 96.08 | 146.47 | 7.10 |
+| PILLAR-Tree C4 MiniLM (q* | all terms) | 28.34 / 32.49 | 53.17 | 4.50 | 82.71 | 140.37 | 5.61 |
+| PILLAR-Tree C5 MiniLM (q* | all terms) | 28.54 / 30.94 | 75.15 | 4.50 | 66.25 | 145.90 | 7.69 |
+
+### dbpedia
+
+| system | nDCG@10 +150M | online | Pre. | epoch | MiB/search | client state GiB |
+|---|---|---|---|---|---|---|
+| COURIER SAQ2 | 45.65 | 296.81 | 22.50 | 0.00 | 319.31 | 0.06 |
+| Download 2-bit index | 49.24 | 21.56 | 4.50 | 0.00 | 26.06 | 1.02 |
+| PACMANN 768 + CE | 43.01 | 132.19 | 4.50 | 250.85 | 387.53 | 2.67 |
+| PACMANN PCA-192 + CE | 38.13 | 64.69 | 4.50 | 70.24 | 139.42 | 0.75 |
+| Tiptoe + CE | 25.31 | 22.25 | 44.66 | 0.00 | 66.91 | 0.00 |
+| PILLAR-Bin 1-round t=250 DenseOn (beta3 | all terms) | 26.32 / 35.19 | 31.84 | 4.50 | 326.96 | 363.30 | 245.45 |
+| PILLAR-Bin 2-round t=250 DenseOn (beta3 | all terms) | 26.32 / 35.19 | 23.94 | 4.50 | 26.55 | 54.99 | 11.26 |
+| PILLAR-Bin 1-round t=2500 DenseOn (beta3 | all terms) | 37.97 / 47.33 | 124.24 | 4.50 | 3269.62 | 3398.36 | 2454.52 |
+| PILLAR-Bin 2-round t=2500 DenseOn (beta3 | all terms) | 37.97 / 47.33 | 40.02 | 4.50 | 127.64 | 172.16 | 26.71 |
+| PILLAR-Tree C1 DenseOn (q* | all terms) | 22.84 / 38.90 | 28.36 | 4.50 | 50.85 | 83.70 | 23.44 |
+| PILLAR-Tree C2 DenseOn (q* | all terms) | 34.32 / 40.07 | 28.99 | 4.50 | 52.84 | 86.33 | 23.44 |
+| PILLAR-Tree C3 DenseOn (q* | all terms) | 48.22 / 48.25 | 49.88 | 4.50 | 122.91 | 177.30 | 16.98 |
+| PILLAR-Tree C4 DenseOn (q* | all terms) | 47.91 / 47.93 | 40.66 | 4.50 | 96.41 | 141.57 | 13.69 |
+| PILLAR-Tree C5 DenseOn (q* | all terms) | 47.44 / 47.39 | 70.89 | 4.50 | 126.09 | 201.48 | 22.97 |
+| PILLAR-Bin 1-round t=250 MiniLM (beta3 | all terms) | 24.27 / 31.44 | 24.15 | 4.50 | 82.06 | 110.71 | 61.61 |
+| PILLAR-Bin 2-round t=250 MiniLM (beta3 | all terms) | 24.27 / 31.44 | 22.29 | 4.50 | 7.08 | 33.87 | 3.14 |
+| PILLAR-Bin 1-round t=2500 MiniLM (beta3 | all terms) | 32.04 / 38.30 | 47.34 | 4.50 | 820.59 | 872.43 | 616.03 |
+| PILLAR-Bin 2-round t=2500 MiniLM (beta3 | all terms) | 32.04 / 38.30 | 26.83 | 4.50 | 36.29 | 67.62 | 9.72 |
+| PILLAR-Tree C1 MiniLM (q* | all terms) | 20.07 / 32.40 | 23.99 | 4.50 | 15.02 | 43.51 | 7.22 |
+| PILLAR-Tree C2 MiniLM (q* | all terms) | 28.98 / 32.93 | 24.75 | 4.50 | 17.18 | 46.43 | 7.22 |
+| PILLAR-Tree C3 MiniLM (q* | all terms) | 39.12 / 39.17 | 49.80 | 4.50 | 81.20 | 135.50 | 5.85 |
+| PILLAR-Tree C4 MiniLM (q* | all terms) | 39.30 / 39.36 | 41.64 | 4.50 | 69.94 | 116.08 | 4.87 |
+| PILLAR-Tree C5 MiniLM (q* | all terms) | 38.28 / 38.28 | 69.17 | 4.50 | 56.75 | 130.43 | 6.73 |
+

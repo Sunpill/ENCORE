@@ -1,0 +1,15 @@
+selftest: split request == serialize_everything (425984 bytes)
+round 0 mode rel threads 1 pre 0.000s gen 2.865s decode 0.019s io 5.982s
+round 1 mode rel threads 4 pre 0.000s gen 0.962s decode 0.011s io 5.979s
+round 2 mode pre threads 1 pre 2.560s gen 0.181s decode 0.019s io 5.928s
+round 3 mode pre threads 4 pre 0.772s gen 0.048s decode 0.012s io 5.895s
+round 4 mode pre threads 1 pre 2.538s gen 0.182s decode 0.018s io 5.896s
+round 5 mode pre threads 4 pre 0.814s gen 0.048s decode 0.015s io 5.895s
+round 6 mode rel threads 1 pre 0.000s gen 2.802s decode 0.019s io 5.965s
+round 7 mode rel threads 4 pre 0.000s gen 0.814s decode 0.006s io 5.894s
+round 8 mode pre threads 1 pre 2.535s gen 0.184s decode 0.019s io 5.890s
+round 9 mode pre threads 4 pre 0.765s gen 0.070s decode 0.010s io 5.893s
+round 10 mode pre threads 1 pre 2.603s gen 0.183s decode 0.020s io 5.657s
+round 11 mode pre threads 4 pre 0.766s gen 0.070s decode 0.010s io 5.644s
+round 12 mode rel threads 1 pre 0.000s gen 2.789s decode 0.020s io 5.644s
+round 13 mode rel threads 4 pre 0.000s gen 0.867s decode 0.007s io 5.645s

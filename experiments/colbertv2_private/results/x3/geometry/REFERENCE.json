@@ -1,0 +1,324 @@
+{
+  "checks": [
+    {
+      "check": "published_cluster",
+      "nbits": 1,
+      "page_count": 167142,
+      "fixed_page_batch": 446,
+      "recomputed": {
+        "records_in_store": 167142,
+        "buckets": 669,
+        "bucket": 401,
+        "records": 842,
+        "directory_sha256": "3284d3d7e0efb0b838002f64aa51af2db032cf4c7fdb4e5d89e3d5486d980992",
+        "dim0": 2048,
+        "record_bytes": 65536,
+        "occupancy": {
+          "max": 842,
+          "min": 659,
+          "mean": 748.3781763826607
+        }
+      },
+      "recorded": {
+        "page_count": 167142,
+        "fixed_page_batch": 446,
+        "buckets": 669,
+        "bucket": 401,
+        "records": 842,
+        "dim0": 2048,
+        "record_bytes": 65536,
+        "directory_sha256": "3284d3d7e0efb0b838002f64aa51af2db032cf4c7fdb4e5d89e3d5486d980992"
+      },
+      "reproduced": true,
+      "page_capacity": 2730,
+      "cells": 131072,
+      "max_pages_per_cell": 11,
+      "cell_capacity": 29240
+    },
+    {
+      "check": "published_cluster",
+      "nbits": 2,
+      "page_count": 222472,
+      "fixed_page_batch": 722,
+      "recomputed": {
+        "records_in_store": 222472,
+        "buckets": 1083,
+        "bucket": 86,
+        "records": 695,
+        "directory_sha256": "3834f0c388f09245098b81337856a1932bb76849363a58b25b6832d4a5b16672",
+        "dim0": 2048,
+        "record_bytes": 65536,
+        "occupancy": {
+          "max": 695,
+          "min": 526,
+          "mean": 615.7322253000923
+        }
+      },
+      "recorded": {
+        "page_count": 222472,
+        "fixed_page_batch": 722,
+        "buckets": 1083,
+        "bucket": 86,
+        "records": 695,
+        "dim0": 2048,
+        "record_bytes": 65536,
+        "directory_sha256": "3834f0c388f09245098b81337856a1932bb76849363a58b25b6832d4a5b16672"
+      },
+      "reproduced": true,
+      "page_capacity": 1638,
+      "cells": 131072,
+      "max_pages_per_cell": 18,
+      "cell_capacity": 29240
+    },
+    {
+      "check": "published_text",
+      "recomputed": {
+        "records_in_store": 2681468,
+        "buckets": 15,
+        "bucket": 11,
+        "records": 502243,
+        "directory_sha256": "66a8290677934815cfbb45c782b4acee263334b81afa410d460934a1f0efdb41",
+        "dim0": 32768,
+        "record_bytes": 2048,
+        "occupancy": {
+          "max": 502243,
+          "min": 500356,
+          "mean": 501414.4666666667
+        }
+      },
+      "recorded": {
+        "buckets": 15,
+        "bucket": 11,
+        "records": 502243,
+        "dim0": 32768,
+        "record_bytes": 2048,
+        "directory_sha256": "66a8290677934815cfbb45c782b4acee263334b81afa410d460934a1f0efdb41"
+      },
+      "reproduced": true
+    },
+    {
+      "check": "published_document",
+      "R": 8192,
+      "nbits": 1,
+      "recomputed": {
+        "records_in_store": 2681468,
+        "buckets": 12288,
+        "bucket": 8378,
+        "records": 746,
+        "directory_sha256": "acf1c45d2b9b74ac88cbe00fa63c349043f9af611e16b7ef9441f74ec49a1e1a",
+        "dim0": 2048,
+        "record_bytes": 6004,
+        "occupancy": {
+          "max": 746,
+          "min": 568,
+          "mean": 654.603515625
+        }
+      },
+      "recorded": {
+        "buckets": 12288,
+        "bucket": 8378,
+        "records": 746,
+        "dim0": 2048
+      },
+      "reproduced": true
+    },
+    {
+      "check": "published_document",
+      "R": 8192,
+      "nbits": 2,
+      "recomputed": {
+        "records_in_store": 2681468,
+        "buckets": 12288,
+        "bucket": 8378,
+        "records": 746,
+        "directory_sha256": "acf1c45d2b9b74ac88cbe00fa63c349043f9af611e16b7ef9441f74ec49a1e1a",
+        "dim0": 2048,
+        "record_bytes": 10804,
+        "occupancy": {
+          "max": 746,
+          "min": 568,
+          "mean": 654.603515625
+        }
+      },
+      "recorded": {
+        "buckets": 12288,
+        "bucket": 8378,
+        "records": 746,
+        "dim0": 2048
+      },
+      "reproduced": true
+    },
+    {
+      "check": "published_document",
+      "R": 256,
+      "nbits": 1,
+      "recomputed": {
+        "records_in_store": 2681468,
+        "buckets": 384,
+        "bucket": 382,
+        "records": 21277,
+        "directory_sha256": "736ede5bcd358090e25e154911450c6701452e0d247f39f00e1981467b003183",
+        "dim0": 16384,
+        "record_bytes": 6004,
+        "occupancy": {
+          "max": 21277,
+          "min": 20414,
+          "mean": 20894.0625
+        }
+      },
+      "recorded": {
+        "buckets": 384,
+        "bucket": 382,
+        "records": 21277,
+        "dim0": 16384,
+        "directory_sha256": "736ede5bcd358090e25e154911450c6701452e0d247f39f00e1981467b003183"
+      },
+      "reproduced": true
+    },
+    {
+      "check": "published_document",
+      "R": 256,
+      "nbits": 2,
+      "recomputed": {
+        "records_in_store": 2681468,
+        "buckets": 384,
+        "bucket": 382,
+        "records": 21277,
+        "directory_sha256": "736ede5bcd358090e25e154911450c6701452e0d247f39f00e1981467b003183",
+        "dim0": 16384,
+        "record_bytes": 10804,
+        "occupancy": {
+          "max": 21277,
+          "min": 20414,
+          "mean": 20894.0625
+        }
+      },
+      "recorded": {
+        "buckets": 384,
+        "bucket": 382,
+        "records": 21277,
+        "dim0": 16384,
+        "directory_sha256": "736ede5bcd358090e25e154911450c6701452e0d247f39f00e1981467b003183"
+      },
+      "reproduced": true
+    }
+  ],
+  "shared": {
+    "text": {
+      "records_in_store": 2681468,
+      "buckets": 15,
+      "bucket": 11,
+      "records": 502243,
+      "directory_sha256": "66a8290677934815cfbb45c782b4acee263334b81afa410d460934a1f0efdb41",
+      "dim0": 32768,
+      "record_bytes": 2048,
+      "occupancy": {
+        "max": 502243,
+        "min": 500356,
+        "mean": 501414.4666666667
+      }
+    },
+    "document": {
+      "R8192_b1": {
+        "records_in_store": 2681468,
+        "buckets": 12288,
+        "bucket": 8378,
+        "records": 746,
+        "directory_sha256": "acf1c45d2b9b74ac88cbe00fa63c349043f9af611e16b7ef9441f74ec49a1e1a",
+        "dim0": 2048,
+        "record_bytes": 6004,
+        "occupancy": {
+          "max": 746,
+          "min": 568,
+          "mean": 654.603515625
+        }
+      },
+      "R8192_b2": {
+        "records_in_store": 2681468,
+        "buckets": 12288,
+        "bucket": 8378,
+        "records": 746,
+        "directory_sha256": "acf1c45d2b9b74ac88cbe00fa63c349043f9af611e16b7ef9441f74ec49a1e1a",
+        "dim0": 2048,
+        "record_bytes": 10804,
+        "occupancy": {
+          "max": 746,
+          "min": 568,
+          "mean": 654.603515625
+        }
+      },
+      "R256_b1": {
+        "records_in_store": 2681468,
+        "buckets": 384,
+        "bucket": 382,
+        "records": 21277,
+        "directory_sha256": "736ede5bcd358090e25e154911450c6701452e0d247f39f00e1981467b003183",
+        "dim0": 16384,
+        "record_bytes": 6004,
+        "occupancy": {
+          "max": 21277,
+          "min": 20414,
+          "mean": 20894.0625
+        }
+      },
+      "R256_b2": {
+        "records_in_store": 2681468,
+        "buckets": 384,
+        "bucket": 382,
+        "records": 21277,
+        "directory_sha256": "736ede5bcd358090e25e154911450c6701452e0d247f39f00e1981467b003183",
+        "dim0": 16384,
+        "record_bytes": 10804,
+        "occupancy": {
+          "max": 21277,
+          "min": 20414,
+          "mean": 20894.0625
+        }
+      }
+    }
+  },
+  "published_totals": {
+    "b1_R8192": {
+      "bytes": 4491964416,
+      "mib": 4283.87,
+      "published": 4283.87,
+      "reproduced": true
+    },
+    "b1_R256": {
+      "bytes": 537784320,
+      "mib": 512.87,
+      "published": 512.87,
+      "reproduced": true
+    },
+    "b1_stage1": {
+      "bytes": 356229120,
+      "mib": 339.73,
+      "published": 339.73,
+      "reproduced": true
+    },
+    "b2_R8192": {
+      "bytes": 4863406080,
+      "mib": 4638.11,
+      "published": 4638.11,
+      "reproduced": true
+    },
+    "b2_R256": {
+      "bytes": 762949632,
+      "mib": 727.61,
+      "published": 727.61,
+      "reproduced": true
+    },
+    "b2_stage1": {
+      "bytes": 576675840,
+      "mib": 549.96,
+      "published": 549.96,
+      "reproduced": true
+    }
+  },
+  "all_reproduced": true,
+  "sources": {
+    "run_inspire_nq_batch.py": "68b0fe5f0779593672be12964b604d75776a3166b5479faccf00275407103307",
+    "parallel_pir.py": "9bf1891e828c02380f5558df002631b5b0d6fd893a1211171a983c34ed6ed200",
+    "pbc_layout_audit.py": "372ee830ab2a205b2a8789060d65c480c6c993aeb8e8575073b80023b1511527"
+  }
+}

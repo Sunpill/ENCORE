@@ -1,0 +1,91 @@
+{
+  "jobs_per_round": 192,
+  "public_context_process_cpu_s": 4.923326155000001,
+  "public_context_s": 4.924106763,
+  "round_threads": [
+    1,
+    4,
+    1,
+    4,
+    1,
+    4,
+    1,
+    4
+  ],
+  "rounds": [
+    {
+      "decode_process_cpu_s": 4.128038180000001,
+      "decode_wall_s": 4.128665087,
+      "gen_process_cpu_s": 10.838131621999999,
+      "gen_wall_s": 10.839880962,
+      "io_wall_s": 57.709992737,
+      "round": 0,
+      "threads": 1
+    },
+    {
+      "decode_process_cpu_s": 4.130102636000004,
+      "decode_wall_s": 1.084233705,
+      "gen_process_cpu_s": 12.540773631,
+      "gen_wall_s": 3.18279132,
+      "io_wall_s": 57.259015525,
+      "round": 1,
+      "threads": 4
+    },
+    {
+      "decode_process_cpu_s": 4.1296953169999995,
+      "decode_wall_s": 4.129897944,
+      "gen_process_cpu_s": 10.497241900000006,
+      "gen_wall_s": 10.499502081,
+      "io_wall_s": 57.541696655,
+      "round": 2,
+      "threads": 1
+    },
+    {
+      "decode_process_cpu_s": 4.1291633700000006,
+      "decode_wall_s": 1.033950468,
+      "gen_process_cpu_s": 12.552677777000007,
+      "gen_wall_s": 3.155457695,
+      "io_wall_s": 57.490988286,
+      "round": 3,
+      "threads": 4
+    },
+    {
+      "decode_process_cpu_s": 4.137958335999997,
+      "decode_wall_s": 4.138536162,
+      "gen_process_cpu_s": 10.871502531999994,
+      "gen_wall_s": 10.874355183,
+      "io_wall_s": 57.60722426,
+      "round": 4,
+      "threads": 1
+    },
+    {
+      "decode_process_cpu_s": 4.139329286999995,
+      "decode_wall_s": 1.075261365,
+      "gen_process_cpu_s": 12.310913268999997,
+      "gen_wall_s": 3.128367367,
+      "io_wall_s": 57.595416643,
+      "round": 5,
+      "threads": 4
+    },
+    {
+      "decode_process_cpu_s": 4.153181458999995,
+      "decode_wall_s": 4.1539087949999995,
+      "gen_process_cpu_s": 10.679860005000009,
+      "gen_wall_s": 10.682786661,
+      "io_wall_s": 57.693079029,
+      "round": 6,
+      "threads": 1
+    },
+    {
+      "decode_process_cpu_s": 4.149549817999997,
+      "decode_wall_s": 1.103605584,
+      "gen_process_cpu_s": 12.67626321600001,
+      "gen_wall_s": 3.17360403,
+      "io_wall_s": 57.710504119,
+      "round": 7,
+      "threads": 4
+    }
+  ],
+  "scope": "Per-bucket client work of client() split into timed sub-steps; GEN = all jobs' key generation, RGSW and query encryption, packing, serialization; DECODE = recovery, decryption, decoding; I/O with the servers happens between them and is not client computation.",
+  "servers": 4
+}

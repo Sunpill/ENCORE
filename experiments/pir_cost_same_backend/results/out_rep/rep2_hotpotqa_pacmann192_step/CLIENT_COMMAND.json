@@ -1,0 +1,19 @@
+[
+  "/encore/runs/followup_0917/client_cost_v2/compile_preflight_v1/inspire_actor",
+  "--socket",
+  "/tmp/bcpu_2499197_rep2_hotpotqa_pacmann192_step.sock",
+  "--record-count",
+  "109231",
+  "--record-bytes",
+  "896",
+  "--dim0",
+  "8192",
+  "--warmup-trials",
+  "1",
+  "--out",
+  "/encore/runs/inspire_swap_1119/out_rep/rep2_hotpotqa_pacmann192_step",
+  "--role",
+  "client",
+  "--target-records",
+  "0,12137,24273,36410,48547,60683,72820,84957,97093,109230"
+]

@@ -1,0 +1,78 @@
+Working directory:  /encore/runs/released_beir5_1103/msmarco/tiptoe_s1/inputs/msmarco
+Data name:  pacmann_documents
+Dataset name:  pacmann_documents_8841823_192_32
+2026/11/03 17:06:03 Loading vectors from file: /encore/runs/released_beir5_1103/msmarco/tiptoe_s1/inputs/msmarco/pacmann_documents.fvecs
+2026/11/03 17:06:25 Loading graph from file /encore/runs/released_beir5_1103/msmarco/tiptoe_s1/inputs/msmarco/pacmann_documents_8841823_192_32_graph.npy
+2026/11/03 17:06:29 Loading queries from file: /encore/runs/released_beir5_1103/msmarco/tiptoe_s1/inputs/msmarco/pacmann_queries.fvecs
+DBEntryByteNum:  896
+DB Entry Number:  8841823
+The raw DB has size (GB):  7.378192067146301
+DB size:  990284176
+-----------BatchPIR config --------
+DB size in MB = 7555.2686767578125
+DBSize: 8841823, DBEntryByteNum: 896, BatchSize: 32, PartitionNum: 16, PartitionSize: 552614, ThreadNum: 1, FailureProbLog2: 8
+max query num = 4914
+max query per chunk = 112
+total storage = 1039.9375 MB
+comm cost per batch = 62 KB
+amortized preprocessing comm cost = 1574.3986823361824 KB
+total amortized comm cost = 1636.3986823361824 KB
+-----------------------------
+2026/11/03 17:07:20 Preprocessing time = 33.472827229s
+2026/11/03 17:07:20 Preprocessing time:  50.431413837s
+2026/11/03 17:07:20 Processing query 0
+-----------BatchPIR config --------
+DB size in MB = 7555.2686767578125
+DBSize: 8841823, DBEntryByteNum: 896, BatchSize: 32, PartitionNum: 16, PartitionSize: 552614, ThreadNum: 1, FailureProbLog2: 8
+max query num = 4914
+max query per chunk = 112
+total storage = 1039.9375 MB
+comm cost per batch = 62 KB
+amortized preprocessing comm cost = 1574.3986823361824 KB
+total amortized comm cost = 1636.3986823361824 KB
+-----------------------------
+2026/11/03 17:08:06 Preprocessing time = 31.800475554s
+2026/11/03 17:08:09 Processing query 100
+-----------BatchPIR config --------
+DB size in MB = 7555.2686767578125
+DBSize: 8841823, DBEntryByteNum: 896, BatchSize: 32, PartitionNum: 16, PartitionSize: 552614, ThreadNum: 1, FailureProbLog2: 8
+max query num = 4914
+max query per chunk = 112
+total storage = 1039.9375 MB
+comm cost per batch = 62 KB
+amortized preprocessing comm cost = 1574.3986823361824 KB
+total amortized comm cost = 1636.3986823361824 KB
+-----------------------------
+2026/11/03 17:08:50 Preprocessing time = 30.287069053s
+2026/11/03 17:08:57 Processing query 200
+-----------BatchPIR config --------
+DB size in MB = 7555.2686767578125
+DBSize: 8841823, DBEntryByteNum: 896, BatchSize: 32, PartitionNum: 16, PartitionSize: 552614, ThreadNum: 1, FailureProbLog2: 8
+max query num = 4914
+max query per chunk = 112
+total storage = 1039.9375 MB
+comm cost per batch = 62 KB
+amortized preprocessing comm cost = 1574.3986823361824 KB
+total amortized comm cost = 1636.3986823361824 KB
+-----------------------------
+2026/11/03 17:09:35 Preprocessing time = 28.323776774s
+2026/11/03 17:09:44 Processing query 300
+-----------BatchPIR config --------
+DB size in MB = 7555.2686767578125
+DBSize: 8841823, DBEntryByteNum: 896, BatchSize: 32, PartitionNum: 16, PartitionSize: 552614, ThreadNum: 1, FailureProbLog2: 8
+max query num = 4914
+max query per chunk = 112
+total storage = 1039.9375 MB
+comm cost per batch = 62 KB
+amortized preprocessing comm cost = 1574.3986823361824 KB
+total amortized comm cost = 1636.3986823361824 KB
+-----------------------------
+2026/11/03 17:10:21 Preprocessing time = 33.905545744s
+2026/11/03 17:10:34 Total Online time:  1m9.711029301s
+2026/11/03 17:10:34 Average search time:  0.17427757325249998  seconds per query
+2026/11/03 17:10:34 Average maintainence time:  0.31079325768  seconds per query
+2026/11/03 17:10:34 Total query number:  768000
+2026/11/03 17:10:34 Successful query number:  621553
+2026/11/03 17:10:34 Success rate:  0.8093138
+2026/11/03 17:10:34 Writing answers to the output file:  /encore/runs/released_beir5_1103/msmarco/pacmann_s2/rankings.txt
+2026/11/03 17:10:34 Writing the report to the file: /encore/runs/released_beir5_1103/msmarco/pacmann_s2/cost_report.txt

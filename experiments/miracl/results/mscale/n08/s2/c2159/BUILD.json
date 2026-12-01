@@ -1,0 +1,93 @@
+{
+ "L": 4096,
+ "s": 2,
+ "N": 8841823,
+ "grid": [
+  16,
+  32,
+  64,
+  128,
+  256,
+  512
+ ],
+ "assignment": {
+  "N": 8841823,
+  "L": 4096,
+  "cap": 3238,
+  "max": 3238,
+  "mean": 2158.648193359375,
+  "empty_cells": 0,
+  "spill_fraction": 0.06104544277803344,
+  "fallback_count": 69
+ },
+ "kmeans": {
+  "obj": 286671.7842568159,
+  "splits": 0,
+  "train_s": 2.202561616897583,
+  "training_points": 400000
+ },
+ "codec": {
+  "official_saq_commit": "2163ebcedd0ad9c9f4de326e6ca7a860f9eafe52",
+  "implementation": "official_source_plus_onebit_code_transfer_fix",
+  "N": 8841823,
+  "D": 768,
+  "L": 4096,
+  "average_bits_requested": 2,
+  "native_record_bytes": 272,
+  "packed_record_bytes_with_ID": 244,
+  "document_ID_bytes": 4,
+  "packed_roundtrip_mismatches": 0,
+  "serialized_all_bytes_equal": true,
+  "reloaded_estimator_samples": 32,
+  "reloaded_estimator_max_error": 0,
+  "nonfinite_long_factor_fields": 0,
+  "pruning_used": false,
+  "plan": [
+   [
+    64,
+    5
+   ],
+   [
+    192,
+    3
+   ],
+   [
+    256,
+    2
+   ],
+   [
+    256,
+    0
+   ]
+  ],
+  "sections": [
+   {
+    "offset": 0,
+    "bytes": 32
+   },
+   {
+    "offset": 64,
+    "bytes": 64
+   },
+   {
+    "offset": 128,
+    "bytes": 112
+   },
+   {
+    "offset": 240,
+    "bytes": 32
+   }
+  ]
+ },
+ "encode_s": 99.55087947845459,
+ "search_s": 76.05230760574341,
+ "pool": {
+  "16": 0.749268791978429,
+  "32": 0.8153341929937673,
+  "64": 0.8781831817188513,
+  "128": 0.9133830256796466,
+  "256": 0.9487432432676487,
+  "512": 0.9773262302986959
+ },
+ "finished": 1793904798.0780625
+}

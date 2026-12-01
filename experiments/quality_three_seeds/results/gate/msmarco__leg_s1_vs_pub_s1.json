@@ -1,0 +1,14 @@
+{
+ "dataset": "msmarco",
+ "cells": 11,
+ "worst_abs_per_query_difference": 0.0,
+ "centroids_sha256_equal": true,
+ "pub_centroids_sha256": "085e77c5cb0ebeff1c424c542b012465beaadcfa9b229d7a237dee4fbab389f6",
+ "leg_centroids_sha256": "085e77c5cb0ebeff1c424c542b012465beaadcfa9b229d7a237dee4fbab389f6",
+ "assignment_spill_equal": true,
+ "saq_srand_seed": [
+  20260915,
+  20260915
+ ],
+ "status": "PASS"
+}

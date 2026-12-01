@@ -1,0 +1,2 @@
+[2026-11-19 10:27:08] launch pid 2571043 | load average: 20.64, 21.27, 11.37
+[2026-11-19 11:26:38] STOPPED by hand before it started (was waiting for out_rep2); resume with bash src/start_rep3.sh after out_rep2 is complete

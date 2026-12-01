@@ -1,0 +1,18 @@
+Released (TAS-B, released parameters and batching), NQ 400 queries, seeds 1/2/3 and mean
+
+| system | nDCG@10 | mean | MRR@10 | mean | Crecall@32 | mean | MiB/search | mean |
+|---|---|---|---|---|---|---|---|---|
+| tiptoe | 19.05/16.50/16.29 | 17.28 | 17.07/14.74/15.12 | 15.65 | 33.71/30.62/29.54 | 31.29 | 48.92/48.92/48.92 | 48.92 |
+| pacmann | 28.01/27.89/27.23 | 27.71 | 24.98/24.80/24.31 | 24.70 | 55.71/53.29/53.92 | 54.31 | 66.82/66.82/66.82 | 66.82 |
+
+seed-1 rescored vs released QUALITY.json (released minus rescored): {"tiptoe": {"ndcg_at10": 0.0, "mrr_at10": 0.0}, "pacmann": {"ndcg_at10": 7.105427357601002e-15, "mrr_at10": -3.552713678800501e-15}}
+MiB components: {"tiptoe": [{"online": 0.6221187114715576, "token": 40.16233253479004, "total": 48.9244512462616}, {"online": 0.6221206307411193, "token": 40.16233253479004, "total": 48.92445316553116}, {"online": 0.6221193504333496, "token": 40.16233253479004, "total": 48.92445188522339}], "pacmann": [{"online": 2.841796875, "offline": 55.83978652929687, "total": 66.82158340429687}, {"online": 2.841796875, "offline": 55.83978652929687, "total": 66.82158340429687}, {"online": 2.841796875, "offline": 55.83978652929687, "total": 66.82158340429687}]}
+
+| arm (test 400, p=64) | s1/s2/s3 nDCG@10 | nDCG@10 | MRR@10 | Hit@10 | Crecall@32 | ANN top-10 |
+|---|---|---|---|---|---|---|
+| saq1_est | 15.70/16.80/16.01 | 16.17 | 13.54 | 24.75 | 34.08 | 50.18 |
+| saq1_ce | 21.02/22.93/20.90 | 21.62 | 18.53 | 31.17 | 34.08 | - |
+| saq2_ce_recheck | 21.69/22.69/21.94 | 22.11 | 19.06 | 31.58 | 34.42 | - |
+
+SAQ2 + CE recheck minus reported mean3: {"ndcg10": 0.0, "mrr10": 0.0, "hit10": 0.0, "crecall32": 0.0}
+

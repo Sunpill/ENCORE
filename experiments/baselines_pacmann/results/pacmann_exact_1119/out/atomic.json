@@ -1,0 +1,36 @@
+{
+ "workload": "atomic",
+ "regenerated_inputs": "stored",
+ "seeds": [
+  {
+   "seed": 1,
+   "queries": 74,
+   "top10_list_differs": 2,
+   "top32_set_differs": 2,
+   "top32_list_differs": 3,
+   "top100_list_differs": 9,
+   "private_short_lists": 0,
+   "exact_short_lists": 0
+  },
+  {
+   "seed": 2,
+   "queries": 74,
+   "top10_list_differs": 2,
+   "top32_set_differs": 3,
+   "top32_list_differs": 4,
+   "top100_list_differs": 8,
+   "private_short_lists": 0,
+   "exact_short_lists": 0
+  },
+  {
+   "seed": 3,
+   "queries": 74,
+   "top10_list_differs": 2,
+   "top32_set_differs": 3,
+   "top32_list_differs": 3,
+   "top100_list_differs": 11,
+   "private_short_lists": 0,
+   "exact_short_lists": 0
+  }
+ ]
+}

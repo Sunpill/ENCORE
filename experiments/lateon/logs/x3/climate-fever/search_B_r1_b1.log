@@ -1,0 +1,2 @@
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]Loading weights: 100%|██████████| 134/134 [00:00<00:00, 12903.77it/s]
+{"shard_folder": "/encore/runs/lateon_x3_0930/work/climate-fever/idx_B_r1_b1_12", "nbits": 1, "queries": 400, "k_shard": 100, "n_ivf_probe": 8, "n_full_scores": 8192, "gpu": {"requested": "GPU-044b7ef2-7bca-5f9f-f195-1fe391e7c57b", "observed": "GPU-044b7ef2-7bca-5f9f-f195-1fe391e7c57b", "pid": 941270}, "model_load_s": 0.6, "query_encode_s": 0.5, "index_open_s": 1.0, "retrieve_s": 62.6, "seconds": 64.7}

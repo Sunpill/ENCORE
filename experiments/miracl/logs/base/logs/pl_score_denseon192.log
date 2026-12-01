@@ -1,0 +1,15 @@
+Loading weights:   0%|          | 0/44 [00:00<?, ?it/s]Loading weights: 100%|██████████| 44/44 [00:00<00:00, 3436.10it/s]
+/encore/archive/miracl/base/pillar/src/pl_score.py:84: DeprecationWarning: The `max_length` property was renamed and is now deprecated. Please use `max_seq_length` instead.
+  assert ce.max_length == identity['max_length']
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]Loading weights: 100%|██████████| 134/134 [00:00<00:00, 2830.05it/s]
+{"phase": "scored", "dataset": "miracl", "pairs": 198146, "cached17": 0}
+{"dataset": "miracl", "variant": "tree_C1_allterms", "runs": 3, "pool": 512.0, "own_ndcg": 32.32, "crec": 43.0, "ce17": 36.7, "ce150": 37.75}
+{"dataset": "miracl", "variant": "tree_C1_qstar", "runs": 3, "pool": 512.0, "own_ndcg": 4.68, "crec": 6.67, "ce17": 5.85, "ce150": 5.99}
+{"dataset": "miracl", "variant": "tree_C2_allterms", "runs": 3, "pool": 1024.0, "own_ndcg": 34.11, "crec": 46.93, "ce17": 39.4, "ce150": 40.52}
+{"dataset": "miracl", "variant": "tree_C2_qstar", "runs": 3, "pool": 1024.0, "own_ndcg": 24.99, "crec": 33.39, "ce17": 28.55, "ce150": 29.23}
+{"dataset": "miracl", "variant": "tree_C3_allterms", "runs": 3, "pool": 2048.0, "own_ndcg": 44.55, "crec": 64.83, "ce17": 52.09, "ce150": 53.7}
+{"dataset": "miracl", "variant": "tree_C3_qstar", "runs": 3, "pool": 2048.0, "own_ndcg": 44.41, "crec": 64.71, "ce17": 51.98, "ce150": 53.63}
+{"dataset": "miracl", "variant": "tree_C4_allterms", "runs": 3, "pool": 1024.0, "own_ndcg": 44.07, "crec": 64.65, "ce17": 51.86, "ce150": 53.35}
+{"dataset": "miracl", "variant": "tree_C4_qstar", "runs": 3, "pool": 1024.0, "own_ndcg": 43.9, "crec": 64.46, "ce17": 51.69, "ce150": 53.18}
+{"dataset": "miracl", "variant": "tree_C5_allterms", "runs": 3, "pool": 4096.0, "own_ndcg": 42.54, "crec": 61.87, "ce17": 50.21, "ce150": 51.67}
+{"dataset": "miracl", "variant": "tree_C5_qstar", "runs": 3, "pool": 4096.0, "own_ndcg": 42.41, "crec": 61.78, "ce17": 50.09, "ce150": 51.61}

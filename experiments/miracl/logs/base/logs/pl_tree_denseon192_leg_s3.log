@@ -1,0 +1,13 @@
+{"t": 1793904381, "phase": "loaded", "dataset": "miracl", "N": 32893221, "vocab": 4697840, "s": 62}
+{"t": 1793909015, "phase": "tree_order", "tag": "leg_s3"}
+{"t": 1793909098, "phase": "tree", "variant": "C1_qstar_leg_s3", "mean_pool": 512.0}
+{"t": 1793909098, "phase": "tree", "variant": "C1_allterms_leg_s3", "mean_pool": 512.0}
+{"t": 1793909194, "phase": "tree", "variant": "C2_qstar_leg_s3", "mean_pool": 1024.0}
+{"t": 1793909194, "phase": "tree", "variant": "C2_allterms_leg_s3", "mean_pool": 1024.0}
+{"t": 1793909316, "phase": "tree", "variant": "C3_qstar_leg_s3", "mean_pool": 2048.0}
+{"t": 1793909316, "phase": "tree", "variant": "C3_allterms_leg_s3", "mean_pool": 2048.0}
+{"t": 1793909452, "phase": "tree", "variant": "C4_qstar_leg_s3", "mean_pool": 1024.0}
+{"t": 1793909452, "phase": "tree", "variant": "C4_allterms_leg_s3", "mean_pool": 1024.0}
+{"t": 1793909660, "phase": "tree", "variant": "C5_qstar_leg_s3", "mean_pool": 4096.0}
+{"t": 1793909660, "phase": "tree", "variant": "C5_allterms_leg_s3", "mean_pool": 4096.0}
+{"t": 1793909660, "phase": "complete", "dataset": "miracl", "seconds": 5341}

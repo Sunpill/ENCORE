@@ -1,0 +1,34 @@
+\begin{table*}[!t]
+\centering\footnotesize
+\setlength{\tabcolsep}{1.6pt}
+\setlength{\aboverulesep}{0pt}\setlength{\belowrulesep}{0pt}\renewcommand{\arraystretch}{1.15}
+\caption{Retrieval quality ($\times100$, means of three runs); text corpora in order of size. A + CE row reranks the row above and shares its Crecall@32. $^\dagger$Our re-implementation. Bold: best per column.}
+\label{tab:eval_headline}
+\newcolumntype{G}{!{\hspace{3pt}}}\newcolumntype{V}{!{\hspace{2pt}\vrule width\arrayrulewidth\hspace{2pt}}}
+\begin{tabular}{@{}lVrrGrrGrrGrrGrrGrrGrrVrrVrr@{}}
+\toprule
+Query $\to$ output & \multicolumn{14}{cV}{Text $\to$ text} & \multicolumn{2}{cV}{Image $\to$ text} & \multicolumn{2}{c}{Text $\to$ image} \\
+\cmidrule{2-15}\cmidrule{16-17}\cmidrule{18-19}
+Dataset & \multicolumn{2}{cG}{NQ} & \multicolumn{2}{cG}{DBpedia} & \multicolumn{2}{cG}{HotpotQA} & \multicolumn{2}{cG}{FEVER} & \multicolumn{2}{cG}{C-FEVER} & \multicolumn{2}{cG}{MS~MARCO} & \multicolumn{2}{cV}{MIRACL} & \multicolumn{2}{cV}{Wiki6M} & \multicolumn{2}{c}{AToMiC} \\
+$N$ (millions) & \multicolumn{2}{cG}{2.68} & \multicolumn{2}{cG}{4.64} & \multicolumn{2}{cG}{5.23} & \multicolumn{2}{cG}{5.42} & \multicolumn{2}{cG}{5.42} & \multicolumn{2}{cG}{8.84} & \multicolumn{2}{cV}{32.89} & \multicolumn{2}{cV}{6.08} & \multicolumn{2}{c}{11.02} \\
+\cmidrule(r){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}\cmidrule(lr){12-13}\cmidrule(l){14-15}\cmidrule{16-17}\cmidrule{18-19}
+System & nDCG & Crec. & nDCG & Crec. & nDCG & Crec. & nDCG & Crec. & nDCG & Crec. & nDCG & Crec. & nDCG & Crec. & nDCG & Crec. & nDCG & Crec. \\
+\midrule
+\emph{Released} &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  \\
+Tiptoe~\cite{henzinger2023private} & 17.28 & 31.29 & 14.15 & 10.45 & 14.21 & 16.08 & 16.33 & 20.51 & 7.13 & 13.48 & 14.56 & 32.25 & 14.08 & 22.18 & n/a & n/a & n/a & n/a \\
+PACMANN~\cite{zhou2025pacmann} & 27.71 & 54.31 & 24.57 & 22.15 & 11.42 & 16.12 & 12.75 & 24.39 & 7.17 & 16.84 & 25.05 & 54.38 & 18.95 & 35.10 & n/a & n/a & n/a & n/a \\
+PILLAR$^\dagger$~\cite{nguyen2026pillar} & 39.09 & 68.33 & 30.38 & 26.71 & 42.49 & 48.08 & 61.92 & 83.31 & 16.90 & 28.83 & 36.79 & 69.50 & 35.24 & 56.54 & n/a & n/a & n/a & n/a \\
+\midrule
+\emph{Our adaptations} &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  &  \\
+\cite{henzinger2023private} & 25.57 & \multirow{2}{*}{40.31} & 21.05 & \multirow{2}{*}{14.45} & 22.16 & \multirow{2}{*}{26.12} & 36.87 & \multirow{2}{*}{39.35} & 16.66 & \multirow{2}{*}{22.47} & 20.22 & \multirow{2}{*}{40.08} & 20.70 & \multirow{2}{*}{29.57} & 7.31 & \multirow{2}{*}{16.75} & 2.86 & \multirow{2}{*}{1.81} \\
+\cite{henzinger2023private} + CE & 31.39 &  & 23.83 &  & 28.17 &  & 38.69 &  & 19.66 &  & 23.56 &  & 25.66 &  & 10.86 &  & 5.22 &  \\[2pt]
+\cite{zhou2025pacmann} & 43.91 & \multirow{2}{*}{73.08} & 29.52 & \multirow{2}{*}{25.80} & 40.19 & \multirow{2}{*}{47.96} & 64.18 & \multirow{2}{*}{71.57} & 28.42 & \multirow{2}{*}{44.32} & 29.84 & \multirow{2}{*}{62.21} & 39.75 & \multirow{2}{*}{59.59} & 11.17 & \multirow{2}{*}{26.83} & 6.38 & \multirow{2}{*}{3.59} \\
+\cite{zhou2025pacmann} + CE & 54.21 &  & 36.38 &  & 49.48 &  & 69.00 &  & 36.52 &  & 34.42 &  & 47.65 &  & 16.77 &  & 8.16 &  \\[2pt]
+\cite{nguyen2026pillar} & 47.95 & \multirow{2}{*}{76.60} & 38.39 & \multirow{2}{*}{\textbf{35.31}} & 54.99 & \multirow{2}{*}{62.33} & 82.37 & \multirow{2}{*}{89.17} & 28.03 & \multirow{2}{*}{37.62} & 37.42 & \multirow{2}{*}{72.04} & 44.41 & \multirow{2}{*}{64.71} & n/a & \multirow{2}{*}{n/a} & 7.54 & \multirow{2}{*}{5.05} \\
+\cite{nguyen2026pillar} + CE & 56.38 &  & \textbf{44.52} &  & 65.54 &  & 86.35 &  & 31.90 &  & 40.97 &  & 51.98 &  & n/a &  & 11.90 &  \\
+\midrule
+Ours SAQ1 & 60.54 & 81.35 & 42.80 & 34.10 & 75.73 & 75.50 & \textbf{89.33} & 92.92 & \textbf{40.26} & 51.48 & 40.11 & 72.42 & 54.00 & 70.63 & 21.62 & 34.08 & 13.47 & 5.80 \\
+Ours SAQ2 & \textbf{61.24} & \textbf{84.04} & 42.81 & 34.97 & \textbf{76.31} & \textbf{76.79} & \textbf{89.33} & \textbf{93.07} & 40.20 & \textbf{52.74} & \textbf{41.49} & \textbf{75.75} & \textbf{54.39} & \textbf{72.29} & \textbf{22.11} & \textbf{34.42} & \textbf{13.56} & \textbf{6.21} \\
+\bottomrule
+\end{tabular}
+\end{table*}

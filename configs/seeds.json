@@ -1,0 +1,94 @@
+{
+  "_comment": "Random seeds of every randomized step behind the paper's numbers, and where each is set. Builds s = 1, 2, 3 of ENCORE are named pub_s1, leg_s2, leg_s3 in the result files (pub_s1 is the build that was first published; leg_s2 and leg_s3 repeat its procedure with the seeds below). Paths are relative to the experiment folder.",
+  "encore_quality_builds": {
+    "experiment": "experiments/quality_three_seeds",
+    "kmeans_training_sample": {
+      "value": "numpy RandomState(s - 1).choice(N, 400000, replace=False)",
+      "set_in": "src/three_seeds/kmeans_seed.py (published build: build_routes.py, RandomState(0))"
+    },
+    "kmeans": {
+      "value": "faiss.Kmeans(768, L, niter=20, seed=s, max_points_per_centroid=10000)",
+      "set_in": "src/three_seeds/kmeans_seed.py (published build: build_routes.py, seed=1)",
+      "note": "FAISS splits empty clusters with an internal generator fixed by the library (1234)"
+    },
+    "assignment_order": {
+      "value": "numpy RandomState(s - 1).permutation(N); each document goes to the nearest non-full cluster among its 64 nearest centroids",
+      "set_in": "src/three_seeds/make_prepare_plans.py, make_leg_plans.py (perm_seed), used in prepare_seed.py"
+    },
+    "saq_rotation": {
+      "value": "std::srand(20260915 + s - 1), passed as the environment variable COURIER_SAQ_SEED",
+      "set_in": "src/three_seeds/codec_search.py and the seeded SAQ adapter saq_aligned_seed.cpp (published build: saq_aligned.cpp, srand(20260915))"
+    },
+    "rotation_check_sample": {
+      "value": "numpy RandomState(20260915 + s - 1)",
+      "note": "assertion only; no effect on results"
+    },
+    "not_random": "the 400-query subsets (sorted identifiers, positions floor(j * Nq / 400)), the first-stage scan, the cross-encoder, the PCA basis"
+  },
+  "inference_only": {
+    "value": "torch.manual_seed(20260916) in the encoder script; torch.manual_seed(20260917) in the selection study",
+    "note": "inference only; outputs do not depend on it"
+  },
+  "selection_study": {
+    "experiment": "experiments/dev_test_selection",
+    "split": "the 400 further queries per corpus are ordered by sha256('fresh-followup-20260917-v1:<corpus>:<query id>'); first 200 development, next 200 test"
+  },
+  "miracl": {
+    "experiment": "experiments/miracl",
+    "training_queries_for_selection": "numpy RandomState(20260915).choice over the 2,863 training queries (400 drawn)",
+    "builds": "three builds with system seeds 1, 2, 3; experiments/miracl/README.md gives where each random step is set"
+  },
+  "baselines": {
+    "tiptoe_kmeans": {
+      "value": "1234, 1235, 1236 (three runs)",
+      "experiment": "experiments/baselines_tiptoe"
+    },
+    "pacmann_graph_walk": {
+      "value": "1, 2, 3 (three runs on one graph)",
+      "experiment": "experiments/baselines_pacmann"
+    },
+    "pillar": {
+      "value": "three runs on the three clustered document orders of the ENCORE builds; the released-style MiniLM row uses k-means seeds 1, 2, 3",
+      "experiment": "experiments/baselines_pillar"
+    }
+  },
+  "late_interaction": {
+    "colbertv2_codebook": {
+      "value": "20260915, 20260916, 20260917 (three index builds)",
+      "experiment": "experiments/colbertv2_private"
+    },
+    "lateon_plaid": {
+      "value": "PLAID seeds 42 (the library default), 43, 44; codec seeds 20260915, 20260916, 20260917",
+      "experiment": "experiments/lateon"
+    }
+  },
+  "pir_measurements": {
+    "random_records": {
+      "value": "numpy default_rng(20261119)",
+      "experiment": "experiments/pir_cost_same_backend",
+      "note": "record contents do not affect sizes or the cryptographic work; message sizes are checked to be identical across queries"
+    },
+    "keys": "fresh keys per request from the operating system's entropy source (ChaCha20Rng::from_entropy); public seeds of the InsPIRe library are those of the library"
+  },
+  "placement_simulation": {
+    "experiment": "experiments/placement_audit",
+    "value": "Python random.Random(20260923) in src/pbc_delta_sim.py (the script that wrote the log; rerun reproduces it exactly)",
+    "note": "tools/smoke/pbc_placement_simulation.py is a separate re-implementation with its own seed option"
+  },
+  "bootstrap": {
+    "note": "bootstrap seeds appear in some aggregation scripts (20260923, 20260916); no number printed in the paper depends on them"
+  },
+  "cross_modal": {
+    "experiments": [
+      "experiments/wiki6m_infoseek",
+      "experiments/atomic"
+    ],
+    "encore_builds": "three builds with the same pattern as the text corpora: k-means seeds 1, 2, 3; training-sample seeds 0, 1, 2; SAQ seeds 20260915, 20260916, 20260917",
+    "wiki6m_query_sampling": "permutation seed 20261103 (400 test and 400 development images)",
+    "baselines": "Tiptoe k-means seeds 1234, 1235, 1236; PACMANN walk seeds 1, 2, 3"
+  },
+  "ragtime_piano": {
+    "experiment": "experiments/ragtime_piano",
+    "value": "the backend's database seed DBSeed = 1211212; request sampling of the correctness gate seed 20260923"
+  }
+}

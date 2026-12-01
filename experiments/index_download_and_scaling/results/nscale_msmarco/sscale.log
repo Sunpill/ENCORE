@@ -1,0 +1,45 @@
+{"t": 1793758969, "phase": "loaded", "N": 8841823, "relevant": 423}
+/encore/runs/nscale_msmarco_1104/src/sscale.py:64: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  block = torch.from_numpy(np.ascontiguousarray(vec[lo:lo + (1 << 18)])).cuda()
+{"t": 1793758999, "phase": "built", "N": 1105227, "L": 512, "s": 1, "spill": 0.0326, "fallbacks": 0, "encode_s": 10.2}
+{"t": 1793759022, "phase": "built", "N": 1105227, "L": 2048, "s": 1, "spill": 0.0496, "fallbacks": 0, "encode_s": 9.9}
+{"t": 1793759022, "phase": "size_done", "size": "n8", "s": 1, "N": 1105227}
+{"t": 1793759077, "phase": "built", "N": 2210455, "L": 1024, "s": 1, "spill": 0.0313, "fallbacks": 0, "encode_s": 20.1}
+{"t": 1793759121, "phase": "built", "N": 2210455, "L": 4096, "s": 1, "spill": 0.0591, "fallbacks": 0, "encode_s": 19.6}
+{"t": 1793759122, "phase": "size_done", "size": "n4", "s": 1, "N": 2210455}
+{"t": 1793759226, "phase": "built", "N": 4420911, "L": 2048, "s": 1, "spill": 0.0537, "fallbacks": 0, "encode_s": 40.2}
+{"t": 1793759317, "phase": "built", "N": 4420911, "L": 8192, "s": 1, "spill": 0.0604, "fallbacks": 0, "encode_s": 38.9}
+{"t": 1793759319, "phase": "size_done", "size": "n2", "s": 1, "N": 4420911}
+{"t": 1793759481, "phase": "built", "N": 8841823, "L": 4096, "s": 1, "spill": 0.0542, "fallbacks": 0, "encode_s": 79.3}
+{"t": 1793759696, "phase": "built", "N": 8841823, "L": 16384, "s": 1, "spill": 0.069, "fallbacks": 0, "encode_s": 77.3}
+{"t": 1793759696, "phase": "size_done", "size": "n1", "s": 1, "N": 8841823}
+{"t": 1793759725, "phase": "built", "N": 1105227, "L": 512, "s": 2, "spill": 0.0405, "fallbacks": 0, "encode_s": 9.9}
+{"t": 1793759747, "phase": "built", "N": 1105227, "L": 2048, "s": 2, "spill": 0.0462, "fallbacks": 0, "encode_s": 10.0}
+{"t": 1793759747, "phase": "size_done", "size": "n8", "s": 2, "N": 1105227}
+{"t": 1793759802, "phase": "built", "N": 2210455, "L": 1024, "s": 2, "spill": 0.0485, "fallbacks": 0, "encode_s": 19.7}
+{"t": 1793759845, "phase": "built", "N": 2210455, "L": 4096, "s": 2, "spill": 0.0464, "fallbacks": 0, "encode_s": 19.3}
+{"t": 1793759846, "phase": "size_done", "size": "n4", "s": 2, "N": 2210455}
+{"t": 1793759947, "phase": "built", "N": 4420911, "L": 2048, "s": 2, "spill": 0.051, "fallbacks": 0, "encode_s": 38.3}
+{"t": 1793760038, "phase": "built", "N": 4420911, "L": 8192, "s": 2, "spill": 0.0573, "fallbacks": 0, "encode_s": 38.6}
+{"t": 1793760039, "phase": "size_done", "size": "n2", "s": 2, "N": 4420911}
+{"t": 1793760198, "phase": "built", "N": 8841823, "L": 4096, "s": 2, "spill": 0.0514, "fallbacks": 0, "encode_s": 77.7}
+{"t": 1793760410, "phase": "built", "N": 8841823, "L": 16384, "s": 2, "spill": 0.0702, "fallbacks": 0, "encode_s": 79.2}
+{"t": 1793760410, "phase": "size_done", "size": "n1", "s": 2, "N": 8841823}
+{"t": 1793760438, "phase": "built", "N": 1105227, "L": 512, "s": 3, "spill": 0.0318, "fallbacks": 0, "encode_s": 9.8}
+{"t": 1793760460, "phase": "built", "N": 1105227, "L": 2048, "s": 3, "spill": 0.0507, "fallbacks": 0, "encode_s": 9.8}
+{"t": 1793760460, "phase": "size_done", "size": "n8", "s": 3, "N": 1105227}
+{"t": 1793760515, "phase": "built", "N": 2210455, "L": 1024, "s": 3, "spill": 0.0503, "fallbacks": 0, "encode_s": 19.7}
+{"t": 1793760559, "phase": "built", "N": 2210455, "L": 4096, "s": 3, "spill": 0.0528, "fallbacks": 0, "encode_s": 19.8}
+{"t": 1793760560, "phase": "size_done", "size": "n4", "s": 3, "N": 2210455}
+{"t": 1793760661, "phase": "built", "N": 4420911, "L": 2048, "s": 3, "spill": 0.0458, "fallbacks": 0, "encode_s": 38.7}
+{"t": 1793760753, "phase": "built", "N": 4420911, "L": 8192, "s": 3, "spill": 0.0579, "fallbacks": 0, "encode_s": 39.3}
+{"t": 1793760754, "phase": "size_done", "size": "n2", "s": 3, "N": 4420911}
+{"t": 1793760913, "phase": "built", "N": 8841823, "L": 4096, "s": 3, "spill": 0.0554, "fallbacks": 0, "encode_s": 78.1}
+{"t": 1793761125, "phase": "built", "N": 8841823, "L": 16384, "s": 3, "spill": 0.0671, "fallbacks": 0, "encode_s": 78.8}
+{"t": 1793761125, "phase": "size_done", "size": "n1", "s": 3, "N": 8841823}
+Loading weights:   0%|          | 0/44 [00:00<?, ?it/s]Loading weights: 100%|██████████| 44/44 [00:00<00:00, 11851.36it/s]
+/encore/runs/nscale_msmarco_1104/src/sscale.py:191: DeprecationWarning: The `max_length` property was renamed and is now deprecated. Please use `max_seq_length` instead.
+  assert ce.max_length == identity['max_length']
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]Loading weights: 100%|██████████| 134/134 [00:00<00:00, 10973.85it/s]
+{"t": 1793761298, "phase": "scored", "pairs": 102754, "cached17": 91770, "new17": 10984}
+{"t": 1793761300, "phase": "complete"}

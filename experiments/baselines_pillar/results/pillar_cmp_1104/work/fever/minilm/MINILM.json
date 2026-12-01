@@ -1,0 +1,29 @@
+{
+ "dataset": "fever",
+ "N": 5416568,
+ "model": "/encore/base/hf_cache/hub/models--sentence-transformers--msmarco-MiniLM-L-6-v3/snapshots/fea93b3df3924e5649a4e322c345f951239d2c13",
+ "pca_fit": 100000,
+ "dim": 192,
+ "encode_s": 2323.318606853485,
+ "kmeans": {
+  "1": {
+   "obj": 224085.80404871702,
+   "splits": 0,
+   "max": 5620,
+   "empty": 0
+  },
+  "2": {
+   "obj": 224297.74809271097,
+   "splits": 0,
+   "max": 5571,
+   "empty": 0
+  },
+  "3": {
+   "obj": 224080.08637303114,
+   "splits": 0,
+   "max": 4715,
+   "empty": 0
+  }
+ },
+ "seconds": 2330.2706220149994
+}

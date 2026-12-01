@@ -1,0 +1,7 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/44 [00:00<?, ?it/s]Loading weights: 100%|██████████| 44/44 [00:00<00:00, 10625.22it/s]
+{"dataset": "climate-fever", "model": "17m", "gpu_s_per_query": 0.0235}
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]Loading weights: 100%|██████████| 134/134 [00:00<00:00, 10450.86it/s]
+{"dataset": "climate-fever", "model": "150m", "gpu_s_per_query": 0.1709}
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 11260.77it/s]
+{"dataset": "climate-fever", "model": "400m", "gpu_s_per_query": 0.4371}

@@ -1,0 +1,2171 @@
+{
+  "dataset": "msmarco",
+  "N": 8841823,
+  "full_N": 8841823,
+  "gate": false,
+  "snapshot": "/encore/base/hf_cache/hub/models--lightonai--DenseOn/snapshots/cb9947ebccb33862d24e3c7ca2edb25e51acd887",
+  "checkpoint_sha256": "09485a8757d3e031d7ab9c9c0e77d2f958339b58ce510feafbe5b6d22164d7f2",
+  "source_manifest_sha256": "b6b2ebd38a04851c4071483150344fac479eae9e69f085d3d6b7d90ffee08da1",
+  "source_corpus": "/encore/base/encbench/data/msmarco/docs_ordered.jsonl",
+  "source_corpus_sha256": "1bd284e61fb46959ad8952f4f38c07e34d17dab441a2316031e1f1fe8f22b9ad",
+  "output_dtype": "float32",
+  "model_dtype": "torch.float32",
+  "autocast": false,
+  "tf32": false,
+  "max_seq_length": 512,
+  "pooling": "CLS",
+  "normalize_embeddings": true,
+  "batch_size": 64,
+  "prompts": {
+    "query": "query: ",
+    "document": "document: "
+  },
+  "checkpoint_all_tensors_equal": true,
+  "versions": {
+    "torch": "2.11.0+cu126",
+    "transformers": "5.3.0",
+    "sentence-transformers": "5.3.0"
+  },
+  "script_sha256": "fcd9e54303d209053d66b2de9de271bdf7eddddf52c91a140460491396c6c419",
+  "started": 1789495961.7540684,
+  "chunks": [
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000000.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "8839749c7ae95f3cba89aa4a85ab93d0d79644e94b5a4fd923819e8d8ed10f6e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000001.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "8d2efb1e9ee4f20e4ac16d0f94e4d68810d51d08a30ce201c781308466558534"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000002.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a147aeb93471beaf628cb76c7bc8a3a0bef787358d038fe0f2d9098ca15e539a"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000003.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "1b562a36d03b33e652e1e561f040d7f63a02d98c2c902fbd775d0a78befdd5f4"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000004.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "13fd5d563c595a238d24f728aa5774ec7bfef4648248f636913d0c5f9fc46148"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000005.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a6ecde432f76d1ea8997004e1ef42b8117d56191b37cc98f60fafd1149e19152"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000006.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "32c0d3d06c124cd4768d666afc132ec3cff2b8213d3de614ef03a9b5dd17f394"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000007.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "959ec88475415c9b33217c9cf4e7500e19050d428f43335d6cd448b032d54a46"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000008.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e78fda81b0b3cb829d36dbe167d990bcc7be8dce051724ac962411bd3157bc67"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000009.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "0bb232739634019ac983e9e5c855211dd51c7f6a99c87caeab5b3817b1d06a3d"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000010.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "ba0adfdb8e6679aae7a4a4f1f3557b1a73c91e53f7a5d333f4aeaf557c4a7079"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000011.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "18c3be06ec7e28abbecd823cd08aae25aa8daa96f795df0f8654a8b05fffcb5a"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000012.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "66653c02dde91edab388a49b9b34166192a6f58b7e7d0ed3d85699c19032aa54"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000013.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "5803a5ca1c37aec46ce605b550caf90e7bd3c31ce47b480d31332c7aad54983a"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000014.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "022ed9f813eccaa5e06d5eb9a3e0af42fb27d62840ae3bb699aa94cbfbf7cb36"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000015.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "dcae603470ff06deb281d6096df4191faf5a519ed146a9b90fb1b65cc107e9d4"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000016.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7b1e63485e0221519bbd245938ff9e501809c1df0d250f5a993cc067b0d5ad90"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000017.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "5b1be2c3d21d7f0110a4f22ffffb35c093433108432993c5640348bf87b86b76"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000018.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "4906ba5b8c69f6f45106b7f508378d443302a9d62d115ced5007da34973688fd"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000019.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "0e5b1ff49c80346ff55b7a77988800d6f0a2857a1b1effece05c3ca091f868e6"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000020.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "8b29e2daeb1d5931ff3ba5620e59fd547e76f9dc46fb957d7c6fa88e0421c80d"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000021.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3fbf4beaae74a3f97071b69d47c6b2cf319ac6ea23d7ac13d22d84ddffcfa261"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000022.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "0875d781175ec1b62548f5bdc749ce471aa2e001f283739be910f46c19e50e61"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000023.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7d3b79e4d81cd9ad5d721ba396ea2f7b7432a33de6faf2430862e2415ae890c9"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000024.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7c591ffab32b87260d4726c2810f9b38147b39fe18099c959497fb8377ac32db"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000025.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "6e90f2f5bc010d1a96b7af5908d9fda80707105b52ae1a50cb8f6fd60e6c5547"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000026.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "8bc1d2a90130c684a032f022ce6bca4d7b4d7ea6e9d9e535f1998120bc722ef1"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000027.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b67f88256f243d87b6efda0f54731a427a0680f0f0c5f83734457a659a8ff79a"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000028.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "1b9a59202912f2f5aa4dc1c2e172fd4f68345e9a142fb6186237ed572236c526"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000029.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "44ed0d101f1ec08687ad839f34cf1727e82cb0b461cb60ab4b1b0f740495a51a"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000030.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3e646e07731a892c235ec91634dbf73c78af42732e3b8ff2c167465d1cb41e8d"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000031.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "9f491a8f995d14c23c3c374c78aba959d84d90a8de7da563beb08ff6e9d38f9a"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000032.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "682561add91a8a7ae2cec8dc18d930ec07fad5f6490c2ed4447bfc2ab15f4a3c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000033.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "8810323618a95e552b7f99335d02b181e6781c7e038cfa4c5dd13a708c0966b7"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000034.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "63a2538702e744b90a303c5e3ae8d78a1d252babfc62feb593d9ef77fcc5e13d"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000035.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e3b6e6f44e69517b6e146f7ba178db8d817abe38bac1d43a1b380ff03b50d067"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000036.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "ae72e77e79c2e609a410a54744bc5009477b2fd5f03b448838e2588cdb99e6ec"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000037.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "2e6caffbac934810f543214bf6c39b189e353b7e41da89d88ceab81141fe4265"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000038.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "f2ec55c0d1d7f0a6debcd6f367d54b14e9cd0548395fab6423baf2ade77e6bba"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000039.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "1e9293bb737fc7684e60b5a3ed81e83dd67251f57e6f7e9a9711f9a25348e676"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000040.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b92926c55b42529d9df62b802c8879be126154c0a64494008be639e136b9e685"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000041.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "aa52455bedb0990827e840ae9bf68d7bd1ba7b31f6a0433295ee54984e93ec20"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000042.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "90fa5f195483e390912c25531f16c6773179fc229f9e6cca9b5342e88bed99d5"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000043.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b4bed6cda0689cbe7538b21a228e31e61847ebac75b6124f6e53af59c1c4e259"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000044.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "ab12b4f1295434eca2ef12ddac208cfff9e7f83e79296081f2ce8292dc2edb7b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000045.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a624e09871222049e310482fbf1b0b75e011ca143e231f6303b5d34ca5d06c35"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000046.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3ac6fa2c2443deeaa7b47d583146ed33b74a239e0deb50fac9c85a238f4bf508"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000047.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "6425fbac7756383b8bb228a5c4927a8c54e999da6ee6ef6008701ef95273eb7f"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000048.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "80479865043e9a99ff2d89fa874a3253c47426da0680de47288f77f800c44256"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000049.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "acd463e2c2a3128a0aa71e20e58a33f1bbd6e50fab940a6675c9f9663791fd03"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000050.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e9b5d9c77d755e4743b5809f3f6ead41072cd8be9d3b3cc8a71d3d59cf96c473"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000051.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e006cf85e3eda1443d33be23b8ab11ec0bbb7d9a6429a28e3488687a40092bff"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000052.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "87a6c9d82ab6c654792813e3d23d124ea2111a6546b7cc79ce6e889ea9b9cc0e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000053.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "d03a423dd9677749154608722afef0e65141fc5c4d783df08cb412eb6a95ef25"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000054.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "98127cc411409b1c9207f083b9d8eff31d4071f72c460da3d572fadd20ae4b6b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000055.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "f4f2f6ff1c597596ed21d4815be4fd19e9d61b22c2085663ccc0f30250789b35"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000056.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "736c3c102157306ed2ab784c21e80da0e3180daa6d0619e2c8c7d8d52ad1b09d"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000057.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a07c27cca106305f837915d67754b62133b5fb06132def1a0b8287ae7a80640a"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000058.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e2766de806327cd5958ce28709a5fbfe1e2990678842d9aaa93f64021e0a7096"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000059.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "80fc6166dc1a88d2c44e57aaecb34204f376abfe1eddcc5d13101e3635ec1cf5"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000060.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "9ffda0758813e438dbddd1d94da6c9e42e1f9a45bed2de62ac7238f404d96c5e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000061.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "2c9ff4a3a46494cd83c502dbc0448e6b40761b8f5a76ff2550d0e24e78f2c95c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000062.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "f1e98dba6c8af80cd2b043f7d09529249b1346efe0ed14ad9b989d4aea54368c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000063.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a9edc463eaa6e5037cab1ab2f6c3bef8a8f7aa449ce39f423d8e8b56c815ab69"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000064.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "d044b4d7492a1029bded6ae7d88d12aa22f9b118a78d44008616fe5eea96c287"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000065.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "f8242b990a37b701d4a38c094328de0c498ae5e4e3a01af0e3222bdec8684589"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000066.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e4b9f41ac33aa90b3a3190ad7b41c2cf39d3268dcbf674b27b8e516a7d5f12f2"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000067.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "07e7b58af2210671e3b372875421561ca9cb1ddc08311a5ca37bb477bf314748"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000068.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "281c8865452d25eb6a004c235fc53446296ce9e6cb737c15fd91df047afedef2"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000069.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "9e788aa8c854de6cfffa05ec6cccc1d07cc426baae7b318e5ef4d6670b97956c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000070.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "058573c83f02cc4b6c90e952164964706f27c839ac276e408f6cebd74662a58d"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000071.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "bd374946f678b0a539a232847f6432c929978d9b7cae3ea5163681d347127d7a"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000072.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b07e118ac62911e0c8ae68a54dea9d79d2a6d0e893dc23e3e4a1ad5611bd7176"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000073.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "cb568fc16163a09c0256cd34dea385343229f771303f199c9f28c523e523c78f"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000074.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "ec1233abcc0dbac6aa33d8421ced0dba5ea553367a51252c7504606911235df8"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000075.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "1a63e8fa0ef994359536e79a8ee987ef2c6a6dfe93b19eec811a9313b48920b0"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000076.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "8f84551de3537962ddf4da279b64510b3ed0471079575ae9433cee585ddf24af"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000077.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "ac8bae08339453f80bed51652f920a7a2378c9c1faf2d9ebc4877377d5037e0f"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000078.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "f8b8c8a8c5aae036b9286d6d9b5de0110532c3957bbc2bf22120745619e4eb9f"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000079.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a08b051b8a0857d37464638a80e3d0ac8e124a031e3dab215c0359c7b3aa1d92"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000080.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "05dcae7d9431539b129f846734ffe6010074d1ef834d9d02d47480fd7877f61c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000081.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7d8904a53e89651e2b6522f790129a5ddc7c71cf8d8681f0bd61c21fe3cca548"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000082.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e1e93d443cc410b4cf7f11746d1608d429490aa2d4d556b999129d76c40c47d2"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000083.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "50c376be903a05a8c6f3330e6ebb8f0404bda32558ed75e78fa8b5a8d779b72a"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000084.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "906d83719e4f279b538a4b5233acdf1b167850b842df9797bf3a131a90f31834"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000085.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "ac3f514fb281bc9b4f949d617d0446dac809da81051791a47df6a6166b03892a"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000086.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "0c4ba185c3ab945ab7df0a51a31f8d5a3b9212d17ff8ac01408aaa771da246c1"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000087.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "f8515139b2edc215f1d142ed4bdeb647450053eefd5f13c5e22b86346a982897"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000088.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a8a71048c7195bbe240c6d238c5b0294998a39c716309e2ff0ae8714a367eb32"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000089.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a6b82b0fb9ec58e5d0aa114bab6faec85a6fce95138d3eb3faab8cc149f86d19"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000090.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e74fab0a46663f20550109825b4cb810fe018536982c314fb7308010b14a2877"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000091.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "1166b28a815c908b644583644610667a3279a2ac7782d47d7a679292937c39f6"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000092.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "cf59f7bf34524137d5b5eaec1403a651025e97148fb8d0cd10beba7678d7dcea"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000093.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "2bbed37e4cbf8cf3ac1e0e9704006d871856dc1f812eca8195413342d42386bc"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000094.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "6c711bc56024d9d284003cc2e2fc1d8f3c319a0f22626a1c5d8a255599c2725f"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000095.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "ca36a63f39bc426f267f97f05fef49b05651d00c5fd4ed2a19e2d624e96696ff"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000096.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "91481562c6ced7a8e05d059a691d2920adac4882ae03499f8e97beb68af74c76"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000097.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "4adb3d4349c4142ad4a15a127128138ccbec795fb809e0ecab75833aa47f0ccb"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000098.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "64ce077362439bf40b5dda624bb119d75afe6962a2482551cfd3df5893c7eaa9"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000099.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "2f8c3486d748acc0c8589df05e0aef7edef72971ffa0f30b9b72c13bc1ad3ddc"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000100.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7fd1ec242ba95ccc27c86144b4e183a8f32fe663e271a5e0d5d96791c05efb2f"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000101.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7e540810aba3f73e52f6c445a672f5b2188bcc28cf78b11138da7236c73a01e3"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000102.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a06459716d777aaeb7a843213e65221ed28b4ecde9de9f243de448e2bba55f53"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000103.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a80bc68970d354491c794613477797459e18ff98b64687a1b8e359ed5749bf74"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000104.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a53bb73d6832a9bb50a86f3e3f615a55dd7fe8884cb89d6638882987374de593"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000105.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "6924140bbf93b5eadf3a7e5d55f2d28ca5440111e5b9b93db9635e4a7108dd31"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000106.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "30b262f3be800c4df26a75f537e74b882378ad97ac03ad50a959257192837d67"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000107.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "0c7ab3a637830a38cff9f0da1b1760f5634de3e5dad628271b49b275036e3f1b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000108.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e0302f74021e04ab43c68db4a78cf4ef1660b1c9619744c19cf7e6882ef4b05f"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000109.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "ef33e6de6c384bb189ce5e1a8232851674ba4febf09fa6756e1715df49b2bad2"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000110.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "9f05bc978fd3ccf9bc6e8fcfc168f3b67ed9a1b7bd15d7e0446d56510cad1626"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000111.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "37494dbded1a5764ed08f2b6ef4462672d18a03ddc604c384ff555263c3373d4"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000112.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "58d34449ccb5b2c221300d63f6e5ee0a85678c4157ba63ed22ab1a8c735ed4bc"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000113.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "eb17efc4c550898c6e857f855fd654669b266b82d7b1456de0144a424bbc5647"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000114.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "f9d3b2ea1a5b8602c63e9a9b1a21f4f8f2d001c2a5af12e994e693de33794422"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000115.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "6c53e7b15019d66c627633b5335d92f157096c37d7ec200219276f8d148165b1"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000116.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3afe46529eb4e36d621b834a3493320d865eb7f5d2bf3ce8ee25d24c5733e0a9"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000117.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "6c9e37a00d63c632f9f82c17735bfc18ed2f813a5ed2113dc42c466830419754"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000118.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "1a21261c9a95eb185cbf1a0d0b03686d0fa31bdf4f704db4d6464a1e78a8b489"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000119.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "2a1608d1cb308895a8674b7537c05b3bbd55238b60e8e37d7e999fcfd301dc49"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000120.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "243c7af5039c2b2f5b62433d85a39cf0c2c2d494796b7eff5ba7fe2999f554ed"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000121.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "047aac9a339cd49378a6ac4a358d9d6485935e0b4440c681c4eb627303f0d46c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000122.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b0693cc8763ae469a364f5776e1408d90e02cbb19702e23db9359a91f3db84db"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000123.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "9a3c5aa9458705cf3620641c40fec89ed5bf05c975568275675b811623e63249"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000124.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "515902b526e6681323a9b8f6ebd2cba5507ec6b40fee884c2726c8e8dd3bf552"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000125.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7e68e58037b8ddc7e902b987653d23eefd3ad970c0babb4ae0fd96c9e9feb9ba"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000126.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "59eb675836e841b9af57bf75c4ca24e15e2042d41ee1cc88293ab6d818c39095"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000127.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "f73e95421faa2f284f4693080c3529c15b9038a967e070d310d6ff6f3ad88afc"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000128.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "92583f37d5d700fc609dc6b9ee92ba2bdb56187f39a325e8d3016b7b4f72f9ab"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000129.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e4ee87ba894f7179e7c3534e5b3c212a668fb98b147f23d29e406aa79c9c6f08"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000130.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "aab9761141bf1e245f3419e3b7451ff528dbf78b5c56aa649e2d7b8dee360d88"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000131.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7e3d33ab76f0da2e251f55d1de0478c1342cbae3aea99ba6ff722223bb89f762"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000132.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "20be35e1529091da2e1e0417a79200ad8c9011e2f537cc20fb79b75d39d4330b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000133.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "6279a658c02dfcfa97e819555e86ef6ee3050a66f8bd7e358fe0081a22920f34"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000134.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "c3e8f4b3d460416be3c6ae6c7bc748323d4f7f82c62255e92ea422ff089e2501"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000135.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "8f5c24e8d52acc31aae8f7c3cfe929469d3b77003f5f158f45a107aac9e1a146"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000136.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "52120ce420c03a100a43b07fada902180763ff29b705901e43fd3371959dbc26"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000137.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "04f537561044acdce2f3dbf090b4ce1b77c1869c8e4b47ccf5b659e8e07d7b2f"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000138.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "c8aabc9360efc6054e0605d010f04bca6461bed149c35ccf4f09c37e80b04637"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000139.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "5879dec8386d9c674e74fabf5ca9255487f70bd7ec5a96bfba3d5faaacb4c38e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000140.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "6fbb60e1536f25638327a2a8208f1e3f929a53c104bb8b987820fe17108939bd"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000141.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "2f476710c9ae6f3b9b0e973fe417409e126337005bddd285c5fb2a089a2b7a13"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000142.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "c02bc04818daaa6ac3bd30b7f8135693f34f3d7a9c2db136e453ffa797dfde6d"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000143.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "d207146e94db040c1d130821ed4d6440e71cb8cef5a19218dabc7ca3292bec4e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000144.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "d2774e075414ca0350ba8c5fb7706fc12c96b93529b09d44ffc7ef68edb2c641"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000145.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b8d0f453b52df8e9b54efc6b3a89b357a36c3eff0c29239eda4e2a4fb7751f75"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000146.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "1598c77f884accc907ec579c49f914f2e3e03027633765f7c56415a93abd9c41"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000147.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "d5ebc9e715d1ac50a8ac7581cbfef2220b09149e7db40e273bc7d7e019cb2a89"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000148.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "21863ffdb21a296151d33b4f12ef907349ea8e9cafc00ae1810bfcfed6e3efc7"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000149.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7db45f9cb67587d2644f079f509f53a26db3f873482daef1d5795a2df79e8c8c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000150.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e1b74c994a9f81496990fe9a904166a1c7efbdb7af21c2506ea903e62819c8c9"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000151.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e09e3908d911fd987be329b474a48afdb9f78269b7913800357c762236ee2379"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000152.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "51d61b547ad2d33f783318bf06d49374ca4ecb97c2cc31d2983ecd891c5a1c91"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000153.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a5d6564686af506dba15e8011a4ace00897a457395cebf16c3746146a38b88ce"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000154.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a19259c55d1023f91467aa68bd283f4231b796b0112d57d7b6583128c6a057a8"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000155.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7fccc2ae3ff213c0fcbca9a64a2506ca6aa5e6edb4fd17e75ee08ddff1b2d5df"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000156.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "76eedb15476dadc6499815d03f4db9408776f5a05b6e25e4201dac74cfdb4d24"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000157.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "26a0210ec7ee91be5dff92b1bda8c4514fdb7a89a118a9d5b7b35ba191e5522c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000158.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "96c063ef60c3e47f7b84d3fb99ae651a0f5e8f97e2651b48242ba0cf968350ed"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000159.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7cfdcf47e70b705ead043e53b87096e4c22f3b8ae5bb52e72463e413215e7589"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000160.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "22c2345944819b17f0891beb1801aabf302b1d7c50a41abbc184491bc9d7c66e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000161.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "215ba7bad4c536056879178b2fb3cb5bf9642bc0a2d89f5ae72ba381cf70db77"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000162.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e417251d302b99c82591e6a2b3444b35cb000a4d2a84e2268f80fa477060aab2"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000163.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "2cf41389d5f6eb77f65f53393a622c2895c5ad756eb19c3106c9802441f253d7"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000164.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "0b3bc65766cd75bdea550f4428c15432167569a153b817ba7439bf663e1845ea"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000165.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b502322246ff510829674aa66434473958c1a4c2d84742646bc33327a23a88a8"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000166.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b9f65006e322b5803d84af8cfc5a55005bbd4d96b7a35ad075604027823f139e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000167.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "0df257c5356e236bdb24b413d4b9cedc88274e9a9b39a5d882b0cbfedf6a97d1"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000168.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "43d133164705bfde53a6e935eb0cabd6e1687b48131672199db9d580831c1a9c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000169.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "cc6b15890162cc2b241770e7b7aa056ebab451d4c3f8e8b3bf0fb17a3b2d5cfb"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000170.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "99a1277cdf4049dd8045c9394d21633d5a9c183c2e650ae7dfc5261c6f313e6c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000171.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "49c9d303fe01540056d8d7f37bb2370e9ac07fd152aad860a2fa482e396d69d8"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000172.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "6c84729a7a4c549b8413b846991bd7ea988f055d172d2d8ad70951f00938145f"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000173.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "19bebc02e8487650169403ffce4e6687f1a07f2b6c2a74fb5731c87a7adc4fe1"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000174.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "99a0a4c379b59c7edfecf2747797a7b4deef5394df7b8326e9b76dab0d772b33"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000175.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b6a0349f06315d343b39471981f885cc3fda81f8475684ef250daf0eb427f5c8"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000176.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7955379f026666e08b5aa042383dff86d94d81e3b1c33786bdb20043487f79f7"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000177.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b8b642dd9639622350e2118b241b41ba77cc3d883c5592eb8d7cbb09391fd799"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000178.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "cfaf2acc51403919d551f5610af9ade905d93f1cb92c42a03eb3da15e8e5a8b0"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000179.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "970a74ca883bf595250f20f0d595a1a0517e45f071ca911ee9dbc43128447a9b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000180.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "59ac1a70b0fc8dcb8d9ab476dec9654e5fc1e4afdc8dbe44339eac898460867c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000181.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "305f4f0d33b1504993463d2612273734132524e58a922ca24bdf930261cbe68c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000182.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "da46d5659f559d440822c1a536100affbe83fa8641361c2af0d900daf9c69dd5"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000183.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a8eef53c8792edaafef16da1b5fee0a4c166d22367a3d8db61b3bb4e38f16b0a"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000184.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "17cb8c2bd778812f4f99dabf4bc9aac3b83e7e39524acc2f29f20ef1b59de6b4"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000185.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "95443d9aa4e76f5fc4ed4e637fd34117023e8e687de327384ea1c748913e8221"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000186.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7c4a3fc12a9e12aabf8c4fb251ec6c6f4cf83b71ffba3a1fb28955b45cd8b84f"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000187.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "6ba5f57623d1287d6c1416568c4b74f509a236285305e74109f71004bc69be4b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000188.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "819a61070bfd26eff0665a879b7bb44aa1038cb3e4e7c7ad94e0d7ccc653c2b1"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000189.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "092d7f42b16e38154fdae42de3f2110e1513eb00f5383d1dacc82d0402b2fad5"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000190.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "c32f1131527587695b29b073a549359a6195d9f01aed16da5a3e7bc53868b9d4"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000191.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "fc71593b42b547de291241b7b32ec5ed0ebf95688f2c4381707ddab9bf651a99"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000192.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "65f7c8ad1c6486a36c87d543b31265812cf80bc49e6b2c864f77f83b20e541f2"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000193.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "23ae7a4ea455c34a7c4ee9ad6e996fb5c74552f67baab472f786d5e24da4711e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000194.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "4088414f35595e4c849fb1f076a9c3a6a2c9eb776f615c34e913bd60d09f4c04"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000195.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "cee2fffea3928688017cef6484503d0a76961aa14969c7c04d9dd3714a73c141"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000196.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "9460e92b525c0b18d6d68f1f0bcf6b5ace0a072acd39c361cebbb9487a603c9d"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000197.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b87d69b675c09664205be4682856933aae1c35a4d972391f1e4495bb9818e44b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000198.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "d72d767804f527e0b59222c646e7c8f538d9bed15a916e918434bfc510474528"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000199.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7fae8ab1057241d5ee6df3987e34fbde0543b19ee2cb378f89b5dd9aeea1bae5"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000200.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "fc884f08f3f8fe4b79172336964414e8b96808e3a174caa4ab1d34ce1510b69d"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000201.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "f837b080cdd53ee7a2a4aeb4bbc55743f2a4dbe1fbbed17e0aed4e0c4869f442"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000202.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b26562e3c246bcc65a654a15cd51cbf9c0f0e4a841da0d6e5af35bc6871ab658"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000203.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "c7f0f548e77680a1ca5d60b8aa7af2c7bde33f5c5168cb1226b534b04f1255e7"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000204.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "4818f550997e7f80ec77fb5beed7f7e69ef3445e2ed8cc0f7d8f84ac8e37900f"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000205.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "f01a868d5035da62207e3ba507d1edd140af1404c3acb14d68f0f0aa7e2e206b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000206.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a327757d249569e0bd1585e41ae251d023a28a0a8e6bfa70e6d76c9258aa6299"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000207.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "d96019dae38fb06ee45b3390187f773e0421fb72b768bdfd6a8fd8cb155cdfff"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000208.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "1b20175d7cb72d7e0f4924ca9199eeee58b38797b72badd8452dd947a06272b1"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000209.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "344aa16b57d37114fa3be9eaf8f9c935966bc500ac7b7a76e403cbf32d2f8569"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000210.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3750a9f5b4ea79f039af38d85af9eebd57e0fa3262b3d1afc951fa864b7a0005"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000211.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "170088583de53ae61f89841a105ef10d4c964056e30ee09b921fdeee8954e642"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000212.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "6377785fe05af584a5da48a21c8e67c954c450ceafaafc5723803eefe7197196"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000213.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "6175d27f01c44e7eb8401b835db20acae474e069114af0d4bedddb86c5ec3a0a"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000214.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "67e913c51b8ec367058f0567d9e385e2d03b39872b09f1c53bcbe3278d2e4327"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000215.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "1fdfb5064bb6b011d663431179e8eedef302623751052e72cafee9009cc16eca"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000216.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a876c521c3776f3a8a073e496919ea81b279f89c2cb45c064e463fb330a06667"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000217.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a7d56094e80558063adfecc38e1829fa09c714096302c94333982caf4cf7bf38"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000218.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "702fa1cb4d75d7247db98bf727c719103564790583a0df131d603110169ac10a"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000219.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b7b154de2f7c9acc90a38d9469bc9d2b553ff0a78098c6e27d9e7cf3e8a28030"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000220.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "fe26540e6ad4aec7fbb859bf401b3927af0c1ad14495ee9292738ec0e814b586"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000221.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3b2a952c6868ecb39ad85dff90ed8472b20f178102bd96057fb4abf4419d099b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000222.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "fab35ff17b58a0c09f649f0923ddf9aea5fc45e5efafd78a494c2c5df307ff47"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000223.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "38f2dac882c6e7e788c60503a89ed14c2563d2fff21fbadb49e20b8421122f1f"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000224.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "1f733ec9445a3d5a18ba79b9b244d8a1fc5b2f61809d2247e958e7de39c845f6"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000225.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "70a98fd48c021b61a47979fe6573497a445ac6473d7350e68e3755f98a93c152"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000226.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "df052a74475a6bbb5d976f1be22b1bbbce6b69469c61fc57dc46e789682c8158"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000227.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "852542e41f4696dc122f826b168ba52a32e8e0b21acd955460693c2cad4ac8d5"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000228.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "eff5b8b1414ea340382d19b34cb4a3994375e987b42ae23f16176bf27a41fc83"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000229.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "dd2e95076b786ca66fb97ed86ce98135952f82bf05614e221a3d165d638a7311"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000230.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "70ab370d94896bd5382ad1da486a28165cdb504b49e663d005b1bc14b929564d"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000231.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a376fd23e79d4dfe79a831e91b34b26e9515d2e6eb3829340ff16f77cd0d5154"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000232.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "ed5d5d8ae61d413c846705484a64313c92889146edc83ccc047efcb73793d9af"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000233.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a73130c6a960dd96078d74ee4f6e95da6049c3b0398c1922032a37747f5e45bf"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000234.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "584eccb44a1138b7449beac6eea0aa9012c06b7c1f85b4a7cbeb9692f3b38126"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000235.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "8dedf4fc66ff04a2b257cf9db7bc2e5544b18889ec2f2bb94bf321677c5bf89d"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000236.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "c4507b4829c534e96fb251c545566b21864343ba5a5362b6214ac7454bdadd00"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000237.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "c4f99f12c4feac4dc9b4bfa7b61d54f7da0eb9cc0f6080c68c58acb0267d4e33"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000238.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e146d4f1bd0e8cf86e255e00814d91d8a55d94f98ac1c23bbe01d6ea20ad5978"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000239.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "905328c5bd5c0280af00f6232d53b4d09b8b20a98c7ac67bd991f44341b33633"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000240.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "05f808afe2a2ff75b4e5284289de63fd6b6d089dcd0336ad1d19d7749c3f4e01"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000241.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "43a4996d70d4bfbf17207c357aa74829de7fd154c6d582c853508fc954a6e839"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000242.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "f271b5bd757d61c25ebd1c9bb1c528b17b4e76a76aa2a25a55c155fe4686cd2f"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000243.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "d19804b1953c322720c7bc58aaeca9b3afd9673638665b707e7ffae51fe1a388"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000244.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "683cbce66abda9ecb772f3ebb0866ce7418e63fbcfcb5ad2ec48b58b6a4d588a"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000245.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "ad31cd97447577dd84b37edd70d31d99215de04a914e3fd4f4cfa81f671b607d"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000246.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "de8815da01a028fc70c295861bffb87cc5dd526acb82f3046fd9720a83f84ba9"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000247.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a88d1945ebc74be383ef96fe51ee14a758ae9fa40321d50c7506db881d64187d"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000248.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "216f7fc93bb38e1e5b23d2f1475f82d85f86c13a62b627c66c3a6fcd77eb56c1"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000249.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "2a34f5e16ba6132559dddaf27cb820863124648411e7b2a00d476358f94c756d"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000250.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "0ed8d5a855cc08cd25c9b7b01f934e7c915e874fdbbaff7453c4d06114391cd9"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000251.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "88ef31ac73c25577557221be9883b27c47032b20e66e3ddcdc28accc689bcf00"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000252.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e7a2d4f0bd77b81649972254a89a965b2d7ed2a624555e7e390e6d66aeb7753f"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000253.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "2173b01d54a62e77a8f9f9e629f7fd0795b8c0e22bfd9a7494292b7f70975160"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000254.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "88dd1bf65d16687f1a627541d096d2be0768e435ffd6f030618bbc4575a31049"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000255.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "567b215181f4c5fee646a6c9e1fab036a5c713ebe04f6b90bad5a5ae47a243b4"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000256.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "d4ba6fa12f103f93458885ab4652c92bfda8a84d184e837aef7542360f8fe570"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000257.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "0affcc3f47ae9839dba1c5c18af5bebd88b1b4f7830a983f757ccac11139e88b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000258.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "9ad40e561253868ea9cf4e9992a211db98b3cf109136bf7157846bc25b51c1cd"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000259.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "c4476fcd29dc101f5a09adab09bc5539d78d83d66c762ae2210d6ff1460ea508"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000260.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "000333ab40a71ef765c74caf65c1413da04bea4a0fb47815712e5c64d8816c2b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000261.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "29ea72f0cbdbba0ea23fb6f166bc28f103c755b5ce40d0fa5b65f99b708e1581"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000262.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "ce098e91958cbfa8a65b1fdea33713b490eeef69e18b5770b2f6f1401a04ebc0"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000263.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "2711c1aab2ab2c098e6a836375d66424f9f718decfb08c862428f716a184e48e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000264.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "c49f989a21d13a5cb6ef78d8292c717464fe895000dbdb5a18e9fd791e4fbcaf"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000265.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "c0fe4e6d310e033fccc9c8a3d055d9dec1fa12d7a4cfbd6384a325c19e888c45"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000266.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "55235a491ed7c51678d00ef379a9e350ef4bce2d3d15716902abef8230977d03"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000267.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "d2dfd18bb991429f2a64c5705bf6c2cf26400c26d32edbf0435ab6411a9d2a62"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000268.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a3fa4182885182674fe2de0a53edf62afe2ccc28fd62af58b765ae7cdbfefec5"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000269.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a2ab2ce5b4c529dff653e2a7a8118cc0b07e1bbd7e95c662c06e62ea17dbddfb"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000270.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "0a536f60855756be5bee80fc55f70fdadcddb57e5c4ebfc4716deff99ee8a34b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000271.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e4af3843a2f67782d9295dd6473af94deff5da4bdd071722fe98be0e2b07389f"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000272.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "c6a076c4d5b0ff813d5912dd5b57fa236e9b36d4725cceff16237378f62abd3e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000273.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e39639e5639b3d87f9cd6ef5c457dfa21dceb770662d7ddf2a4fea3daf7e7a71"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000274.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b812a0a152c38011106adcfe9c45fea94af6787e2b1a127cb548e0bacfb824f0"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000275.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "851b8508ddb1d5dd0c0e40fd9b084214bcbd13657a906fd74fd0ca1ebbaf4c39"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000276.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "ddc71073e0058507480d8c406fc820bc12c9db0f4007acccc6c0b9c49cadb6a6"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000277.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "4131bbab30ace58f7fd999d5b62e129b28a561e70b97b3942e8c389dd141ef73"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000278.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "348454516e8575ad7affbb0971b87d5c52064a063dbc30db7b4a19b13c7cc160"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000279.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b28a329c8efb1a85b9ec526ff48e3c5dc5b3dc78eaabf2afac9a4053621bf489"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000280.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "71a56c6c13525f9f693d59a5ed46a77f0c2528c9268887c0e2293db26906d274"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000281.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "676821577909b221ffa63541f02cee36f90b27da6c59a3c9bf533e0506b55653"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000282.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "fc4c712d3068edfa7fc75165613d999706f2f1fcc2b322e6bc0c6add8f7b697c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000283.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "2d7cf254ee26e1dbd88a853a4f6ca8b9112c1fb5075a70fd7e91d8339461038f"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000284.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "0a3496f08a1c7e0741d79e8d26f65394dcb699205fc9284c0d3272914e5a5bcf"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000285.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "d560ef7bbeb28e950931c7328a5f8741d3ee3c63a5d41f905cb424839a624bf5"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000286.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "f059ed3990548d02b4ea1ad0b48da607f6ff4e68e9221c9a92566f423a2e5be9"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000287.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "74d48da92157a97ce4c362383263f6730d2a215af2c6cdcb6e71fc052fadc8d7"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000288.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "577a56c50d5e6377df2e105bd00343d4bb41a69a28bec3385317f19501b4901d"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000289.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "fa192fd8cd8f5b5c803ab78d36a298edde9ddc92c5543a8a1d0c7d090f54f872"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000290.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "0c988fce35cb93232c7a859c7f7ecd66dc277d688c834c0a6f585d346015ee29"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000291.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "23d5af8877354f7f469d8f83a74e9fd1a6a90be557599425226588313790320a"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000292.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "5f4065dc2cb0036ff9182ba4cbce454e321dde92789d624a83e5d93e024b9b9a"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000293.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "878f412b90e45d224231d8c5e1507a808ec576a4eb39ce1645e1810df75e8e97"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000294.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "fcb28e0a9a4ec8f246b4d24b4ed717fc3c9ef189bbbca39bd7913e07f0956a27"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000295.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a8f71a954f7dc4c6285b2af4b347219514fd0bd1dd40006892d29fe643f324dd"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000296.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "0e7c630bbeaa6aa4635fb637b05fbd0a3d7b932280a2e7d27071f57bed3b208d"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000297.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e4cb0301b688dd2a4150b0d5acb5eeb1f6e1b6915929724362c78c47b62fcd61"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000298.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "d3fe260b2219d71813acc944139137a67b6d1d164eda2268bc9e6be965e48e70"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000299.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3c6cb2b550fd9d2739bc2b3f12c396bffe6b1a062cb11a8ea6c4822612ae9352"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000300.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "570dfc52da465c32caa18e4a6e5323cb58b4b7a8ce8872fbd8fa2cb3b41686f0"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000301.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e4f9ffc0bfd00f400b4d5522b757e6b2e05e44dafc0cbd15a9015163f654a4c7"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000302.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "d00f37dcbda30ae4083a54ae8389e9a511e064f90d4d4877108ac5ba8480b705"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000303.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "bee3b51d22e8032d51060412420b787bac02278bb8077ce60e0a15f5d29e4b7b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000304.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3e63b81cb891aada372238e62d0f5d8338fa74109b896a352ce833c2e36ca32b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000305.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "93bb1ec53d85a3c4da4346f0310265f2fdad5ec53babf461fe8a627b6e4d0387"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000306.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "8dea65b3c10e006a82736229b318395396ba1ca74ddeced6f4b2381ac92b382e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000307.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7b5f81e061371fcba73e1a7c462f00d1584789819a03556803305ecab18b5126"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000308.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "078972d32659527877580ee98c1a50b56e01919e0f85db3c6b3a2d2c956ad0c7"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000309.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e94feb7ad737141055ce25ee5d15ce4bf75473e95c03ff13fd7ee793d031ccd1"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000310.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "ae1f5332e796fe4f42f154f28c34635ac0a44adffcac4686accbc218e5ea1510"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000311.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "273c679e8d3a36e9b8f0703538f0c32cff42d08779833c28606a6852f66ae9f0"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000312.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "ed66c01d62cd216aee7bd29ae01db8332dce8f4257840f365a224f598a2b7702"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000313.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "6a7c7bafe4814cbc8807b09b0ce68f2b254cdd48a815ea5dbc710e74db311b30"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000314.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3bc7d14ab23850f87b7ee277c8c678b6ea864fbf8b6238e90961101e80141b8a"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000315.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3f28b3e5d6e6ee448120fba1e1aca768a8c99275eebee9cc811bb88a27ced8ab"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000316.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "6bc159ae04d66847ee6a60446ed749708085a693eeb53a986a2e39e217c7385d"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000317.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "996e39673e3dc041a9fc71b67585ce49e4278d67447e759f4e18e0b6ac366dfe"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000318.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e718d983ab6303262ca882b3ea648a317b1cf3878b97854f0c82adff71ec2bf1"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000319.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "4f62cc287dad854db1cad4d9e4ed87c5c4dd9e8f182b8d4ff1f9bff1273af22b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000320.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "975692cf685d5329a624ce1d211ec6abff07f108b14577c444b26b887b2451c0"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000321.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "0065252e83c71af5221ff93b851d78360723102300aa7d5b1eace0ae6b3d014c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000322.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "d600ac83efc0a1230089b305159198918fac29c89c15cce0870b7d6003f4945e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000323.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3b25c2331628f81ad3c4e9bb3b78c43be7a1dec460b820693f429f9179864322"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000324.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "cf906b34ca339b598c6d5615cd17f991979853759c5b3f03f164894e0affd523"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000325.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e7ea9fed67354d0c9d47d146c9b0fc51f9aa94e61db40b95fb17f2783b6c6cd5"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000326.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b8cb5428f92265be54893e665e7a48a1eac5f54650f5abac7e62c60a1ccc7634"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000327.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "cf77d384736709375a0a0ffad581aa2443e1c9ba03fb560539f5c988c243d82c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000328.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "08cf6b14c0902d9a8373bb822ea0cafdf9e46a8403f1208c5bd9997d93be290d"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000329.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "354516e319a1acd1d747bf374af446544fc5ba788e17bcad6213d7f39f681b1b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000330.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "5b30367cb0899386fbf0ede71481f3dde5f342fb794f8839e06192dcef623882"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000331.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "087f5fdd2db16af69c9b2cdc4b1e2f357772e3b986609fcea38d853e2782b718"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000332.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "8863ad4f81cf3d29099cf852cffa3aec4d2e451d82d5bb31c89489e6186786ac"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000333.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e65abb8fa2508a8b584bf1a96b65e9b21f97be720fae4f3a43fd87b35a079950"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000334.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "978c5d4d51d9d7bb2f2dd8566340831ff3c614c518e133d68f62bab651ec2f31"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000335.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "d2ec0d530a38f1e4f46a9380b0966525594f0d5ba4fdb93d38c1353797321ac3"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000336.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "75fc7ea12b7d69c02cd056e67ce6247853dcab24b7ce75e5a9f55e60f6816ead"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000337.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b6d83022ab14813a685fdf397e421c0f8bc6ec0bb20b1e590fb62d783db6996e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000338.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "c72c62357e5c06ad34dc7ec409e689ede812a5f1ff5fad28b7772b600a164ae8"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000339.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "4c30301d45321c3e418eda4438032991052993235eff11bc502db7e0e2671715"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000340.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "0a60961a0d4a8e0d875822c27e77cd23d031ebbdbba222dd69cbe97fee7d1e3c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000341.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "62aafe4abcb07747fb366a03325f404689925c135772204967ebe946541d8644"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000342.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b3bbb7fea17e1b08f2341960c4d39b2e40156746808fba8af8259360887b2a51"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000343.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "eae56fcabd6827994d7cc3bf658a05e9734b9ba84a0fdd0a0166717c27d4f56c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000344.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "23990faec24481fe98084ff81165306fb0f8fa19547b40dabc322c89e496e714"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000345.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "8c95bddf000a00de869d7d1a972e4e8167e746f0e3c5bf98807738c6234681b6"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000346.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "8a434d40ae3d90ec656d13fc81e604353a20e32f1122a366ea1a0b8753b51e9d"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000347.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3b21544ad4b2186aa1b8a76f292295f5d354e086659eba85e2709a9c335f22c0"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000348.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "981156cec7aa6f96e7a6c79a7fd79e24d50e2595fe6f4c0f3675e32a82d19976"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000349.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "c650d080d635441ad3681a87b5646fd323c36d0e37dc9d23cc72baadf2be4ed9"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000350.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3e3dc2ee630cc959f3fe423533779a92d4cf1733f0d287535b31c64fb277490b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000351.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "419a7f778e83631b55a15ee3649081a2b42b32332a0804cd22f9b3a8293077c7"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000352.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "592f80aed28c31ba53acc70561d6ef8a18bed2d7cd823317336071685b6dcb8d"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/msmarco/emb_000353.npy",
+      "rows": 16823,
+      "bytes": 51680384,
+      "sha256": "4b61afc891f0f0d9135d4191d73d9cc542c8d8e95e9b3cd234464264f66e9d69"
+    }
+  ],
+  "queries_sha256": "5944aa96e226c963be85cf3b10d142d55f64c9d0bfa228dc1b04e867f779903e",
+  "query_max_abs_difference_from_old": 2.0526349544525146e-06,
+  "precision_control": {
+    "mean_cosine_with_old": 1.0,
+    "min_cosine_with_old": 0.9999998211860657,
+    "max_fp16_rounding_error": 9.825825691223145e-05,
+    "components_changed_by_fp16": 19197716,
+    "sample_docs": 25000
+  },
+  "finished": 1789514731.9904363,
+  "encoded_rows": 8841823,
+  "input_bytes_sha256": "1bd284e61fb46959ad8952f4f38c07e34d17dab441a2316031e1f1fe8f22b9ad",
+  "gpu_peak_allocated_bytes": 1868510208,
+  "status": "PASS"
+}

@@ -1,0 +1,25 @@
+{
+  "tokens": 507785258,
+  "documents": 5416593,
+  "cells": 262144,
+  "max_cell_tokens": 34321,
+  "max_doc_tokens": 300,
+  "files": {
+    "inverted_token_ids.u64": {
+      "bytes": 4062282064,
+      "sha256": "96d87a6395de1b5de21ebadcc2625318c75b91ecd46471dec0b521468c7d46e0"
+    },
+    "inverted_offsets.npy": {
+      "bytes": 2097288,
+      "sha256": "497c63f03450ca80348aec8e44965653bd270e327f71e63761fc63b152986387"
+    },
+    "document_offsets.npy": {
+      "bytes": 43332880,
+      "sha256": "9de2749006b283209feb6b7e21981f743864d87b9684213166f386ef758ab772"
+    },
+    "doc_ids.json": {
+      "bytes": 141285025,
+      "sha256": "c9ae3da8b4e50da163067a572e48275549a928b798842803e56be26285364ece"
+    }
+  }
+}

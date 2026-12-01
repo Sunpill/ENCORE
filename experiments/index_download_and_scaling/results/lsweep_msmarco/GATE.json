@@ -1,0 +1,23 @@
+{
+ "64": {
+  "identical_top256": 400,
+  "identical_top32": 400,
+  "identical_top32_sets": 400
+ },
+ "128": {
+  "identical_top256": 400,
+  "identical_top32": 400,
+  "identical_top32_sets": 400
+ },
+ "256": {
+  "identical_top256": 400,
+  "identical_top32": 400,
+  "identical_top32_sets": 400
+ },
+ "512": {
+  "identical_top256": 400,
+  "identical_top32": 400,
+  "identical_top32_sets": 400
+ },
+ "passed": true
+}

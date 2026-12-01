@@ -1,0 +1,16 @@
+{"elapsed": 3, "pass1": 0, "of": 1316}
+{"elapsed": 16, "pass1": 200, "of": 1316}
+{"elapsed": 28, "pass1": 400, "of": 1316}
+{"elapsed": 41, "pass1": 600, "of": 1316}
+{"elapsed": 53, "pass1": 800, "of": 1316}
+{"elapsed": 65, "pass1": 1000, "of": 1316}
+{"elapsed": 77, "pass1": 1200, "of": 1316}
+{"elapsed": 86, "phase": "pca_and_exhaustive"}
+{"elapsed": 86, "pass2": 0, "of": 1316}
+{"elapsed": 118, "pass2": 200, "of": 1316}
+{"elapsed": 147, "pass2": 400, "of": 1316}
+{"elapsed": 177, "pass2": 600, "of": 1316}
+{"elapsed": 207, "pass2": 800, "of": 1316}
+{"elapsed": 235, "pass2": 1000, "of": 1316}
+{"elapsed": 262, "pass2": 1200, "of": 1316}
+{"elapsed": 278, "phase": "done"}

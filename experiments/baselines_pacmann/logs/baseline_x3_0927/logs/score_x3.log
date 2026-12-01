@@ -1,0 +1,30 @@
+p192_s1 own {"ndcg_at10": 43.91648310360692, "mrr_at10": 39.972123015872995} crec 73.5
+p192_s2 own {"ndcg_at10": 43.74378568354623, "mrr_at10": 39.78194444444443} crec 73.0
+p192_s3 own {"ndcg_at10": 43.59073118407122, "mrr_at10": 39.791964285714265} crec 72.375
+p768_s1 own {"ndcg_at10": 49.9468501837305, "mrr_at10": 45.66884920634921} crec 77.41666666666667
+p768_s2 own {"ndcg_at10": 52.08790822096998, "mrr_at10": 47.68373015873016} crec 79.91666666666667
+p768_s3 own {"ndcg_at10": 49.185990208702336, "mrr_at10": 44.75456349206348} crec 76.66666666666667
+ctrl_fixed192 own {"ndcg_at10": 43.91648310360692, "mrr_at10": 39.972123015872995} crec 73.5
+ctrl_fixed768 own {"ndcg_at10": 49.82188799533498, "mrr_at10": 45.58105158730159} crec 77.16666666666667
+texts 23168 in 7s
+device cuda:0 NVIDIA L40S
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/44 [00:00<?, ?it/s]Loading weights: 100%|██████████| 44/44 [00:00<00:00, 3234.19it/s]
+ce params 16797440 sentence_transformers 5.7.0
+p192_s1 ce17m {"ndcg_at10": 54.59172431646109, "mrr_at10": 51.563194444444456}
+p192_s2 ce17m {"ndcg_at10": 54.24771498019232, "mrr_at10": 51.32123015873017}
+p192_s3 ce17m {"ndcg_at10": 53.72760498858107, "mrr_at10": 50.69384920634921}
+p768_s1 ce17m {"ndcg_at10": 55.644072817560215, "mrr_at10": 52.29831349206349}
+p768_s2 ce17m {"ndcg_at10": 57.456000600678635, "mrr_at10": 53.929861111111116}
+p768_s3 ce17m {"ndcg_at10": 54.13755266686448, "mrr_at10": 50.54384920634921}
+ctrl_fixed192 ce17m {"ndcg_at10": 54.59172431646109, "mrr_at10": 51.563194444444456}
+ctrl_fixed768 ce17m {"ndcg_at10": 55.36173924016055, "mrr_at10": 51.92331349206349}
+WROTE /encore/runs/baseline_x3_0927/quality/ARMS.json
+p192_s1      own 39.97/43.92  crec 73.50  +CE 51.56/54.59
+p192_s2      own 39.78/43.74  crec 73.00  +CE 51.32/54.25
+p192_s3      own 39.79/43.59  crec 72.38  +CE 50.69/53.73
+p768_s1      own 45.67/49.95  crec 77.42  +CE 52.30/55.64
+p768_s2      own 47.68/52.09  crec 79.92  +CE 53.93/57.46
+p768_s3      own 44.75/49.19  crec 76.67  +CE 50.54/54.14
+ctrl_fixed192 own 39.97/43.92  crec 73.50  +CE 51.56/54.59
+ctrl_fixed768 own 45.58/49.82  crec 77.17  +CE 51.92/55.36

@@ -1,0 +1,40 @@
+{
+ "dataset": "dbpedia",
+ "N": 4635922,
+ "chunks": [
+  0,
+  185
+ ],
+ "batches": [
+  256,
+  128,
+  64
+ ],
+ "gpu": "GPU-4ed2b07d-8b87-040c-7d41-069f56a7e760",
+ "attempts": [
+  {
+   "chunk": 0,
+   "rows": 25000,
+   "batch": 256,
+   "seconds": 28.0,
+   "sha256": "7405258ff47b8df018b001e87a026edd840f399b864c82090ac81d7d7cfa2d81",
+   "published": "7405258ff47b8df018b001e87a026edd840f399b864c82090ac81d7d7cfa2d81",
+   "identical": true
+  },
+  {
+   "chunk": 185,
+   "rows": 10922,
+   "batch": 256,
+   "seconds": 18.3,
+   "sha256": "45b50412a8efaa7b3f600fbd67b26e930fc95b2488e8abbe28435610dc9efd66",
+   "published": "45b50412a8efaa7b3f600fbd67b26e930fc95b2488e8abbe28435610dc9efd66",
+   "identical": true
+  }
+ ],
+ "match": {
+  "0": 256,
+  "185": 256
+ },
+ "status": "PASS",
+ "batch": 256
+}

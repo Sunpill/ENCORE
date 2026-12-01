@@ -1,0 +1,3027 @@
+{
+  "datasets": [
+    "nq",
+    "climate-fever",
+    "fever",
+    "hotpotqa",
+    "dbpedia",
+    "msmarco"
+  ],
+  "configs": [
+    "b1_p2_r256",
+    "b1_p2_r8192",
+    "b2_p2_r256",
+    "b2_p2_r8192"
+  ],
+  "seeds": {
+    "1": 20260915,
+    "2": 20260916,
+    "3": 20260917
+  },
+  "queries": 400,
+  "draws": 10000,
+  "bootstrap_seed": 20260923,
+  "sign": "delta = ColBERTv2 (three-run per-query mean) minus COURIER SAQ2; positive means ColBERTv2 ahead",
+  "method": "paired percentile bootstrap over the 400 shared queries, nominal 95%, no multiplicity adjustment",
+  "quality": [
+    {
+      "dataset": "nq",
+      "config": "b1_p2_r256",
+      "metric": "ndcg10",
+      "per_run": [
+        54.215327946568856,
+        54.28850696939699,
+        54.036434112068534
+      ],
+      "mean": 54.18008967601147,
+      "min": 54.036434112068534,
+      "max": 54.28850696939699,
+      "spread_max_minus_min": 0.2520728573284572,
+      "sd_ddof1": 0.1296783834505209,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "nq",
+      "config": "b1_p2_r256",
+      "metric": "mrr10",
+      "per_run": [
+        49.63115079365079,
+        49.19761904761904,
+        49.03402777777778
+      ],
+      "mean": 49.287599206349206,
+      "min": 49.03402777777778,
+      "max": 49.63115079365079,
+      "spread_max_minus_min": 0.5971230158730094,
+      "sd_ddof1": 0.30856327672804545,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "nq",
+      "config": "b1_p2_r8192",
+      "metric": "ndcg10",
+      "per_run": [
+        55.084012684724506,
+        54.19040652696147,
+        54.452407317044006
+      ],
+      "mean": 54.57560884290999,
+      "min": 54.19040652696147,
+      "max": 55.084012684724506,
+      "spread_max_minus_min": 0.8936061577630383,
+      "sd_ddof1": 0.4593658164032078,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "nq",
+      "config": "b1_p2_r8192",
+      "metric": "mrr10",
+      "per_run": [
+        50.350793650793655,
+        49.02946428571428,
+        49.23740079365079
+      ],
+      "mean": 49.539219576719574,
+      "min": 49.02946428571428,
+      "max": 50.350793650793655,
+      "spread_max_minus_min": 1.3213293650793716,
+      "sd_ddof1": 0.7104919113650101,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "nq",
+      "config": "b2_p2_r256",
+      "metric": "ndcg10",
+      "per_run": [
+        56.45915045858918,
+        56.30405942465345,
+        55.99213488846293
+      ],
+      "mean": 56.25178159056852,
+      "min": 55.99213488846293,
+      "max": 56.45915045858918,
+      "spread_max_minus_min": 0.46701557012625017,
+      "sd_ddof1": 0.23785628988434476,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "nq",
+      "config": "b2_p2_r256",
+      "metric": "mrr10",
+      "per_run": [
+        51.576884920634924,
+        51.10515873015873,
+        50.974603174603175
+      ],
+      "mean": 51.21888227513227,
+      "min": 50.974603174603175,
+      "max": 51.576884920634924,
+      "spread_max_minus_min": 0.6022817460317498,
+      "sd_ddof1": 0.31683688060542486,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "nq",
+      "config": "b2_p2_r8192",
+      "metric": "ndcg10",
+      "per_run": [
+        56.55823101881444,
+        56.04073736053863,
+        56.46557952795747
+      ],
+      "mean": 56.354849302436854,
+      "min": 56.04073736053863,
+      "max": 56.55823101881444,
+      "spread_max_minus_min": 0.5174936582758107,
+      "sd_ddof1": 0.2759453002350411,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "nq",
+      "config": "b2_p2_r8192",
+      "metric": "mrr10",
+      "per_run": [
+        51.43144841269841,
+        50.86478174603175,
+        51.23928571428571
+      ],
+      "mean": 51.17850529100529,
+      "min": 50.86478174603175,
+      "max": 51.43144841269841,
+      "spread_max_minus_min": 0.5666666666666558,
+      "sd_ddof1": 0.28818131908294253,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "climate-fever",
+      "config": "b1_p2_r256",
+      "metric": "ndcg10",
+      "per_run": [
+        17.19651774205348,
+        17.00689283771129,
+        16.985721143571944
+      ],
+      "mean": 17.063043907778905,
+      "min": 16.985721143571944,
+      "max": 17.19651774205348,
+      "spread_max_minus_min": 0.21079659848153653,
+      "sd_ddof1": 0.11607544307539854,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "climate-fever",
+      "config": "b1_p2_r256",
+      "metric": "mrr10",
+      "per_run": [
+        23.923511904761902,
+        23.302876984126982,
+        23.275992063492065
+      ],
+      "mean": 23.50079365079365,
+      "min": 23.275992063492065,
+      "max": 23.923511904761902,
+      "spread_max_minus_min": 0.6475198412698369,
+      "sd_ddof1": 0.36633146386553034,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "climate-fever",
+      "config": "b1_p2_r8192",
+      "metric": "ndcg10",
+      "per_run": [
+        16.942834234259337,
+        16.717837655404693,
+        17.02295833429521
+      ],
+      "mean": 16.894543407986415,
+      "min": 16.717837655404693,
+      "max": 17.02295833429521,
+      "spread_max_minus_min": 0.30512067889051764,
+      "sd_ddof1": 0.15818868511446646,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "climate-fever",
+      "config": "b1_p2_r8192",
+      "metric": "mrr10",
+      "per_run": [
+        23.679761904761904,
+        23.100496031746033,
+        23.40545634920635
+      ],
+      "mean": 23.395238095238096,
+      "min": 23.100496031746033,
+      "max": 23.679761904761904,
+      "spread_max_minus_min": 0.5792658730158706,
+      "sd_ddof1": 0.2897680925254358,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "climate-fever",
+      "config": "b2_p2_r256",
+      "metric": "ndcg10",
+      "per_run": [
+        18.25010653459279,
+        18.154423539994532,
+        17.95058695575256
+      ],
+      "mean": 18.118372343446627,
+      "min": 17.95058695575256,
+      "max": 18.25010653459279,
+      "spread_max_minus_min": 0.2995195788402292,
+      "sd_ddof1": 0.15297961010068908,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "climate-fever",
+      "config": "b2_p2_r256",
+      "metric": "mrr10",
+      "per_run": [
+        25.82549603174603,
+        25.057142857142857,
+        24.68680555555556
+      ],
+      "mean": 25.18981481481482,
+      "min": 24.68680555555556,
+      "max": 25.82549603174603,
+      "spread_max_minus_min": 1.1386904761904724,
+      "sd_ddof1": 0.5808230250309501,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "climate-fever",
+      "config": "b2_p2_r8192",
+      "metric": "ndcg10",
+      "per_run": [
+        18.169370497285616,
+        18.168086638085327,
+        18.030941370280296
+      ],
+      "mean": 18.122799501883744,
+      "min": 18.030941370280296,
+      "max": 18.169370497285616,
+      "spread_max_minus_min": 0.1384291270053204,
+      "sd_ddof1": 0.07955406545154808,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "climate-fever",
+      "config": "b2_p2_r8192",
+      "metric": "mrr10",
+      "per_run": [
+        26.221825396825395,
+        25.141468253968256,
+        25.061607142857138
+      ],
+      "mean": 25.47496693121693,
+      "min": 25.061607142857138,
+      "max": 26.221825396825395,
+      "spread_max_minus_min": 1.1602182539682566,
+      "sd_ddof1": 0.648029802559457,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "fever",
+      "config": "b1_p2_r256",
+      "metric": "ndcg10",
+      "per_run": [
+        76.76825109913567,
+        77.17013079550307,
+        77.18650361830571
+      ],
+      "mean": 77.04162850431482,
+      "min": 76.76825109913567,
+      "max": 77.18650361830571,
+      "spread_max_minus_min": 0.41825251917003925,
+      "sd_ddof1": 0.23689327043733072,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "fever",
+      "config": "b1_p2_r256",
+      "metric": "mrr10",
+      "per_run": [
+        77.25912698412698,
+        77.34990079365079,
+        77.64017857142856
+      ],
+      "mean": 77.41640211640212,
+      "min": 77.25912698412698,
+      "max": 77.64017857142856,
+      "spread_max_minus_min": 0.3810515873015845,
+      "sd_ddof1": 0.1990399394393518,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "fever",
+      "config": "b1_p2_r8192",
+      "metric": "ndcg10",
+      "per_run": [
+        77.94407364905679,
+        77.96501349146129,
+        77.5946065043226
+      ],
+      "mean": 77.83456454828023,
+      "min": 77.5946065043226,
+      "max": 77.96501349146129,
+      "spread_max_minus_min": 0.37040698713869347,
+      "sd_ddof1": 0.20807334378761652,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "fever",
+      "config": "b1_p2_r8192",
+      "metric": "mrr10",
+      "per_run": [
+        78.12450396825396,
+        78.03075396825398,
+        78.04057539682539
+      ],
+      "mean": 78.06527777777778,
+      "min": 78.03075396825398,
+      "max": 78.12450396825396,
+      "spread_max_minus_min": 0.09374999999998579,
+      "sd_ddof1": 0.05152592884691109,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "fever",
+      "config": "b2_p2_r256",
+      "metric": "ndcg10",
+      "per_run": [
+        77.7105871592465,
+        79.08034583816823,
+        78.99279609135834
+      ],
+      "mean": 78.59457636292436,
+      "min": 77.7105871592465,
+      "max": 79.08034583816823,
+      "spread_max_minus_min": 1.3697586789217269,
+      "sd_ddof1": 0.7668076184453809,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "fever",
+      "config": "b2_p2_r256",
+      "metric": "mrr10",
+      "per_run": [
+        78.30257936507937,
+        79.64543650793651,
+        79.47529761904761
+      ],
+      "mean": 79.1411044973545,
+      "min": 78.30257936507937,
+      "max": 79.64543650793651,
+      "spread_max_minus_min": 1.3428571428571416,
+      "sd_ddof1": 0.7311498536352536,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "fever",
+      "config": "b2_p2_r8192",
+      "metric": "ndcg10",
+      "per_run": [
+        79.05619398383101,
+        79.60924740144677,
+        79.01731569634421
+      ],
+      "mean": 79.22758569387399,
+      "min": 79.01731569634421,
+      "max": 79.60924740144677,
+      "spread_max_minus_min": 0.591931705102553,
+      "sd_ddof1": 0.33109987100571103,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "fever",
+      "config": "b2_p2_r8192",
+      "metric": "mrr10",
+      "per_run": [
+        79.17103174603173,
+        80.05009920634922,
+        79.44712301587302
+      ],
+      "mean": 79.55608465608465,
+      "min": 79.17103174603173,
+      "max": 80.05009920634922,
+      "spread_max_minus_min": 0.8790674603174864,
+      "sd_ddof1": 0.44954908433392066,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "hotpotqa",
+      "config": "b1_p2_r256",
+      "metric": "ndcg10",
+      "per_run": [
+        62.305799866318104,
+        63.16718840323033,
+        62.24400648719423
+      ],
+      "mean": 62.57233158558089,
+      "min": 62.24400648719423,
+      "max": 63.16718840323033,
+      "spread_max_minus_min": 0.9231819160360999,
+      "sd_ddof1": 0.5160867955624344,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "hotpotqa",
+      "config": "b1_p2_r256",
+      "metric": "mrr10",
+      "per_run": [
+        83.13700396825396,
+        83.23105158730158,
+        82.95505952380952
+      ],
+      "mean": 83.10770502645502,
+      "min": 82.95505952380952,
+      "max": 83.23105158730158,
+      "spread_max_minus_min": 0.27599206349205474,
+      "sd_ddof1": 0.1403093930232539,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "hotpotqa",
+      "config": "b1_p2_r8192",
+      "metric": "ndcg10",
+      "per_run": [
+        65.10301187789052,
+        65.56457492631137,
+        64.80760331348063
+      ],
+      "mean": 65.15839670589418,
+      "min": 64.80760331348063,
+      "max": 65.56457492631137,
+      "spread_max_minus_min": 0.7569716128307391,
+      "sd_ddof1": 0.38151292905698214,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "hotpotqa",
+      "config": "b1_p2_r8192",
+      "metric": "mrr10",
+      "per_run": [
+        85.74057539682539,
+        85.41071428571429,
+        85.05357142857143
+      ],
+      "mean": 85.40162037037038,
+      "min": 85.05357142857143,
+      "max": 85.74057539682539,
+      "spread_max_minus_min": 0.6870039682539613,
+      "sd_ddof1": 0.3435922548186793,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "hotpotqa",
+      "config": "b2_p2_r256",
+      "metric": "ndcg10",
+      "per_run": [
+        64.16340876793035,
+        64.57496696047988,
+        63.40815553272277
+      ],
+      "mean": 64.04884375371101,
+      "min": 63.40815553272277,
+      "max": 64.57496696047988,
+      "spread_max_minus_min": 1.1668114277571107,
+      "sd_ddof1": 0.5917821253201689,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "hotpotqa",
+      "config": "b2_p2_r256",
+      "metric": "mrr10",
+      "per_run": [
+        83.97916666666667,
+        85.13948412698412,
+        83.82212301587302
+      ],
+      "mean": 84.31359126984127,
+      "min": 83.82212301587302,
+      "max": 85.13948412698412,
+      "spread_max_minus_min": 1.3173611111110972,
+      "sd_ddof1": 0.7195414759924066,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "hotpotqa",
+      "config": "b2_p2_r8192",
+      "metric": "ndcg10",
+      "per_run": [
+        66.52249872863217,
+        66.66586701736452,
+        66.17251128657846
+      ],
+      "mean": 66.45362567752505,
+      "min": 66.17251128657846,
+      "max": 66.66586701736452,
+      "spread_max_minus_min": 0.4933557307860639,
+      "sd_ddof1": 0.25378650900208644,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "hotpotqa",
+      "config": "b2_p2_r8192",
+      "metric": "mrr10",
+      "per_run": [
+        86.50099206349205,
+        86.64821428571429,
+        85.8453373015873
+      ],
+      "mean": 86.33151455026454,
+      "min": 85.8453373015873,
+      "max": 86.64821428571429,
+      "spread_max_minus_min": 0.802876984126982,
+      "sd_ddof1": 0.42742816183253857,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "dbpedia",
+      "config": "b1_p2_r256",
+      "metric": "ndcg10",
+      "per_run": [
+        40.64012124754281,
+        40.94374293921495,
+        41.434876612604945
+      ],
+      "mean": 41.0062469331209,
+      "min": 40.64012124754281,
+      "max": 41.434876612604945,
+      "spread_max_minus_min": 0.7947553650621373,
+      "sd_ddof1": 0.40104748411429936,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "dbpedia",
+      "config": "b1_p2_r256",
+      "metric": "mrr10",
+      "per_run": [
+        71.05228174603175,
+        71.89642857142857,
+        73.93472222222222
+      ],
+      "mean": 72.2944775132275,
+      "min": 71.05228174603175,
+      "max": 73.93472222222222,
+      "spread_max_minus_min": 2.8824404761904674,
+      "sd_ddof1": 1.481873137196881,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "dbpedia",
+      "config": "b1_p2_r8192",
+      "metric": "ndcg10",
+      "per_run": [
+        43.13183848000751,
+        43.350257042232045,
+        43.62083859683797
+      ],
+      "mean": 43.36764470635918,
+      "min": 43.13183848000751,
+      "max": 43.62083859683797,
+      "spread_max_minus_min": 0.48900011683046074,
+      "sd_ddof1": 0.24496331707604607,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "dbpedia",
+      "config": "b1_p2_r8192",
+      "metric": "mrr10",
+      "per_run": [
+        72.5953373015873,
+        73.85575396825396,
+        74.60287698412698
+      ],
+      "mean": 73.68465608465608,
+      "min": 72.5953373015873,
+      "max": 74.60287698412698,
+      "spread_max_minus_min": 2.0075396825396723,
+      "sd_ddof1": 1.01464760314684,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "dbpedia",
+      "config": "b2_p2_r256",
+      "metric": "ndcg10",
+      "per_run": [
+        42.26663351327015,
+        42.12455281079117,
+        42.540937847050515
+      ],
+      "mean": 42.31070805703728,
+      "min": 42.12455281079117,
+      "max": 42.540937847050515,
+      "spread_max_minus_min": 0.4163850362593422,
+      "sd_ddof1": 0.21166258210034156,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "dbpedia",
+      "config": "b2_p2_r256",
+      "metric": "mrr10",
+      "per_run": [
+        72.95843253968255,
+        73.79910714285714,
+        75.5047619047619
+      ],
+      "mean": 74.08743386243385,
+      "min": 72.95843253968255,
+      "max": 75.5047619047619,
+      "spread_max_minus_min": 2.546329365079359,
+      "sd_ddof1": 1.2974195665946961,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "dbpedia",
+      "config": "b2_p2_r8192",
+      "metric": "ndcg10",
+      "per_run": [
+        43.98567948859358,
+        44.45283279604355,
+        44.56581549223529
+      ],
+      "mean": 44.33477592562414,
+      "min": 43.98567948859358,
+      "max": 44.56581549223529,
+      "spread_max_minus_min": 0.5801360036417051,
+      "sd_ddof1": 0.3075589604779242,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "dbpedia",
+      "config": "b2_p2_r8192",
+      "metric": "mrr10",
+      "per_run": [
+        74.43908730158729,
+        75.57757936507937,
+        76.10724206349207
+      ],
+      "mean": 75.37463624338623,
+      "min": 74.43908730158729,
+      "max": 76.10724206349207,
+      "spread_max_minus_min": 1.6681547619047734,
+      "sd_ddof1": 0.8523934011935492,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "msmarco",
+      "config": "b1_p2_r256",
+      "metric": "ndcg10",
+      "per_run": [
+        42.240163169678574,
+        43.471458431059496,
+        43.41899582384627
+      ],
+      "mean": 43.04353914152811,
+      "min": 42.240163169678574,
+      "max": 43.471458431059496,
+      "spread_max_minus_min": 1.2312952613809216,
+      "sd_ddof1": 0.696238317961454,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "msmarco",
+      "config": "b1_p2_r256",
+      "metric": "mrr10",
+      "per_run": [
+        36.00426587301587,
+        37.4343253968254,
+        37.48581349206349
+      ],
+      "mean": 36.974801587301585,
+      "min": 36.00426587301587,
+      "max": 37.48581349206349,
+      "spread_max_minus_min": 1.4815476190476247,
+      "sd_ddof1": 0.840902750331975,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "msmarco",
+      "config": "b1_p2_r8192",
+      "metric": "ndcg10",
+      "per_run": [
+        43.738925040748114,
+        44.242226442544464,
+        44.72484579085055
+      ],
+      "mean": 44.23533242471438,
+      "min": 43.738925040748114,
+      "max": 44.72484579085055,
+      "spread_max_minus_min": 0.9859207501024372,
+      "sd_ddof1": 0.49299652836710656,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "msmarco",
+      "config": "b1_p2_r8192",
+      "metric": "mrr10",
+      "per_run": [
+        37.205555555555556,
+        37.84325396825397,
+        38.22886904761904
+      ],
+      "mean": 37.75922619047619,
+      "min": 37.205555555555556,
+      "max": 38.22886904761904,
+      "spread_max_minus_min": 1.0233134920634868,
+      "sd_ddof1": 0.5168056949555566,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "msmarco",
+      "config": "b2_p2_r256",
+      "metric": "ndcg10",
+      "per_run": [
+        43.38847459729885,
+        44.35510927449464,
+        44.021867054197145
+      ],
+      "mean": 43.921816975330216,
+      "min": 43.38847459729885,
+      "max": 44.35510927449464,
+      "spread_max_minus_min": 0.9666346771957848,
+      "sd_ddof1": 0.4910225692372087,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "msmarco",
+      "config": "b2_p2_r256",
+      "metric": "mrr10",
+      "per_run": [
+        37.11835317460317,
+        37.97956349206349,
+        37.97886904761905
+      ],
+      "mean": 37.6922619047619,
+      "min": 37.11835317460317,
+      "max": 37.97956349206349,
+      "spread_max_minus_min": 0.8612103174603192,
+      "sd_ddof1": 0.4970196610573651,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "msmarco",
+      "config": "b2_p2_r8192",
+      "metric": "ndcg10",
+      "per_run": [
+        44.57040849751576,
+        44.75423352777842,
+        45.176903019698926
+      ],
+      "mean": 44.83384834833103,
+      "min": 44.57040849751576,
+      "max": 45.176903019698926,
+      "spread_max_minus_min": 0.6064945221831692,
+      "sd_ddof1": 0.3109868021287505,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "msmarco",
+      "config": "b2_p2_r8192",
+      "metric": "mrr10",
+      "per_run": [
+        37.92142857142857,
+        38.2030753968254,
+        38.590873015873015
+      ],
+      "mean": 38.238458994709,
+      "min": 37.92142857142857,
+      "max": 38.590873015873015,
+      "spread_max_minus_min": 0.6694444444444443,
+      "sd_ddof1": 0.3361219500401212,
+      "label": "MEASURED"
+    }
+  ],
+  "r256_minus_r8192": [
+    {
+      "dataset": "nq",
+      "bits": 1,
+      "metric": "ndcg10",
+      "definition": "R=256 minus R=8192, points",
+      "per_run": [
+        -0.8686847381556451,
+        0.09810044243552252,
+        -0.41597320497547274
+      ],
+      "mean": -0.3955191668985318,
+      "min": -0.8686847381556451,
+      "max": 0.09810044243552252,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "nq",
+      "bits": 1,
+      "metric": "mrr10",
+      "definition": "R=256 minus R=8192, points",
+      "per_run": [
+        -0.7196428571428659,
+        0.1681547619047541,
+        -0.20337301587301515
+      ],
+      "mean": -0.25162037037037566,
+      "min": -0.7196428571428659,
+      "max": 0.1681547619047541,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "nq",
+      "bits": 2,
+      "metric": "ndcg10",
+      "definition": "R=256 minus R=8192, points",
+      "per_run": [
+        -0.09908056022526202,
+        0.26332206411482373,
+        -0.47344463949454685
+      ],
+      "mean": -0.10306771186832837,
+      "min": -0.47344463949454685,
+      "max": 0.26332206411482373,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "nq",
+      "bits": 2,
+      "metric": "mrr10",
+      "definition": "R=256 minus R=8192, points",
+      "per_run": [
+        0.14543650793651386,
+        0.2403769841269776,
+        -0.26468253968253697
+      ],
+      "mean": 0.04037698412698484,
+      "min": -0.26468253968253697,
+      "max": 0.2403769841269776,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "climate-fever",
+      "bits": 1,
+      "metric": "ndcg10",
+      "definition": "R=256 minus R=8192, points",
+      "per_run": [
+        0.25368350779414184,
+        0.28905518230659677,
+        -0.037237190723266034
+      ],
+      "mean": 0.16850049979249085,
+      "min": -0.037237190723266034,
+      "max": 0.28905518230659677,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "climate-fever",
+      "bits": 1,
+      "metric": "mrr10",
+      "definition": "R=256 minus R=8192, points",
+      "per_run": [
+        0.24374999999999813,
+        0.2023809523809511,
+        -0.12946428571428414
+      ],
+      "mean": 0.10555555555555503,
+      "min": -0.12946428571428414,
+      "max": 0.24374999999999813,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "climate-fever",
+      "bits": 2,
+      "metric": "ndcg10",
+      "definition": "R=256 minus R=8192, points",
+      "per_run": [
+        0.08073603730717194,
+        -0.01366309809079369,
+        -0.08035441452773628
+      ],
+      "mean": -0.0044271584371193455,
+      "min": -0.08035441452773628,
+      "max": 0.08073603730717194,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "climate-fever",
+      "bits": 2,
+      "metric": "mrr10",
+      "definition": "R=256 minus R=8192, points",
+      "per_run": [
+        -0.396329365079362,
+        -0.08432539682540208,
+        -0.374801587301582
+      ],
+      "mean": -0.28515211640211535,
+      "min": -0.396329365079362,
+      "max": -0.08432539682540208,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "fever",
+      "bits": 1,
+      "metric": "ndcg10",
+      "definition": "R=256 minus R=8192, points",
+      "per_run": [
+        -1.175822549921124,
+        -0.7948826959582211,
+        -0.40810288601689226
+      ],
+      "mean": -0.7929360439654124,
+      "min": -1.175822549921124,
+      "max": -0.40810288601689226,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "fever",
+      "bits": 1,
+      "metric": "mrr10",
+      "definition": "R=256 minus R=8192, points",
+      "per_run": [
+        -0.8653769841269865,
+        -0.6808531746031798,
+        -0.4003968253968204
+      ],
+      "mean": -0.6488756613756622,
+      "min": -0.8653769841269865,
+      "max": -0.4003968253968204,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "fever",
+      "bits": 2,
+      "metric": "ndcg10",
+      "definition": "R=256 minus R=8192, points",
+      "per_run": [
+        -1.345606824584511,
+        -0.5289015632785388,
+        -0.024519604985873134
+      ],
+      "mean": -0.633009330949641,
+      "min": -1.345606824584511,
+      "max": -0.024519604985873134,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "fever",
+      "bits": 2,
+      "metric": "mrr10",
+      "definition": "R=256 minus R=8192, points",
+      "per_run": [
+        -0.8684523809523559,
+        -0.4046626984127055,
+        0.028174603174591084
+      ],
+      "mean": -0.41498015873015676,
+      "min": -0.8684523809523559,
+      "max": 0.028174603174591084,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "hotpotqa",
+      "bits": 1,
+      "metric": "ndcg10",
+      "definition": "R=256 minus R=8192, points",
+      "per_run": [
+        -2.7972120115724253,
+        -2.3973865230810465,
+        -2.563596826286396
+      ],
+      "mean": -2.586065120313289,
+      "min": -2.7972120115724253,
+      "max": -2.3973865230810465,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "hotpotqa",
+      "bits": 1,
+      "metric": "mrr10",
+      "definition": "R=256 minus R=8192, points",
+      "per_run": [
+        -2.6035714285714273,
+        -2.179662698412721,
+        -2.0985119047619016
+      ],
+      "mean": -2.2939153439153497,
+      "min": -2.6035714285714273,
+      "max": -2.0985119047619016,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "hotpotqa",
+      "bits": 2,
+      "metric": "ndcg10",
+      "definition": "R=256 minus R=8192, points",
+      "per_run": [
+        -2.359089960701821,
+        -2.090900056884637,
+        -2.764355753855674
+      ],
+      "mean": -2.404781923814044,
+      "min": -2.764355753855674,
+      "max": -2.090900056884637,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "hotpotqa",
+      "bits": 2,
+      "metric": "mrr10",
+      "definition": "R=256 minus R=8192, points",
+      "per_run": [
+        -2.5218253968253723,
+        -1.508730158730176,
+        -2.023214285714292
+      ],
+      "mean": -2.0179232804232803,
+      "min": -2.5218253968253723,
+      "max": -1.508730158730176,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "dbpedia",
+      "bits": 1,
+      "metric": "ndcg10",
+      "definition": "R=256 minus R=8192, points",
+      "per_run": [
+        -2.491717232464702,
+        -2.406514103017093,
+        -2.1859619842330256
+      ],
+      "mean": -2.3613977732382736,
+      "min": -2.491717232464702,
+      "max": -2.1859619842330256,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "dbpedia",
+      "bits": 1,
+      "metric": "mrr10",
+      "definition": "R=256 minus R=8192, points",
+      "per_run": [
+        -1.5430555555555503,
+        -1.9593253968253954,
+        -0.6681547619047601
+      ],
+      "mean": -1.3901785714285684,
+      "min": -1.9593253968253954,
+      "max": -0.6681547619047601,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "dbpedia",
+      "bits": 2,
+      "metric": "ndcg10",
+      "definition": "R=256 minus R=8192, points",
+      "per_run": [
+        -1.71904597532343,
+        -2.3282799852523794,
+        -2.024877645184775
+      ],
+      "mean": -2.0240678685868616,
+      "min": -2.3282799852523794,
+      "max": -1.71904597532343,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "dbpedia",
+      "bits": 2,
+      "metric": "mrr10",
+      "definition": "R=256 minus R=8192, points",
+      "per_run": [
+        -1.4806547619047428,
+        -1.7784722222222382,
+        -0.6024801587301565
+      ],
+      "mean": -1.2872023809523792,
+      "min": -1.7784722222222382,
+      "max": -0.6024801587301565,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "msmarco",
+      "bits": 1,
+      "metric": "ndcg10",
+      "definition": "R=256 minus R=8192, points",
+      "per_run": [
+        -1.4987618710695427,
+        -0.770768011484968,
+        -1.3058499670042856
+      ],
+      "mean": -1.1917932831862654,
+      "min": -1.4987618710695427,
+      "max": -0.770768011484968,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "msmarco",
+      "bits": 1,
+      "metric": "mrr10",
+      "definition": "R=256 minus R=8192, points",
+      "per_run": [
+        -1.2012896825396913,
+        -0.4089285714285684,
+        -0.7430555555555496
+      ],
+      "mean": -0.7844246031746032,
+      "min": -1.2012896825396913,
+      "max": -0.4089285714285684,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "msmarco",
+      "bits": 2,
+      "metric": "ndcg10",
+      "definition": "R=256 minus R=8192, points",
+      "per_run": [
+        -1.1819339002169027,
+        -0.39912425328378354,
+        -1.1550359655017828
+      ],
+      "mean": -0.9120313730008229,
+      "min": -1.1819339002169027,
+      "max": -0.39912425328378354,
+      "label": "MEASURED"
+    },
+    {
+      "dataset": "msmarco",
+      "bits": 2,
+      "metric": "mrr10",
+      "definition": "R=256 minus R=8192, points",
+      "per_run": [
+        -0.8030753968254034,
+        -0.2235119047619083,
+        -0.6120039682539657
+      ],
+      "mean": -0.5461970899470925,
+      "min": -0.8030753968254034,
+      "max": -0.2235119047619083,
+      "label": "MEASURED"
+    }
+  ],
+  "gate_run1_vs_published": [
+    {
+      "dataset": "nq",
+      "config": "b1_p2_r256",
+      "run1_ndcg": 54.215327946568856,
+      "published_record_ndcg": 54.215327946568856,
+      "table_v_ndcg": 54.22,
+      "run1_mrr": 49.63115079365079,
+      "published_record_mrr": 49.63115079365079,
+      "table_v_mrr": 49.63,
+      "queries_with_identical_ndcg": 400,
+      "queries_with_identical_mrr": 400,
+      "exact_per_query": true,
+      "matches_table_v_two_decimals": true
+    },
+    {
+      "dataset": "nq",
+      "config": "b1_p2_r8192",
+      "run1_ndcg": 55.084012684724506,
+      "published_record_ndcg": 55.084012684724506,
+      "table_v_ndcg": 55.08,
+      "run1_mrr": 50.350793650793655,
+      "published_record_mrr": 50.350793650793655,
+      "table_v_mrr": null,
+      "queries_with_identical_ndcg": 400,
+      "queries_with_identical_mrr": 400,
+      "exact_per_query": true,
+      "matches_table_v_two_decimals": true
+    },
+    {
+      "dataset": "nq",
+      "config": "b2_p2_r256",
+      "run1_ndcg": 56.45915045858918,
+      "published_record_ndcg": 56.45915045858918,
+      "table_v_ndcg": 56.46,
+      "run1_mrr": 51.576884920634924,
+      "published_record_mrr": 51.576884920634924,
+      "table_v_mrr": null,
+      "queries_with_identical_ndcg": 400,
+      "queries_with_identical_mrr": 400,
+      "exact_per_query": true,
+      "matches_table_v_two_decimals": true
+    },
+    {
+      "dataset": "nq",
+      "config": "b2_p2_r8192",
+      "run1_ndcg": 56.55823101881444,
+      "published_record_ndcg": 56.55823101881444,
+      "table_v_ndcg": 56.56,
+      "run1_mrr": 51.43144841269841,
+      "published_record_mrr": 51.43144841269841,
+      "table_v_mrr": null,
+      "queries_with_identical_ndcg": 400,
+      "queries_with_identical_mrr": 400,
+      "exact_per_query": true,
+      "matches_table_v_two_decimals": true
+    },
+    {
+      "dataset": "climate-fever",
+      "config": "b1_p2_r256",
+      "run1_ndcg": 17.19651774205348,
+      "published_record_ndcg": 17.19651774205348,
+      "table_v_ndcg": 17.2,
+      "run1_mrr": 23.923511904761902,
+      "published_record_mrr": 23.923511904761902,
+      "table_v_mrr": 23.92,
+      "queries_with_identical_ndcg": 400,
+      "queries_with_identical_mrr": 400,
+      "exact_per_query": true,
+      "matches_table_v_two_decimals": true
+    },
+    {
+      "dataset": "climate-fever",
+      "config": "b1_p2_r8192",
+      "run1_ndcg": 16.942834234259337,
+      "published_record_ndcg": 16.942834234259337,
+      "table_v_ndcg": 16.94,
+      "run1_mrr": 23.679761904761904,
+      "published_record_mrr": 23.679761904761904,
+      "table_v_mrr": null,
+      "queries_with_identical_ndcg": 400,
+      "queries_with_identical_mrr": 400,
+      "exact_per_query": true,
+      "matches_table_v_two_decimals": true
+    },
+    {
+      "dataset": "climate-fever",
+      "config": "b2_p2_r256",
+      "run1_ndcg": 18.25010653459279,
+      "published_record_ndcg": 18.25010653459279,
+      "table_v_ndcg": 18.25,
+      "run1_mrr": 25.82549603174603,
+      "published_record_mrr": 25.82549603174603,
+      "table_v_mrr": null,
+      "queries_with_identical_ndcg": 400,
+      "queries_with_identical_mrr": 400,
+      "exact_per_query": true,
+      "matches_table_v_two_decimals": true
+    },
+    {
+      "dataset": "climate-fever",
+      "config": "b2_p2_r8192",
+      "run1_ndcg": 18.169370497285616,
+      "published_record_ndcg": 18.169370497285616,
+      "table_v_ndcg": 18.17,
+      "run1_mrr": 26.221825396825395,
+      "published_record_mrr": 26.221825396825395,
+      "table_v_mrr": null,
+      "queries_with_identical_ndcg": 400,
+      "queries_with_identical_mrr": 400,
+      "exact_per_query": true,
+      "matches_table_v_two_decimals": true
+    },
+    {
+      "dataset": "fever",
+      "config": "b1_p2_r256",
+      "run1_ndcg": 76.76825109913567,
+      "published_record_ndcg": 76.76825109913567,
+      "table_v_ndcg": 76.77,
+      "run1_mrr": 77.25912698412698,
+      "published_record_mrr": 77.25912698412698,
+      "table_v_mrr": 77.26,
+      "queries_with_identical_ndcg": 400,
+      "queries_with_identical_mrr": 400,
+      "exact_per_query": true,
+      "matches_table_v_two_decimals": true
+    },
+    {
+      "dataset": "fever",
+      "config": "b1_p2_r8192",
+      "run1_ndcg": 77.94407364905679,
+      "published_record_ndcg": 77.94407364905679,
+      "table_v_ndcg": 77.94,
+      "run1_mrr": 78.12450396825396,
+      "published_record_mrr": 78.12450396825396,
+      "table_v_mrr": null,
+      "queries_with_identical_ndcg": 400,
+      "queries_with_identical_mrr": 400,
+      "exact_per_query": true,
+      "matches_table_v_two_decimals": true
+    },
+    {
+      "dataset": "fever",
+      "config": "b2_p2_r256",
+      "run1_ndcg": 77.7105871592465,
+      "published_record_ndcg": 77.7105871592465,
+      "table_v_ndcg": 77.71,
+      "run1_mrr": 78.30257936507937,
+      "published_record_mrr": 78.30257936507937,
+      "table_v_mrr": null,
+      "queries_with_identical_ndcg": 400,
+      "queries_with_identical_mrr": 400,
+      "exact_per_query": true,
+      "matches_table_v_two_decimals": true
+    },
+    {
+      "dataset": "fever",
+      "config": "b2_p2_r8192",
+      "run1_ndcg": 79.05619398383101,
+      "published_record_ndcg": 79.05619398383101,
+      "table_v_ndcg": 79.06,
+      "run1_mrr": 79.17103174603173,
+      "published_record_mrr": 79.17103174603173,
+      "table_v_mrr": null,
+      "queries_with_identical_ndcg": 400,
+      "queries_with_identical_mrr": 400,
+      "exact_per_query": true,
+      "matches_table_v_two_decimals": true
+    },
+    {
+      "dataset": "hotpotqa",
+      "config": "b1_p2_r256",
+      "run1_ndcg": 62.305799866318104,
+      "published_record_ndcg": 62.305799866318104,
+      "table_v_ndcg": 62.31,
+      "run1_mrr": 83.13700396825396,
+      "published_record_mrr": 83.13700396825396,
+      "table_v_mrr": 83.14,
+      "queries_with_identical_ndcg": 400,
+      "queries_with_identical_mrr": 400,
+      "exact_per_query": true,
+      "matches_table_v_two_decimals": true
+    },
+    {
+      "dataset": "hotpotqa",
+      "config": "b1_p2_r8192",
+      "run1_ndcg": 65.10301187789052,
+      "published_record_ndcg": 65.10301187789052,
+      "table_v_ndcg": 65.1,
+      "run1_mrr": 85.74057539682539,
+      "published_record_mrr": 85.74057539682539,
+      "table_v_mrr": null,
+      "queries_with_identical_ndcg": 400,
+      "queries_with_identical_mrr": 400,
+      "exact_per_query": true,
+      "matches_table_v_two_decimals": true
+    },
+    {
+      "dataset": "hotpotqa",
+      "config": "b2_p2_r256",
+      "run1_ndcg": 64.16340876793035,
+      "published_record_ndcg": 64.16340876793035,
+      "table_v_ndcg": 64.16,
+      "run1_mrr": 83.97916666666667,
+      "published_record_mrr": 83.97916666666667,
+      "table_v_mrr": null,
+      "queries_with_identical_ndcg": 400,
+      "queries_with_identical_mrr": 400,
+      "exact_per_query": true,
+      "matches_table_v_two_decimals": true
+    },
+    {
+      "dataset": "hotpotqa",
+      "config": "b2_p2_r8192",
+      "run1_ndcg": 66.52249872863217,
+      "published_record_ndcg": 66.52249872863217,
+      "table_v_ndcg": 66.52,
+      "run1_mrr": 86.50099206349205,
+      "published_record_mrr": 86.50099206349205,
+      "table_v_mrr": null,
+      "queries_with_identical_ndcg": 400,
+      "queries_with_identical_mrr": 400,
+      "exact_per_query": true,
+      "matches_table_v_two_decimals": true
+    },
+    {
+      "dataset": "dbpedia",
+      "config": "b1_p2_r256",
+      "run1_ndcg": 40.64012124754281,
+      "published_record_ndcg": 40.64012124754281,
+      "table_v_ndcg": 40.64,
+      "run1_mrr": 71.05228174603175,
+      "published_record_mrr": 71.05228174603175,
+      "table_v_mrr": 71.05,
+      "queries_with_identical_ndcg": 400,
+      "queries_with_identical_mrr": 400,
+      "exact_per_query": true,
+      "matches_table_v_two_decimals": true
+    },
+    {
+      "dataset": "dbpedia",
+      "config": "b1_p2_r8192",
+      "run1_ndcg": 43.13183848000751,
+      "published_record_ndcg": 43.13183848000751,
+      "table_v_ndcg": 43.13,
+      "run1_mrr": 72.5953373015873,
+      "published_record_mrr": 72.5953373015873,
+      "table_v_mrr": null,
+      "queries_with_identical_ndcg": 400,
+      "queries_with_identical_mrr": 400,
+      "exact_per_query": true,
+      "matches_table_v_two_decimals": true
+    },
+    {
+      "dataset": "dbpedia",
+      "config": "b2_p2_r256",
+      "run1_ndcg": 42.26663351327015,
+      "published_record_ndcg": 42.26663351327015,
+      "table_v_ndcg": 42.27,
+      "run1_mrr": 72.95843253968255,
+      "published_record_mrr": 72.95843253968255,
+      "table_v_mrr": null,
+      "queries_with_identical_ndcg": 400,
+      "queries_with_identical_mrr": 400,
+      "exact_per_query": true,
+      "matches_table_v_two_decimals": true
+    },
+    {
+      "dataset": "dbpedia",
+      "config": "b2_p2_r8192",
+      "run1_ndcg": 43.98567948859358,
+      "published_record_ndcg": 43.98567948859358,
+      "table_v_ndcg": 43.99,
+      "run1_mrr": 74.43908730158729,
+      "published_record_mrr": 74.43908730158729,
+      "table_v_mrr": null,
+      "queries_with_identical_ndcg": 400,
+      "queries_with_identical_mrr": 400,
+      "exact_per_query": true,
+      "matches_table_v_two_decimals": true
+    },
+    {
+      "dataset": "msmarco",
+      "config": "b1_p2_r256",
+      "run1_ndcg": 42.240163169678574,
+      "published_record_ndcg": 42.240163169678574,
+      "table_v_ndcg": 42.24,
+      "run1_mrr": 36.00426587301587,
+      "published_record_mrr": 36.00426587301587,
+      "table_v_mrr": 36.0,
+      "queries_with_identical_ndcg": 400,
+      "queries_with_identical_mrr": 400,
+      "exact_per_query": true,
+      "matches_table_v_two_decimals": true
+    },
+    {
+      "dataset": "msmarco",
+      "config": "b1_p2_r8192",
+      "run1_ndcg": 43.738925040748114,
+      "published_record_ndcg": 43.738925040748114,
+      "table_v_ndcg": 43.74,
+      "run1_mrr": 37.205555555555556,
+      "published_record_mrr": 37.205555555555556,
+      "table_v_mrr": null,
+      "queries_with_identical_ndcg": 400,
+      "queries_with_identical_mrr": 400,
+      "exact_per_query": true,
+      "matches_table_v_two_decimals": true
+    },
+    {
+      "dataset": "msmarco",
+      "config": "b2_p2_r256",
+      "run1_ndcg": 43.38847459729885,
+      "published_record_ndcg": 43.38847459729885,
+      "table_v_ndcg": 43.39,
+      "run1_mrr": 37.11835317460317,
+      "published_record_mrr": 37.11835317460317,
+      "table_v_mrr": null,
+      "queries_with_identical_ndcg": 400,
+      "queries_with_identical_mrr": 400,
+      "exact_per_query": true,
+      "matches_table_v_two_decimals": true
+    },
+    {
+      "dataset": "msmarco",
+      "config": "b2_p2_r8192",
+      "run1_ndcg": 44.57040849751576,
+      "published_record_ndcg": 44.57040849751576,
+      "table_v_ndcg": 44.57,
+      "run1_mrr": 37.92142857142857,
+      "published_record_mrr": 37.92142857142857,
+      "table_v_mrr": null,
+      "queries_with_identical_ndcg": 400,
+      "queries_with_identical_mrr": 400,
+      "exact_per_query": true,
+      "matches_table_v_two_decimals": true
+    }
+  ],
+  "bootstrap_vs_published_single_seed_courier": [
+    {
+      "dataset": "nq",
+      "config": "b1_p2_r256",
+      "metric": "ndcg10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 54.18008967601147,
+      "courier": 61.65463601856606,
+      "delta": -7.47454634255459,
+      "ci95": [
+        -10.576255692680215,
+        -4.3354732602097465
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "nq",
+      "config": "b1_p2_r256",
+      "metric": "mrr10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 49.287599206349206,
+      "courier": 57.922420634920634,
+      "delta": -8.634821428571428,
+      "ci95": [
+        -12.166183035714283,
+        -5.15525462962963
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "nq",
+      "config": "b1_p2_r8192",
+      "metric": "ndcg10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 54.575608842909986,
+      "courier": 61.65463601856606,
+      "delta": -7.0790271756560665,
+      "ci95": [
+        -10.2264174421,
+        -3.883673355610907
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "nq",
+      "config": "b1_p2_r8192",
+      "metric": "mrr10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 49.539219576719574,
+      "courier": 57.922420634920634,
+      "delta": -8.383201058201058,
+      "ci95": [
+        -11.954340277777776,
+        -4.87096064814815
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "nq",
+      "config": "b2_p2_r256",
+      "metric": "ndcg10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 56.25178159056852,
+      "courier": 61.65463601856606,
+      "delta": -5.4028544279975375,
+      "ci95": [
+        -8.431918058046552,
+        -2.308011633039534
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "nq",
+      "config": "b2_p2_r256",
+      "metric": "mrr10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 51.21888227513227,
+      "courier": 57.922420634920634,
+      "delta": -6.703538359788359,
+      "ci95": [
+        -10.145707671957673,
+        -3.2752281746031753
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "nq",
+      "config": "b2_p2_r8192",
+      "metric": "ndcg10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 56.35484930243685,
+      "courier": 61.65463601856606,
+      "delta": -5.299786716129208,
+      "ci95": [
+        -8.364451098338435,
+        -2.224660354440773
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "nq",
+      "config": "b2_p2_r8192",
+      "metric": "mrr10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 51.178505291005294,
+      "courier": 57.922420634920634,
+      "delta": -6.743915343915345,
+      "ci95": [
+        -10.197166832010582,
+        -3.348692129629631
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "climate-fever",
+      "config": "b1_p2_r256",
+      "metric": "ndcg10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 17.063043907778905,
+      "courier": 40.33460292159934,
+      "delta": -23.271559013820436,
+      "ci95": [
+        -26.133779022103976,
+        -20.50132493305319
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "climate-fever",
+      "config": "b1_p2_r256",
+      "metric": "mrr10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 23.50079365079365,
+      "courier": 53.337896825396825,
+      "delta": -29.837103174603175,
+      "ci95": [
+        -34.253197751322745,
+        -25.5104083994709
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "climate-fever",
+      "config": "b1_p2_r8192",
+      "metric": "ndcg10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 16.89454340798642,
+      "courier": 40.33460292159934,
+      "delta": -23.44005951361293,
+      "ci95": [
+        -26.270475134522236,
+        -20.697176774137873
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "climate-fever",
+      "config": "b1_p2_r8192",
+      "metric": "mrr10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 23.395238095238096,
+      "courier": 53.337896825396825,
+      "delta": -29.942658730158726,
+      "ci95": [
+        -34.39471974206349,
+        -25.653533399470895
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "climate-fever",
+      "config": "b2_p2_r256",
+      "metric": "ndcg10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 18.11837234344663,
+      "courier": 40.33460292159934,
+      "delta": -22.216230578152718,
+      "ci95": [
+        -25.08249265453936,
+        -19.42687547014623
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "climate-fever",
+      "config": "b2_p2_r256",
+      "metric": "mrr10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 25.189814814814817,
+      "courier": 53.337896825396825,
+      "delta": -28.14808201058201,
+      "ci95": [
+        -32.60518105158731,
+        -23.753032407407407
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "climate-fever",
+      "config": "b2_p2_r8192",
+      "metric": "ndcg10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 18.122799501883748,
+      "courier": 40.33460292159934,
+      "delta": -22.2118034197156,
+      "ci95": [
+        -25.121018132422662,
+        -19.405830901766862
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "climate-fever",
+      "config": "b2_p2_r8192",
+      "metric": "mrr10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 25.47496693121693,
+      "courier": 53.337896825396825,
+      "delta": -27.8629298941799,
+      "ci95": [
+        -32.42651041666667,
+        -23.383618551587304
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "fever",
+      "config": "b1_p2_r256",
+      "metric": "ndcg10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 77.04162850431482,
+      "courier": 88.95566338015468,
+      "delta": -11.914034875839862,
+      "ci95": [
+        -15.540093890680618,
+        -8.249984942380339
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "fever",
+      "config": "b1_p2_r256",
+      "metric": "mrr10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 77.41640211640211,
+      "courier": 90.50833333333333,
+      "delta": -13.091931216931215,
+      "ci95": [
+        -17.0476810515873,
+        -9.189034391534392
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "fever",
+      "config": "b1_p2_r8192",
+      "metric": "ndcg10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 77.83456454828023,
+      "courier": 88.95566338015468,
+      "delta": -11.12109883187445,
+      "ci95": [
+        -14.775101478068326,
+        -7.498821943709061
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "fever",
+      "config": "b1_p2_r8192",
+      "metric": "mrr10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 78.06527777777778,
+      "courier": 90.50833333333333,
+      "delta": -12.443055555555556,
+      "ci95": [
+        -16.407614087301585,
+        -8.563967427248679
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "fever",
+      "config": "b2_p2_r256",
+      "metric": "ndcg10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 78.59457636292436,
+      "courier": 88.95566338015468,
+      "delta": -10.361087017230318,
+      "ci95": [
+        -13.848389167163985,
+        -6.8336482888508865
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "fever",
+      "config": "b2_p2_r256",
+      "metric": "mrr10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 79.1411044973545,
+      "courier": 90.50833333333333,
+      "delta": -11.367228835978835,
+      "ci95": [
+        -15.187502480158729,
+        -7.610255456349206
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "fever",
+      "config": "b2_p2_r8192",
+      "metric": "ndcg10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 79.22758569387398,
+      "courier": 88.95566338015468,
+      "delta": -9.728077686280686,
+      "ci95": [
+        -13.26161648903007,
+        -6.223868080522987
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "fever",
+      "config": "b2_p2_r8192",
+      "metric": "mrr10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 79.55608465608466,
+      "courier": 90.50833333333333,
+      "delta": -10.952248677248676,
+      "ci95": [
+        -14.847556216931219,
+        -7.178077050264552
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "hotpotqa",
+      "config": "b1_p2_r256",
+      "metric": "ndcg10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 62.57233158558088,
+      "courier": 76.25216501467685,
+      "delta": -13.679833429095979,
+      "ci95": [
+        -16.394804984757247,
+        -11.028416097556704
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "hotpotqa",
+      "config": "b1_p2_r256",
+      "metric": "mrr10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 83.10770502645502,
+      "courier": 91.35,
+      "delta": -8.242294973544974,
+      "ci95": [
+        -11.505694444444444,
+        -4.976034226190479
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "hotpotqa",
+      "config": "b1_p2_r8192",
+      "metric": "ndcg10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 65.15839670589418,
+      "courier": 76.25216501467685,
+      "delta": -11.09376830878269,
+      "ci95": [
+        -13.700338656005234,
+        -8.522458223657704
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "hotpotqa",
+      "config": "b1_p2_r8192",
+      "metric": "mrr10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 85.40162037037037,
+      "courier": 91.35,
+      "delta": -5.948379629629629,
+      "ci95": [
+        -9.03790343915344,
+        -2.763204365079366
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "hotpotqa",
+      "config": "b2_p2_r256",
+      "metric": "ndcg10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 64.048843753711,
+      "courier": 76.25216501467685,
+      "delta": -12.20332126096586,
+      "ci95": [
+        -14.897729128917634,
+        -9.569092902969885
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "hotpotqa",
+      "config": "b2_p2_r256",
+      "metric": "mrr10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 84.31359126984127,
+      "courier": 91.35,
+      "delta": -7.036408730158731,
+      "ci95": [
+        -10.192674437830687,
+        -3.8299156746031757
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "hotpotqa",
+      "config": "b2_p2_r8192",
+      "metric": "ndcg10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 66.45362567752505,
+      "courier": 76.25216501467685,
+      "delta": -9.798539337151809,
+      "ci95": [
+        -12.379418925845325,
+        -7.239803771025763
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "hotpotqa",
+      "config": "b2_p2_r8192",
+      "metric": "mrr10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 86.33151455026454,
+      "courier": 91.35,
+      "delta": -5.018485449735449,
+      "ci95": [
+        -8.096433531746031,
+        -1.8437657076719578
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "dbpedia",
+      "config": "b1_p2_r256",
+      "metric": "ndcg10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 41.006246933120906,
+      "courier": 42.130007055503995,
+      "delta": -1.1237601223830924,
+      "ci95": [
+        -3.3503546335197485,
+        1.1266077013693518
+      ],
+      "excludes_zero": false,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "dbpedia",
+      "config": "b1_p2_r256",
+      "metric": "mrr10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 72.29447751322752,
+      "courier": 73.67728174603175,
+      "delta": -1.3828042328042334,
+      "ci95": [
+        -4.750602678571429,
+        2.063289517195764
+      ],
+      "excludes_zero": false,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "dbpedia",
+      "config": "b1_p2_r8192",
+      "metric": "ndcg10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 43.36764470635918,
+      "courier": 42.130007055503995,
+      "delta": 1.237637650855181,
+      "ci95": [
+        -0.9161202357824682,
+        3.460370922510266
+      ],
+      "excludes_zero": false,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "dbpedia",
+      "config": "b1_p2_r8192",
+      "metric": "mrr10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 73.6846560846561,
+      "courier": 73.67728174603175,
+      "delta": 0.007374338624337894,
+      "ci95": [
+        -3.3276537698412696,
+        3.474008763227513
+      ],
+      "excludes_zero": false,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "dbpedia",
+      "config": "b2_p2_r256",
+      "metric": "ndcg10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 42.31070805703728,
+      "courier": 42.130007055503995,
+      "delta": 0.18070100153328417,
+      "ci95": [
+        -2.005846097099752,
+        2.43478942011786
+      ],
+      "excludes_zero": false,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "dbpedia",
+      "config": "b2_p2_r256",
+      "metric": "mrr10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 74.08743386243385,
+      "courier": 73.67728174603175,
+      "delta": 0.41015211640211596,
+      "ci95": [
+        -2.9600016534391544,
+        3.8561755952380934
+      ],
+      "excludes_zero": false,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "dbpedia",
+      "config": "b2_p2_r8192",
+      "metric": "ndcg10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 44.33477592562414,
+      "courier": 42.130007055503995,
+      "delta": 2.2047688701201476,
+      "ci95": [
+        0.05650592879258443,
+        4.411878233539841
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "dbpedia",
+      "config": "b2_p2_r8192",
+      "metric": "mrr10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 75.37463624338625,
+      "courier": 73.67728174603175,
+      "delta": 1.6973544973544974,
+      "ci95": [
+        -1.5907481812169315,
+        5.079680059523806
+      ],
+      "excludes_zero": false,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "msmarco",
+      "config": "b1_p2_r256",
+      "metric": "ndcg10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 43.043539141528115,
+      "courier": 41.95996074631013,
+      "delta": 1.0835783952179827,
+      "ci95": [
+        -1.6191571055071758,
+        3.7409741457591803
+      ],
+      "excludes_zero": false,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "msmarco",
+      "config": "b1_p2_r256",
+      "metric": "mrr10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 36.974801587301585,
+      "courier": 35.848710317460316,
+      "delta": 1.12609126984127,
+      "ci95": [
+        -1.7035730820105823,
+        3.946792328042327
+      ],
+      "excludes_zero": false,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "msmarco",
+      "config": "b1_p2_r8192",
+      "metric": "ndcg10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 44.23533242471437,
+      "courier": 41.95996074631013,
+      "delta": 2.2753716784042473,
+      "ci95": [
+        -0.5476681682860065,
+        5.059187935327912
+      ],
+      "excludes_zero": false,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "msmarco",
+      "config": "b1_p2_r8192",
+      "metric": "mrr10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 37.759226190476184,
+      "courier": 35.848710317460316,
+      "delta": 1.9105158730158727,
+      "ci95": [
+        -1.030931712962963,
+        4.865863921957671
+      ],
+      "excludes_zero": false,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "msmarco",
+      "config": "b2_p2_r256",
+      "metric": "ndcg10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 43.92181697533021,
+      "courier": 41.95996074631013,
+      "delta": 1.9618562290200803,
+      "ci95": [
+        -0.7508586895614243,
+        4.660455464108834
+      ],
+      "excludes_zero": false,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "msmarco",
+      "config": "b2_p2_r256",
+      "metric": "mrr10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 37.69226190476191,
+      "courier": 35.848710317460316,
+      "delta": 1.8435515873015866,
+      "ci95": [
+        -1.005227347883598,
+        4.703951719576718
+      ],
+      "excludes_zero": false,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "msmarco",
+      "config": "b2_p2_r8192",
+      "metric": "ndcg10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 44.83384834833103,
+      "courier": 41.95996074631013,
+      "delta": 2.873887602020905,
+      "ci95": [
+        0.09854376258563748,
+        5.607431534562931
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "msmarco",
+      "config": "b2_p2_r8192",
+      "metric": "mrr10",
+      "courier_reference": "published single-seed COURIER SAQ2 (ladder.json, saq_b2 + ettin-17m)",
+      "colbert_three_run_mean": 38.23845899470899,
+      "courier": 35.848710317460316,
+      "delta": 2.3897486772486776,
+      "ci95": [
+        -0.530280257936508,
+        5.326834490740739
+      ],
+      "excludes_zero": false,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    }
+  ],
+  "bootstrap_vs_three_seed_courier": [
+    {
+      "dataset": "nq",
+      "config": "b1_p2_r256",
+      "metric": "ndcg10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 54.18008967601147,
+      "courier": 61.23695322626161,
+      "delta": -7.056863550250152,
+      "ci95": [
+        -10.062755246834625,
+        -3.947915270340776
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "nq",
+      "config": "b1_p2_r256",
+      "metric": "mrr10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 49.287599206349206,
+      "courier": 57.59566798941799,
+      "delta": -8.308068783068784,
+      "ci95": [
+        -11.786750165343914,
+        -4.843563161375664
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "nq",
+      "config": "b1_p2_r8192",
+      "metric": "ndcg10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 54.575608842909986,
+      "courier": 61.23695322626161,
+      "delta": -6.661344383351625,
+      "ci95": [
+        -9.741124283742671,
+        -3.523222068266686
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "nq",
+      "config": "b1_p2_r8192",
+      "metric": "mrr10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 49.539219576719574,
+      "courier": 57.59566798941799,
+      "delta": -8.056448412698412,
+      "ci95": [
+        -11.536715443121695,
+        -4.528499503968255
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "nq",
+      "config": "b2_p2_r256",
+      "metric": "ndcg10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 56.25178159056852,
+      "courier": 61.23695322626161,
+      "delta": -4.9851716356930975,
+      "ci95": [
+        -7.931295924530772,
+        -1.9831682519449028
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "nq",
+      "config": "b2_p2_r256",
+      "metric": "mrr10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 51.21888227513227,
+      "courier": 57.59566798941799,
+      "delta": -6.376785714285714,
+      "ci95": [
+        -9.75722056878307,
+        -2.9662632275132284
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "nq",
+      "config": "b2_p2_r8192",
+      "metric": "ndcg10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 56.35484930243685,
+      "courier": 61.23695322626161,
+      "delta": -4.882103923824768,
+      "ci95": [
+        -7.852343616663772,
+        -1.8779368223782529
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "nq",
+      "config": "b2_p2_r8192",
+      "metric": "mrr10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 51.178505291005294,
+      "courier": 57.59566798941799,
+      "delta": -6.417162698412699,
+      "ci95": [
+        -9.806868386243387,
+        -3.0041922949735467
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "climate-fever",
+      "config": "b1_p2_r256",
+      "metric": "ndcg10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 17.063043907778905,
+      "courier": 40.322414807437646,
+      "delta": -23.25937089965874,
+      "ci95": [
+        -25.99366060845618,
+        -20.6116089107695
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "climate-fever",
+      "config": "b1_p2_r256",
+      "metric": "mrr10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 23.50079365079365,
+      "courier": 53.190773809523805,
+      "delta": -29.689980158730155,
+      "ci95": [
+        -34.003736772486775,
+        -25.43351025132275
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "climate-fever",
+      "config": "b1_p2_r8192",
+      "metric": "ndcg10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 16.89454340798642,
+      "courier": 40.322414807437646,
+      "delta": -23.42787139945123,
+      "ci95": [
+        -26.17497838749846,
+        -20.783403324597305
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "climate-fever",
+      "config": "b1_p2_r8192",
+      "metric": "mrr10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 23.395238095238096,
+      "courier": 53.190773809523805,
+      "delta": -29.795535714285716,
+      "ci95": [
+        -34.100622519841274,
+        -25.541574900793652
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "climate-fever",
+      "config": "b2_p2_r256",
+      "metric": "ndcg10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 18.11837234344663,
+      "courier": 40.322414807437646,
+      "delta": -22.20404246399102,
+      "ci95": [
+        -24.97571285242479,
+        -19.52956239502542
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "climate-fever",
+      "config": "b2_p2_r256",
+      "metric": "mrr10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 25.189814814814817,
+      "courier": 53.190773809523805,
+      "delta": -28.000958994708995,
+      "ci95": [
+        -32.3894072420635,
+        -23.61219080687831
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "climate-fever",
+      "config": "b2_p2_r8192",
+      "metric": "ndcg10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 18.122799501883748,
+      "courier": 40.322414807437646,
+      "delta": -22.199615305553902,
+      "ci95": [
+        -25.014885039798784,
+        -19.509139444127772
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "climate-fever",
+      "config": "b2_p2_r8192",
+      "metric": "mrr10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 25.47496693121693,
+      "courier": 53.190773809523805,
+      "delta": -27.715806878306882,
+      "ci95": [
+        -32.227750496031746,
+        -23.2867046957672
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "fever",
+      "config": "b1_p2_r256",
+      "metric": "ndcg10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 77.04162850431482,
+      "courier": 89.33348026776963,
+      "delta": -12.291851763454812,
+      "ci95": [
+        -15.67889066304819,
+        -8.864941401219086
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "fever",
+      "config": "b1_p2_r256",
+      "metric": "mrr10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 77.41640211640211,
+      "courier": 90.92046957671958,
+      "delta": -13.504067460317462,
+      "ci95": [
+        -17.185478670634918,
+        -9.815685350529101
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "fever",
+      "config": "b1_p2_r8192",
+      "metric": "ndcg10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 77.83456454828023,
+      "courier": 89.33348026776963,
+      "delta": -11.4989157194894,
+      "ci95": [
+        -14.942190298286787,
+        -8.115903106225725
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "fever",
+      "config": "b1_p2_r8192",
+      "metric": "mrr10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 78.06527777777778,
+      "courier": 90.92046957671958,
+      "delta": -12.855191798941801,
+      "ci95": [
+        -16.550166170634917,
+        -9.179697420634922
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "fever",
+      "config": "b2_p2_r256",
+      "metric": "ndcg10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 78.59457636292436,
+      "courier": 89.33348026776963,
+      "delta": -10.738903904845268,
+      "ci95": [
+        -13.918355324043086,
+        -7.451953521704034
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "fever",
+      "config": "b2_p2_r256",
+      "metric": "mrr10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 79.1411044973545,
+      "courier": 90.92046957671958,
+      "delta": -11.779365079365078,
+      "ci95": [
+        -15.319933035714284,
+        -8.219529596560845
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "fever",
+      "config": "b2_p2_r8192",
+      "metric": "ndcg10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 79.22758569387398,
+      "courier": 89.33348026776963,
+      "delta": -10.105894573895636,
+      "ci95": [
+        -13.402313494733372,
+        -6.843507138435171
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "fever",
+      "config": "b2_p2_r8192",
+      "metric": "mrr10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 79.55608465608466,
+      "courier": 90.92046957671958,
+      "delta": -11.364384920634919,
+      "ci95": [
+        -15.018203538359787,
+        -7.825942460317462
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "hotpotqa",
+      "config": "b1_p2_r256",
+      "metric": "ndcg10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 62.57233158558088,
+      "courier": 76.60619202283212,
+      "delta": -14.033860437251228,
+      "ci95": [
+        -16.607094419444042,
+        -11.553942329530702
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "hotpotqa",
+      "config": "b1_p2_r256",
+      "metric": "mrr10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 83.10770502645502,
+      "courier": 91.70367063492063,
+      "delta": -8.595965608465608,
+      "ci95": [
+        -11.685817625661375,
+        -5.549585813492064
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "hotpotqa",
+      "config": "b1_p2_r8192",
+      "metric": "ndcg10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 65.15839670589418,
+      "courier": 76.60619202283212,
+      "delta": -11.447795316937944,
+      "ci95": [
+        -13.921727950957457,
+        -9.057528973071825
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "hotpotqa",
+      "config": "b1_p2_r8192",
+      "metric": "mrr10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 85.40162037037037,
+      "courier": 91.70367063492063,
+      "delta": -6.302050264550266,
+      "ci95": [
+        -9.19325314153439,
+        -3.395166170634921
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "hotpotqa",
+      "config": "b2_p2_r256",
+      "metric": "ndcg10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 64.048843753711,
+      "courier": 76.60619202283212,
+      "delta": -12.557348269121112,
+      "ci95": [
+        -15.099905266708252,
+        -10.086724753681557
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "hotpotqa",
+      "config": "b2_p2_r256",
+      "metric": "mrr10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 84.31359126984127,
+      "courier": 91.70367063492063,
+      "delta": -7.390079365079366,
+      "ci95": [
+        -10.38054398148148,
+        -4.369906580687832
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "hotpotqa",
+      "config": "b2_p2_r8192",
+      "metric": "ndcg10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 66.45362567752505,
+      "courier": 76.60619202283212,
+      "delta": -10.152566345307061,
+      "ci95": [
+        -12.577685937272992,
+        -7.773691707253752
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "hotpotqa",
+      "config": "b2_p2_r8192",
+      "metric": "mrr10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 86.33151455026454,
+      "courier": 91.70367063492063,
+      "delta": -5.372156084656084,
+      "ci95": [
+        -8.272921626984129,
+        -2.4336516203703704
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "dbpedia",
+      "config": "b1_p2_r256",
+      "metric": "ndcg10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 41.006246933120906,
+      "courier": 42.77961155184781,
+      "delta": -1.7733646187269043,
+      "ci95": [
+        -3.8417414141357007,
+        0.38046339889301145
+      ],
+      "excludes_zero": false,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "dbpedia",
+      "config": "b1_p2_r256",
+      "metric": "mrr10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 72.29447751322752,
+      "courier": 75.22109788359788,
+      "delta": -2.92662037037037,
+      "ci95": [
+        -6.065029761904763,
+        0.2586102843915319
+      ],
+      "excludes_zero": false,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "dbpedia",
+      "config": "b1_p2_r8192",
+      "metric": "ndcg10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 43.36764470635918,
+      "courier": 42.77961155184781,
+      "delta": 0.5880331545113687,
+      "ci95": [
+        -1.434540143886985,
+        2.666826611628831
+      ],
+      "excludes_zero": false,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "dbpedia",
+      "config": "b1_p2_r8192",
+      "metric": "mrr10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 73.6846560846561,
+      "courier": 75.22109788359788,
+      "delta": -1.5364417989417989,
+      "ci95": [
+        -4.600958994708995,
+        1.6077794312169318
+      ],
+      "excludes_zero": false,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "dbpedia",
+      "config": "b2_p2_r256",
+      "metric": "ndcg10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 42.31070805703728,
+      "courier": 42.77961155184781,
+      "delta": -0.4689034948105286,
+      "ci95": [
+        -2.5025721725777705,
+        1.6364001248814997
+      ],
+      "excludes_zero": false,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "dbpedia",
+      "config": "b2_p2_r256",
+      "metric": "mrr10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 74.08743386243385,
+      "courier": 75.22109788359788,
+      "delta": -1.1336640211640217,
+      "ci95": [
+        -4.176388888888889,
+        2.027103174603171
+      ],
+      "excludes_zero": false,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "dbpedia",
+      "config": "b2_p2_r8192",
+      "metric": "ndcg10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 44.33477592562414,
+      "courier": 42.77961155184781,
+      "delta": 1.5551643737763357,
+      "ci95": [
+        -0.4344207924503535,
+        3.597405933155664
+      ],
+      "excludes_zero": false,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "dbpedia",
+      "config": "b2_p2_r8192",
+      "metric": "mrr10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 75.37463624338625,
+      "courier": 75.22109788359788,
+      "delta": 0.15353835978835972,
+      "ci95": [
+        -2.845138888888889,
+        3.2494899140211633
+      ],
+      "excludes_zero": false,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "msmarco",
+      "config": "b1_p2_r256",
+      "metric": "ndcg10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 43.043539141528115,
+      "courier": 41.61268150667608,
+      "delta": 1.4308576348520294,
+      "ci95": [
+        -1.2220845820984514,
+        4.014728099442606
+      ],
+      "excludes_zero": false,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "msmarco",
+      "config": "b1_p2_r256",
+      "metric": "mrr10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 36.974801587301585,
+      "courier": 35.583201058201055,
+      "delta": 1.3916005291005287,
+      "ci95": [
+        -1.4365699404761911,
+        4.160997023809524
+      ],
+      "excludes_zero": false,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "msmarco",
+      "config": "b1_p2_r8192",
+      "metric": "ndcg10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 44.23533242471437,
+      "courier": 41.61268150667608,
+      "delta": 2.622650918038294,
+      "ci95": [
+        -0.12971250329313672,
+        5.313451710392807
+      ],
+      "excludes_zero": false,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "msmarco",
+      "config": "b1_p2_r8192",
+      "metric": "mrr10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 37.759226190476184,
+      "courier": 35.583201058201055,
+      "delta": 2.1760251322751323,
+      "ci95": [
+        -0.7292972883597885,
+        5.039522156084654
+      ],
+      "excludes_zero": false,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "msmarco",
+      "config": "b2_p2_r256",
+      "metric": "ndcg10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 43.92181697533021,
+      "courier": 41.61268150667608,
+      "delta": 2.309135468654127,
+      "ci95": [
+        -0.3408640127856322,
+        4.9433352306166505
+      ],
+      "excludes_zero": false,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "msmarco",
+      "config": "b2_p2_r256",
+      "metric": "mrr10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 37.69226190476191,
+      "courier": 35.583201058201055,
+      "delta": 2.1090608465608467,
+      "ci95": [
+        -0.7144279100529103,
+        4.93690476190476
+      ],
+      "excludes_zero": false,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "msmarco",
+      "config": "b2_p2_r8192",
+      "metric": "ndcg10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 44.83384834833103,
+      "courier": 41.61268150667608,
+      "delta": 3.221166841654952,
+      "ci95": [
+        0.5184434333552838,
+        5.864670304907824
+      ],
+      "excludes_zero": true,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    },
+    {
+      "dataset": "msmarco",
+      "config": "b2_p2_r8192",
+      "metric": "mrr10",
+      "courier_reference": "three-seed COURIER SAQ2 per-query mean (sibling job)",
+      "colbert_three_run_mean": 38.23845899470899,
+      "courier": 35.583201058201055,
+      "delta": 2.6552579365079367,
+      "ci95": [
+        -0.2079728835978837,
+        5.520085152116401
+      ],
+      "excludes_zero": false,
+      "label": "MEASURED (bootstrap over measured per-query scores)"
+    }
+  ],
+  "three_seed_courier_missing_for": [],
+  "input_sha256": {
+    "/encore/runs/colbert_x3_0930/results/per_query/nq__colbert_b1_p2_r256__run1.json": "9926dfc22b6e1155a1cd199b644fb7be6ead743e8fdf025706bc1c9bcb31fe33",
+    "/encore/runs/colbert_x3_0930/results/per_query/nq__colbert_b1_p2_r256__run2.json": "0942571f417f502c240b3bc5bd2f2ed6ef731f64df51799d752b88117dfe9f67",
+    "/encore/runs/colbert_x3_0930/results/per_query/nq__colbert_b1_p2_r256__run3.json": "5fcbff1135fb7c846b0ca1acc47bc069fb6c82d35a5358b60056f16be2413664",
+    "/encore/runs/colbert_x3_0930/results/per_query/nq__colbert_b1_p2_r8192__run1.json": "3b30d82b77fb42524036621ef0b6069eb6e0a03bfac62dda36a5284b52dcc4da",
+    "/encore/runs/colbert_x3_0930/results/per_query/nq__colbert_b1_p2_r8192__run2.json": "d37684cd8101ddacdc79143153f6e2d56ab8c07de72b65e323914ad12139d49e",
+    "/encore/runs/colbert_x3_0930/results/per_query/nq__colbert_b1_p2_r8192__run3.json": "12151ab3dda35d019e506b89b724d0b3a235168d3cc8b7bec3f9b989d0c77553",
+    "/encore/runs/colbert_x3_0930/results/per_query/nq__colbert_b2_p2_r256__run1.json": "5b36982d01e36843aaf7d687d8feeae64bdf188f275118bb81aaf7294f9858f1",
+    "/encore/runs/colbert_x3_0930/results/per_query/nq__colbert_b2_p2_r256__run2.json": "28c6f02657e5806e86b5d7f48e7c2183735c043791b12ab093e3e6a1da966570",
+    "/encore/runs/colbert_x3_0930/results/per_query/nq__colbert_b2_p2_r256__run3.json": "f1114bff36c3d8640f2410bf46a1f09e4452127e7f2d1f1fa9b15710f9a5087a",
+    "/encore/runs/colbert_x3_0930/results/per_query/nq__colbert_b2_p2_r8192__run1.json": "f942adde6bbcf6a86de0b7b0d46d9f412f53b3f2c022795bd13fb779834a4707",
+    "/encore/runs/colbert_x3_0930/results/per_query/nq__colbert_b2_p2_r8192__run2.json": "5c66c15748e8212b132573febd2bb60b6c55d788f32557f90a9fda5b19be9e34",
+    "/encore/runs/colbert_x3_0930/results/per_query/nq__colbert_b2_p2_r8192__run3.json": "873e8ee0e57658b9a309ad0a5e242ace1e526cca7dc6c321debd42d1f6e59a25",
+    "/encore/runs/ce_ladder_0922/nq/ladder.json": "bded6ab0c05230fbdc88625dbcc5bb331431adacff76f6515d5f300b9561fdd9",
+    "/encore/runs/quality_seeds_0930/results/per_query/nq__saq2ce__mean3.json": "393b17752c253070c58ffa68b32ef42b588af56df42732180e91bf52ab56bfa9",
+    "/encore/runs/colbert_x3_0930/results/per_query/climate-fever__colbert_b1_p2_r256__run1.json": "71058ceffc6fa7cd08de04178d57644059ab56166ddd51d560f02874a249618a",
+    "/encore/runs/colbert_x3_0930/results/per_query/climate-fever__colbert_b1_p2_r256__run2.json": "f0489ff627493cb5c7688214d8483bca6850f7f6273df3171e38f4b7f504699a",
+    "/encore/runs/colbert_x3_0930/results/per_query/climate-fever__colbert_b1_p2_r256__run3.json": "56ef1293bcc3898fc929741e14388165815c408f6fbf206007fad65ed170ce16",
+    "/encore/runs/colbert_x3_0930/results/per_query/climate-fever__colbert_b1_p2_r8192__run1.json": "1d4d06568ce84245f3fe3a8d50e0e5ffd87e1645b4ccdbb0dbe42b3fbd32e483",
+    "/encore/runs/colbert_x3_0930/results/per_query/climate-fever__colbert_b1_p2_r8192__run2.json": "b86b7ec4f5073df580d51fb43cfda636cc3ab9a781a4f517a133389eb28d3eef",
+    "/encore/runs/colbert_x3_0930/results/per_query/climate-fever__colbert_b1_p2_r8192__run3.json": "ee82ddb6e6e099ef512241e464980496dbef2d9c78c898986c4ed9543024d2cc",
+    "/encore/runs/colbert_x3_0930/results/per_query/climate-fever__colbert_b2_p2_r256__run1.json": "176c79d2ab398a69112a5db6ba4e6e11754bf48cedf3fa53db97afc2484712cd",
+    "/encore/runs/colbert_x3_0930/results/per_query/climate-fever__colbert_b2_p2_r256__run2.json": "61fa7850cadbd3dcf7fe0b46b673eb67f3ffd3acee3476197e4d623e0a8ab8ae",
+    "/encore/runs/colbert_x3_0930/results/per_query/climate-fever__colbert_b2_p2_r256__run3.json": "c375919a2fd139a9a041c9295f4466db27e5a166476719d878eb42a22dbc97e5",
+    "/encore/runs/colbert_x3_0930/results/per_query/climate-fever__colbert_b2_p2_r8192__run1.json": "a146e9d26455a4e9510a7b8d05ac9a1b0a93eb3b77485430374df0a9e0cf2e81",
+    "/encore/runs/colbert_x3_0930/results/per_query/climate-fever__colbert_b2_p2_r8192__run2.json": "068dfc875624d09dcea7a5dfd2bbc6b9be25cf00e97e80658cbe51e984b62483",
+    "/encore/runs/colbert_x3_0930/results/per_query/climate-fever__colbert_b2_p2_r8192__run3.json": "91ad2d924d0a61cd3b493506c00705b41ec2e3c694a8d148dc046bd235b4ac1e",
+    "/encore/runs/ce_ladder_0922/climate-fever/ladder.json": "da6a1b0986b4a6746afd32f2d4e785bf222141f0b508ef32e81daa1cff2af583",
+    "/encore/runs/quality_seeds_0930/results/per_query/climate-fever__saq2ce__mean3.json": "787ce19a3cf8b177fd901675269ed0eafe27c07faf07115d078b1dac08589d4f",
+    "/encore/runs/colbert_x3_0930/results/per_query/fever__colbert_b1_p2_r256__run1.json": "fd97bb1c1e3a4b89cd33e85660d0309ff380b90ae68a56290ec68f835ef2a017",
+    "/encore/runs/colbert_x3_0930/results/per_query/fever__colbert_b1_p2_r256__run2.json": "e0d04ad1e681152752ed84101021f9bcd19dee017e4a2e7485b99c9ab92eec81",
+    "/encore/runs/colbert_x3_0930/results/per_query/fever__colbert_b1_p2_r256__run3.json": "bd481e7b79d3bfbce4bf77e95895a93798fe4cc791acb19716dee73ca1326c35",
+    "/encore/runs/colbert_x3_0930/results/per_query/fever__colbert_b1_p2_r8192__run1.json": "7c3d6c16d522fef76e505613a363fdba95db5cdedd02200d9a39cc73202f43ea",
+    "/encore/runs/colbert_x3_0930/results/per_query/fever__colbert_b1_p2_r8192__run2.json": "849e1f5a4fec49c5928e5cc74fe8d4cf64195053447971ce428f604b3a0ee6fb",
+    "/encore/runs/colbert_x3_0930/results/per_query/fever__colbert_b1_p2_r8192__run3.json": "8186f9293aeeb7ea432e0eeeec9af607cf0924c6008d0db8d25db93dc3631f28",
+    "/encore/runs/colbert_x3_0930/results/per_query/fever__colbert_b2_p2_r256__run1.json": "e5967e3a30a3446acd169f7832261c33519449a1b3c93b41e8e3b7b8f99f7e16",
+    "/encore/runs/colbert_x3_0930/results/per_query/fever__colbert_b2_p2_r256__run2.json": "35970919ec5fb27f7ec5ef1b09ac410134d798c34f176dcf620e78306596e6f8",
+    "/encore/runs/colbert_x3_0930/results/per_query/fever__colbert_b2_p2_r256__run3.json": "4a329cd8c4ab6ca4440cefe3f00c9c3991dad77056556804578398f326f444a4",
+    "/encore/runs/colbert_x3_0930/results/per_query/fever__colbert_b2_p2_r8192__run1.json": "4c320590d779a3bb26a029b58872130dd651c1bfa9bf8ad27ee82216c9790518",
+    "/encore/runs/colbert_x3_0930/results/per_query/fever__colbert_b2_p2_r8192__run2.json": "78f0007cc98751f82dbbe77dd37cec9224c6729aa5388dddb96410b3ad7c0145",
+    "/encore/runs/colbert_x3_0930/results/per_query/fever__colbert_b2_p2_r8192__run3.json": "a42fdb6a4f7ff501857f210666bd662501d4a6841fc5cdcfcdea7d55fe197e5f",
+    "/encore/runs/ce_ladder_0922/fever/ladder.json": "a4f38a8c8ce229d5001a427c2144ae7a241aab1ac8a0969c31bbc795f7dc6280",
+    "/encore/runs/quality_seeds_0930/results/per_query/fever__saq2ce__mean3.json": "1824f9182248b43b5441360f1610d949e0c0369ede3736cbd37a1a51c35193c0",
+    "/encore/runs/colbert_x3_0930/results/per_query/hotpotqa__colbert_b1_p2_r256__run1.json": "8c2254fd614cc576bae86efb690c9b5e88f6a493013810ca1d01e480ceb8a3a9",
+    "/encore/runs/colbert_x3_0930/results/per_query/hotpotqa__colbert_b1_p2_r256__run2.json": "3f1527f0246112362c72e9e53f03201760db293913117f813d0205fec20fddae",
+    "/encore/runs/colbert_x3_0930/results/per_query/hotpotqa__colbert_b1_p2_r256__run3.json": "8d7450225491a9add9b427ecc5c85f289475bb59e9e25bd011009eacc44d402f",
+    "/encore/runs/colbert_x3_0930/results/per_query/hotpotqa__colbert_b1_p2_r8192__run1.json": "0000104af85044ded2ad6ee767a276422626ee91f07824a2475066596067e514",
+    "/encore/runs/colbert_x3_0930/results/per_query/hotpotqa__colbert_b1_p2_r8192__run2.json": "404bc5596a4fcc87cff620d7c969a4426d28c6ac81ea3883de8965973115571a",
+    "/encore/runs/colbert_x3_0930/results/per_query/hotpotqa__colbert_b1_p2_r8192__run3.json": "133ba99166707f3ab9c1f9faed77a5441c3c0555e00dff321c546e3e93385088",
+    "/encore/runs/colbert_x3_0930/results/per_query/hotpotqa__colbert_b2_p2_r256__run1.json": "a8b1389fe753afeb076ec2d248362c7f3a5666810937a85cffc5979f2cc6fd9e",
+    "/encore/runs/colbert_x3_0930/results/per_query/hotpotqa__colbert_b2_p2_r256__run2.json": "0def92235436fd31406e8b58bbb5339338107520a81dbef1e204d843198cac7d",
+    "/encore/runs/colbert_x3_0930/results/per_query/hotpotqa__colbert_b2_p2_r256__run3.json": "0dfb154d1cc35626653c70e3c237822a48a91e64d0bdf4d81819016f10778190",
+    "/encore/runs/colbert_x3_0930/results/per_query/hotpotqa__colbert_b2_p2_r8192__run1.json": "c126009edfaaa71bc2b3ff3d595861b6bc78a02e9b13c7cff3966a2251e03d28",
+    "/encore/runs/colbert_x3_0930/results/per_query/hotpotqa__colbert_b2_p2_r8192__run2.json": "a260b5b233bf24c68010c9108fa998d657c097f2ee5d8589145b1c0a150b122c",
+    "/encore/runs/colbert_x3_0930/results/per_query/hotpotqa__colbert_b2_p2_r8192__run3.json": "f69835c7eb177af3de9b4825659c751e068dfd82cf9a95e1b6a892a2b962bd66",
+    "/encore/runs/ce_ladder_0922/hotpotqa/ladder.json": "1466e68b2ad2b7f6a16a428f6dd0d2eb76b92505d06ef754268ca44e5149512c",
+    "/encore/runs/quality_seeds_0930/results/per_query/hotpotqa__saq2ce__mean3.json": "84d3d4f04ce8fa6dccaae1ce90028f08ca6a7259f68ab708cea23264977b2f25",
+    "/encore/runs/colbert_x3_0930/results/per_query/dbpedia__colbert_b1_p2_r256__run1.json": "51114340227efe6ab0e7ed31e469e43178faab2992de55d6670314f7e88c30f9",
+    "/encore/runs/colbert_x3_0930/results/per_query/dbpedia__colbert_b1_p2_r256__run2.json": "a0b082acb3a133608cef33adeeea3d8d3372f9b7f66bfafcdb1bef2db9d7bd8f",
+    "/encore/runs/colbert_x3_0930/results/per_query/dbpedia__colbert_b1_p2_r256__run3.json": "392140e83c3ecc2990d154549fcd5610733a831af415154fda2f70a8b36afca2",
+    "/encore/runs/colbert_x3_0930/results/per_query/dbpedia__colbert_b1_p2_r8192__run1.json": "8d643048d176a35f691459d5e571de5f2949fe7f645cf0bbaf094f9c6f12c1d6",
+    "/encore/runs/colbert_x3_0930/results/per_query/dbpedia__colbert_b1_p2_r8192__run2.json": "93948fc08cd51b80556e074fab15d3d3c2264f8db22d8aecc0b41ccbb858a45b",
+    "/encore/runs/colbert_x3_0930/results/per_query/dbpedia__colbert_b1_p2_r8192__run3.json": "4e76d8fd6644cfc54f94dc3c7c9f8daf00938587d15c5439d457275a82c7d3ca",
+    "/encore/runs/colbert_x3_0930/results/per_query/dbpedia__colbert_b2_p2_r256__run1.json": "855e75518868ac87ab4387c4cb37079a3702c07e55b43b083f845e9d8e446c70",
+    "/encore/runs/colbert_x3_0930/results/per_query/dbpedia__colbert_b2_p2_r256__run2.json": "034f32c7f847941843406b3c94cba6c76a554b854d162a5a62054e6744149377",
+    "/encore/runs/colbert_x3_0930/results/per_query/dbpedia__colbert_b2_p2_r256__run3.json": "08bfc288993797c29166dd2617b545c44f8d4ff0f489a973977de0bdbbed47d7",
+    "/encore/runs/colbert_x3_0930/results/per_query/dbpedia__colbert_b2_p2_r8192__run1.json": "5d268364caf273cc4cc155cf0d4f89d48f2d1bfe487e80365111d1d4458cae8c",
+    "/encore/runs/colbert_x3_0930/results/per_query/dbpedia__colbert_b2_p2_r8192__run2.json": "9f05622d04ef190121e8912b30916e793e874f9a5644c2061c0cdf676a5833d1",
+    "/encore/runs/colbert_x3_0930/results/per_query/dbpedia__colbert_b2_p2_r8192__run3.json": "a74d98354914f2bed7347b3c49dc5cbb6bc7f1fb2f72a7656ad834a9e141884a",
+    "/encore/runs/ce_ladder_0922/dbpedia/ladder.json": "6154deb6c8264755dd097bf5f5ed2af600d37d3d31951d694687786845fce8ec",
+    "/encore/runs/quality_seeds_0930/results/per_query/dbpedia__saq2ce__mean3.json": "e98458f8aef771a2e7852f63da22265488a874e5e974bcdfd3fd3f783ee732ab",
+    "/encore/runs/colbert_x3_0930/results/per_query/msmarco__colbert_b1_p2_r256__run1.json": "7775a1180b5fe94675e09fd071e403817c27a2abe3a9b97f9828ad9a15a16898",
+    "/encore/runs/colbert_x3_0930/results/per_query/msmarco__colbert_b1_p2_r256__run2.json": "4b5de15fe91e2e97e41e80bc12c672c3a62549cf1f268bc4b7c05674d3aa7294",
+    "/encore/runs/colbert_x3_0930/results/per_query/msmarco__colbert_b1_p2_r256__run3.json": "7c6f9ef9185a47f86f371cf92fd5ebf835f0415d0361d3292b5d78d3abd901b9",
+    "/encore/runs/colbert_x3_0930/results/per_query/msmarco__colbert_b1_p2_r8192__run1.json": "1de2c1de971ee27404cd7aea7f6c4dd3a3a46ccce0808d8dd06588a4509819c0",
+    "/encore/runs/colbert_x3_0930/results/per_query/msmarco__colbert_b1_p2_r8192__run2.json": "3bb763765002e3048a7b008929b855dacb7af1d921859e1c0bd986b09fdd2364",
+    "/encore/runs/colbert_x3_0930/results/per_query/msmarco__colbert_b1_p2_r8192__run3.json": "cd58b2956f038e85cd8c06952e006bbe775d4cff19be9a22631cc39f80277e56",
+    "/encore/runs/colbert_x3_0930/results/per_query/msmarco__colbert_b2_p2_r256__run1.json": "fa6cd66a9f0d9be1770be775453add6b702c75883cc0080fb8b28902e41409c6",
+    "/encore/runs/colbert_x3_0930/results/per_query/msmarco__colbert_b2_p2_r256__run2.json": "b0974436889bb1f03f792af9cb65addfe23b2afac087dc426566f24e15538698",
+    "/encore/runs/colbert_x3_0930/results/per_query/msmarco__colbert_b2_p2_r256__run3.json": "e0d94bf15bb3878935996c32c2fdfb94afe0b284758c59b8fe26eae77ba20831",
+    "/encore/runs/colbert_x3_0930/results/per_query/msmarco__colbert_b2_p2_r8192__run1.json": "89f9e620ee302b091e754d8950f0ec564c3f811f241589840341b2f7f26634b6",
+    "/encore/runs/colbert_x3_0930/results/per_query/msmarco__colbert_b2_p2_r8192__run2.json": "8ba04d8e959d3c534dfdf837216432f52f84740426dfdcc775945456b03d2958",
+    "/encore/runs/colbert_x3_0930/results/per_query/msmarco__colbert_b2_p2_r8192__run3.json": "672c19114e23767bc42ad94875df7293b223b3125da05aa5481a0152837e3020",
+    "/encore/runs/ce_ladder_0922/msmarco/ladder.json": "b67f4f77ad833d38ea205d207d46351b4995ec78e0d6ded6094fab7ff2862de4",
+    "/encore/runs/quality_seeds_0930/results/per_query/msmarco__saq2ce__mean3.json": "af9bfb8afd6591a231ccbe811d5bd4e5d16a53ac5b5e53b3475f120057056d8b"
+  }
+}

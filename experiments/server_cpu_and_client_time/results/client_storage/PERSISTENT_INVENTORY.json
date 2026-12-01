@@ -1,0 +1,201 @@
+{
+  "models": {
+    "query_encoder": {
+      "files": [
+        {
+          "path": "/encore/base/hf_cache/hub/models--lightonai--DenseOn/snapshots/cb9947ebccb33862d24e3c7ca2edb25e51acd887/1_Pooling/config.json",
+          "relative": "1_Pooling/config.json",
+          "bytes": 312
+        },
+        {
+          "path": "/encore/base/hf_cache/hub/models--lightonai--DenseOn/snapshots/cb9947ebccb33862d24e3c7ca2edb25e51acd887/README.md",
+          "relative": "README.md",
+          "bytes": 15294
+        },
+        {
+          "path": "/encore/base/hf_cache/hub/models--lightonai--DenseOn/snapshots/cb9947ebccb33862d24e3c7ca2edb25e51acd887/config.json",
+          "relative": "config.json",
+          "bytes": 1208
+        },
+        {
+          "path": "/encore/base/hf_cache/hub/models--lightonai--DenseOn/snapshots/cb9947ebccb33862d24e3c7ca2edb25e51acd887/config_sentence_transformers.json",
+          "relative": "config_sentence_transformers.json",
+          "bytes": 300
+        },
+        {
+          "path": "/encore/base/hf_cache/hub/models--lightonai--DenseOn/snapshots/cb9947ebccb33862d24e3c7ca2edb25e51acd887/model.safetensors",
+          "relative": "model.safetensors",
+          "bytes": 596070136,
+          "tensor_elements": 149014272,
+          "tensor_payload_bytes": 596057088,
+          "dtypes": [
+            "F32"
+          ]
+        },
+        {
+          "path": "/encore/base/hf_cache/hub/models--lightonai--DenseOn/snapshots/cb9947ebccb33862d24e3c7ca2edb25e51acd887/modules.json",
+          "relative": "modules.json",
+          "bytes": 229
+        },
+        {
+          "path": "/encore/base/hf_cache/hub/models--lightonai--DenseOn/snapshots/cb9947ebccb33862d24e3c7ca2edb25e51acd887/sentence_bert_config.json",
+          "relative": "sentence_bert_config.json",
+          "bytes": 57
+        },
+        {
+          "path": "/encore/base/hf_cache/hub/models--lightonai--DenseOn/snapshots/cb9947ebccb33862d24e3c7ca2edb25e51acd887/special_tokens_map.json",
+          "relative": "special_tokens_map.json",
+          "bytes": 694
+        },
+        {
+          "path": "/encore/base/hf_cache/hub/models--lightonai--DenseOn/snapshots/cb9947ebccb33862d24e3c7ca2edb25e51acd887/tokenizer.json",
+          "relative": "tokenizer.json",
+          "bytes": 3583485
+        },
+        {
+          "path": "/encore/base/hf_cache/hub/models--lightonai--DenseOn/snapshots/cb9947ebccb33862d24e3c7ca2edb25e51acd887/tokenizer_config.json",
+          "relative": "tokenizer_config.json",
+          "bytes": 21030
+        }
+      ],
+      "snapshot_file_bytes": 599692745,
+      "scope": "File sizes/header counts, not resident memory; alternative checkpoint formats must not be summed as simultaneously loaded weights."
+    },
+    "cross_encoder": {
+      "files": [
+        {
+          "path": "/encore/base/hf_cache/hub/models--cross-encoder--ettin-reranker-17m-v1/snapshots/9e4aa35321a6dd1a43ca313f500c4b4f7cfb5cc6/1_Pooling/config.json",
+          "relative": "1_Pooling/config.json",
+          "bytes": 89
+        },
+        {
+          "path": "/encore/base/hf_cache/hub/models--cross-encoder--ettin-reranker-17m-v1/snapshots/9e4aa35321a6dd1a43ca313f500c4b4f7cfb5cc6/2_Dense/config.json",
+          "relative": "2_Dense/config.json",
+          "bytes": 228
+        },
+        {
+          "path": "/encore/base/hf_cache/hub/models--cross-encoder--ettin-reranker-17m-v1/snapshots/9e4aa35321a6dd1a43ca313f500c4b4f7cfb5cc6/2_Dense/model.safetensors",
+          "relative": "2_Dense/model.safetensors",
+          "bytes": 262232,
+          "tensor_elements": 65536,
+          "tensor_payload_bytes": 262144,
+          "dtypes": [
+            "F32"
+          ]
+        },
+        {
+          "path": "/encore/base/hf_cache/hub/models--cross-encoder--ettin-reranker-17m-v1/snapshots/9e4aa35321a6dd1a43ca313f500c4b4f7cfb5cc6/3_LayerNorm/config.json",
+          "relative": "3_LayerNorm/config.json",
+          "bytes": 24
+        },
+        {
+          "path": "/encore/base/hf_cache/hub/models--cross-encoder--ettin-reranker-17m-v1/snapshots/9e4aa35321a6dd1a43ca313f500c4b4f7cfb5cc6/3_LayerNorm/model.safetensors",
+          "relative": "3_LayerNorm/model.safetensors",
+          "bytes": 2200,
+          "tensor_elements": 512,
+          "tensor_payload_bytes": 2048,
+          "dtypes": [
+            "F32"
+          ]
+        },
+        {
+          "path": "/encore/base/hf_cache/hub/models--cross-encoder--ettin-reranker-17m-v1/snapshots/9e4aa35321a6dd1a43ca313f500c4b4f7cfb5cc6/4_Dense/config.json",
+          "relative": "4_Dense/config.json",
+          "bytes": 213
+        },
+        {
+          "path": "/encore/base/hf_cache/hub/models--cross-encoder--ettin-reranker-17m-v1/snapshots/9e4aa35321a6dd1a43ca313f500c4b4f7cfb5cc6/4_Dense/model.safetensors",
+          "relative": "4_Dense/model.safetensors",
+          "bytes": 1172,
+          "tensor_elements": 257,
+          "tensor_payload_bytes": 1028,
+          "dtypes": [
+            "F32"
+          ]
+        },
+        {
+          "path": "/encore/base/hf_cache/hub/models--cross-encoder--ettin-reranker-17m-v1/snapshots/9e4aa35321a6dd1a43ca313f500c4b4f7cfb5cc6/README.md",
+          "relative": "README.md",
+          "bytes": 61550
+        },
+        {
+          "path": "/encore/base/hf_cache/hub/models--cross-encoder--ettin-reranker-17m-v1/snapshots/9e4aa35321a6dd1a43ca313f500c4b4f7cfb5cc6/config.json",
+          "relative": "config.json",
+          "bytes": 1657
+        },
+        {
+          "path": "/encore/base/hf_cache/hub/models--cross-encoder--ettin-reranker-17m-v1/snapshots/9e4aa35321a6dd1a43ca313f500c4b4f7cfb5cc6/config_sentence_transformers.json",
+          "relative": "config_sentence_transformers.json",
+          "bytes": 257
+        },
+        {
+          "path": "/encore/base/hf_cache/hub/models--cross-encoder--ettin-reranker-17m-v1/snapshots/9e4aa35321a6dd1a43ca313f500c4b4f7cfb5cc6/model.safetensors",
+          "relative": "model.safetensors",
+          "bytes": 67193928,
+          "tensor_elements": 16797440,
+          "tensor_payload_bytes": 67189760,
+          "dtypes": [
+            "F32"
+          ]
+        },
+        {
+          "path": "/encore/base/hf_cache/hub/models--cross-encoder--ettin-reranker-17m-v1/snapshots/9e4aa35321a6dd1a43ca313f500c4b4f7cfb5cc6/modules.json",
+          "relative": "modules.json",
+          "bytes": 678
+        },
+        {
+          "path": "/encore/base/hf_cache/hub/models--cross-encoder--ettin-reranker-17m-v1/snapshots/9e4aa35321a6dd1a43ca313f500c4b4f7cfb5cc6/sentence_bert_config.json",
+          "relative": "sentence_bert_config.json",
+          "bytes": 241
+        },
+        {
+          "path": "/encore/base/hf_cache/hub/models--cross-encoder--ettin-reranker-17m-v1/snapshots/9e4aa35321a6dd1a43ca313f500c4b4f7cfb5cc6/tokenizer.json",
+          "relative": "tokenizer.json",
+          "bytes": 3583327
+        },
+        {
+          "path": "/encore/base/hf_cache/hub/models--cross-encoder--ettin-reranker-17m-v1/snapshots/9e4aa35321a6dd1a43ca313f500c4b4f7cfb5cc6/tokenizer_config.json",
+          "relative": "tokenizer_config.json",
+          "bytes": 488
+        }
+      ],
+      "snapshot_file_bytes": 71108284,
+      "scope": "File sizes/header counts, not resident memory; alternative checkpoint formats must not be summed as simultaneously loaded weights."
+    }
+  },
+  "public_files": [
+    {
+      "path": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_nq/sweep_prepared/centroids.npy",
+      "bytes": 12583040
+    },
+    {
+      "path": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_nq/sweep_prepared/centroids_pca.f32",
+      "bytes": 12582912
+    },
+    {
+      "path": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_nq/sweep_prepared/pca.npz",
+      "bytes": 2369264
+    },
+    {
+      "path": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_nq/codecs/strict_cap1.5__saq_b1.parameters.bin",
+      "bytes": 887975
+    },
+    {
+      "path": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_nq/codecs/strict_cap1.5__saq_b2.parameters.bin",
+      "bytes": 691404
+    }
+  ],
+  "pbc_directory": {
+    "N": 2681468,
+    "cluster_records": 4096,
+    "buckets_each_stage": 384,
+    "id_dtype": "uint32",
+    "upper_bound_payload_bytes": 32226768,
+    "scope": "Upper bound only: h3 duplicate destinations are deduplicated. Exact arrays and Python overhead measured by queued client-only runner. No server DB included."
+  },
+  "unmeasured": [
+    "Isolated live crypto client RSS/PSS",
+    "All concurrently live ML + crypto + public-directory buffers",
+    "Full-search warm all-bucket resident latency"
+  ]
+}

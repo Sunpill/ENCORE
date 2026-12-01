@@ -1,0 +1,19 @@
+[
+  "/encore/runs/followup_0917/client_cost_v2/compile_preflight_v1/inspire_actor",
+  "--socket",
+  "/tmp/bcpu_2499555_rep2_fever_pacmann192_step.sock",
+  "--record-count",
+  "112967",
+  "--record-bytes",
+  "896",
+  "--dim0",
+  "8192",
+  "--warmup-trials",
+  "1",
+  "--out",
+  "/encore/runs/inspire_swap_1119/out_rep/rep2_fever_pacmann192_step",
+  "--role",
+  "client",
+  "--target-records",
+  "0,12552,25104,37655,50207,62759,75311,87862,100414,112966"
+]

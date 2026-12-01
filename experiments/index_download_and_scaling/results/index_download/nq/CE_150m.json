@@ -1,0 +1,227 @@
+{
+ "dataset": "nq",
+ "model": "/encore/base/hf_cache/hub/models--cross-encoder--ettin-reranker-150m-v1/snapshots/025501c4e0f9bbeb4c5b198318e0089ff061cc14",
+ "model_tag": "150m",
+ "parameters": 149014272,
+ "max_length": 7999,
+ "R": 32,
+ "pairs": 40760,
+ "score_s": 104.91176891326904,
+ "checks": {
+  "tiptoe/s1": {
+   "own_ndcg_recomputed": 24.844565398807546,
+   "own_ndcg_published": 24.844565398807525
+  },
+  "tiptoe/s2": {
+   "own_ndcg_recomputed": 26.465422281558403,
+   "own_ndcg_published": 26.465422281558375
+  },
+  "tiptoe/s3": {
+   "own_ndcg_recomputed": 25.41432560361723,
+   "own_ndcg_published": 25.41432560361721
+  },
+  "pac192/s1": {
+   "own_ndcg_recomputed": 43.916483103606964,
+   "own_ndcg_published": 43.91648310360692
+  },
+  "pac192/s2": {
+   "own_ndcg_recomputed": 43.74378568354628,
+   "own_ndcg_published": 43.74378568354623
+  },
+  "pac192/s3": {
+   "own_ndcg_recomputed": 43.59073118407126,
+   "own_ndcg_published": 43.59073118407122
+  },
+  "pac768/s1": {
+   "own_ndcg_recomputed": 49.94685018373056,
+   "own_ndcg_published": 49.9468501837305
+  },
+  "pac768/s2": {
+   "own_ndcg_recomputed": 52.08790822097005,
+   "own_ndcg_published": 52.08790822096998
+  },
+  "pac768/s3": {
+   "own_ndcg_recomputed": 49.18599020870239,
+   "own_ndcg_published": 49.185990208702336
+  }
+ },
+ "own": {
+  "tiptoe/s1": {
+   "ndcg_at10": 0.24844565398807547,
+   "mrr_at10": 0.23092757936507938,
+   "qrels_candidate_recall": 0.40333333333333327
+  },
+  "tiptoe/s2": {
+   "ndcg_at10": 0.26465422281558404,
+   "mrr_at10": 0.25533531746031746,
+   "qrels_candidate_recall": 0.4045833333333333
+  },
+  "tiptoe/s3": {
+   "ndcg_at10": 0.25414325603617227,
+   "mrr_at10": 0.24420039682539682,
+   "qrels_candidate_recall": 0.40125
+  },
+  "pac192/s1": {
+   "ndcg_at10": 0.4391648310360696,
+   "mrr_at10": 0.3997212301587302,
+   "qrels_candidate_recall": 0.735
+  },
+  "pac192/s2": {
+   "ndcg_at10": 0.43743785683546277,
+   "mrr_at10": 0.3978194444444445,
+   "qrels_candidate_recall": 0.73
+  },
+  "pac192/s3": {
+   "ndcg_at10": 0.4359073118407126,
+   "mrr_at10": 0.3979196428571429,
+   "qrels_candidate_recall": 0.72375
+  },
+  "pac768/s1": {
+   "ndcg_at10": 0.4994685018373056,
+   "mrr_at10": 0.4566884920634921,
+   "qrels_candidate_recall": 0.7741666666666666
+  },
+  "pac768/s2": {
+   "ndcg_at10": 0.5208790822097005,
+   "mrr_at10": 0.4768373015873016,
+   "qrels_candidate_recall": 0.7991666666666666
+  },
+  "pac768/s3": {
+   "ndcg_at10": 0.4918599020870239,
+   "mrr_at10": 0.44754563492063487,
+   "qrels_candidate_recall": 0.7666666666666666
+  }
+ },
+ "arms": {
+  "courier/pub_s1": {
+   "ndcg_at10": 0.6620957801135627,
+   "mrr_at10": 0.6281855158730159,
+   "qrels_candidate_recall": 0.845
+  },
+  "exhaustive/pub_s1": {
+   "ndcg_at10": 0.6892855641275412,
+   "mrr_at10": 0.652624007936508,
+   "qrels_candidate_recall": 0.8820833333333333
+  },
+  "courier/leg_s2": {
+   "ndcg_at10": 0.6541581195679822,
+   "mrr_at10": 0.6258521825396826,
+   "qrels_candidate_recall": 0.83375
+  },
+  "exhaustive/leg_s2": {
+   "ndcg_at10": 0.690706079925689,
+   "mrr_at10": 0.6538174603174602,
+   "qrels_candidate_recall": 0.8908333333333333
+  },
+  "courier/leg_s3": {
+   "ndcg_at10": 0.6557627788277819,
+   "mrr_at10": 0.6239781746031745,
+   "qrels_candidate_recall": 0.8425
+  },
+  "exhaustive/leg_s3": {
+   "ndcg_at10": 0.6949086436694378,
+   "mrr_at10": 0.6580436507936508,
+   "qrels_candidate_recall": 0.8958333333333333
+  },
+  "fp32_exhaustive/one": {
+   "ndcg_at10": 0.69313801772717,
+   "mrr_at10": 0.655859126984127,
+   "qrels_candidate_recall": 0.8891666666666665
+  },
+  "tiptoe/s1": {
+   "ndcg_at10": 0.33071376873971675,
+   "mrr_at10": 0.3245367063492064,
+   "qrels_candidate_recall": 0.40333333333333327
+  },
+  "tiptoe/s2": {
+   "ndcg_at10": 0.34344806791287924,
+   "mrr_at10": 0.3436835317460317,
+   "qrels_candidate_recall": 0.4045833333333333
+  },
+  "tiptoe/s3": {
+   "ndcg_at10": 0.3326376529830351,
+   "mrr_at10": 0.3277906746031746,
+   "qrels_candidate_recall": 0.40125
+  },
+  "pac192/s1": {
+   "ndcg_at10": 0.5830863938253268,
+   "mrr_at10": 0.5578561507936507,
+   "qrels_candidate_recall": 0.735
+  },
+  "pac192/s2": {
+   "ndcg_at10": 0.5798636291205205,
+   "mrr_at10": 0.5558799603174603,
+   "qrels_candidate_recall": 0.73
+  },
+  "pac192/s3": {
+   "ndcg_at10": 0.5790606510196209,
+   "mrr_at10": 0.5568144841269842,
+   "qrels_candidate_recall": 0.72375
+  },
+  "pac768/s1": {
+   "ndcg_at10": 0.5987171223087803,
+   "mrr_at10": 0.5679781746031746,
+   "qrels_candidate_recall": 0.7741666666666666
+  },
+  "pac768/s2": {
+   "ndcg_at10": 0.6230165740266653,
+   "mrr_at10": 0.5923353174603174,
+   "qrels_candidate_recall": 0.7991666666666666
+  },
+  "pac768/s3": {
+   "ndcg_at10": 0.5878703474978315,
+   "mrr_at10": 0.5554365079365079,
+   "qrels_candidate_recall": 0.7666666666666666
+  }
+ },
+ "systems": {
+  "courier": {
+   "ndcg_at10": 0.6573388928364423,
+   "mrr_at10": 0.626005291005291,
+   "qrels_candidate_recall": 0.8404166666666667
+  },
+  "exhaustive": {
+   "ndcg_at10": 0.6916334292408894,
+   "mrr_at10": 0.654828373015873,
+   "qrels_candidate_recall": 0.8895833333333334
+  },
+  "fp32_exhaustive": {
+   "ndcg_at10": 0.69313801772717,
+   "mrr_at10": 0.655859126984127,
+   "qrels_candidate_recall": 0.8891666666666665
+  },
+  "pac192": {
+   "ndcg_at10": 0.5806702246551562,
+   "mrr_at10": 0.5568501984126984,
+   "qrels_candidate_recall": 0.7295833333333333
+  },
+  "pac768": {
+   "ndcg_at10": 0.6032013479444257,
+   "mrr_at10": 0.5719166666666666,
+   "qrels_candidate_recall": 0.7799999999999999
+  },
+  "tiptoe": {
+   "ndcg_at10": 0.3355998298785437,
+   "mrr_at10": 0.33200363756613754,
+   "qrels_candidate_recall": 0.4030555555555555
+  }
+ },
+ "own_systems": {
+  "pac192": {
+   "ndcg_at10": 0.43750333323741497,
+   "mrr_at10": 0.3984867724867725,
+   "qrels_candidate_recall": 0.7295833333333333
+  },
+  "pac768": {
+   "ndcg_at10": 0.5040691620446767,
+   "mrr_at10": 0.46035714285714285,
+   "qrels_candidate_recall": 0.7799999999999999
+  },
+  "tiptoe": {
+   "ndcg_at10": 0.2557477109466106,
+   "mrr_at10": 0.24348776455026455,
+   "qrels_candidate_recall": 0.4030555555555555
+  }
+ },
+ "elapsed_s": 117.2755377292633
+}

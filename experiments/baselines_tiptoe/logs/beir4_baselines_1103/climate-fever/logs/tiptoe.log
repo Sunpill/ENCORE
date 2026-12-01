@@ -1,0 +1,4 @@
+[2026-11-03 04:02:16] run_tiptoe19 climate-fever: copy /encore/runs/beir4_baselines_1103/climate-fever/tiptoe/inputs -> USER@SERVER2:/encore/remote/runs/climate-fever/inputs (attempt 1)
+[2026-11-03 04:02:35] run_tiptoe19 climate-fever: launch (waits on /encore/remote/ports.lock if another run holds it)
+[2026-11-03 06:24:49] run_tiptoe19 climate-fever: copy results back (attempt 1)
+[2026-11-03 06:24:49] run_tiptoe19 climate-fever: OK -> /encore/runs/beir4_baselines_1103/climate-fever/tiptoe/tiptoe_results (400 queries)

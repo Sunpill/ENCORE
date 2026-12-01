@@ -1,0 +1,19 @@
+[
+  "/encore/runs/followup_0917/client_cost_v2/compile_preflight_v1/inspire_actor",
+  "--socket",
+  "/tmp/bcpu_2375054_miracl_text10.sock",
+  "--record-count",
+  "6152754",
+  "--record-bytes",
+  "2048",
+  "--dim0",
+  "131072",
+  "--warmup-trials",
+  "1",
+  "--out",
+  "/encore/runs/inspire_swap_1119/out/miracl_text10",
+  "--role",
+  "client",
+  "--target-records",
+  "0,683639,1367278,2050918,2734557,3418196,4101835,4785475,5469114,6152753"
+]

@@ -1,0 +1,27 @@
+{
+  "source_manifest_sha256": "3e36b5cc3713445b77fc19c312a2048621f34ae97ab83753af5be3f21e2d1473",
+  "plan_sha256": "e67f5c050c0aafebda504494fe0bb20ff5f8ac64470a83770ee4ed4f489cc446",
+  "dataset": "climate-fever",
+  "campaign_arm": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_climate-fever",
+  "prepared": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_climate-fever/sweep_prepared",
+  "bits": [
+    0.5,
+    1.5,
+    2,
+    3,
+    4
+  ],
+  "probes": [
+    64,
+    128
+  ],
+  "R_values": [
+    32,
+    64,
+    128,
+    256
+  ],
+  "gpu": "4",
+  "cores": "16,17,18,19",
+  "purpose": "R=32 bit sweep at p in {64,128}; reuses campaign codecs, prepared inputs and CE caches"
+}

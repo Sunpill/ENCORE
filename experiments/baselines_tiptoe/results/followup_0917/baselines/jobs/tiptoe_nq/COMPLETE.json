@@ -1,0 +1,43 @@
+{
+  "stage": "tiptoe_nq",
+  "elapsed_s": 2215.684327363968,
+  "source_sha256": {
+    "matched_baseline_test.go": "2b586af5da0d31494da4f8cc3ba3b58c22419d0d8d2f6bdbd2d380ff1f1a48c3",
+    "matched_binary.go": "06826828ecd5c1a2313c981057526477e5912884430321fe16725f74b154fffc",
+    "README.md": "0a7ceaee28502bf5b8b8b64e8cada3ff32204200d9cc33c171e465f8f42e0ec1",
+    "matched_pacmann_test.go": "2987c15b2442813392b3e6012acd48307b9d69af4242fa9c4da2ada4afc0e24d",
+    "CPU_QUEUE.json": "6d6d689f479e2cff329511b0d4471e8a2a602f251994c6c06cf42cc4621ae3ec",
+    "graph_build.go": "d4dfcb734ec26b0ff407796734d2cee5bce53fdaada58e2efb455953597b35cd",
+    "prepare_ann_inputs.py": "e0d1c045432506ec2488ae3c1aebd469c90bcd2eb7d68e0742ef8cb3b26c2d2a",
+    "cpu_job.py": "aaf12bfae081e40ac8a1bdda3c925f7e188d1155c2f644a2dc44ab89feb0f5b3",
+    "collect_quality.py": "3ea045e9d62a480c3b601752c587e804092da090d9e4cfb16fb4fb33a54ce7db"
+  },
+  "commands": [
+    {
+      "command": [
+        "/encore/runs/followup_0917/baselines/bin/tiptoe.test",
+        "-test.run",
+        "^TestMatchedBaseline$",
+        "-test.v",
+        "-test.timeout",
+        "12h"
+      ],
+      "cwd": "/encore/runs/followup_0917/baselines"
+    },
+    {
+      "command": [
+        "/encore/base/micromamba/envs/encbench/bin/python",
+        "/encore/runs/followup_0917/baselines/source_v13/collect_quality.py",
+        "--root",
+        "/encore/runs/followup_0917/baselines",
+        "--dataset",
+        "nq",
+        "--system",
+        "tiptoe",
+        "--output",
+        "/encore/runs/followup_0917/baselines/results/tiptoe_nq"
+      ],
+      "cwd": "/encore/runs/followup_0917/baselines"
+    }
+  ]
+}

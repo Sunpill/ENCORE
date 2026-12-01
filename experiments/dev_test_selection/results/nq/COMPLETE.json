@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "dataset": "nq",
+  "decision": {
+    "p": 512,
+    "R": 32,
+    "bit": 2,
+    "compressed_choice_feasible": true,
+    "tolerance": 0.005,
+    "FP32_development_selection_sha256": "efb2efcce7608b6356a76d5e4cdd536cee178de9c273c40fdd4d2f6532d20bdd",
+    "bit_development_results_sha256": "f8a17bc6cef0ecdb1addd819d2457d0c9b7c2a64b7cf1f7ead211f92d978be72",
+    "selection_scope": "Sequential FP32 p/R selection followed by bit1/2 at matched p/R; no claim of full p/R/bit grid optimum",
+    "test_query_ids_sha256": "177280922672999a83f2c3af1b98130991ac177e8323a9f20a8f312e1d6aec23",
+    "frozen_before_test_scoring": true,
+    "frozen_time": 1789599170.4101293
+  },
+  "test_NQ": 200,
+  "selected_test_metrics": {
+    "ndcg_at10": 0.5995581508320488,
+    "mrr_at10": 0.5402896825396826,
+    "recall_at10": 0.81,
+    "oracle_ndcg_at10": 0.9114601517467911,
+    "ann_recall_at10": 0.9784999999999999,
+    "ann_top10_agreement": 0.8895000000000002,
+    "qrels_candidate_recall": 0.9075,
+    "probed_pool_qrels_recall": 0.9925,
+    "actual_candidates": 32.0,
+    "probed_pool_size": 329592.575
+  },
+  "reference_FP32_p512_R256": {
+    "ndcg_at10": 0.5810373092173089,
+    "mrr_at10": 0.5261011904761905,
+    "recall_at10": 0.7808333333333333,
+    "oracle_ndcg_at10": 0.9780657359638273,
+    "ann_recall_at10": 0.9784999999999999,
+    "ann_top10_agreement": 0.9784999999999999,
+    "qrels_candidate_recall": 0.9775,
+    "probed_pool_qrels_recall": 0.9925,
+    "actual_candidates": 256.0,
+    "probed_pool_size": 329592.575
+  },
+  "test_verified_sha256": "448c407c74ae411f336c27f28c40e2dc11fa44bb5b3ef10bb13a52923f18aec7",
+  "output_bytes": 186280757,
+  "finished": 1789599330.8546803,
+  "scope": "held out from fresh400 p/R/bit sweep only; earlier canonical routing exposure recorded; not a globally pristine benchmark test"
+}

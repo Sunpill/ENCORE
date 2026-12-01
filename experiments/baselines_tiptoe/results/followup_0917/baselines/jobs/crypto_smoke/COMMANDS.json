@@ -1,0 +1,24 @@
+[
+  {
+    "command": [
+      "/encore/runs/followup_0917/baselines/bin/pacmann_gate.test",
+      "-test.run",
+      "^TestMatchedPrivateRecordGate$",
+      "-test.v",
+      "-test.timeout",
+      "20m"
+    ],
+    "cwd": "/encore/runs/followup_0917/baselines"
+  },
+  {
+    "command": [
+      "/encore/runs/followup_0917/baselines/bin/tiptoe.test",
+      "-test.run",
+      "^TestMatchedBaseline$",
+      "-test.v",
+      "-test.timeout",
+      "20m"
+    ],
+    "cwd": "/encore/runs/followup_0917/baselines"
+  }
+]

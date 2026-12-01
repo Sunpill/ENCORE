@@ -1,0 +1,23 @@
+exact_s1 own {"ndcg_at10": 29.110799822464468, "mrr_at10": 39.89692460317459} crec 45.55416666666665
+priv_s1 own {"ndcg_at10": 29.19698532675648, "mrr_at10": 39.950396825396815} crec 45.55416666666665
+exact_s2 own {"ndcg_at10": 27.738646410116857, "mrr_at10": 37.50109126984127} crec 43.787499999999994
+priv_s2 own {"ndcg_at10": 27.881405510791595, "mrr_at10": 37.80456349206349} crec 43.70416666666666
+exact_s3 own {"ndcg_at10": 28.40717935947376, "mrr_at10": 38.67232142857142} crec 43.616666666666646
+priv_s3 own {"ndcg_at10": 28.361988574524563, "mrr_at10": 38.4938492063492} crec 43.38749999999998
+texts 6276 in 14s
+device cuda:0 NVIDIA L40S
+Loading weights:   0%|          | 0/44 [00:00<?, ?it/s]Loading weights: 100%|██████████| 44/44 [00:00<00:00, 8770.94it/s]
+ce params 16797440 sentence_transformers 5.7.0
+exact_s1 ce17m {"ndcg_at10": 37.78457361976721, "mrr_at10": 51.06230158730161}
+priv_s1 ce17m {"ndcg_at10": 37.799934256755826, "mrr_at10": 51.103968253968276}
+exact_s2 ce17m {"ndcg_at10": 35.73460996724499, "mrr_at10": 47.498115079365085}
+priv_s2 ce17m {"ndcg_at10": 35.68072658060424, "mrr_at10": 47.512003968253985}
+exact_s3 ce17m {"ndcg_at10": 36.02583400080368, "mrr_at10": 48.469742063492085}
+priv_s3 ce17m {"ndcg_at10": 35.829054613131746, "mrr_at10": 48.27251984126987}
+WROTE /encore/runs/pacmann_exact_1119/quality/climate-fever/ARMS.json
+exact_s1     own 39.90/29.11  crec 45.55  +CE 51.06/37.78
+priv_s1      own 39.95/29.20  crec 45.55  +CE 51.10/37.80
+exact_s2     own 37.50/27.74  crec 43.79  +CE 47.50/35.73
+priv_s2      own 37.80/27.88  crec 43.70  +CE 47.51/35.68
+exact_s3     own 38.67/28.41  crec 43.62  +CE 48.47/36.03
+priv_s3      own 38.49/28.36  crec 43.39  +CE 48.27/35.83

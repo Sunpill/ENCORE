@@ -1,0 +1,1 @@
+{"dataset": "climate-fever", "analyzer": "bluge", "N": 5416593, "vocab": 2930104, "nnz": 195134833, "avgdl": 50.46724038523847, "workers": 12, "seconds": 66.35842180252075}

@@ -1,0 +1,32 @@
+warning: unused import: `inspire::packing::ToStr`
+ --> /encore/runs/parallel_setup_0925/src/inspire_actor_probe.rs:4:5
+  |
+4 | use inspire::packing::ToStr;
+  |     ^^^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` on by default
+
+warning: unused imports: `Rng`, `thread_rng`
+  --> /encore/runs/parallel_setup_0925/src/inspire_actor_probe.rs:11:12
+   |
+11 | use rand::{thread_rng, Rng, SeedableRng};
+   |            ^^^^^^^^^^  ^^^
+
+warning: unused variable: `query_size`
+    --> /encore/runs/parallel_setup_0925/src/inspire_actor_probe.rs:1211:13
+     |
+1211 |         let query_size =
+     |             ^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_query_size`
+     |
+     = note: `#[warn(unused_variables)]` on by default
+
+warning: struct `RecordGate` is never constructed
+   --> /encore/runs/parallel_setup_0925/src/inspire_actor_probe.rs:456:8
+    |
+456 | struct RecordGate {
+    |        ^^^^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` on by default
+
+warning: 4 warnings emitted
+

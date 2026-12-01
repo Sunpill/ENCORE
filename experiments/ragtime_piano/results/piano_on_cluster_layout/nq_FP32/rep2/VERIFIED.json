@@ -1,0 +1,38 @@
+{
+  "config": {
+    "dataset": "nq",
+    "representation": "FP32",
+    "mapping": "padded_cluster",
+    "N": 2681468,
+    "records": 4096,
+    "record_bytes": 3020636,
+    "database_bytes": 12372525056,
+    "cluster_capacity": 982,
+    "source_prepared_sha256": "d906b6d9751c99cc905eb5977fe884f4881499170737e54663df5e0302db8484",
+    "scope": "Exact layout calculation from verified inherited-cache SAQ codec; not measured network latency/RSS",
+    "piano_entry_bytes": 3020640,
+    "piano_chunk_size": 128,
+    "piano_set_size": 32,
+    "piano_epoch_queries": 532,
+    "piano_primary_hints": 4480,
+    "piano_backup_hints": 1536,
+    "piano_structural_hint_bytes": 22812005376,
+    "piano_group_header_bytes": 2816,
+    "piano_streamed_database_bytes": 12372541440,
+    "piano_online_query_index_bytes": 256,
+    "piano_online_response_value_bytes": 3020640
+  },
+  "repetition": 2,
+  "record_bytes": 3020640,
+  "status": "PASS",
+  "reported_fields": {
+    "Local Storage Size": "21755.2236328125",
+    "Average Online Time": "71.70838385714285",
+    "Average Network Latency": "17.84145440977444",
+    "Average Server Time": "45.032883857142856",
+    "Average Client Time": "8.834045590225555",
+    "Average Find Hint Time": "0.03389320112781955"
+  },
+  "client_log_sha256": "6e544fd1dd21748f8433e1765be52657ecdb0f66a1ee3dd31d475d431bcb04d0",
+  "client_resources": "\tCommand being timed: \"/encore/runs/eval_0916/piano_clusters_run_1789489625/nq_FP32/client_bin -ip 127.0.0.1:56921 -thread 1\"\n\tUser time (seconds): 134.84\n\tSystem time (seconds): 39.07\n\tPercent of CPU this job got: 78%\n\tElapsed (wall clock) time (h:mm:ss or m:ss): 3:42.83\n\tAverage shared text size (kbytes): 0\n\tAverage unshared data size (kbytes): 0\n\tAverage stack size (kbytes): 0\n\tAverage total size (kbytes): 0\n\tMaximum resident set size (kbytes): 48485376\n\tAverage resident set size (kbytes): 0\n\tMajor (requiring I/O) page faults: 0\n\tMinor (reclaiming a frame) page faults: 31233837\n\tVoluntary context switches: 116792\n\tInvoluntary context switches: 102934\n\tSwaps: 0\n\tFile system inputs: 0\n\tFile system outputs: 15104\n\tSocket messages sent: 0\n\tSocket messages received: 0\n\tSignals delivered: 0\n\tPage size (bytes): 4096\n\tExit status: 0\n"
+}

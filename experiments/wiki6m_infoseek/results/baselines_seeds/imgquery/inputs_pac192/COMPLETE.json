@@ -1,0 +1,29 @@
+{
+  "documents": 6084491,
+  "queries": 400,
+  "dimension": 192,
+  "source": "/encore/runs/imgquery_infoseek_1103/builds/s1/prepared_test",
+  "transform": "PCA 768->192 fitted on the corpus and applied to documents and queries, as in Pacmann's own embedding pipeline; no quantization",
+  "variance_kept": 0.9008354510447046,
+  "doc_norm_mean": 0.8891698122024536,
+  "query_norm_mean": 0.6708753705024719,
+  "files": {
+    "pacmann_documents.fvecs": {
+      "bytes": 4697227052,
+      "sha256": "850a4c6563d29e245928c0d332f6321da7708333d44ad04eb7aabb5ab67b4121"
+    },
+    "pacmann_queries.fvecs": {
+      "bytes": 308800,
+      "sha256": "64dcc57efab4c18aafbe00af1fc4270cdec10568c3570f5cff39f70e861036f5"
+    },
+    "pca_components.npy": {
+      "bytes": 589952,
+      "sha256": "e56edadcef65f60f7dce3073099fe40edb18cb1999916436d112b20cd7a72bd9"
+    },
+    "pca_mean.npy": {
+      "bytes": 3200,
+      "sha256": "26bcd97cf2dc20c2712add4732f3eedbfe788074b0d08b0583b43891aa3c7afe"
+    }
+  },
+  "elapsed_s": 78.08339047431946
+}

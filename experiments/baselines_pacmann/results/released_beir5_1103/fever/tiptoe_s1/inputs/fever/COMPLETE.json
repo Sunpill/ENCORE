@@ -1,0 +1,292 @@
+{
+  "kmeans_seed": 1234,
+  "tiptoe_only": false,
+  "dataset": "fever",
+  "documents": 5416568,
+  "query_count": 400,
+  "sampled": false,
+  "encoder": "sentence-transformers/msmarco-distilbert-base-tas-b",
+  "encoder_revision": "b12d9352e776979147078a8975a4885042984fd1",
+  "source_shards": [
+    {
+      "dataset": "fever",
+      "model": "sentence-transformers/msmarco-distilbert-base-tas-b",
+      "model_revision": "b12d9352e776979147078a8975a4885042984fd1",
+      "row_start": 0,
+      "row_end": 773795,
+      "full_documents": 5416568,
+      "sampled": false,
+      "document_max_tokens": 512,
+      "document_word_prefix": 512,
+      "query_max_tokens": 512,
+      "normalize": false,
+      "dtype": "float32",
+      "autocast": false,
+      "scope": "Official Tiptoe encoder applied to shared BEIR document text and fixed 400 query cohort; new-corpus adaptation",
+      "elapsed_s": 5006.480409145355,
+      "sources": {
+        "prepared.done.json": "59ce27993c5331e9fbd052fc3708a3038954087db2a2f4759f0b0c6d0735200a",
+        "query_ids.json": "12e16847225f41a90fdd2daf1dcf0417230b1be7caa9f03c5a62e00e6f5431eb",
+        "qrels.json": "96b77640b1505b80b53bd192afddda10c08d5b4c99c0dd2cb61d429cdfc3b80b",
+        "query_texts.json": "059f5ced65fd3cc6c0620a6f740811510021f362bd3807301d80fb0a0206f0a4"
+      },
+      "files": {
+        "documents.npy": {
+          "bytes": 2377098368,
+          "sha256": "bfe6deebe16a5f735f90cbae4a41fdd403964096afadaa2e5761b1d9cb5e8171"
+        },
+        "queries.npy": {
+          "bytes": 1228928,
+          "sha256": "7ffa4d75ba9ef5a32667e56d7aa459831b7aedfb417727af215157faeb6ff94f"
+        }
+      },
+      "script_sha256": "3c961cde8c86057ca9ef7db01ced1e865ff6837357e1bfe99139d574dd8a4d3c"
+    },
+    {
+      "dataset": "fever",
+      "model": "sentence-transformers/msmarco-distilbert-base-tas-b",
+      "model_revision": "b12d9352e776979147078a8975a4885042984fd1",
+      "row_start": 773795,
+      "row_end": 1547590,
+      "full_documents": 5416568,
+      "sampled": false,
+      "document_max_tokens": 512,
+      "document_word_prefix": 512,
+      "query_max_tokens": 512,
+      "normalize": false,
+      "dtype": "float32",
+      "autocast": false,
+      "scope": "Official Tiptoe encoder applied to shared BEIR document text and fixed 400 query cohort; new-corpus adaptation",
+      "elapsed_s": 3602.02143406868,
+      "sources": {
+        "prepared.done.json": "59ce27993c5331e9fbd052fc3708a3038954087db2a2f4759f0b0c6d0735200a",
+        "query_ids.json": "12e16847225f41a90fdd2daf1dcf0417230b1be7caa9f03c5a62e00e6f5431eb",
+        "qrels.json": "96b77640b1505b80b53bd192afddda10c08d5b4c99c0dd2cb61d429cdfc3b80b",
+        "query_texts.json": "059f5ced65fd3cc6c0620a6f740811510021f362bd3807301d80fb0a0206f0a4"
+      },
+      "files": {
+        "documents.npy": {
+          "bytes": 2377098368,
+          "sha256": "e72844f45121aff13839129fe02ddbf7383e7beef9533e2585ac17d408c6cbf2"
+        }
+      },
+      "script_sha256": "3c961cde8c86057ca9ef7db01ced1e865ff6837357e1bfe99139d574dd8a4d3c"
+    },
+    {
+      "dataset": "fever",
+      "model": "sentence-transformers/msmarco-distilbert-base-tas-b",
+      "model_revision": "b12d9352e776979147078a8975a4885042984fd1",
+      "row_start": 1547590,
+      "row_end": 2321386,
+      "full_documents": 5416568,
+      "sampled": false,
+      "document_max_tokens": 512,
+      "document_word_prefix": 512,
+      "query_max_tokens": 512,
+      "normalize": false,
+      "dtype": "float32",
+      "autocast": false,
+      "scope": "Official Tiptoe encoder applied to shared BEIR document text and fixed 400 query cohort; new-corpus adaptation",
+      "elapsed_s": 3411.450253009796,
+      "sources": {
+        "prepared.done.json": "59ce27993c5331e9fbd052fc3708a3038954087db2a2f4759f0b0c6d0735200a",
+        "query_ids.json": "12e16847225f41a90fdd2daf1dcf0417230b1be7caa9f03c5a62e00e6f5431eb",
+        "qrels.json": "96b77640b1505b80b53bd192afddda10c08d5b4c99c0dd2cb61d429cdfc3b80b",
+        "query_texts.json": "059f5ced65fd3cc6c0620a6f740811510021f362bd3807301d80fb0a0206f0a4"
+      },
+      "files": {
+        "documents.npy": {
+          "bytes": 2377101440,
+          "sha256": "34c183adf9aaf4ce81bc3ef9dd871c0d616386137bb37623e47f227ef13e1a7b"
+        }
+      },
+      "script_sha256": "3c961cde8c86057ca9ef7db01ced1e865ff6837357e1bfe99139d574dd8a4d3c"
+    },
+    {
+      "dataset": "fever",
+      "model": "sentence-transformers/msmarco-distilbert-base-tas-b",
+      "model_revision": "b12d9352e776979147078a8975a4885042984fd1",
+      "row_start": 2321386,
+      "row_end": 3095181,
+      "full_documents": 5416568,
+      "sampled": false,
+      "document_max_tokens": 512,
+      "document_word_prefix": 512,
+      "query_max_tokens": 512,
+      "normalize": false,
+      "dtype": "float32",
+      "autocast": false,
+      "scope": "Official Tiptoe encoder applied to shared BEIR document text and fixed 400 query cohort; new-corpus adaptation",
+      "elapsed_s": 5067.388802051544,
+      "sources": {
+        "prepared.done.json": "59ce27993c5331e9fbd052fc3708a3038954087db2a2f4759f0b0c6d0735200a",
+        "query_ids.json": "12e16847225f41a90fdd2daf1dcf0417230b1be7caa9f03c5a62e00e6f5431eb",
+        "qrels.json": "96b77640b1505b80b53bd192afddda10c08d5b4c99c0dd2cb61d429cdfc3b80b",
+        "query_texts.json": "059f5ced65fd3cc6c0620a6f740811510021f362bd3807301d80fb0a0206f0a4"
+      },
+      "files": {
+        "documents.npy": {
+          "bytes": 2377098368,
+          "sha256": "536abb914e704c21c6b20747a035bc1ae1e4be6b7f5036a8dd0e4996dee30297"
+        }
+      },
+      "script_sha256": "3c961cde8c86057ca9ef7db01ced1e865ff6837357e1bfe99139d574dd8a4d3c"
+    },
+    {
+      "dataset": "fever",
+      "model": "sentence-transformers/msmarco-distilbert-base-tas-b",
+      "model_revision": "b12d9352e776979147078a8975a4885042984fd1",
+      "row_start": 3095181,
+      "row_end": 3868977,
+      "full_documents": 5416568,
+      "sampled": false,
+      "document_max_tokens": 512,
+      "document_word_prefix": 512,
+      "query_max_tokens": 512,
+      "normalize": false,
+      "dtype": "float32",
+      "autocast": false,
+      "scope": "Official Tiptoe encoder applied to shared BEIR document text and fixed 400 query cohort; new-corpus adaptation",
+      "elapsed_s": 3358.3261313438416,
+      "sources": {
+        "prepared.done.json": "59ce27993c5331e9fbd052fc3708a3038954087db2a2f4759f0b0c6d0735200a",
+        "query_ids.json": "12e16847225f41a90fdd2daf1dcf0417230b1be7caa9f03c5a62e00e6f5431eb",
+        "qrels.json": "96b77640b1505b80b53bd192afddda10c08d5b4c99c0dd2cb61d429cdfc3b80b",
+        "query_texts.json": "059f5ced65fd3cc6c0620a6f740811510021f362bd3807301d80fb0a0206f0a4"
+      },
+      "files": {
+        "documents.npy": {
+          "bytes": 2377101440,
+          "sha256": "03fd32a94e77cdc6953cfadc46612b32467aed20c2a99dc3633e8da11853959a"
+        }
+      },
+      "script_sha256": "3c961cde8c86057ca9ef7db01ced1e865ff6837357e1bfe99139d574dd8a4d3c"
+    },
+    {
+      "dataset": "fever",
+      "model": "sentence-transformers/msmarco-distilbert-base-tas-b",
+      "model_revision": "b12d9352e776979147078a8975a4885042984fd1",
+      "row_start": 3868977,
+      "row_end": 4642772,
+      "full_documents": 5416568,
+      "sampled": false,
+      "document_max_tokens": 512,
+      "document_word_prefix": 512,
+      "query_max_tokens": 512,
+      "normalize": false,
+      "dtype": "float32",
+      "autocast": false,
+      "scope": "Official Tiptoe encoder applied to shared BEIR document text and fixed 400 query cohort; new-corpus adaptation",
+      "elapsed_s": 3342.6904294490814,
+      "sources": {
+        "prepared.done.json": "59ce27993c5331e9fbd052fc3708a3038954087db2a2f4759f0b0c6d0735200a",
+        "query_ids.json": "12e16847225f41a90fdd2daf1dcf0417230b1be7caa9f03c5a62e00e6f5431eb",
+        "qrels.json": "96b77640b1505b80b53bd192afddda10c08d5b4c99c0dd2cb61d429cdfc3b80b",
+        "query_texts.json": "059f5ced65fd3cc6c0620a6f740811510021f362bd3807301d80fb0a0206f0a4"
+      },
+      "files": {
+        "documents.npy": {
+          "bytes": 2377098368,
+          "sha256": "31d176b0817a32b0fee65b2f52a6ba64bf9d0a24f3bcd08853dda3bddfe098f5"
+        }
+      },
+      "script_sha256": "3c961cde8c86057ca9ef7db01ced1e865ff6837357e1bfe99139d574dd8a4d3c"
+    },
+    {
+      "dataset": "fever",
+      "model": "sentence-transformers/msmarco-distilbert-base-tas-b",
+      "model_revision": "b12d9352e776979147078a8975a4885042984fd1",
+      "row_start": 4642772,
+      "row_end": 5416568,
+      "full_documents": 5416568,
+      "sampled": false,
+      "document_max_tokens": 512,
+      "document_word_prefix": 512,
+      "query_max_tokens": 512,
+      "normalize": false,
+      "dtype": "float32",
+      "autocast": false,
+      "scope": "Official Tiptoe encoder applied to shared BEIR document text and fixed 400 query cohort; new-corpus adaptation",
+      "elapsed_s": 3322.7466566562653,
+      "sources": {
+        "prepared.done.json": "59ce27993c5331e9fbd052fc3708a3038954087db2a2f4759f0b0c6d0735200a",
+        "query_ids.json": "12e16847225f41a90fdd2daf1dcf0417230b1be7caa9f03c5a62e00e6f5431eb",
+        "qrels.json": "96b77640b1505b80b53bd192afddda10c08d5b4c99c0dd2cb61d429cdfc3b80b",
+        "query_texts.json": "059f5ced65fd3cc6c0620a6f740811510021f362bd3807301d80fb0a0206f0a4"
+      },
+      "files": {
+        "documents.npy": {
+          "bytes": 2377101440,
+          "sha256": "5ca15f525a351e4d2e583cc222cbb5dbb4ab1542ac0fcad745a9b31eddfc98be"
+        }
+      },
+      "script_sha256": "3c961cde8c86057ca9ef7db01ced1e865ff6837357e1bfe99139d574dd8a4d3c"
+    }
+  ],
+  "tiptoe": {
+    "dim": 192,
+    "slot_bits": 5,
+    "clusters": 2624,
+    "probes": 1,
+    "duplicate_percentile": 20,
+    "query_routing_metric": "inner_product",
+    "quantization": "clip(round(round(x*32)@P/10),-16,15)",
+    "pca": "Population covariance of rounded32 vectors; uncentered projection, matching official formula",
+    "adaptation": "New BEIR corpus and new 1280-cluster index; precision-adjusted coordinate system consistent for corpus and query; native LHE+underhood ranking, no URL payload stage"
+  },
+  "pacmann": {
+    "dim": 192,
+    "precision": "float32",
+    "pca": "Centered PCA of native TAS-B float32 vectors",
+    "metric": "Native unmodified L2",
+    "graph_degree": 32,
+    "hops": 20,
+    "parallel": 3,
+    "rtt_ms": 0,
+    "adaptation": "New BEIR corpus with refitted PCA; native NGT graph and Piano; no claim to reproduce original 3.2M-document MS MARCO corpus"
+  },
+  "elapsed_s": 769.3509175777435,
+  "script_sha256": "f864340bafdc860590639ef71a71530d6e91bcdb48d2ea31a8c23efc208b7a6b",
+  "files": {
+    "pacmann_queries.fvecs": {
+      "bytes": 308800,
+      "sha256": "3f6fbcaab7d61583061b832da03e9c2c71969047899395475f80f2b56b9f6789"
+    },
+    "tiptoe_rows.u32": {
+      "bytes": 25999448,
+      "sha256": "e58c373778d9ff112c53d7eafffea3679a4d02bf7c6d0ad1ff56c14214f79d37"
+    },
+    "tiptoe_records.i8": {
+      "bytes": 1247973504,
+      "sha256": "f83227730768f34096554bfaf9a21409ccdb0b035263bea09a6ad08bacf455c9"
+    },
+    "tiptoe_pca.npy": {
+      "bytes": 1179776,
+      "sha256": "35332c89b3e1145080047c7458b413163d935d793ec1efa1758ad668dbb49bb9"
+    },
+    "tiptoe_bounds.json": {
+      "bytes": 23178,
+      "sha256": "8154dc291e7eefab8105a0bfc6107ac3b0cd311af23d0bd0954958efc67e1d98"
+    },
+    "pacmann_documents.fvecs": {
+      "bytes": 4181590496,
+      "sha256": "ac7d44fb8ceef7d2b15ac6ff5e1a489995e3f5ba3a2e61d8bd5b5afcb5b16ab0"
+    },
+    "tiptoe_centroids.npy": {
+      "bytes": 8061056,
+      "sha256": "d7cf767fed100264857d5a47fe47fc12824514018b39e5e0e603e802be099e9d"
+    },
+    "tiptoe_plaintext_oracle.json": {
+      "bytes": 303029,
+      "sha256": "35f6233ab61ab4c010eb61dc50627e3401a06d3ba13132d952fd99987308f1c7"
+    },
+    "tiptoe_queries.json": {
+      "bytes": 269130,
+      "sha256": "0b0c22cfbf6621b7660fbe7e6811b8a4ac9be00578af4d1d1ed3159650beb117"
+    },
+    "pacmann_pca.npz": {
+      "bytes": 1186306,
+      "sha256": "1ce2a11e3235d96c8921524a93cc4e0a6c62934368b475a5b8b0a6f683a2d608"
+    }
+  }
+}

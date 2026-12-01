@@ -1,0 +1,15 @@
+Loading weights:   0%|          | 0/44 [00:00<?, ?it/s]Loading weights: 100%|██████████| 44/44 [00:00<00:00, 11241.36it/s]
+/encore/runs/pillar_cmp_1104/src/pl_score.py:84: DeprecationWarning: The `max_length` property was renamed and is now deprecated. Please use `max_seq_length` instead.
+  assert ce.max_length == identity['max_length']
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]Loading weights: 100%|██████████| 134/134 [00:00<00:00, 10093.87it/s]
+{"phase": "scored", "dataset": "climate-fever", "pairs": 43859, "cached17": 27225}
+{"dataset": "climate-fever", "variant": "bin_beta3_t1000", "runs": 1, "pool": 2892.9925, "own_ndcg": 17.2, "crec": 20.36, "ce17": 19.41, "ce150": 19.81}
+{"dataset": "climate-fever", "variant": "bin_beta3_t1500", "runs": 1, "pool": 4294.0225, "own_ndcg": 18.44, "crec": 22.33, "ce17": 20.86, "ce150": 21.35}
+{"dataset": "climate-fever", "variant": "bin_beta3_t2000", "runs": 1, "pool": 5669.8175, "own_ndcg": 18.51, "crec": 22.65, "ce17": 20.94, "ce150": 21.49}
+{"dataset": "climate-fever", "variant": "bin_beta3_t250", "runs": 1, "pool": 740.4975, "own_ndcg": 10.1, "crec": 10.81, "ce17": 11.38, "ce150": 11.52}
+{"dataset": "climate-fever", "variant": "bin_beta3_t2500", "runs": 1, "pool": 7020.7375, "own_ndcg": 18.84, "crec": 22.77, "ce17": 21.08, "ce150": 21.67}
+{"dataset": "climate-fever", "variant": "bin_code14_t1000", "runs": 1, "pool": 9942.945, "own_ndcg": 31.69, "crec": 43.49, "ce17": 36.76, "ce150": 39.02}
+{"dataset": "climate-fever", "variant": "bin_code14_t1500", "runs": 1, "pool": 14734.435, "own_ndcg": 32.0, "crec": 45.03, "ce17": 37.22, "ce150": 39.38}
+{"dataset": "climate-fever", "variant": "bin_code14_t2000", "runs": 1, "pool": 19440.1175, "own_ndcg": 32.11, "crec": 46.05, "ce17": 37.68, "ce150": 39.9}
+{"dataset": "climate-fever", "variant": "bin_code14_t250", "runs": 1, "pool": 2557.32, "own_ndcg": 21.05, "crec": 25.43, "ce17": 23.65, "ce150": 24.8}
+{"dataset": "climate-fever", "variant": "bin_code14_t2500", "runs": 1, "pool": 24034.7225, "own_ndcg": 32.5, "crec": 46.83, "ce17": 37.99, "ce150": 40.35}

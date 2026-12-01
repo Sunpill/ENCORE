@@ -1,0 +1,11 @@
+{"dataset": "dbpedia", "p": 128, "R": 32, "queries": 400, "pairs": 12800, "max_length": 7999}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/44 [00:00<?, ?it/s]Loading weights: 100%|██████████| 44/44 [00:00<00:00, 10076.96it/s]
+Loading weights:   0%|          | 0/44 [00:00<?, ?it/s]Loading weights: 100%|██████████| 44/44 [00:00<00:00, 9138.82it/s]
+{"model": "17m", "parameters": 16797440, "ndcg_at10": 42.13, "mrr_at10": 73.68, "cpu_s_per_query": 0.278}
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]Loading weights: 100%|██████████| 134/134 [00:00<00:00, 10433.98it/s]
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]Loading weights: 100%|██████████| 134/134 [00:00<00:00, 9631.01it/s]
+{"model": "150m", "parameters": 149014272, "ndcg_at10": 44.9, "mrr_at10": 77.02, "cpu_s_per_query": 5.301}
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 9410.23it/s]
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 8876.28it/s]
+{"model": "400m", "parameters": 394781696, "ndcg_at10": 45.63, "mrr_at10": 78.02, "cpu_s_per_query": 13.897}

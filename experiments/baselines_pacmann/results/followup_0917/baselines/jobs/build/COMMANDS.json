@@ -1,0 +1,135 @@
+[
+  {
+    "command": [
+      "cmake",
+      "-S",
+      "/encore/runs/followup_0917/baselines/repos/seal",
+      "-B",
+      "/encore/runs/followup_0917/baselines/build/seal",
+      "-DCMAKE_BUILD_TYPE=Release",
+      "-DCMAKE_INSTALL_PREFIX=/encore/runs/followup_0917/baselines/prefix",
+      "-DSEAL_THROW_ON_TRANSPARENT_CIPHERTEXT=OFF",
+      "-DSEAL_USE_INTEL_HEXL=ON",
+      "-DSEAL_BUILD_TESTS=OFF",
+      "-DSEAL_BUILD_EXAMPLES=OFF",
+      "-DBUILD_SHARED_LIBS=ON"
+    ],
+    "cwd": "/encore/runs/followup_0917/baselines"
+  },
+  {
+    "command": [
+      "cmake",
+      "--build",
+      "/encore/runs/followup_0917/baselines/build/seal",
+      "--parallel",
+      "1"
+    ],
+    "cwd": "/encore/runs/followup_0917/baselines"
+  },
+  {
+    "command": [
+      "cmake",
+      "--install",
+      "/encore/runs/followup_0917/baselines/build/seal"
+    ],
+    "cwd": "/encore/runs/followup_0917/baselines"
+  },
+  {
+    "command": [
+      "cmake",
+      "-S",
+      "/encore/runs/followup_0917/baselines/repos/ngt",
+      "-B",
+      "/encore/runs/followup_0917/baselines/build/ngt",
+      "-DCMAKE_BUILD_TYPE=Release",
+      "-DCMAKE_INSTALL_PREFIX=/encore/runs/followup_0917/baselines/prefix",
+      "-DNGT_QBG_DISABLED=ON"
+    ],
+    "cwd": "/encore/runs/followup_0917/baselines"
+  },
+  {
+    "command": [
+      "cmake",
+      "--build",
+      "/encore/runs/followup_0917/baselines/build/ngt",
+      "--parallel",
+      "1"
+    ],
+    "cwd": "/encore/runs/followup_0917/baselines"
+  },
+  {
+    "command": [
+      "cmake",
+      "--install",
+      "/encore/runs/followup_0917/baselines/build/ngt"
+    ],
+    "cwd": "/encore/runs/followup_0917/baselines"
+  },
+  {
+    "command": [
+      "make",
+      "-j",
+      "1"
+    ],
+    "cwd": "/encore/runs/followup_0917/baselines/work/hnswgo"
+  },
+  {
+    "command": [
+      "/encore/base/goroot/go/bin/go",
+      "mod",
+      "download"
+    ],
+    "cwd": "/encore/runs/followup_0917/baselines/work/tiptoe"
+  },
+  {
+    "command": [
+      "/encore/base/goroot/go/bin/go",
+      "mod",
+      "download"
+    ],
+    "cwd": "/encore/runs/followup_0917/baselines/work/pacmann"
+  },
+  {
+    "command": [
+      "/encore/base/goroot/go/bin/go",
+      "test",
+      "-c",
+      "-o",
+      "/encore/runs/followup_0917/baselines/bin/tiptoe.test",
+      "./search/protocol"
+    ],
+    "cwd": "/encore/runs/followup_0917/baselines/work/tiptoe"
+  },
+  {
+    "command": [
+      "/encore/base/goroot/go/bin/go",
+      "build",
+      "-o",
+      "/encore/runs/followup_0917/baselines/bin/pacmann",
+      "private-search.go"
+    ],
+    "cwd": "/encore/runs/followup_0917/baselines/work/pacmann"
+  },
+  {
+    "command": [
+      "/encore/base/goroot/go/bin/go",
+      "build",
+      "-o",
+      "/encore/runs/followup_0917/baselines/bin/pacmann_graph",
+      "graph_build.go"
+    ],
+    "cwd": "/encore/runs/followup_0917/baselines/work/pacmann"
+  },
+  {
+    "command": [
+      "/encore/base/goroot/go/bin/go",
+      "test",
+      "-c",
+      "-o",
+      "/encore/runs/followup_0917/baselines/bin/pacmann_gate.test",
+      "private-search.go",
+      "matched_pacmann_test.go"
+    ],
+    "cwd": "/encore/runs/followup_0917/baselines/work/pacmann"
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "command": [
+      "/encore/runs/followup_0917/baselines/bin/pacmann_graph",
+      "-input",
+      "/encore/runs/followup_0917/baselines/inputs/nq/pacmann_documents.fvecs",
+      "-n",
+      "2681468"
+    ],
+    "cwd": "/encore/runs/followup_0917/baselines"
+  }
+]

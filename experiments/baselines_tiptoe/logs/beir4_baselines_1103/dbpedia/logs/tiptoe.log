@@ -1,0 +1,4 @@
+[2026-11-03 06:24:53] run_tiptoe19 dbpedia: copy /encore/runs/beir4_baselines_1103/dbpedia/tiptoe/inputs -> USER@SERVER2:/encore/remote/runs/dbpedia/inputs (attempt 1)
+[2026-11-03 06:25:10] run_tiptoe19 dbpedia: launch (waits on /encore/remote/ports.lock if another run holds it)
+[2026-11-03 08:41:23] run_tiptoe19 dbpedia: copy results back (attempt 1)
+[2026-11-03 08:41:23] run_tiptoe19 dbpedia: OK -> /encore/runs/beir4_baselines_1103/dbpedia/tiptoe/tiptoe_results (400 queries)

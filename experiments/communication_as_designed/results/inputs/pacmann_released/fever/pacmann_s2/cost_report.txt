@@ -1,0 +1,26 @@
+-------------------------
+Private ANN Benchmarking w/ Go Frontend
+Settings:
+** Vector Num: 5416568
+** DB Size (MB): 4628.415039
+** Top K: 100
+** Rounds: 20
+** Parallel Exploration: 3
+** RTT (ms): 0
+** Random Seed: 2
+** Window Size: 61
+
+Preprocessing Cost:
+** Storage (MB): 829.828125
+** Preparation Time (s): 12.886615
+** Offline Communication Cost Per Q (KB, amt.): 76773.691406
+** Amortized Maintainence Time Per Q (s): 0.208746
+
+Online Cost:
+** Average Computation Time Per Query (s): 0.120075
+** Average Total Time Per Q (s): 0.120075
+** Online Communication Per Q (KB): 2940.000000
+
+Quality:
+** Recall: -1.000000
+-----------------------

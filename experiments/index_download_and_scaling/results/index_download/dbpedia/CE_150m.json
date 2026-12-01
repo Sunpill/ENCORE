@@ -1,0 +1,227 @@
+{
+ "dataset": "dbpedia",
+ "model": "/encore/base/hf_cache/hub/models--cross-encoder--ettin-reranker-150m-v1/snapshots/025501c4e0f9bbeb4c5b198318e0089ff061cc14",
+ "model_tag": "150m",
+ "parameters": 149014272,
+ "max_length": 7999,
+ "R": 32,
+ "pairs": 48034,
+ "score_s": 75.83426356315613,
+ "checks": {
+  "tiptoe/s1": {
+   "own_ndcg_recomputed": 20.511677010416165,
+   "own_ndcg_published": 20.51167701041618
+  },
+  "tiptoe/s2": {
+   "own_ndcg_recomputed": 21.663910906545954,
+   "own_ndcg_published": 21.663910906545965
+  },
+  "tiptoe/s3": {
+   "own_ndcg_recomputed": 20.986599084458398,
+   "own_ndcg_published": 20.986599084458394
+  },
+  "pac192/s1": {
+   "own_ndcg_recomputed": 29.256184752291777,
+   "own_ndcg_published": 29.25618475229177
+  },
+  "pac192/s2": {
+   "own_ndcg_recomputed": 29.504584384247128,
+   "own_ndcg_published": 29.50458438424714
+  },
+  "pac192/s3": {
+   "own_ndcg_recomputed": 29.07690899946219,
+   "own_ndcg_published": 29.076908999462198
+  },
+  "pac768/s1": {
+   "own_ndcg_recomputed": 39.57290175887044,
+   "own_ndcg_published": 39.57290175887047
+  },
+  "pac768/s2": {
+   "own_ndcg_recomputed": 38.71580637255252,
+   "own_ndcg_published": 38.71580637255255
+  },
+  "pac768/s3": {
+   "own_ndcg_recomputed": 38.19402220989831,
+   "own_ndcg_published": 38.19402220989835
+  }
+ },
+ "own": {
+  "tiptoe/s1": {
+   "ndcg_at10": 0.20511677010416166,
+   "mrr_at10": 0.4522797619047618,
+   "qrels_candidate_recall": 0.14242852091161953
+  },
+  "tiptoe/s2": {
+   "ndcg_at10": 0.21663910906545955,
+   "mrr_at10": 0.46063095238095236,
+   "qrels_candidate_recall": 0.14949866071021892
+  },
+  "tiptoe/s3": {
+   "ndcg_at10": 0.209865990844584,
+   "mrr_at10": 0.4428005952380953,
+   "qrels_candidate_recall": 0.14145813306400495
+  },
+  "pac192/s1": {
+   "ndcg_at10": 0.29256184752291775,
+   "mrr_at10": 0.5626795634920634,
+   "qrels_candidate_recall": 0.25391723854204534
+  },
+  "pac192/s2": {
+   "ndcg_at10": 0.2950458438424713,
+   "mrr_at10": 0.5618462301587303,
+   "qrels_candidate_recall": 0.25863706412231585
+  },
+  "pac192/s3": {
+   "ndcg_at10": 0.2907690899946219,
+   "mrr_at10": 0.5508105158730159,
+   "qrels_candidate_recall": 0.2570777785445884
+  },
+  "pac768/s1": {
+   "ndcg_at10": 0.3957290175887044,
+   "mrr_at10": 0.6901498015873015,
+   "qrels_candidate_recall": 0.3501172733761396
+  },
+  "pac768/s2": {
+   "ndcg_at10": 0.3871580637255252,
+   "mrr_at10": 0.6831230158730159,
+   "qrels_candidate_recall": 0.3429757510625343
+  },
+  "pac768/s3": {
+   "ndcg_at10": 0.3819402220989831,
+   "mrr_at10": 0.6765396825396826,
+   "qrels_candidate_recall": 0.33595184128844424
+  }
+ },
+ "arms": {
+  "courier/pub_s1": {
+   "ndcg_at10": 0.4489666632054442,
+   "mrr_at10": 0.7702470238095238,
+   "qrels_candidate_recall": 0.344283036995841
+  },
+  "exhaustive/pub_s1": {
+   "ndcg_at10": 0.49092127777119793,
+   "mrr_at10": 0.8124285714285715,
+   "qrels_candidate_recall": 0.39043511561090627
+  },
+  "courier/leg_s2": {
+   "ndcg_at10": 0.4655314858077046,
+   "mrr_at10": 0.8008948412698413,
+   "qrels_candidate_recall": 0.35629013902799983
+  },
+  "exhaustive/leg_s2": {
+   "ndcg_at10": 0.49563131116697406,
+   "mrr_at10": 0.817984126984127,
+   "qrels_candidate_recall": 0.3958014969413435
+  },
+  "courier/leg_s3": {
+   "ndcg_at10": 0.4551466965219664,
+   "mrr_at10": 0.7888968253968254,
+   "qrels_candidate_recall": 0.3485616756640054
+  },
+  "exhaustive/leg_s3": {
+   "ndcg_at10": 0.49063761410639634,
+   "mrr_at10": 0.8133898809523811,
+   "qrels_candidate_recall": 0.39046589513910457
+  },
+  "fp32_exhaustive/one": {
+   "ndcg_at10": 0.4919051206047922,
+   "mrr_at10": 0.8148700396825397,
+   "qrels_candidate_recall": 0.3967032165341976
+  },
+  "tiptoe/s1": {
+   "ndcg_at10": 0.250346554249064,
+   "mrr_at10": 0.5255168650793651,
+   "qrels_candidate_recall": 0.14242852091161953
+  },
+  "tiptoe/s2": {
+   "ndcg_at10": 0.2604108743005502,
+   "mrr_at10": 0.525423611111111,
+   "qrels_candidate_recall": 0.14949866071021892
+  },
+  "tiptoe/s3": {
+   "ndcg_at10": 0.24843704174481096,
+   "mrr_at10": 0.4934920634920635,
+   "qrels_candidate_recall": 0.14145813306400495
+  },
+  "pac192/s1": {
+   "ndcg_at10": 0.37849397134078117,
+   "mrr_at10": 0.674,
+   "qrels_candidate_recall": 0.25391723854204534
+  },
+  "pac192/s2": {
+   "ndcg_at10": 0.38245898291731506,
+   "mrr_at10": 0.674232142857143,
+   "qrels_candidate_recall": 0.25863706412231585
+  },
+  "pac192/s3": {
+   "ndcg_at10": 0.3830551550763572,
+   "mrr_at10": 0.6760059523809524,
+   "qrels_candidate_recall": 0.2570777785445884
+  },
+  "pac768/s1": {
+   "ndcg_at10": 0.43833068051563373,
+   "mrr_at10": 0.7357103174603175,
+   "qrels_candidate_recall": 0.3501172733761396
+  },
+  "pac768/s2": {
+   "ndcg_at10": 0.42939162745179416,
+   "mrr_at10": 0.7322172619047619,
+   "qrels_candidate_recall": 0.3429757510625343
+  },
+  "pac768/s3": {
+   "ndcg_at10": 0.4226480594257097,
+   "mrr_at10": 0.7213005952380953,
+   "qrels_candidate_recall": 0.33595184128844424
+  }
+ },
+ "systems": {
+  "courier": {
+   "ndcg_at10": 0.4565482818450384,
+   "mrr_at10": 0.7866795634920635,
+   "qrels_candidate_recall": 0.34971161722928207
+  },
+  "exhaustive": {
+   "ndcg_at10": 0.4923967343481894,
+   "mrr_at10": 0.8146008597883599,
+   "qrels_candidate_recall": 0.39223416923045146
+  },
+  "fp32_exhaustive": {
+   "ndcg_at10": 0.4919051206047922,
+   "mrr_at10": 0.8148700396825397,
+   "qrels_candidate_recall": 0.3967032165341976
+  },
+  "pac192": {
+   "ndcg_at10": 0.3813360364448178,
+   "mrr_at10": 0.6747460317460318,
+   "qrels_candidate_recall": 0.2565440270696499
+  },
+  "pac768": {
+   "ndcg_at10": 0.4301234557977125,
+   "mrr_at10": 0.7297427248677248,
+   "qrels_candidate_recall": 0.34301495524237274
+  },
+  "tiptoe": {
+   "ndcg_at10": 0.253064823431475,
+   "mrr_at10": 0.5148108465608465,
+   "qrels_candidate_recall": 0.1444617715619478
+  }
+ },
+ "own_systems": {
+  "pac192": {
+   "ndcg_at10": 0.292792260453337,
+   "mrr_at10": 0.5584454365079365,
+   "qrels_candidate_recall": 0.2565440270696499
+  },
+  "pac768": {
+   "ndcg_at10": 0.3882757678044042,
+   "mrr_at10": 0.6832708333333333,
+   "qrels_candidate_recall": 0.34301495524237274
+  },
+  "tiptoe": {
+   "ndcg_at10": 0.21054062333806842,
+   "mrr_at10": 0.45190376984126984,
+   "qrels_candidate_recall": 0.1444617715619478
+  }
+ },
+ "elapsed_s": 123.9724509716034
+}

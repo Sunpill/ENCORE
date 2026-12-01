@@ -1,0 +1,16 @@
+[2026-11-05 18:34:31] launch pid 1157170
+[2026-11-05 18:34:31] start codec_b1_s1
+[2026-11-05 18:34:31] start codec_b1_s2
+[2026-11-05 18:34:31] start codec_b1_s3
+[2026-11-05 18:37:29] ok codec_b1_s3
+[2026-11-05 18:37:30] ok codec_b1_s2
+[2026-11-05 18:37:32] ok codec_b1_s1
+[2026-11-05 18:37:32] start todo_saq1
+[2026-11-05 18:38:40] ok todo_saq1
+[2026-11-05 18:38:40] start ce_saq1
+[2026-11-05 18:42:44] ok ce_saq1
+[2026-11-05 18:42:44] start metrics_saq1
+[2026-11-05 18:42:46] ok metrics_saq1
+[2026-11-05 18:42:46] start condensed_saq1
+[2026-11-05 18:42:48] ok condensed_saq1
+[2026-11-05 18:42:48] SAQ1 DONE

@@ -1,0 +1,5 @@
+graph (2681468, 32) int32
+real graph neighbours   : served 245764 / 384000 = 0.6400
+uniform random ids      : served 324797 / 384000 = 0.8458
+neighbours in own partition: mean 11.90 / 32 (uniform would be 2.00)
+max partition load over 4000 real batches: 66 of 96

@@ -1,0 +1,28 @@
+{
+ "raw": {
+  "N": 11019202,
+  "L": 4096,
+  "max": 10978,
+  "min": 1,
+  "mean": 2690.23486328125,
+  "cap": null,
+  "spill_fraction": 0.0,
+  "fallback_count": 0,
+  "max_over_mean": 4.0806846085587685
+ },
+ "strict_cap1.5": {
+  "N": 11019202,
+  "L": 4096,
+  "max": 4036,
+  "min": 1,
+  "mean": 2690.23486328125,
+  "cap": 4036,
+  "spill_fraction": 0.053934667864333555,
+  "fallback_count": 0,
+  "max_over_mean": 1.5002407615360895
+ },
+ "rotation_check": {
+  "cosine_error": 1.7881393432617188e-07,
+  "distance_error": 2.384185791015625e-07
+ }
+}

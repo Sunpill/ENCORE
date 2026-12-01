@@ -1,0 +1,16 @@
+contiguous range (shipped)   maxload mean  23.0  p99  44  max  68  cap for 100% over 8000 batches = 68
+    cap   6 -> served 0.6409  (cost 1.00x the published per-batch comm)
+    cap  12 -> served 0.8423  (cost 2.00x the published per-batch comm)
+    cap  16 -> served 0.9088  (cost 2.67x the published per-batch comm)
+    cap  20 -> served 0.9500  (cost 3.33x the published per-batch comm)
+    cap  24 -> served 0.9748  (cost 4.00x the published per-batch comm)
+    cap  32 -> served 0.9951  (cost 5.33x the published per-batch comm)
+    cap  96 -> served 1.0000  (cost 16.00x the published per-batch comm)
+hashed / balanced            maxload mean  11.0  p99  16  max  21  cap for 100% over 8000 batches = 21
+    cap   6 -> served 0.8337  (cost 1.00x the published per-batch comm)
+    cap  12 -> served 0.9971  (cost 2.00x the published per-batch comm)
+    cap  16 -> served 0.9999  (cost 2.67x the published per-batch comm)
+    cap  20 -> served 1.0000  (cost 3.33x the published per-batch comm)
+    cap  24 -> served 1.0000  (cost 4.00x the published per-batch comm)
+    cap  32 -> served 1.0000  (cost 5.33x the published per-batch comm)
+    cap  96 -> served 1.0000  (cost 16.00x the published per-batch comm)

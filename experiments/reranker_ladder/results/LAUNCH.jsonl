@@ -1,0 +1,6 @@
+{"dataset":"nq","pid":3019023,"gpu":0,"cores":"0-3"}
+{"dataset":"hotpotqa","pid":3019024,"gpu":1,"cores":"4-7"}
+{"dataset":"msmarco","pid":3019025,"gpu":2,"cores":"8-11"}
+{"dataset":"fever","pid":3019026,"gpu":3,"cores":"12-15"}
+{"dataset":"climate-fever","pid":3019027,"gpu":5,"cores":"16-19"}
+{"dataset":"dbpedia","pid":3019028,"gpu":6,"cores":"20-23"}

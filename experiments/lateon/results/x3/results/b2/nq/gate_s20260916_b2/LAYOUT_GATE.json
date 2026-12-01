@@ -1,0 +1,46 @@
+{
+  "export": "/encore/runs/lateon_x3_0930/work/b2/nq/pages_s20260916_b2/EXPORT_COMPLETE.json",
+  "nbits": 2,
+  "page_bytes": 65536,
+  "page_capacity": 1638,
+  "page_count": 234617,
+  "cells": 131072,
+  "token_count": 266464562,
+  "store": "/encore/runs/lateon_x3_0930/work/b2/nq/pages_s20260916_b2/cluster_pages.bin",
+  "store_sha256_recomputed": "3bdc28d5008d0d2eedf8e0fe0383ae49211762b8f89dc49b1ce977ca3d0dbb5d",
+  "store_sha256_matches_manifest": true,
+  "A_headers": {
+    "pages_checked": 234617,
+    "cell_field_equal": true,
+    "length_field_equal": true,
+    "valid_slot_total": 266464562,
+    "valid_slot_total_equals_tokens": true,
+    "length_never_exceeds_capacity": true,
+    "length_positive": true
+  },
+  "B_padding": {
+    "padding_bytes_per_page": 8,
+    "nonzero_padding_bytes": 0,
+    "partial_pages": 130998,
+    "nonzero_bytes_in_unused_slots": 0,
+    "all_zero": true
+  },
+  "C_full_field": {
+    "tokens_checked": 266464562,
+    "chunks": 108,
+    "docid_centroid_residual_all_equal": true,
+    "cell_cursor_equals_public_counts": true
+  },
+  "D_recovery": {
+    "cells_sampled": 259,
+    "tokens_recovered_through_layout": 557001,
+    "recovered_full_field_equal": true,
+    "pages_byte_compared": 480,
+    "pages_byte_equal": 480,
+    "max_count_cell_included": true,
+    "byte_parity_all_equal": true
+  },
+  "status": "PASS",
+  "elapsed_s": 89.84983253479004,
+  "scope": "Independent re-read of the finished store. A/B/C cover every page and every token; D recovers a deterministic sample of whole clusters through the layout and compares raw page bytes. No cost number is read before this passes."
+}

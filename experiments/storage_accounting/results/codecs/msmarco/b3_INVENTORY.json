@@ -1,0 +1,59 @@
+{
+  "official_saq_commit": "2163ebcedd0ad9c9f4de326e6ca7a860f9eafe52",
+  "implementation": "official_source_plus_onebit_code_transfer_fix",
+  "N": 8841823,
+  "D": 768,
+  "L": 4096,
+  "average_bits_requested": 3,
+  "native_record_bytes": 424,
+  "packed_record_bytes_with_ID": 332,
+  "document_ID_bytes": 4,
+  "packed_roundtrip_mismatches": 0,
+  "serialized_all_bytes_equal": true,
+  "reloaded_estimator_samples": 32,
+  "reloaded_estimator_max_error": 0,
+  "nonfinite_long_factor_fields": 0,
+  "pruning_used": false,
+  "plan": [
+    [
+      256,
+      5
+    ],
+    [
+      320,
+      3
+    ],
+    [
+      192,
+      0
+    ]
+  ],
+  "sections": [
+    {
+      "offset": 0,
+      "bytes": 24
+    },
+    {
+      "offset": 64,
+      "bytes": 72
+    },
+    {
+      "offset": 192,
+      "bytes": 208
+    },
+    {
+      "offset": 400,
+      "bytes": 24
+    }
+  ],
+  "actual_average_code_bits": 2.9166666666666665,
+  "packed_file_bytes": 2935485236,
+  "public_parameter_bytes": 822439,
+  "fp32_value_bytes": 27162080256,
+  "fp16_value_bytes": 13581040128,
+  "fixed_capacity": 3238,
+  "padded_saq_database_bytes": 4403265536,
+  "padded_fp32_database_bytes": 40796520448,
+  "padded_document_database_bytes": 18108053504,
+  "byte_scope": "serialized payload including ID and SAQ factors; cryptographic expansion measured separately"
+}

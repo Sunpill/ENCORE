@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "dataset": "climate-fever",
+  "cells": 10,
+  "finished": 1790054633.5926077,
+  "results_sha256": "cbd943087bb6ebf4f09d3f30422673bdfffb67e25722582f948d3db9d463b018",
+  "verified_sha256": "2003da7e5823d8f2cd1621ef7d60de2ee5bc893db0c0f0dd5b63808521d0aee5"
+}

@@ -1,0 +1,150 @@
+{
+  "status": "complete",
+  "N": 5233329,
+  "NQ": 7405,
+  "p": 128,
+  "chunk_size": 400,
+  "chunks": [
+    {
+      "begin": 0,
+      "end": 400,
+      "pool": 60189090,
+      "retained": 102400,
+      "search_sha256": "eebb80c19b95699885bf13a8f6b15fbb2ad73465a1ed1231f58537482c43b923"
+    },
+    {
+      "begin": 400,
+      "end": 800,
+      "pool": 60167816,
+      "retained": 102400,
+      "search_sha256": "76d1e6ebdcbd6e016cd0a52cd65d375219cf02ea56c7bfa26b4ad08dfdace35e"
+    },
+    {
+      "begin": 800,
+      "end": 1200,
+      "pool": 60102164,
+      "retained": 102400,
+      "search_sha256": "9fc734da571492b5c353f82ea8850553704e35bcd8e4e311c41fd6d4f6c016fc"
+    },
+    {
+      "begin": 1200,
+      "end": 1600,
+      "pool": 60945902,
+      "retained": 102400,
+      "search_sha256": "d2c4ffe76b28d5ed5c2019753cc08e1c4af45ed2c284cf484a6da2a3e2798211"
+    },
+    {
+      "begin": 1600,
+      "end": 2000,
+      "pool": 60318985,
+      "retained": 102400,
+      "search_sha256": "1749ccd34e7a02d997e9649d8c47a0f57e69482db12bcbe148d17205296bcfc8"
+    },
+    {
+      "begin": 2000,
+      "end": 2400,
+      "pool": 60565322,
+      "retained": 102400,
+      "search_sha256": "8590dba764dcb8f00ab382d068bf8d0d3f50925da5a72930e3dab480e1a8498d"
+    },
+    {
+      "begin": 2400,
+      "end": 2800,
+      "pool": 60294163,
+      "retained": 102400,
+      "search_sha256": "3888ea77528a835b00aff6ac25cb613a9dc5f8565e448d11211e5f6dd5ce664d"
+    },
+    {
+      "begin": 2800,
+      "end": 3200,
+      "pool": 60462905,
+      "retained": 102400,
+      "search_sha256": "85b446ecc084f1dd4a28a005c3d987078382e2f892f3181a1f8e0bfdac6071dd"
+    },
+    {
+      "begin": 3200,
+      "end": 3600,
+      "pool": 60259138,
+      "retained": 102400,
+      "search_sha256": "9cf5faa4daaf11fd5847167b09556830a381ca3aefb49595f29fe6f172d6ac28"
+    },
+    {
+      "begin": 3600,
+      "end": 4000,
+      "pool": 60610503,
+      "retained": 102400,
+      "search_sha256": "8ca1656f3be58cdae10b1e092c3f2ee27804c8b4f6dbe800cd83b80bab6fa8c2"
+    },
+    {
+      "begin": 4000,
+      "end": 4400,
+      "pool": 60458440,
+      "retained": 102400,
+      "search_sha256": "878b3729b8946c62c487c5b4cd5c0faaca0b1d85dc833e70aa29d9cc4b910cf9"
+    },
+    {
+      "begin": 4400,
+      "end": 4800,
+      "pool": 60531476,
+      "retained": 102400,
+      "search_sha256": "bc975cdbeb3d3bc7ffd4f26a431c34806cc88534d1858272eed35728c01af425"
+    },
+    {
+      "begin": 4800,
+      "end": 5200,
+      "pool": 60606242,
+      "retained": 102400,
+      "search_sha256": "6f3b5a6c0cb6f51b2e23d49aad3813a7ce5d6607660fa0c6e0100b877e59a0c4"
+    },
+    {
+      "begin": 5200,
+      "end": 5600,
+      "pool": 60574367,
+      "retained": 102400,
+      "search_sha256": "332afb86325c1ac75d731dbcb4195b6e208db4aedab47956de9bd3942ab81df8"
+    },
+    {
+      "begin": 5600,
+      "end": 6000,
+      "pool": 60638233,
+      "retained": 102400,
+      "search_sha256": "d461fe91b18310bd91da79b5ed2614ce16362a96dbbef59460b35f2eccf67e0d"
+    },
+    {
+      "begin": 6000,
+      "end": 6400,
+      "pool": 60155724,
+      "retained": 102400,
+      "search_sha256": "aaac465a51130e88f35dabd3691cd789a4b3f3e9597297b46c13a9370e012c25"
+    },
+    {
+      "begin": 6400,
+      "end": 6800,
+      "pool": 60810979,
+      "retained": 102400,
+      "search_sha256": "a3c12abbd0ebdb07a0be5848e1b598bd99f6eb62051b6f69b032f29bd615c950"
+    },
+    {
+      "begin": 6800,
+      "end": 7200,
+      "pool": 60656814,
+      "retained": 102400,
+      "search_sha256": "f7f1efb16ce2218bafde3b72a590764c8d11bcdddfe5f6cac1393ca378c82be7"
+    },
+    {
+      "begin": 7200,
+      "end": 7405,
+      "pool": 30952882,
+      "retained": 52480,
+      "search_sha256": "ce59c6dbae1ab4c79087f3644ed03a51fd4214e226d27d5c96cbf2a388927f37"
+    }
+  ],
+  "candidate_rows": 1895680,
+  "binary": "/encore/runs/eval_0916/quality_source_1789487068/search",
+  "binary_sha256": "ff4316475194d4f56687840d88d8191631230a99a0c978b13157a9fba6616f9b",
+  "codec_prefix": "/encore/runs/bits_full_1029/work/full/hotpotqa/leg_s3/codec_b2",
+  "candidates_sha256": "b1815f33e0bf508b4f2e393fb2b8e237a4ad62090e579f67f9eed78491f19e27",
+  "scope": "unmodified campaign search binary, run per 400-query chunk",
+  "started": 1793228411.0498219,
+  "finished": 1793228502.2373106
+}

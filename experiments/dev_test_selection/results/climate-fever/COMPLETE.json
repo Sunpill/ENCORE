@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "dataset": "climate-fever",
+  "decision": {
+    "p": 256,
+    "R": 64,
+    "bit": 32,
+    "compressed_choice_feasible": false,
+    "tolerance": 0.005,
+    "FP32_development_selection_sha256": "ebb6491f2e6e48d9fb6e444f34f0617dbcaf25966bcd43c5bec255b7d3bd03cc",
+    "bit_development_results_sha256": "e8163951a600ad9f33b81dc5ed3b3b6c162a5a1dc71654228a3fb41e0ac58484",
+    "selection_scope": "Sequential FP32 p/R selection followed by bit1/2 at matched p/R; no claim of full p/R/bit grid optimum",
+    "test_query_ids_sha256": "4c784e098b8d4eef2ff2708e65de449824b9d4c5734451d3a25bd5a872d49552",
+    "frozen_before_test_scoring": true,
+    "frozen_time": 1789599654.7464933
+  },
+  "test_NQ": 200,
+  "selected_test_metrics": {
+    "ndcg_at10": 0.42906146090363917,
+    "mrr_at10": 0.5618988095238096,
+    "recall_at10": 0.49183333333333334,
+    "oracle_ndcg_at10": 0.6947344963108857,
+    "ann_recall_at10": 0.9665,
+    "ann_top10_agreement": 0.9665,
+    "qrels_candidate_recall": 0.62975,
+    "probed_pool_qrels_recall": 0.9325,
+    "actual_candidates": 64.0,
+    "probed_pool_size": 311181.15
+  },
+  "reference_FP32_p512_R256": {
+    "ndcg_at10": 0.401340956505122,
+    "mrr_at10": 0.5512916666666666,
+    "recall_at10": 0.4480833333333334,
+    "oracle_ndcg_at10": 0.7922783325328746,
+    "ann_recall_at10": 0.981,
+    "ann_top10_agreement": 0.981,
+    "qrels_candidate_recall": 0.7453333333333333,
+    "probed_pool_qrels_recall": 0.9564166666666667,
+    "actual_candidates": 256.0,
+    "probed_pool_size": 627138.62
+  },
+  "test_verified_sha256": "b5dcdfd3dd282083121df8401f3b8e79b18ba42ca57f312a2fc2f7710b803431",
+  "output_bytes": 221178668,
+  "finished": 1789599857.3239875,
+  "scope": "held out from fresh400 p/R/bit sweep only; earlier canonical routing exposure recorded; not a globally pristine benchmark test"
+}

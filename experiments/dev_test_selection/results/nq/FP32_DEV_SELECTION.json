@@ -1,0 +1,24 @@
+{
+  "p": 512,
+  "R": 32,
+  "metrics": {
+    "ndcg_at10": 0.6625756364597873,
+    "mrr_at10": 0.6108630952380952,
+    "recall_at10": 0.8616666666666666,
+    "oracle_ndcg_at10": 0.9249582751125978,
+    "ann_recall_at10": 0.975,
+    "ann_top10_agreement": 0.975,
+    "qrels_candidate_recall": 0.9233333333333333,
+    "probed_pool_qrels_recall": 0.9825,
+    "actual_candidates": 32.0,
+    "probed_pool_size": 328131.775
+  },
+  "reference": {
+    "mrr_at10": 0.6108630952380952,
+    "ndcg_at10": 0.6625756364597873
+  },
+  "tolerance": 0.005,
+  "jointly_feasible": true,
+  "source_results_sha256": "601d80d02a7e1614f05eb75c688a3e252b78dcc6afd41b9d8974f62e3ca4ff57",
+  "policy": "joint p/R; minimum p then R within 0.5 percentage points of both dev maxima; otherwise minimum maximum regret; not latency optimality"
+}

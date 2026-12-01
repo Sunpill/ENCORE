@@ -1,0 +1,6 @@
+[dbpedia] waiting for the legacy input 2026-10-01T14:50:31
+[dbpedia] input gate PASS; k-means 2026-10-01T15:11:45
+[dbpedia] centroid gate PASS; chain 2026-10-01T15:18:26
+[dbpedia] extended scoring 2026-10-01T15:33:07
+[dbpedia] extended scoring failed; continuing
+[hotpotqa] waiting for the legacy input 2026-10-01T15:33:12

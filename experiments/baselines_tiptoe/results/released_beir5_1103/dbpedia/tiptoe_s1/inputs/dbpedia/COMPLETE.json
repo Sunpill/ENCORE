@@ -1,0 +1,292 @@
+{
+  "kmeans_seed": 1234,
+  "tiptoe_only": false,
+  "dataset": "dbpedia",
+  "documents": 4635922,
+  "query_count": 400,
+  "sampled": false,
+  "encoder": "sentence-transformers/msmarco-distilbert-base-tas-b",
+  "encoder_revision": "b12d9352e776979147078a8975a4885042984fd1",
+  "source_shards": [
+    {
+      "dataset": "dbpedia",
+      "model": "sentence-transformers/msmarco-distilbert-base-tas-b",
+      "model_revision": "b12d9352e776979147078a8975a4885042984fd1",
+      "row_start": 0,
+      "row_end": 662274,
+      "full_documents": 4635922,
+      "sampled": false,
+      "document_max_tokens": 512,
+      "document_word_prefix": 512,
+      "query_max_tokens": 512,
+      "normalize": false,
+      "dtype": "float32",
+      "autocast": false,
+      "scope": "Official Tiptoe encoder applied to shared BEIR document text and fixed 400 query cohort; new-corpus adaptation",
+      "elapsed_s": 845.7979731559753,
+      "sources": {
+        "prepared.done.json": "0a36b61ee8b049fb814fd2a4614979f43fbe1c4527761a9858b099ef27d39e9f",
+        "query_ids.json": "6e7a6e5da538ec959e274ccf031e7d6a2743c026175b6103e242d3ca75e297b6",
+        "qrels.json": "19eeb65771c766de7720c65bc15a7d0240bf550e058da851ba915f671d13d9b5",
+        "query_texts.json": "180b6d2ac94c69ac27c600aec6657625c5724b11e1f5083d43fbc8caa59f55d9"
+      },
+      "files": {
+        "documents.npy": {
+          "bytes": 2034505856,
+          "sha256": "3cc165f106659b867555b062cf088d2c339e27f30d653ae62791e1c4f29f9929"
+        },
+        "queries.npy": {
+          "bytes": 1228928,
+          "sha256": "9c721101c596d247a6b304db4f7990d1ca130cb16d4bd4f6a22c2ad51f65f4f9"
+        }
+      },
+      "script_sha256": "3c961cde8c86057ca9ef7db01ced1e865ff6837357e1bfe99139d574dd8a4d3c"
+    },
+    {
+      "dataset": "dbpedia",
+      "model": "sentence-transformers/msmarco-distilbert-base-tas-b",
+      "model_revision": "b12d9352e776979147078a8975a4885042984fd1",
+      "row_start": 662274,
+      "row_end": 1324549,
+      "full_documents": 4635922,
+      "sampled": false,
+      "document_max_tokens": 512,
+      "document_word_prefix": 512,
+      "query_max_tokens": 512,
+      "normalize": false,
+      "dtype": "float32",
+      "autocast": false,
+      "scope": "Official Tiptoe encoder applied to shared BEIR document text and fixed 400 query cohort; new-corpus adaptation",
+      "elapsed_s": 609.0728211402893,
+      "sources": {
+        "prepared.done.json": "0a36b61ee8b049fb814fd2a4614979f43fbe1c4527761a9858b099ef27d39e9f",
+        "query_ids.json": "6e7a6e5da538ec959e274ccf031e7d6a2743c026175b6103e242d3ca75e297b6",
+        "qrels.json": "19eeb65771c766de7720c65bc15a7d0240bf550e058da851ba915f671d13d9b5",
+        "query_texts.json": "180b6d2ac94c69ac27c600aec6657625c5724b11e1f5083d43fbc8caa59f55d9"
+      },
+      "files": {
+        "documents.npy": {
+          "bytes": 2034508928,
+          "sha256": "f392bb2f0fba8f71b7909be507484c37106711980171781bd835028949573ec6"
+        }
+      },
+      "script_sha256": "3c961cde8c86057ca9ef7db01ced1e865ff6837357e1bfe99139d574dd8a4d3c"
+    },
+    {
+      "dataset": "dbpedia",
+      "model": "sentence-transformers/msmarco-distilbert-base-tas-b",
+      "model_revision": "b12d9352e776979147078a8975a4885042984fd1",
+      "row_start": 1324549,
+      "row_end": 1986823,
+      "full_documents": 4635922,
+      "sampled": false,
+      "document_max_tokens": 512,
+      "document_word_prefix": 512,
+      "query_max_tokens": 512,
+      "normalize": false,
+      "dtype": "float32",
+      "autocast": false,
+      "scope": "Official Tiptoe encoder applied to shared BEIR document text and fixed 400 query cohort; new-corpus adaptation",
+      "elapsed_s": 626.8946259021759,
+      "sources": {
+        "prepared.done.json": "0a36b61ee8b049fb814fd2a4614979f43fbe1c4527761a9858b099ef27d39e9f",
+        "query_ids.json": "6e7a6e5da538ec959e274ccf031e7d6a2743c026175b6103e242d3ca75e297b6",
+        "qrels.json": "19eeb65771c766de7720c65bc15a7d0240bf550e058da851ba915f671d13d9b5",
+        "query_texts.json": "180b6d2ac94c69ac27c600aec6657625c5724b11e1f5083d43fbc8caa59f55d9"
+      },
+      "files": {
+        "documents.npy": {
+          "bytes": 2034505856,
+          "sha256": "644baf15aae9f915ddc6cc7b74aae943ca2ec3c4e514396d209e7aece435b102"
+        }
+      },
+      "script_sha256": "3c961cde8c86057ca9ef7db01ced1e865ff6837357e1bfe99139d574dd8a4d3c"
+    },
+    {
+      "dataset": "dbpedia",
+      "model": "sentence-transformers/msmarco-distilbert-base-tas-b",
+      "model_revision": "b12d9352e776979147078a8975a4885042984fd1",
+      "row_start": 1986823,
+      "row_end": 2649098,
+      "full_documents": 4635922,
+      "sampled": false,
+      "document_max_tokens": 512,
+      "document_word_prefix": 512,
+      "query_max_tokens": 512,
+      "normalize": false,
+      "dtype": "float32",
+      "autocast": false,
+      "scope": "Official Tiptoe encoder applied to shared BEIR document text and fixed 400 query cohort; new-corpus adaptation",
+      "elapsed_s": 868.8708090782166,
+      "sources": {
+        "prepared.done.json": "0a36b61ee8b049fb814fd2a4614979f43fbe1c4527761a9858b099ef27d39e9f",
+        "query_ids.json": "6e7a6e5da538ec959e274ccf031e7d6a2743c026175b6103e242d3ca75e297b6",
+        "qrels.json": "19eeb65771c766de7720c65bc15a7d0240bf550e058da851ba915f671d13d9b5",
+        "query_texts.json": "180b6d2ac94c69ac27c600aec6657625c5724b11e1f5083d43fbc8caa59f55d9"
+      },
+      "files": {
+        "documents.npy": {
+          "bytes": 2034508928,
+          "sha256": "3320b163f64cded79a38460cfeb9f8df43cbf9583f1cf68d3a267e5b2197c985"
+        }
+      },
+      "script_sha256": "3c961cde8c86057ca9ef7db01ced1e865ff6837357e1bfe99139d574dd8a4d3c"
+    },
+    {
+      "dataset": "dbpedia",
+      "model": "sentence-transformers/msmarco-distilbert-base-tas-b",
+      "model_revision": "b12d9352e776979147078a8975a4885042984fd1",
+      "row_start": 2649098,
+      "row_end": 3311372,
+      "full_documents": 4635922,
+      "sampled": false,
+      "document_max_tokens": 512,
+      "document_word_prefix": 512,
+      "query_max_tokens": 512,
+      "normalize": false,
+      "dtype": "float32",
+      "autocast": false,
+      "scope": "Official Tiptoe encoder applied to shared BEIR document text and fixed 400 query cohort; new-corpus adaptation",
+      "elapsed_s": 614.861026763916,
+      "sources": {
+        "prepared.done.json": "0a36b61ee8b049fb814fd2a4614979f43fbe1c4527761a9858b099ef27d39e9f",
+        "query_ids.json": "6e7a6e5da538ec959e274ccf031e7d6a2743c026175b6103e242d3ca75e297b6",
+        "qrels.json": "19eeb65771c766de7720c65bc15a7d0240bf550e058da851ba915f671d13d9b5",
+        "query_texts.json": "180b6d2ac94c69ac27c600aec6657625c5724b11e1f5083d43fbc8caa59f55d9"
+      },
+      "files": {
+        "documents.npy": {
+          "bytes": 2034505856,
+          "sha256": "0724ffc0f79b71d243c4e9100497a4e347fb333d7a28b5d75123272a77654f9e"
+        }
+      },
+      "script_sha256": "3c961cde8c86057ca9ef7db01ced1e865ff6837357e1bfe99139d574dd8a4d3c"
+    },
+    {
+      "dataset": "dbpedia",
+      "model": "sentence-transformers/msmarco-distilbert-base-tas-b",
+      "model_revision": "b12d9352e776979147078a8975a4885042984fd1",
+      "row_start": 3311372,
+      "row_end": 3973647,
+      "full_documents": 4635922,
+      "sampled": false,
+      "document_max_tokens": 512,
+      "document_word_prefix": 512,
+      "query_max_tokens": 512,
+      "normalize": false,
+      "dtype": "float32",
+      "autocast": false,
+      "scope": "Official Tiptoe encoder applied to shared BEIR document text and fixed 400 query cohort; new-corpus adaptation",
+      "elapsed_s": 612.7902255058289,
+      "sources": {
+        "prepared.done.json": "0a36b61ee8b049fb814fd2a4614979f43fbe1c4527761a9858b099ef27d39e9f",
+        "query_ids.json": "6e7a6e5da538ec959e274ccf031e7d6a2743c026175b6103e242d3ca75e297b6",
+        "qrels.json": "19eeb65771c766de7720c65bc15a7d0240bf550e058da851ba915f671d13d9b5",
+        "query_texts.json": "180b6d2ac94c69ac27c600aec6657625c5724b11e1f5083d43fbc8caa59f55d9"
+      },
+      "files": {
+        "documents.npy": {
+          "bytes": 2034508928,
+          "sha256": "2b6970c0698bdb3630b096084e6b4af10362119391c40161d3ffd8cee960fcfc"
+        }
+      },
+      "script_sha256": "3c961cde8c86057ca9ef7db01ced1e865ff6837357e1bfe99139d574dd8a4d3c"
+    },
+    {
+      "dataset": "dbpedia",
+      "model": "sentence-transformers/msmarco-distilbert-base-tas-b",
+      "model_revision": "b12d9352e776979147078a8975a4885042984fd1",
+      "row_start": 3973647,
+      "row_end": 4635922,
+      "full_documents": 4635922,
+      "sampled": false,
+      "document_max_tokens": 512,
+      "document_word_prefix": 512,
+      "query_max_tokens": 512,
+      "normalize": false,
+      "dtype": "float32",
+      "autocast": false,
+      "scope": "Official Tiptoe encoder applied to shared BEIR document text and fixed 400 query cohort; new-corpus adaptation",
+      "elapsed_s": 617.6114768981934,
+      "sources": {
+        "prepared.done.json": "0a36b61ee8b049fb814fd2a4614979f43fbe1c4527761a9858b099ef27d39e9f",
+        "query_ids.json": "6e7a6e5da538ec959e274ccf031e7d6a2743c026175b6103e242d3ca75e297b6",
+        "qrels.json": "19eeb65771c766de7720c65bc15a7d0240bf550e058da851ba915f671d13d9b5",
+        "query_texts.json": "180b6d2ac94c69ac27c600aec6657625c5724b11e1f5083d43fbc8caa59f55d9"
+      },
+      "files": {
+        "documents.npy": {
+          "bytes": 2034508928,
+          "sha256": "29f519aab628bb86dd84cd3f9e5917c94cffb2f3b3996e8a8fda03cd3fbacfb4"
+        }
+      },
+      "script_sha256": "3c961cde8c86057ca9ef7db01ced1e865ff6837357e1bfe99139d574dd8a4d3c"
+    }
+  ],
+  "tiptoe": {
+    "dim": 192,
+    "slot_bits": 5,
+    "clusters": 2240,
+    "probes": 1,
+    "duplicate_percentile": 20,
+    "query_routing_metric": "inner_product",
+    "quantization": "clip(round(round(x*32)@P/10),-16,15)",
+    "pca": "Population covariance of rounded32 vectors; uncentered projection, matching official formula",
+    "adaptation": "New BEIR corpus and new 1280-cluster index; precision-adjusted coordinate system consistent for corpus and query; native LHE+underhood ranking, no URL payload stage"
+  },
+  "pacmann": {
+    "dim": 192,
+    "precision": "float32",
+    "pca": "Centered PCA of native TAS-B float32 vectors",
+    "metric": "Native unmodified L2",
+    "graph_degree": 32,
+    "hops": 20,
+    "parallel": 3,
+    "rtt_ms": 0,
+    "adaptation": "New BEIR corpus with refitted PCA; native NGT graph and Piano; no claim to reproduce original 3.2M-document MS MARCO corpus"
+  },
+  "elapsed_s": 681.2947397232056,
+  "script_sha256": "f864340bafdc860590639ef71a71530d6e91bcdb48d2ea31a8c23efc208b7a6b",
+  "files": {
+    "pacmann_queries.fvecs": {
+      "bytes": 308800,
+      "sha256": "de4506b187655c6ec6e94a0b0fe99ec9bbdb60519f573e139d0feabf5a0cdc9d"
+    },
+    "tiptoe_rows.u32": {
+      "bytes": 22252364,
+      "sha256": "39f24a37e56c497c65f7db99998b1fd5f58b5626b8c7d335b3495a502cb45bf5"
+    },
+    "tiptoe_records.i8": {
+      "bytes": 1068113472,
+      "sha256": "1e109efbfd37f94b1c047e7714d3cf141972b7cc51b1ad8df5c6087e1aea9fdc"
+    },
+    "tiptoe_pca.npy": {
+      "bytes": 1179776,
+      "sha256": "00f1d2a8c4fe0b43d999cc9e258a8ede8e520249431734ebdd799456802cad75"
+    },
+    "tiptoe_bounds.json": {
+      "bytes": 19733,
+      "sha256": "0bd5905ad43888037b14967eeecb19d999c735e6e43da087e09a6ae4ceb04808"
+    },
+    "pacmann_documents.fvecs": {
+      "bytes": 3578931784,
+      "sha256": "f49fee5f08f8ba018632545e3751402a5f336fdbd759f1b15a54357688267934"
+    },
+    "tiptoe_centroids.npy": {
+      "bytes": 6881408,
+      "sha256": "42fdf424de1b5a657e38f5016de41d3f3dd6eb911ac7a1d6e53f3e50f4049e2f"
+    },
+    "tiptoe_plaintext_oracle.json": {
+      "bytes": 285025,
+      "sha256": "2ab676887b80dda727b95e9d80e59f1e1b3e790396b3994cc867b73533a3b267"
+    },
+    "tiptoe_queries.json": {
+      "bytes": 270233,
+      "sha256": "06feddcf242b4e354a2357b966bc3a994ddabb854de490446bb258b53d4d34d9"
+    },
+    "pacmann_pca.npz": {
+      "bytes": 1186306,
+      "sha256": "ab60079deb7e0cc23597ce55e0ef23c8687b3756c76c2b38627b355792ca59cb"
+    }
+  }
+}

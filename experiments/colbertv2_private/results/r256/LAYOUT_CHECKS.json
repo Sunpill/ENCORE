@@ -1,0 +1,125 @@
+{
+  "checks": [
+    {
+      "stage": "cluster",
+      "nbits": 1,
+      "batch_source": "fixed_page_batch(query_maxlen=32,nprobe=2)",
+      "batch": 446,
+      "R_enters_batch": false,
+      "buckets_R8192": 669,
+      "buckets_R256": 669,
+      "recomputed": {
+        "bucket": 401,
+        "records": 842,
+        "directory_sha256": "3284d3d7e0efb0b838002f64aa51af2db032cf4c7fdb4e5d89e3d5486d980992",
+        "dim0": 2048,
+        "record_bytes": 65536
+      },
+      "recorded": {
+        "bucket": 401,
+        "records": 842,
+        "directory_sha256": "3284d3d7e0efb0b838002f64aa51af2db032cf4c7fdb4e5d89e3d5486d980992",
+        "dim0": 2048,
+        "record_bytes": 65536
+      },
+      "identical_to_R8192": true
+    },
+    {
+      "stage": "text",
+      "nbits": 1,
+      "batch_source": "topK=10",
+      "batch": 10,
+      "R_enters_batch": false,
+      "buckets_R8192": 15,
+      "buckets_R256": 15,
+      "recomputed": {
+        "bucket": 11,
+        "records": 502243,
+        "directory_sha256": "66a8290677934815cfbb45c782b4acee263334b81afa410d460934a1f0efdb41",
+        "dim0": 32768,
+        "record_bytes": 2048
+      },
+      "recorded": {
+        "bucket": 11,
+        "records": 502243,
+        "directory_sha256": "66a8290677934815cfbb45c782b4acee263334b81afa410d460934a1f0efdb41",
+        "dim0": 32768,
+        "record_bytes": 2048
+      },
+      "identical_to_R8192": true
+    },
+    {
+      "stage": "document",
+      "nbits": 1,
+      "batch_source": "candidate budget R",
+      "R_enters_batch": true,
+      "buckets_R8192": 12288,
+      "buckets_R256": 384,
+      "R8192_regression_reproduced": true,
+      "R8192": {
+        "bucket": 8378,
+        "records": 746,
+        "dim0": 2048
+      },
+      "R256": {
+        "bucket": 382,
+        "records": 21277,
+        "dim0": 16384
+      },
+      "records_per_bucket_ratio": 28.5214,
+      "identical_to_R8192": false
+    },
+    {
+      "stage": "cluster",
+      "nbits": 2,
+      "batch_source": "fixed_page_batch(query_maxlen=32,nprobe=2)",
+      "batch": 722,
+      "R_enters_batch": false,
+      "buckets_R8192": 1083,
+      "buckets_R256": 1083,
+      "recomputed": {
+        "bucket": 86,
+        "records": 695,
+        "directory_sha256": "3834f0c388f09245098b81337856a1932bb76849363a58b25b6832d4a5b16672",
+        "dim0": 2048,
+        "record_bytes": 65536
+      },
+      "recorded": {
+        "bucket": 86,
+        "records": 695,
+        "directory_sha256": "3834f0c388f09245098b81337856a1932bb76849363a58b25b6832d4a5b16672",
+        "dim0": 2048,
+        "record_bytes": 65536
+      },
+      "identical_to_R8192": true
+    },
+    {
+      "stage": "document",
+      "nbits": 2,
+      "batch_source": "candidate budget R",
+      "R_enters_batch": true,
+      "buckets_R8192": 12288,
+      "buckets_R256": 384,
+      "R8192_regression_reproduced": true,
+      "R8192": {
+        "bucket": 8378,
+        "records": 746,
+        "dim0": 2048
+      },
+      "R256": {
+        "bucket": 382,
+        "records": 21277,
+        "dim0": 16384
+      },
+      "records_per_bucket_ratio": 28.5214,
+      "identical_to_R8192": false
+    }
+  ],
+  "nprobe": 2,
+  "topK": 10,
+  "query_maxlen": 32,
+  "R_old": 8192,
+  "R_new": 256,
+  "pbc_rule": "buckets = ceil(1.5*batch)",
+  "dim0_rule": "parallel_pir.public_dim0 (verbatim)"
+}

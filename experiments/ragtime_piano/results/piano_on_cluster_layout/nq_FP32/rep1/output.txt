@@ -1,0 +1,14 @@
+Every Local Set Size 3020664 bytes
+Every Local Backup Set Size 3020648 bytes
+Local Set Num 4480, Local Backup Set Num 1536
+Local Storage Size 21755.2236328125 MB
+Per query communication cost 2950.09375 kb
+Finish Setup Phase, store 4480 local sets, 1536 backup sets
+Local Storage Size 21755.2236328125 MB
+Setup Phase took 165806 ms, amortized time 311.66541353383457 ms per query
+Setup Phase Comm Cost 11799.375 MB, amortized cost 22711.57894736842 KB per queryNum of local miss elements 0
+Finish Online Phase with 532 queries
+Online Phase took 38471 ms, amortized time 72.31390977443608 ms
+Per query upload cost 0.25 kb
+Per query download cost 2949.84375 kb
+End to end amortized time 383.97932330827064 msEnd to end amortized comm cost 25661.67269736842 kb---------------breakdown-------------------------End to end amortized time 383.97932330827064 msAverage Online Time 72.31429678195488 msAverage Network Latency 18.358909093984963 msAverage Server Time 44.74881369360902 msAverage Client Time 9.206573994360902 msAverage Find Hint Time 0.038883109022556386 ms-------------------------------------------------

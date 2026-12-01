@@ -1,0 +1,2729 @@
+{
+  "draws": 10000,
+  "seed": 20260923,
+  "sign": "delta = LateOn minus COURIER SAQ2; positive means LateOn ahead",
+  "method": "paired percentile bootstrap over the 400 shared queries; nominal 95%, no multiplicity adjustment; LateOn per-query scores averaged over the three builds BEFORE resampling",
+  "self_check": {
+    "nq": {
+      "published_bootstrap_reproduced_exactly": true
+    },
+    "climate-fever": {
+      "published_bootstrap_reproduced_exactly": true
+    },
+    "fever": {
+      "published_bootstrap_reproduced_exactly": true
+    },
+    "hotpotqa": {
+      "published_bootstrap_reproduced_exactly": true
+    },
+    "dbpedia": {
+      "published_bootstrap_reproduced_exactly": true
+    },
+    "msmarco": {
+      "published_bootstrap_reproduced_exactly": true
+    }
+  },
+  "corpora": {
+    "nq": {
+      "reference_i_published_single_seed": {
+        "source": "/encore/runs/ce_ladder_0922/nq/ladder.json",
+        "model": "cross-encoder/ettin-reranker-17m-v1",
+        "selector": "saq_b2",
+        "R": 32,
+        "p": 128,
+        "means": {
+          "ndcg_at10": 0.6165463601856606,
+          "mrr_at10": 0.5792242063492063
+        }
+      },
+      "reference_ii_three_seed_mean": {
+        "source": "/encore/runs/quality_seeds_0930/results/per_query/nq__saq2ce__mean3.json",
+        "present": true,
+        "same_query_order": true,
+        "means": {
+          "ndcg_at10": 0.6123695322626161,
+          "mrr_at10": 0.5759566798941799
+        }
+      },
+      "vs_published_single_seed_courier": [
+        {
+          "nbits": 1,
+          "metric": "mrr_at10",
+          "lateon": 54.93703703703704,
+          "courier": 57.922420634920634,
+          "delta": -2.9853835978835974,
+          "ci95": [
+            -6.446940310846561,
+            0.5267063492063492
+          ],
+          "excludes_zero": false,
+          "per_build": {
+            "run1": {
+              "lateon": 55.38789682539683,
+              "courier": 57.922420634920634,
+              "delta": -2.53452380952381,
+              "ci95": [
+                -6.189781746031747,
+                1.1133308531746018
+              ],
+              "excludes_zero": false
+            },
+            "run2": {
+              "lateon": 54.79275793650794,
+              "courier": 57.922420634920634,
+              "delta": -3.129662698412698,
+              "ci95": [
+                -6.856954365079365,
+                0.6024900793650777
+              ],
+              "excludes_zero": false
+            },
+            "run3": {
+              "lateon": 54.630456349206355,
+              "courier": 57.922420634920634,
+              "delta": -3.291964285714286,
+              "ci95": [
+                -6.920679563492064,
+                0.403196924603174
+              ],
+              "excludes_zero": false
+            }
+          },
+          "per_build_ci_low_range": [
+            -6.920679563492064,
+            -6.189781746031747
+          ],
+          "per_build_ci_high_range": [
+            0.403196924603174,
+            1.1133308531746018
+          ],
+          "per_build_verdicts_agree": true
+        },
+        {
+          "nbits": 1,
+          "metric": "ndcg_at10",
+          "lateon": 60.088351270691334,
+          "courier": 61.65463601856606,
+          "delta": -1.5662847478747248,
+          "ci95": [
+            -4.530817121190771,
+            1.4638851746647614
+          ],
+          "excludes_zero": false,
+          "per_build": {
+            "run1": {
+              "lateon": 60.46085227791062,
+              "courier": 61.65463601856606,
+              "delta": -1.1937837406554483,
+              "ci95": [
+                -4.333080091576376,
+                1.9847231895566655
+              ],
+              "excludes_zero": false
+            },
+            "run2": {
+              "lateon": 59.73688327722706,
+              "courier": 61.65463601856606,
+              "delta": -1.9177527413390028,
+              "ci95": [
+                -5.066078709008441,
+                1.3073477461130099
+              ],
+              "excludes_zero": false
+            },
+            "run3": {
+              "lateon": 60.06731825693633,
+              "courier": 61.65463601856606,
+              "delta": -1.5873177616297232,
+              "ci95": [
+                -4.696459635004174,
+                1.570354976708345
+              ],
+              "excludes_zero": false
+            }
+          },
+          "per_build_ci_low_range": [
+            -5.066078709008441,
+            -4.333080091576376
+          ],
+          "per_build_ci_high_range": [
+            1.3073477461130099,
+            1.9847231895566655
+          ],
+          "per_build_verdicts_agree": true
+        },
+        {
+          "nbits": 2,
+          "metric": "mrr_at10",
+          "lateon": 57.10330687830687,
+          "courier": 57.922420634920634,
+          "delta": -0.8191137566137565,
+          "ci95": [
+            -4.315677083333334,
+            2.739539517195766
+          ],
+          "excludes_zero": false,
+          "per_build": {
+            "run1": {
+              "lateon": 57.05357142857142,
+              "courier": 57.922420634920634,
+              "delta": -0.8688492063492067,
+              "ci95": [
+                -4.57173363095238,
+                2.8478373015872998
+              ],
+              "excludes_zero": false
+            },
+            "run2": {
+              "lateon": 57.320138888888884,
+              "courier": 57.922420634920634,
+              "delta": -0.6022817460317462,
+              "ci95": [
+                -4.3212400793650785,
+                3.0907812499999996
+              ],
+              "excludes_zero": false
+            },
+            "run3": {
+              "lateon": 56.936210317460315,
+              "courier": 57.922420634920634,
+              "delta": -0.9862103174603171,
+              "ci95": [
+                -4.551746031746032,
+                2.6940773809523804
+              ],
+              "excludes_zero": false
+            }
+          },
+          "per_build_ci_low_range": [
+            -4.57173363095238,
+            -4.3212400793650785
+          ],
+          "per_build_ci_high_range": [
+            2.6940773809523804,
+            3.0907812499999996
+          ],
+          "per_build_verdicts_agree": true
+        },
+        {
+          "nbits": 2,
+          "metric": "ndcg_at10",
+          "lateon": 62.01538119463535,
+          "courier": 61.65463601856606,
+          "delta": 0.36074517606929807,
+          "ci95": [
+            -2.563736491355833,
+            3.397152437182567
+          ],
+          "excludes_zero": false,
+          "per_build": {
+            "run1": {
+              "lateon": 62.3404257555392,
+              "courier": 61.65463601856606,
+              "delta": 0.6857897369731393,
+              "ci95": [
+                -2.379041242103485,
+                3.8451362775471463
+              ],
+              "excludes_zero": false
+            },
+            "run2": {
+              "lateon": 61.84760291519922,
+              "courier": 61.65463601856606,
+              "delta": 0.19296689663315925,
+              "ci95": [
+                -2.9007918719412027,
+                3.3873847925330747
+              ],
+              "excludes_zero": false
+            },
+            "run3": {
+              "lateon": 61.85811491316765,
+              "courier": 61.65463601856606,
+              "delta": 0.20347889460159543,
+              "ci95": [
+                -2.8046573034425997,
+                3.3636977419946765
+              ],
+              "excludes_zero": false
+            }
+          },
+          "per_build_ci_low_range": [
+            -2.9007918719412027,
+            -2.379041242103485
+          ],
+          "per_build_ci_high_range": [
+            3.3636977419946765,
+            3.8451362775471463
+          ],
+          "per_build_verdicts_agree": true
+        }
+      ],
+      "vs_three_seed_mean_courier": [
+        {
+          "nbits": 1,
+          "metric": "mrr_at10",
+          "lateon": 54.93703703703704,
+          "courier": 57.59566798941799,
+          "delta": -2.6586309523809524,
+          "ci95": [
+            -6.030891203703702,
+            0.7025454695767186
+          ],
+          "excludes_zero": false,
+          "per_build": {
+            "run1": {
+              "lateon": 55.38789682539683,
+              "courier": 57.59566798941799,
+              "delta": -2.207771164021164,
+              "ci95": [
+                -5.714966104497354,
+                1.352659556878307
+              ],
+              "excludes_zero": false
+            },
+            "run2": {
+              "lateon": 54.79275793650794,
+              "courier": 57.59566798941799,
+              "delta": -2.802910052910053,
+              "ci95": [
+                -6.450106646825398,
+                0.8573247354497354
+              ],
+              "excludes_zero": false
+            },
+            "run3": {
+              "lateon": 54.630456349206355,
+              "courier": 57.59566798941799,
+              "delta": -2.96521164021164,
+              "ci95": [
+                -6.495371197089947,
+                0.6333432539682539
+              ],
+              "excludes_zero": false
+            }
+          },
+          "per_build_ci_low_range": [
+            -6.495371197089947,
+            -5.714966104497354
+          ],
+          "per_build_ci_high_range": [
+            0.6333432539682539,
+            1.352659556878307
+          ],
+          "per_build_verdicts_agree": true
+        },
+        {
+          "nbits": 1,
+          "metric": "ndcg_at10",
+          "lateon": 60.088351270691334,
+          "courier": 61.23695322626161,
+          "delta": -1.1486019555702844,
+          "ci95": [
+            -3.9881929307504347,
+            1.8107177367564886
+          ],
+          "excludes_zero": false,
+          "per_build": {
+            "run1": {
+              "lateon": 60.46085227791062,
+              "courier": 61.23695322626161,
+              "delta": -0.776100948351008,
+              "ci95": [
+                -3.7351850156166266,
+                2.323719339890553
+              ],
+              "excludes_zero": false
+            },
+            "run2": {
+              "lateon": 59.73688327722706,
+              "courier": 61.23695322626161,
+              "delta": -1.5000699490345633,
+              "ci95": [
+                -4.613837720393473,
+                1.6458990355875434
+              ],
+              "excludes_zero": false
+            },
+            "run3": {
+              "lateon": 60.06731825693633,
+              "courier": 61.23695322626161,
+              "delta": -1.1696349693252832,
+              "ci95": [
+                -4.162190115771712,
+                1.8857069341073711
+              ],
+              "excludes_zero": false
+            }
+          },
+          "per_build_ci_low_range": [
+            -4.613837720393473,
+            -3.7351850156166266
+          ],
+          "per_build_ci_high_range": [
+            1.6458990355875434,
+            2.323719339890553
+          ],
+          "per_build_verdicts_agree": true
+        },
+        {
+          "nbits": 2,
+          "metric": "mrr_at10",
+          "lateon": 57.10330687830687,
+          "courier": 57.59566798941799,
+          "delta": -0.49236111111111097,
+          "ci95": [
+            -3.9134151785714293,
+            3.0248594576719565
+          ],
+          "excludes_zero": false,
+          "per_build": {
+            "run1": {
+              "lateon": 57.05357142857142,
+              "courier": 57.59566798941799,
+              "delta": -0.5420965608465608,
+              "ci95": [
+                -4.060886243386243,
+                3.112834821428571
+              ],
+              "excludes_zero": false
+            },
+            "run2": {
+              "lateon": 57.320138888888884,
+              "courier": 57.59566798941799,
+              "delta": -0.2755291005291003,
+              "ci95": [
+                -3.8900074404761913,
+                3.3776479828042327
+              ],
+              "excludes_zero": false
+            },
+            "run3": {
+              "lateon": 56.936210317460315,
+              "courier": 57.59566798941799,
+              "delta": -0.6594576719576718,
+              "ci95": [
+                -4.195922619047619,
+                2.985988756613756
+              ],
+              "excludes_zero": false
+            }
+          },
+          "per_build_ci_low_range": [
+            -4.195922619047619,
+            -3.8900074404761913
+          ],
+          "per_build_ci_high_range": [
+            2.985988756613756,
+            3.3776479828042327
+          ],
+          "per_build_verdicts_agree": true
+        },
+        {
+          "nbits": 2,
+          "metric": "ndcg_at10",
+          "lateon": 62.01538119463535,
+          "courier": 61.23695322626161,
+          "delta": 0.7784279683737383,
+          "ci95": [
+            -2.098020575529797,
+            3.770395871941205
+          ],
+          "excludes_zero": false,
+          "per_build": {
+            "run1": {
+              "lateon": 62.3404257555392,
+              "courier": 61.23695322626161,
+              "delta": 1.1034725292775793,
+              "ci95": [
+                -1.8792518612828812,
+                4.204051329888335
+              ],
+              "excludes_zero": false
+            },
+            "run2": {
+              "lateon": 61.84760291519922,
+              "courier": 61.23695322626161,
+              "delta": 0.6106496889375994,
+              "ci95": [
+                -2.376865917878389,
+                3.713635045761109
+              ],
+              "excludes_zero": false
+            },
+            "run3": {
+              "lateon": 61.85811491316765,
+              "courier": 61.23695322626161,
+              "delta": 0.6211616869060357,
+              "ci95": [
+                -2.3694885988518815,
+                3.7497874113694527
+              ],
+              "excludes_zero": false
+            }
+          },
+          "per_build_ci_low_range": [
+            -2.376865917878389,
+            -1.8792518612828812
+          ],
+          "per_build_ci_high_range": [
+            3.713635045761109,
+            4.204051329888335
+          ],
+          "per_build_verdicts_agree": true
+        }
+      ]
+    },
+    "climate-fever": {
+      "reference_i_published_single_seed": {
+        "source": "/encore/runs/ce_ladder_0922/climate-fever/ladder.json",
+        "model": "cross-encoder/ettin-reranker-17m-v1",
+        "selector": "saq_b2",
+        "R": 32,
+        "p": 64,
+        "means": {
+          "ndcg_at10": 0.4033460292159934,
+          "mrr_at10": 0.5333789682539682
+        }
+      },
+      "reference_ii_three_seed_mean": {
+        "source": "/encore/runs/quality_seeds_0930/results/per_query/climate-fever__saq2ce__mean3.json",
+        "present": true,
+        "same_query_order": true,
+        "means": {
+          "ndcg_at10": 0.40197215433408884,
+          "mrr_at10": 0.5295284391534392
+        }
+      },
+      "vs_published_single_seed_courier": [
+        {
+          "nbits": 1,
+          "metric": "mrr_at10",
+          "lateon": 42.332605820105826,
+          "courier": 53.337896825396825,
+          "delta": -11.005291005291006,
+          "ci95": [
+            -14.46938492063492,
+            -7.596101190476191
+          ],
+          "excludes_zero": true,
+          "per_build": {
+            "run1": {
+              "lateon": 41.84007936507936,
+              "courier": 53.337896825396825,
+              "delta": -11.49781746031746,
+              "ci95": [
+                -15.33387896825397,
+                -7.825560515873018
+              ],
+              "excludes_zero": true
+            },
+            "run2": {
+              "lateon": 41.90545634920635,
+              "courier": 53.337896825396825,
+              "delta": -11.432440476190477,
+              "ci95": [
+                -15.08525545634921,
+                -7.835907738095241
+              ],
+              "excludes_zero": true
+            },
+            "run3": {
+              "lateon": 43.25228174603174,
+              "courier": 53.337896825396825,
+              "delta": -10.085615079365079,
+              "ci95": [
+                -13.789094742063494,
+                -6.41525297619048
+              ],
+              "excludes_zero": true
+            }
+          },
+          "per_build_ci_low_range": [
+            -15.33387896825397,
+            -13.789094742063494
+          ],
+          "per_build_ci_high_range": [
+            -7.835907738095241,
+            -6.41525297619048
+          ],
+          "per_build_verdicts_agree": true
+        },
+        {
+          "nbits": 1,
+          "metric": "ndcg_at10",
+          "lateon": 31.39320846474697,
+          "courier": 40.33460292159934,
+          "delta": -8.941394456852375,
+          "ci95": [
+            -11.061092296158206,
+            -6.892321822637639
+          ],
+          "excludes_zero": true,
+          "per_build": {
+            "run1": {
+              "lateon": 31.245022737371436,
+              "courier": 40.33460292159934,
+              "delta": -9.08958018422791,
+              "ci95": [
+                -11.35049430806205,
+                -6.935449503194908
+              ],
+              "excludes_zero": true
+            },
+            "run2": {
+              "lateon": 31.331568039778805,
+              "courier": 40.33460292159934,
+              "delta": -9.00303488182054,
+              "ci95": [
+                -11.292841478745306,
+                -6.826193079193732
+              ],
+              "excludes_zero": true
+            },
+            "run3": {
+              "lateon": 31.603034617090664,
+              "courier": 40.33460292159934,
+              "delta": -8.731568304508679,
+              "ci95": [
+                -10.964440735719462,
+                -6.552454777896948
+              ],
+              "excludes_zero": true
+            }
+          },
+          "per_build_ci_low_range": [
+            -11.35049430806205,
+            -10.964440735719462
+          ],
+          "per_build_ci_high_range": [
+            -6.935449503194908,
+            -6.552454777896948
+          ],
+          "per_build_verdicts_agree": true
+        },
+        {
+          "nbits": 2,
+          "metric": "mrr_at10",
+          "lateon": 45.610813492063485,
+          "courier": 53.337896825396825,
+          "delta": -7.727083333333335,
+          "ci95": [
+            -11.238194444444446,
+            -4.286654265873017
+          ],
+          "excludes_zero": true,
+          "per_build": {
+            "run1": {
+              "lateon": 46.20575396825397,
+              "courier": 53.337896825396825,
+              "delta": -7.132142857142856,
+              "ci95": [
+                -10.745409226190477,
+                -3.5330456349206356
+              ],
+              "excludes_zero": true
+            },
+            "run2": {
+              "lateon": 44.2219246031746,
+              "courier": 53.337896825396825,
+              "delta": -9.115972222222222,
+              "ci95": [
+                -12.787247023809522,
+                -5.4634499007936554
+              ],
+              "excludes_zero": true
+            },
+            "run3": {
+              "lateon": 46.404761904761905,
+              "courier": 53.337896825396825,
+              "delta": -6.93313492063492,
+              "ci95": [
+                -10.62234126984127,
+                -3.342405753968255
+              ],
+              "excludes_zero": true
+            }
+          },
+          "per_build_ci_low_range": [
+            -12.787247023809522,
+            -10.62234126984127
+          ],
+          "per_build_ci_high_range": [
+            -5.4634499007936554,
+            -3.342405753968255
+          ],
+          "per_build_verdicts_agree": true
+        },
+        {
+          "nbits": 2,
+          "metric": "ndcg_at10",
+          "lateon": 34.37312470015463,
+          "courier": 40.33460292159934,
+          "delta": -5.961478221444718,
+          "ci95": [
+            -8.105584994633285,
+            -3.851597781796803
+          ],
+          "excludes_zero": true,
+          "per_build": {
+            "run1": {
+              "lateon": 35.01205701051116,
+              "courier": 40.33460292159934,
+              "delta": -5.322545911088186,
+              "ci95": [
+                -7.553885783318879,
+                -3.1195777509290976
+              ],
+              "excludes_zero": true
+            },
+            "run2": {
+              "lateon": 33.463148335565336,
+              "courier": 40.33460292159934,
+              "delta": -6.871454586034015,
+              "ci95": [
+                -9.172015827371997,
+                -4.6326746995768895
+              ],
+              "excludes_zero": true
+            },
+            "run3": {
+              "lateon": 34.644168754387394,
+              "courier": 40.33460292159934,
+              "delta": -5.6904341672119525,
+              "ci95": [
+                -7.871093168668357,
+                -3.539938321322985
+              ],
+              "excludes_zero": true
+            }
+          },
+          "per_build_ci_low_range": [
+            -9.172015827371997,
+            -7.553885783318879
+          ],
+          "per_build_ci_high_range": [
+            -4.6326746995768895,
+            -3.1195777509290976
+          ],
+          "per_build_verdicts_agree": true
+        }
+      ],
+      "vs_three_seed_mean_courier": [
+        {
+          "nbits": 1,
+          "metric": "mrr_at10",
+          "lateon": 42.332605820105826,
+          "courier": 52.95284391534392,
+          "delta": -10.620238095238097,
+          "ci95": [
+            -13.987030423280425,
+            -7.347520667989421
+          ],
+          "excludes_zero": true,
+          "per_build": {
+            "run1": {
+              "lateon": 41.84007936507936,
+              "courier": 52.95284391534392,
+              "delta": -11.11276455026455,
+              "ci95": [
+                -14.78913525132275,
+                -7.560521660052913
+              ],
+              "excludes_zero": true
+            },
+            "run2": {
+              "lateon": 41.90545634920635,
+              "courier": 52.95284391534392,
+              "delta": -11.047387566137566,
+              "ci95": [
+                -14.596312003968254,
+                -7.525152943121695
+              ],
+              "excludes_zero": true
+            },
+            "run3": {
+              "lateon": 43.25228174603174,
+              "courier": 52.95284391534392,
+              "delta": -9.700562169312168,
+              "ci95": [
+                -13.331258267195768,
+                -6.064007109788361
+              ],
+              "excludes_zero": true
+            }
+          },
+          "per_build_ci_low_range": [
+            -14.78913525132275,
+            -13.331258267195768
+          ],
+          "per_build_ci_high_range": [
+            -7.560521660052913,
+            -6.064007109788361
+          ],
+          "per_build_verdicts_agree": true
+        },
+        {
+          "nbits": 1,
+          "metric": "ndcg_at10",
+          "lateon": 31.39320846474697,
+          "courier": 40.197215433408886,
+          "delta": -8.804006968661922,
+          "ci95": [
+            -10.850904216656113,
+            -6.844343647410107
+          ],
+          "excludes_zero": true,
+          "per_build": {
+            "run1": {
+              "lateon": 31.245022737371436,
+              "courier": 40.197215433408886,
+              "delta": -8.952192696037454,
+              "ci95": [
+                -11.106996545097125,
+                -6.855578078145533
+              ],
+              "excludes_zero": true
+            },
+            "run2": {
+              "lateon": 31.331568039778805,
+              "courier": 40.197215433408886,
+              "delta": -8.865647393630084,
+              "ci95": [
+                -11.045432239072401,
+                -6.701934177485601
+              ],
+              "excludes_zero": true
+            },
+            "run3": {
+              "lateon": 31.603034617090664,
+              "courier": 40.197215433408886,
+              "delta": -8.594180816318225,
+              "ci95": [
+                -10.772801977142251,
+                -6.455848948355284
+              ],
+              "excludes_zero": true
+            }
+          },
+          "per_build_ci_low_range": [
+            -11.106996545097125,
+            -10.772801977142251
+          ],
+          "per_build_ci_high_range": [
+            -6.855578078145533,
+            -6.455848948355284
+          ],
+          "per_build_verdicts_agree": true
+        },
+        {
+          "nbits": 2,
+          "metric": "mrr_at10",
+          "lateon": 45.610813492063485,
+          "courier": 52.95284391534392,
+          "delta": -7.3420304232804225,
+          "ci95": [
+            -10.722562003968255,
+            -4.0186656746031755
+          ],
+          "excludes_zero": true,
+          "per_build": {
+            "run1": {
+              "lateon": 46.20575396825397,
+              "courier": 52.95284391534392,
+              "delta": -6.747089947089948,
+              "ci95": [
+                -10.301631117724869,
+                -3.239093915343918
+              ],
+              "excludes_zero": true
+            },
+            "run2": {
+              "lateon": 44.2219246031746,
+              "courier": 52.95284391534392,
+              "delta": -8.730919312169313,
+              "ci95": [
+                -12.288339947089947,
+                -5.139360945767196
+              ],
+              "excludes_zero": true
+            },
+            "run3": {
+              "lateon": 46.404761904761905,
+              "courier": 52.95284391534392,
+              "delta": -6.548082010582011,
+              "ci95": [
+                -10.10884341931217,
+                -3.1234672619047625
+              ],
+              "excludes_zero": true
+            }
+          },
+          "per_build_ci_low_range": [
+            -12.288339947089947,
+            -10.10884341931217
+          ],
+          "per_build_ci_high_range": [
+            -5.139360945767196,
+            -3.1234672619047625
+          ],
+          "per_build_verdicts_agree": true
+        },
+        {
+          "nbits": 2,
+          "metric": "ndcg_at10",
+          "lateon": 34.37312470015463,
+          "courier": 40.197215433408886,
+          "delta": -5.824090733254263,
+          "ci95": [
+            -7.898752525664684,
+            -3.7634931383126737
+          ],
+          "excludes_zero": true,
+          "per_build": {
+            "run1": {
+              "lateon": 35.01205701051116,
+              "courier": 40.197215433408886,
+              "delta": -5.185158422897732,
+              "ci95": [
+                -7.370044571188126,
+                -3.0219609735438633
+              ],
+              "excludes_zero": true
+            },
+            "run2": {
+              "lateon": 33.463148335565336,
+              "courier": 40.197215433408886,
+              "delta": -6.73406709784356,
+              "ci95": [
+                -8.95016603241738,
+                -4.541949059983388
+              ],
+              "excludes_zero": true
+            },
+            "run3": {
+              "lateon": 34.644168754387394,
+              "courier": 40.197215433408886,
+              "delta": -5.553046679021499,
+              "ci95": [
+                -7.67227003226693,
+                -3.489267409609556
+              ],
+              "excludes_zero": true
+            }
+          },
+          "per_build_ci_low_range": [
+            -8.95016603241738,
+            -7.370044571188126
+          ],
+          "per_build_ci_high_range": [
+            -4.541949059983388,
+            -3.0219609735438633
+          ],
+          "per_build_verdicts_agree": true
+        }
+      ]
+    },
+    "fever": {
+      "reference_i_published_single_seed": {
+        "source": "/encore/runs/ce_ladder_0922/fever/ladder.json",
+        "model": "cross-encoder/ettin-reranker-17m-v1",
+        "selector": "saq_b2",
+        "R": 32,
+        "p": 128,
+        "means": {
+          "ndcg_at10": 0.8895566338015467,
+          "mrr_at10": 0.9050833333333332
+        }
+      },
+      "reference_ii_three_seed_mean": {
+        "source": "/encore/runs/quality_seeds_0930/results/per_query/fever__saq2ce__mean3.json",
+        "present": true,
+        "same_query_order": true,
+        "means": {
+          "ndcg_at10": 0.893346912144092,
+          "mrr_at10": 0.9092103174603174
+        }
+      },
+      "vs_published_single_seed_courier": [
+        {
+          "nbits": 1,
+          "metric": "mrr_at10",
+          "lateon": 91.64050925925926,
+          "courier": 90.50833333333333,
+          "delta": 1.1321759259259263,
+          "ci95": [
+            -1.3539409722222224,
+            3.7725578703703686
+          ],
+          "excludes_zero": false,
+          "per_build": {
+            "run1": {
+              "lateon": 91.8125,
+              "courier": 90.50833333333333,
+              "delta": 1.3041666666666667,
+              "ci95": [
+                -1.3250000000000002,
+                4.020833333333333
+              ],
+              "excludes_zero": false
+            },
+            "run2": {
+              "lateon": 91.80277777777778,
+              "courier": 90.50833333333333,
+              "delta": 1.2944444444444443,
+              "ci95": [
+                -1.2986458333333333,
+                3.9624999999999995
+              ],
+              "excludes_zero": false
+            },
+            "run3": {
+              "lateon": 91.30625,
+              "courier": 90.50833333333333,
+              "delta": 0.7979166666666664,
+              "ci95": [
+                -1.8564583333333335,
+                3.5750520833333326
+              ],
+              "excludes_zero": false
+            }
+          },
+          "per_build_ci_low_range": [
+            -1.8564583333333335,
+            -1.2986458333333333
+          ],
+          "per_build_ci_high_range": [
+            3.5750520833333326,
+            4.020833333333333
+          ],
+          "per_build_verdicts_agree": true
+        },
+        {
+          "nbits": 1,
+          "metric": "ndcg_at10",
+          "lateon": 90.71166804622167,
+          "courier": 88.95566338015468,
+          "delta": 1.756004666067001,
+          "ci95": [
+            -0.5503050234311776,
+            4.187964691941407
+          ],
+          "excludes_zero": false,
+          "per_build": {
+            "run1": {
+              "lateon": 90.82214631769077,
+              "courier": 88.95566338015468,
+              "delta": 1.8664829375360878,
+              "ci95": [
+                -0.5578815290222854,
+                4.368032618543535
+              ],
+              "excludes_zero": false
+            },
+            "run2": {
+              "lateon": 90.65974650622258,
+              "courier": 88.95566338015468,
+              "delta": 1.7040831260678928,
+              "ci95": [
+                -0.6700398174791482,
+                4.168908105640528
+              ],
+              "excludes_zero": false
+            },
+            "run3": {
+              "lateon": 90.6531113147517,
+              "courier": 88.95566338015468,
+              "delta": 1.6974479345970235,
+              "ci95": [
+                -0.6748272764967309,
+                4.2491572099531325
+              ],
+              "excludes_zero": false
+            }
+          },
+          "per_build_ci_low_range": [
+            -0.6748272764967309,
+            -0.5578815290222854
+          ],
+          "per_build_ci_high_range": [
+            4.168908105640528,
+            4.368032618543535
+          ],
+          "per_build_verdicts_agree": true
+        },
+        {
+          "nbits": 2,
+          "metric": "mrr_at10",
+          "lateon": 93.35757275132275,
+          "courier": 90.50833333333333,
+          "delta": 2.8492394179894176,
+          "ci95": [
+            0.38514302248677273,
+            5.445331514550264
+          ],
+          "excludes_zero": true,
+          "per_build": {
+            "run1": {
+              "lateon": 93.35059523809524,
+              "courier": 90.50833333333333,
+              "delta": 2.8422619047619047,
+              "ci95": [
+                0.34909226190476195,
+                5.406852678571428
+              ],
+              "excludes_zero": true
+            },
+            "run2": {
+              "lateon": 93.49642857142857,
+              "courier": 90.50833333333333,
+              "delta": 2.9880952380952377,
+              "ci95": [
+                0.41546130952380916,
+                5.708973214285713
+              ],
+              "excludes_zero": true
+            },
+            "run3": {
+              "lateon": 93.22569444444443,
+              "courier": 90.50833333333333,
+              "delta": 2.717361111111111,
+              "ci95": [
+                0.20276041666666683,
+                5.360434027777778
+              ],
+              "excludes_zero": true
+            }
+          },
+          "per_build_ci_low_range": [
+            0.20276041666666683,
+            0.41546130952380916
+          ],
+          "per_build_ci_high_range": [
+            5.360434027777778,
+            5.708973214285713
+          ],
+          "per_build_verdicts_agree": true
+        },
+        {
+          "nbits": 2,
+          "metric": "ndcg_at10",
+          "lateon": 92.20182947729211,
+          "courier": 88.95566338015468,
+          "delta": 3.2461660971374475,
+          "ci95": [
+            0.993816774001374,
+            5.677253835164178
+          ],
+          "excludes_zero": true,
+          "per_build": {
+            "run1": {
+              "lateon": 92.26218335901795,
+              "courier": 88.95566338015468,
+              "delta": 3.3065199788632818,
+              "ci95": [
+                1.0399248876682714,
+                5.712435013352557
+              ],
+              "excludes_zero": true
+            },
+            "run2": {
+              "lateon": 92.22042959470915,
+              "courier": 88.95566338015468,
+              "delta": 3.264766214554459,
+              "ci95": [
+                0.9794188974313673,
+                5.757363119181956
+              ],
+              "excludes_zero": true
+            },
+            "run3": {
+              "lateon": 92.12287547814927,
+              "courier": 88.95566338015468,
+              "delta": 3.1672120979946023,
+              "ci95": [
+                0.8879856653823794,
+                5.602100255785396
+              ],
+              "excludes_zero": true
+            }
+          },
+          "per_build_ci_low_range": [
+            0.8879856653823794,
+            1.0399248876682714
+          ],
+          "per_build_ci_high_range": [
+            5.602100255785396,
+            5.757363119181956
+          ],
+          "per_build_verdicts_agree": true
+        }
+      ],
+      "vs_three_seed_mean_courier": [
+        {
+          "nbits": 1,
+          "metric": "mrr_at10",
+          "lateon": 91.64050925925926,
+          "courier": 90.92103174603174,
+          "delta": 0.7194775132275135,
+          "ci95": [
+            -1.449284060846561,
+            2.9540831679894164
+          ],
+          "excludes_zero": false,
+          "per_build": {
+            "run1": {
+              "lateon": 91.8125,
+              "courier": 90.92103174603174,
+              "delta": 0.8914682539682541,
+              "ci95": [
+                -1.4474553571428572,
+                3.312177579365079
+              ],
+              "excludes_zero": false
+            },
+            "run2": {
+              "lateon": 91.80277777777778,
+              "courier": 90.92103174603174,
+              "delta": 0.8817460317460322,
+              "ci95": [
+                -1.4238095238095236,
+                3.1750198412698416
+              ],
+              "excludes_zero": false
+            },
+            "run3": {
+              "lateon": 91.30625,
+              "courier": 90.92103174603174,
+              "delta": 0.3852182539682541,
+              "ci95": [
+                -1.9854613095238096,
+                2.8111185515873016
+              ],
+              "excludes_zero": false
+            }
+          },
+          "per_build_ci_low_range": [
+            -1.9854613095238096,
+            -1.4238095238095236
+          ],
+          "per_build_ci_high_range": [
+            2.8111185515873016,
+            3.312177579365079
+          ],
+          "per_build_verdicts_agree": true
+        },
+        {
+          "nbits": 1,
+          "metric": "ndcg_at10",
+          "lateon": 90.71166804622167,
+          "courier": 89.3346912144092,
+          "delta": 1.376976831812476,
+          "ci95": [
+            -0.53532279410843,
+            3.411029682315901
+          ],
+          "excludes_zero": false,
+          "per_build": {
+            "run1": {
+              "lateon": 90.82214631769077,
+              "courier": 89.3346912144092,
+              "delta": 1.4874551032815624,
+              "ci95": [
+                -0.5486882306576567,
+                3.6244289611851492
+              ],
+              "excludes_zero": false
+            },
+            "run2": {
+              "lateon": 90.65974650622258,
+              "courier": 89.3346912144092,
+              "delta": 1.3250552918133676,
+              "ci95": [
+                -0.6667794578186917,
+                3.3843535294755456
+              ],
+              "excludes_zero": false
+            },
+            "run3": {
+              "lateon": 90.6531113147517,
+              "courier": 89.3346912144092,
+              "delta": 1.3184201003424985,
+              "ci95": [
+                -0.7133331295062084,
+                3.4545036682855343
+              ],
+              "excludes_zero": false
+            }
+          },
+          "per_build_ci_low_range": [
+            -0.7133331295062084,
+            -0.5486882306576567
+          ],
+          "per_build_ci_high_range": [
+            3.3843535294755456,
+            3.6244289611851492
+          ],
+          "per_build_verdicts_agree": true
+        },
+        {
+          "nbits": 2,
+          "metric": "mrr_at10",
+          "lateon": 93.35757275132275,
+          "courier": 90.92103174603174,
+          "delta": 2.4365410052910055,
+          "ci95": [
+            0.35538773148148173,
+            4.620388558201058
+          ],
+          "excludes_zero": true,
+          "per_build": {
+            "run1": {
+              "lateon": 93.35059523809524,
+              "courier": 90.92103174603174,
+              "delta": 2.4295634920634925,
+              "ci95": [
+                0.33035466269841285,
+                4.590689484126984
+              ],
+              "excludes_zero": true
+            },
+            "run2": {
+              "lateon": 93.49642857142857,
+              "courier": 90.92103174603174,
+              "delta": 2.575396825396826,
+              "ci95": [
+                0.40770337301587295,
+                4.886532738095238
+              ],
+              "excludes_zero": true
+            },
+            "run3": {
+              "lateon": 93.22569444444443,
+              "courier": 90.92103174603174,
+              "delta": 2.3046626984126988,
+              "ci95": [
+                0.17079861111111133,
+                4.52910218253968
+              ],
+              "excludes_zero": true
+            }
+          },
+          "per_build_ci_low_range": [
+            0.17079861111111133,
+            0.40770337301587295
+          ],
+          "per_build_ci_high_range": [
+            4.52910218253968,
+            4.886532738095238
+          ],
+          "per_build_verdicts_agree": true
+        },
+        {
+          "nbits": 2,
+          "metric": "ndcg_at10",
+          "lateon": 92.20182947729211,
+          "courier": 89.3346912144092,
+          "delta": 2.8671382628829223,
+          "ci95": [
+            1.029117358453229,
+            4.835189198246628
+          ],
+          "excludes_zero": true,
+          "per_build": {
+            "run1": {
+              "lateon": 92.26218335901795,
+              "courier": 89.3346912144092,
+              "delta": 2.927492144608757,
+              "ci95": [
+                1.0914726547207996,
+                4.862866708153424
+              ],
+              "excludes_zero": true
+            },
+            "run2": {
+              "lateon": 92.22042959470915,
+              "courier": 89.3346912144092,
+              "delta": 2.885738380299934,
+              "ci95": [
+                0.9855551806554862,
+                4.9214158974674875
+              ],
+              "excludes_zero": true
+            },
+            "run3": {
+              "lateon": 92.12287547814927,
+              "courier": 89.3346912144092,
+              "delta": 2.788184263740077,
+              "ci95": [
+                0.9264368481813985,
+                4.796614968772012
+              ],
+              "excludes_zero": true
+            }
+          },
+          "per_build_ci_low_range": [
+            0.9264368481813985,
+            1.0914726547207996
+          ],
+          "per_build_ci_high_range": [
+            4.796614968772012,
+            4.9214158974674875
+          ],
+          "per_build_verdicts_agree": true
+        }
+      ]
+    },
+    "hotpotqa": {
+      "reference_i_published_single_seed": {
+        "source": "/encore/runs/ce_ladder_0922/hotpotqa/ladder.json",
+        "model": "cross-encoder/ettin-reranker-17m-v1",
+        "selector": "saq_b2",
+        "R": 32,
+        "p": 128,
+        "means": {
+          "ndcg_at10": 0.7625216501467684,
+          "mrr_at10": 0.9135
+        }
+      },
+      "reference_ii_three_seed_mean": {
+        "source": "/encore/runs/quality_seeds_0930/results/per_query/hotpotqa__saq2ce__mean3.json",
+        "present": true,
+        "same_query_order": true,
+        "means": {
+          "ndcg_at10": 0.7631252487684335,
+          "mrr_at10": 0.9140439814814815
+        }
+      },
+      "vs_published_single_seed_courier": [
+        {
+          "nbits": 1,
+          "metric": "mrr_at10",
+          "lateon": 88.64242724867725,
+          "courier": 91.35,
+          "delta": -2.7075727513227514,
+          "ci95": [
+            -5.329673445767195,
+            -0.021430224867725375
+          ],
+          "excludes_zero": true,
+          "per_build": {
+            "run1": {
+              "lateon": 88.91210317460317,
+              "courier": 91.35,
+              "delta": -2.437896825396826,
+              "ci95": [
+                -5.154156746031746,
+                0.37798611111111097
+              ],
+              "excludes_zero": false
+            },
+            "run2": {
+              "lateon": 89.09126984126983,
+              "courier": 91.35,
+              "delta": -2.2587301587301587,
+              "ci95": [
+                -5.025396825396825,
+                0.5191765873015858
+              ],
+              "excludes_zero": false
+            },
+            "run3": {
+              "lateon": 87.92390873015873,
+              "courier": 91.35,
+              "delta": -3.42609126984127,
+              "ci95": [
+                -6.399412202380953,
+                -0.4885838293650798
+              ],
+              "excludes_zero": true
+            }
+          },
+          "per_build_ci_low_range": [
+            -6.399412202380953,
+            -5.025396825396825
+          ],
+          "per_build_ci_high_range": [
+            -0.4885838293650798,
+            0.5191765873015858
+          ],
+          "per_build_verdicts_agree": false
+        },
+        {
+          "nbits": 1,
+          "metric": "ndcg_at10",
+          "lateon": 75.04909383832415,
+          "courier": 76.25216501467685,
+          "delta": -1.2030711763527089,
+          "ci95": [
+            -3.3944162718497246,
+            1.002479924276909
+          ],
+          "excludes_zero": false,
+          "per_build": {
+            "run1": {
+              "lateon": 75.38833400899446,
+              "courier": 76.25216501467685,
+              "delta": -0.8638310056823948,
+              "ci95": [
+                -3.2234695549755563,
+                1.513844848715975
+              ],
+              "excludes_zero": false
+            },
+            "run2": {
+              "lateon": 74.97536020331093,
+              "courier": 76.25216501467685,
+              "delta": -1.276804811365936,
+              "ci95": [
+                -3.558848578405277,
+                0.9370286616301973
+              ],
+              "excludes_zero": false
+            },
+            "run3": {
+              "lateon": 74.78358730266706,
+              "courier": 76.25216501467685,
+              "delta": -1.468577712009796,
+              "ci95": [
+                -3.766937147679781,
+                0.8276034541168908
+              ],
+              "excludes_zero": false
+            }
+          },
+          "per_build_ci_low_range": [
+            -3.766937147679781,
+            -3.2234695549755563
+          ],
+          "per_build_ci_high_range": [
+            0.8276034541168908,
+            1.513844848715975
+          ],
+          "per_build_verdicts_agree": true
+        },
+        {
+          "nbits": 2,
+          "metric": "mrr_at10",
+          "lateon": 90.88862433862434,
+          "courier": 91.35,
+          "delta": -0.46137566137566133,
+          "ci95": [
+            -2.9484697420634918,
+            2.0959366732804225
+          ],
+          "excludes_zero": false,
+          "per_build": {
+            "run1": {
+              "lateon": 91.50238095238095,
+              "courier": 91.35,
+              "delta": 0.15238095238095234,
+              "ci95": [
+                -2.320833333333333,
+                2.6875148809523806
+              ],
+              "excludes_zero": false
+            },
+            "run2": {
+              "lateon": 90.70029761904762,
+              "courier": 91.35,
+              "delta": -0.649702380952381,
+              "ci95": [
+                -3.2271205357142856,
+                2.0214285714285714
+              ],
+              "excludes_zero": false
+            },
+            "run3": {
+              "lateon": 90.46319444444444,
+              "courier": 91.35,
+              "delta": -0.8868055555555557,
+              "ci95": [
+                -3.5335069444444445,
+                1.8063541666666656
+              ],
+              "excludes_zero": false
+            }
+          },
+          "per_build_ci_low_range": [
+            -3.5335069444444445,
+            -2.320833333333333
+          ],
+          "per_build_ci_high_range": [
+            1.8063541666666656,
+            2.6875148809523806
+          ],
+          "per_build_verdicts_agree": true
+        },
+        {
+          "nbits": 2,
+          "metric": "ndcg_at10",
+          "lateon": 77.7556853140135,
+          "courier": 76.25216501467685,
+          "delta": 1.5035202993366572,
+          "ci95": [
+            -0.6671683688912339,
+            3.648589271485448
+          ],
+          "excludes_zero": false,
+          "per_build": {
+            "run1": {
+              "lateon": 78.33073535343536,
+              "courier": 76.25216501467685,
+              "delta": 2.078570338758488,
+              "ci95": [
+                -0.12339268451327483,
+                4.247844169291302
+              ],
+              "excludes_zero": false
+            },
+            "run2": {
+              "lateon": 77.51689723239645,
+              "courier": 76.25216501467685,
+              "delta": 1.264732217719585,
+              "ci95": [
+                -0.9651223689424173,
+                3.50161229385392
+              ],
+              "excludes_zero": false
+            },
+            "run3": {
+              "lateon": 77.41942335620875,
+              "courier": 76.25216501467685,
+              "delta": 1.1672583415318982,
+              "ci95": [
+                -1.0355149912491148,
+                3.3418317996381974
+              ],
+              "excludes_zero": false
+            }
+          },
+          "per_build_ci_low_range": [
+            -1.0355149912491148,
+            -0.12339268451327483
+          ],
+          "per_build_ci_high_range": [
+            3.3418317996381974,
+            4.247844169291302
+          ],
+          "per_build_verdicts_agree": true
+        }
+      ],
+      "vs_three_seed_mean_courier": [
+        {
+          "nbits": 1,
+          "metric": "mrr_at10",
+          "lateon": 88.64242724867725,
+          "courier": 91.40439814814815,
+          "delta": -2.761970899470899,
+          "ci95": [
+            -5.206060681216932,
+            -0.34429646164021116
+          ],
+          "excludes_zero": true,
+          "per_build": {
+            "run1": {
+              "lateon": 88.91210317460317,
+              "courier": 91.40439814814815,
+              "delta": -2.4922949735449738,
+              "ci95": [
+                -5.065918485449735,
+                0.11350942460317451
+              ],
+              "excludes_zero": false
+            },
+            "run2": {
+              "lateon": 89.09126984126983,
+              "courier": 91.40439814814815,
+              "delta": -2.3131283068783066,
+              "ci95": [
+                -4.931482308201058,
+                0.2602926587301575
+              ],
+              "excludes_zero": false
+            },
+            "run3": {
+              "lateon": 87.92390873015873,
+              "courier": 91.40439814814815,
+              "delta": -3.4804894179894177,
+              "ci95": [
+                -6.255590277777778,
+                -0.7829935515873018
+              ],
+              "excludes_zero": true
+            }
+          },
+          "per_build_ci_low_range": [
+            -6.255590277777778,
+            -4.931482308201058
+          ],
+          "per_build_ci_high_range": [
+            -0.7829935515873018,
+            0.2602926587301575
+          ],
+          "per_build_verdicts_agree": false
+        },
+        {
+          "nbits": 1,
+          "metric": "ndcg_at10",
+          "lateon": 75.04909383832415,
+          "courier": 76.31252487684334,
+          "delta": -1.2634310385191911,
+          "ci95": [
+            -3.2724677859333107,
+            0.7831917013772888
+          ],
+          "excludes_zero": false,
+          "per_build": {
+            "run1": {
+              "lateon": 75.38833400899446,
+              "courier": 76.31252487684334,
+              "delta": -0.924190867848877,
+              "ci95": [
+                -3.0882891342048637,
+                1.3009711697455366
+              ],
+              "excludes_zero": false
+            },
+            "run2": {
+              "lateon": 74.97536020331093,
+              "courier": 76.31252487684334,
+              "delta": -1.3371646735324183,
+              "ci95": [
+                -3.4498475652906686,
+                0.7578261706995297
+              ],
+              "excludes_zero": false
+            },
+            "run3": {
+              "lateon": 74.78358730266706,
+              "courier": 76.31252487684334,
+              "delta": -1.528937574176278,
+              "ci95": [
+                -3.673554939654359,
+                0.5752459825496458
+              ],
+              "excludes_zero": false
+            }
+          },
+          "per_build_ci_low_range": [
+            -3.673554939654359,
+            -3.0882891342048637
+          ],
+          "per_build_ci_high_range": [
+            0.5752459825496458,
+            1.3009711697455366
+          ],
+          "per_build_verdicts_agree": true
+        },
+        {
+          "nbits": 2,
+          "metric": "mrr_at10",
+          "lateon": 90.88862433862434,
+          "courier": 91.40439814814815,
+          "delta": -0.5157738095238092,
+          "ci95": [
+            -2.7926603835978834,
+            1.7788293650793627
+          ],
+          "excludes_zero": false,
+          "per_build": {
+            "run1": {
+              "lateon": 91.50238095238095,
+              "courier": 91.40439814814815,
+              "delta": 0.09798280423280437,
+              "ci95": [
+                -2.201274801587301,
+                2.412054398148148
+              ],
+              "excludes_zero": false
+            },
+            "run2": {
+              "lateon": 90.70029761904762,
+              "courier": 91.40439814814815,
+              "delta": -0.7041005291005288,
+              "ci95": [
+                -3.1243295304232803,
+                1.7416956018518515
+              ],
+              "excludes_zero": false
+            },
+            "run3": {
+              "lateon": 90.46319444444444,
+              "courier": 91.40439814814815,
+              "delta": -0.9412037037037034,
+              "ci95": [
+                -3.383362268518518,
+                1.5180555555555557
+              ],
+              "excludes_zero": false
+            }
+          },
+          "per_build_ci_low_range": [
+            -3.383362268518518,
+            -2.201274801587301
+          ],
+          "per_build_ci_high_range": [
+            1.5180555555555557,
+            2.412054398148148
+          ],
+          "per_build_verdicts_agree": true
+        },
+        {
+          "nbits": 2,
+          "metric": "ndcg_at10",
+          "lateon": 77.7556853140135,
+          "courier": 76.31252487684334,
+          "delta": 1.443160437170175,
+          "ci95": [
+            -0.5443969175178501,
+            3.4477104313925504
+          ],
+          "excludes_zero": false,
+          "per_build": {
+            "run1": {
+              "lateon": 78.33073535343536,
+              "courier": 76.31252487684334,
+              "delta": 2.018210476592006,
+              "ci95": [
+                -0.0001314772333056166,
+                4.039728938504162
+              ],
+              "excludes_zero": false
+            },
+            "run2": {
+              "lateon": 77.51689723239645,
+              "courier": 76.31252487684334,
+              "delta": 1.2043723555531025,
+              "ci95": [
+                -0.8701804408702453,
+                3.2911863284777354
+              ],
+              "excludes_zero": false
+            },
+            "run3": {
+              "lateon": 77.41942335620875,
+              "courier": 76.31252487684334,
+              "delta": 1.1068984793654164,
+              "ci95": [
+                -0.9230285481912697,
+                3.142608235968537
+              ],
+              "excludes_zero": false
+            }
+          },
+          "per_build_ci_low_range": [
+            -0.9230285481912697,
+            -0.0001314772333056166
+          ],
+          "per_build_ci_high_range": [
+            3.142608235968537,
+            4.039728938504162
+          ],
+          "per_build_verdicts_agree": true
+        }
+      ]
+    },
+    "dbpedia": {
+      "reference_i_published_single_seed": {
+        "source": "/encore/runs/ce_ladder_0922/dbpedia/ladder.json",
+        "model": "cross-encoder/ettin-reranker-17m-v1",
+        "selector": "saq_b2",
+        "R": 32,
+        "p": 128,
+        "means": {
+          "ndcg_at10": 0.42130007055503993,
+          "mrr_at10": 0.7367728174603175
+        }
+      },
+      "reference_ii_three_seed_mean": {
+        "source": "/encore/runs/quality_seeds_0930/results/per_query/dbpedia__saq2ce__mean3.json",
+        "present": true,
+        "same_query_order": true,
+        "means": {
+          "ndcg_at10": 0.4281451404633158,
+          "mrr_at10": 0.7526917989417989
+        }
+      },
+      "vs_published_single_seed_courier": [
+        {
+          "nbits": 1,
+          "metric": "mrr_at10",
+          "lateon": 73.46964285714287,
+          "courier": 73.67728174603175,
+          "delta": -0.2076388888888885,
+          "ci95": [
+            -3.431696428571428,
+            3.0845345568783054
+          ],
+          "excludes_zero": false,
+          "per_build": {
+            "run1": {
+              "lateon": 73.0079365079365,
+              "courier": 73.67728174603175,
+              "delta": -0.6693452380952387,
+              "ci95": [
+                -4.126815476190475,
+                2.883348214285714
+              ],
+              "excludes_zero": false
+            },
+            "run2": {
+              "lateon": 74.26746031746032,
+              "courier": 73.67728174603175,
+              "delta": 0.590178571428571,
+              "ci95": [
+                -2.868668154761905,
+                4.06064236111111
+              ],
+              "excludes_zero": false
+            },
+            "run3": {
+              "lateon": 73.13353174603175,
+              "courier": 73.67728174603175,
+              "delta": -0.54375,
+              "ci95": [
+                -3.9261631944444453,
+                2.9167683531746014
+              ],
+              "excludes_zero": false
+            }
+          },
+          "per_build_ci_low_range": [
+            -4.126815476190475,
+            -2.868668154761905
+          ],
+          "per_build_ci_high_range": [
+            2.883348214285714,
+            4.06064236111111
+          ],
+          "per_build_verdicts_agree": true
+        },
+        {
+          "nbits": 1,
+          "metric": "ndcg_at10",
+          "lateon": 42.74864002623168,
+          "courier": 42.130007055503995,
+          "delta": 0.6186329707276899,
+          "ci95": [
+            -1.4505881485642578,
+            2.7871843806298315
+          ],
+          "excludes_zero": false,
+          "per_build": {
+            "run1": {
+              "lateon": 42.66038150491512,
+              "courier": 42.130007055503995,
+              "delta": 0.5303744494111329,
+              "ci95": [
+                -1.5958043434587348,
+                2.7709038833887574
+              ],
+              "excludes_zero": false
+            },
+            "run2": {
+              "lateon": 42.878574595337696,
+              "courier": 42.130007055503995,
+              "delta": 0.7485675398337049,
+              "ci95": [
+                -1.3599673783938877,
+                2.9416262798873776
+              ],
+              "excludes_zero": false
+            },
+            "run3": {
+              "lateon": 42.706963978442225,
+              "courier": 42.130007055503995,
+              "delta": 0.5769569229382305,
+              "ci95": [
+                -1.5818755933068234,
+                2.8425989475715285
+              ],
+              "excludes_zero": false
+            }
+          },
+          "per_build_ci_low_range": [
+            -1.5958043434587348,
+            -1.3599673783938877
+          ],
+          "per_build_ci_high_range": [
+            2.7709038833887574,
+            2.9416262798873776
+          ],
+          "per_build_verdicts_agree": true
+        },
+        {
+          "nbits": 2,
+          "metric": "mrr_at10",
+          "lateon": 77.0037037037037,
+          "courier": 73.67728174603175,
+          "delta": 3.326421957671957,
+          "ci95": [
+            0.1776595568783072,
+            6.534328703703703
+          ],
+          "excludes_zero": true,
+          "per_build": {
+            "run1": {
+              "lateon": 76.00962301587302,
+              "courier": 73.67728174603175,
+              "delta": 2.33234126984127,
+              "ci95": [
+                -0.9956299603174602,
+                5.699198908730155
+              ],
+              "excludes_zero": false
+            },
+            "run2": {
+              "lateon": 77.6922619047619,
+              "courier": 73.67728174603175,
+              "delta": 4.014980158730159,
+              "ci95": [
+                0.8600099206349205,
+                7.296378968253967
+              ],
+              "excludes_zero": true
+            },
+            "run3": {
+              "lateon": 77.3092261904762,
+              "courier": 73.67728174603175,
+              "delta": 3.631944444444445,
+              "ci95": [
+                0.3711532738095236,
+                6.92800843253968
+              ],
+              "excludes_zero": true
+            }
+          },
+          "per_build_ci_low_range": [
+            -0.9956299603174602,
+            0.8600099206349205
+          ],
+          "per_build_ci_high_range": [
+            5.699198908730155,
+            7.296378968253967
+          ],
+          "per_build_verdicts_agree": false
+        },
+        {
+          "nbits": 2,
+          "metric": "ndcg_at10",
+          "lateon": 45.176117762163344,
+          "courier": 42.130007055503995,
+          "delta": 3.046110706659352,
+          "ci95": [
+            1.0663285795181487,
+            5.182795849420487
+          ],
+          "excludes_zero": true,
+          "per_build": {
+            "run1": {
+              "lateon": 44.96598601624373,
+              "courier": 42.130007055503995,
+              "delta": 2.8359789607397334,
+              "ci95": [
+                0.7648204060316687,
+                5.0184446689073425
+              ],
+              "excludes_zero": true
+            },
+            "run2": {
+              "lateon": 45.43247487375466,
+              "courier": 42.130007055503995,
+              "delta": 3.3024678182506575,
+              "ci95": [
+                1.2789347343659672,
+                5.486323654834712
+              ],
+              "excludes_zero": true
+            },
+            "run3": {
+              "lateon": 45.129892396491655,
+              "courier": 42.130007055503995,
+              "delta": 2.9998853409876647,
+              "ci95": [
+                0.9738422962918417,
+                5.186333989034673
+              ],
+              "excludes_zero": true
+            }
+          },
+          "per_build_ci_low_range": [
+            0.7648204060316687,
+            1.2789347343659672
+          ],
+          "per_build_ci_high_range": [
+            5.0184446689073425,
+            5.486323654834712
+          ],
+          "per_build_verdicts_agree": true
+        }
+      ],
+      "vs_three_seed_mean_courier": [
+        {
+          "nbits": 1,
+          "metric": "mrr_at10",
+          "lateon": 73.46964285714287,
+          "courier": 75.2691798941799,
+          "delta": -1.7995370370370367,
+          "ci95": [
+            -4.683517691798941,
+            1.1471312830687828
+          ],
+          "excludes_zero": false,
+          "per_build": {
+            "run1": {
+              "lateon": 73.0079365079365,
+              "courier": 75.2691798941799,
+              "delta": -2.261243386243386,
+              "ci95": [
+                -5.451788194444443,
+                0.9509589947089945
+              ],
+              "excludes_zero": false
+            },
+            "run2": {
+              "lateon": 74.26746031746032,
+              "courier": 75.2691798941799,
+              "delta": -1.0017195767195766,
+              "ci95": [
+                -4.135522486772487,
+                2.126934523809524
+              ],
+              "excludes_zero": false
+            },
+            "run3": {
+              "lateon": 73.13353174603175,
+              "courier": 75.2691798941799,
+              "delta": -2.135648148148148,
+              "ci95": [
+                -5.142520667989419,
+                0.9918113425925924
+              ],
+              "excludes_zero": false
+            }
+          },
+          "per_build_ci_low_range": [
+            -5.451788194444443,
+            -4.135522486772487
+          ],
+          "per_build_ci_high_range": [
+            0.9509589947089945,
+            2.126934523809524
+          ],
+          "per_build_verdicts_agree": true
+        },
+        {
+          "nbits": 1,
+          "metric": "ndcg_at10",
+          "lateon": 42.74864002623168,
+          "courier": 42.81451404633158,
+          "delta": -0.06587402009989551,
+          "ci95": [
+            -1.969531479394924,
+            1.8873866946973357
+          ],
+          "excludes_zero": false,
+          "per_build": {
+            "run1": {
+              "lateon": 42.66038150491512,
+              "courier": 42.81451404633158,
+              "delta": -0.15413254141645216,
+              "ci95": [
+                -2.1082121376820298,
+                1.86759455549252
+              ],
+              "excludes_zero": false
+            },
+            "run2": {
+              "lateon": 42.878574595337696,
+              "courier": 42.81451404633158,
+              "delta": 0.06406054900611968,
+              "ci95": [
+                -1.9007753813648414,
+                2.0353864612603627
+              ],
+              "excludes_zero": false
+            },
+            "run3": {
+              "lateon": 42.706963978442225,
+              "courier": 42.81451404633158,
+              "delta": -0.10755006788935463,
+              "ci95": [
+                -2.1019781227838252,
+                1.916043461673539
+              ],
+              "excludes_zero": false
+            }
+          },
+          "per_build_ci_low_range": [
+            -2.1082121376820298,
+            -1.9007753813648414
+          ],
+          "per_build_ci_high_range": [
+            1.86759455549252,
+            2.0353864612603627
+          ],
+          "per_build_verdicts_agree": true
+        },
+        {
+          "nbits": 2,
+          "metric": "mrr_at10",
+          "lateon": 77.0037037037037,
+          "courier": 75.2691798941799,
+          "delta": 1.7345238095238098,
+          "ci95": [
+            -1.0903711970899468,
+            4.569475033068781
+          ],
+          "excludes_zero": false,
+          "per_build": {
+            "run1": {
+              "lateon": 76.00962301587302,
+              "courier": 75.2691798941799,
+              "delta": 0.7404431216931215,
+              "ci95": [
+                -2.278430059523809,
+                3.7846924603174603
+              ],
+              "excludes_zero": false
+            },
+            "run2": {
+              "lateon": 77.6922619047619,
+              "courier": 75.2691798941799,
+              "delta": 2.423082010582011,
+              "ci95": [
+                -0.393309358465608,
+                5.3103778108465605
+              ],
+              "excludes_zero": false
+            },
+            "run3": {
+              "lateon": 77.3092261904762,
+              "courier": 75.2691798941799,
+              "delta": 2.0400462962962957,
+              "ci95": [
+                -0.9339690806878304,
+                4.9981671626984125
+              ],
+              "excludes_zero": false
+            }
+          },
+          "per_build_ci_low_range": [
+            -2.278430059523809,
+            -0.393309358465608
+          ],
+          "per_build_ci_high_range": [
+            3.7846924603174603,
+            5.3103778108465605
+          ],
+          "per_build_verdicts_agree": true
+        },
+        {
+          "nbits": 2,
+          "metric": "ndcg_at10",
+          "lateon": 45.176117762163344,
+          "courier": 42.81451404633158,
+          "delta": 2.361603715831767,
+          "ci95": [
+            0.521383290323739,
+            4.265896672797945
+          ],
+          "excludes_zero": true,
+          "per_build": {
+            "run1": {
+              "lateon": 44.96598601624373,
+              "courier": 42.81451404633158,
+              "delta": 2.151471969912148,
+              "ci95": [
+                0.23574367378880354,
+                4.131921762459817
+              ],
+              "excludes_zero": true
+            },
+            "run2": {
+              "lateon": 45.43247487375466,
+              "courier": 42.81451404633158,
+              "delta": 2.617960827423072,
+              "ci95": [
+                0.7989833162215872,
+                4.560826209284312
+              ],
+              "excludes_zero": true
+            },
+            "run3": {
+              "lateon": 45.129892396491655,
+              "courier": 42.81451404633158,
+              "delta": 2.315378350160079,
+              "ci95": [
+                0.47427526127974673,
+                4.275305773524501
+              ],
+              "excludes_zero": true
+            }
+          },
+          "per_build_ci_low_range": [
+            0.23574367378880354,
+            0.7989833162215872
+          ],
+          "per_build_ci_high_range": [
+            4.131921762459817,
+            4.560826209284312
+          ],
+          "per_build_verdicts_agree": true
+        }
+      ]
+    },
+    "msmarco": {
+      "reference_i_published_single_seed": {
+        "source": "/encore/runs/ce_ladder_0922/msmarco/ladder.json",
+        "model": "cross-encoder/ettin-reranker-17m-v1",
+        "selector": "saq_b2",
+        "R": 32,
+        "p": 64,
+        "means": {
+          "ndcg_at10": 0.4195996074631013,
+          "mrr_at10": 0.35848710317460314
+        }
+      },
+      "reference_ii_three_seed_mean": {
+        "source": "/encore/runs/quality_seeds_0930/results/per_query/msmarco__saq2ce__mean3.json",
+        "present": true,
+        "same_query_order": true,
+        "means": {
+          "ndcg_at10": 0.414901014670604,
+          "mrr_at10": 0.3544014550264551
+        }
+      },
+      "vs_published_single_seed_courier": [
+        {
+          "nbits": 1,
+          "metric": "mrr_at10",
+          "lateon": 34.21226851851852,
+          "courier": 35.848710317460316,
+          "delta": -1.6364417989417992,
+          "ci95": [
+            -4.6313252314814815,
+            1.3057448743386224
+          ],
+          "excludes_zero": false,
+          "per_build": {
+            "run1": {
+              "lateon": 35.27579365079365,
+              "courier": 35.848710317460316,
+              "delta": -0.5729166666666666,
+              "ci95": [
+                -4.1103298611111105,
+                2.9470610119047613
+              ],
+              "excludes_zero": false
+            },
+            "run2": {
+              "lateon": 33.87152777777777,
+              "courier": 35.848710317460316,
+              "delta": -1.977182539682539,
+              "ci95": [
+                -5.29966765873016,
+                1.306842757936507
+              ],
+              "excludes_zero": false
+            },
+            "run3": {
+              "lateon": 33.489484126984124,
+              "courier": 35.848710317460316,
+              "delta": -2.3592261904761904,
+              "ci95": [
+                -5.510627480158731,
+                0.803635912698412
+              ],
+              "excludes_zero": false
+            }
+          },
+          "per_build_ci_low_range": [
+            -5.510627480158731,
+            -4.1103298611111105
+          ],
+          "per_build_ci_high_range": [
+            0.803635912698412,
+            2.9470610119047613
+          ],
+          "per_build_verdicts_agree": true
+        },
+        {
+          "nbits": 1,
+          "metric": "ndcg_at10",
+          "lateon": 40.758595407943304,
+          "courier": 41.95996074631013,
+          "delta": -1.2013653383668186,
+          "ci95": [
+            -4.065801528317625,
+            1.5943881390878194
+          ],
+          "excludes_zero": false,
+          "per_build": {
+            "run1": {
+              "lateon": 41.52951461100259,
+              "courier": 41.95996074631013,
+              "delta": -0.43044613530753856,
+              "ci95": [
+                -3.755573764814535,
+                2.8478254114523227
+              ],
+              "excludes_zero": false
+            },
+            "run2": {
+              "lateon": 40.667927745796064,
+              "courier": 41.95996074631013,
+              "delta": -1.2920330005140643,
+              "ci95": [
+                -4.40593040884687,
+                1.7970776679557103
+              ],
+              "excludes_zero": false
+            },
+            "run3": {
+              "lateon": 40.07834386703128,
+              "courier": 41.95996074631013,
+              "delta": -1.8816168792788528,
+              "ci95": [
+                -4.890266324968396,
+                1.0782244021105665
+              ],
+              "excludes_zero": false
+            }
+          },
+          "per_build_ci_low_range": [
+            -4.890266324968396,
+            -3.755573764814535
+          ],
+          "per_build_ci_high_range": [
+            1.0782244021105665,
+            2.8478254114523227
+          ],
+          "per_build_verdicts_agree": true
+        },
+        {
+          "nbits": 2,
+          "metric": "mrr_at10",
+          "lateon": 35.544080687830686,
+          "courier": 35.848710317460316,
+          "delta": -0.3046296296296297,
+          "ci95": [
+            -3.18760582010582,
+            2.6022420634920636
+          ],
+          "excludes_zero": false,
+          "per_build": {
+            "run1": {
+              "lateon": 35.206944444444446,
+              "courier": 35.848710317460316,
+              "delta": -0.641765873015873,
+              "ci95": [
+                -3.903134920634921,
+                2.533048115079364
+              ],
+              "excludes_zero": false
+            },
+            "run2": {
+              "lateon": 36.13948412698413,
+              "courier": 35.848710317460316,
+              "delta": 0.2907738095238094,
+              "ci95": [
+                -2.7147941468253967,
+                3.3039062499999994
+              ],
+              "excludes_zero": false
+            },
+            "run3": {
+              "lateon": 35.28581349206349,
+              "courier": 35.848710317460316,
+              "delta": -0.5628968253968254,
+              "ci95": [
+                -3.6496378968253964,
+                2.512591765873015
+              ],
+              "excludes_zero": false
+            }
+          },
+          "per_build_ci_low_range": [
+            -3.903134920634921,
+            -2.7147941468253967
+          ],
+          "per_build_ci_high_range": [
+            2.512591765873015,
+            3.3039062499999994
+          ],
+          "per_build_verdicts_agree": true
+        },
+        {
+          "nbits": 2,
+          "metric": "ndcg_at10",
+          "lateon": 42.52191358946871,
+          "courier": 41.95996074631013,
+          "delta": 0.5619528431585845,
+          "ci95": [
+            -2.220787680576812,
+            3.341189283942461
+          ],
+          "excludes_zero": false,
+          "per_build": {
+            "run1": {
+              "lateon": 42.26421007203941,
+              "courier": 41.95996074631013,
+              "delta": 0.3042493257292805,
+              "ci95": [
+                -2.7293393180890693,
+                3.30572976072014
+              ],
+              "excludes_zero": false
+            },
+            "run2": {
+              "lateon": 43.10203811409766,
+              "courier": 41.95996074631013,
+              "delta": 1.1420773677875347,
+              "ci95": [
+                -1.6984455488620382,
+                4.033002302738853
+              ],
+              "excludes_zero": false
+            },
+            "run3": {
+              "lateon": 42.19949258226907,
+              "courier": 41.95996074631013,
+              "delta": 0.239531835958939,
+              "ci95": [
+                -2.699146826318288,
+                3.2079122241355362
+              ],
+              "excludes_zero": false
+            }
+          },
+          "per_build_ci_low_range": [
+            -2.7293393180890693,
+            -1.6984455488620382
+          ],
+          "per_build_ci_high_range": [
+            3.2079122241355362,
+            4.033002302738853
+          ],
+          "per_build_verdicts_agree": true
+        }
+      ],
+      "vs_three_seed_mean_courier": [
+        {
+          "nbits": 1,
+          "metric": "mrr_at10",
+          "lateon": 34.21226851851852,
+          "courier": 35.44014550264551,
+          "delta": -1.227876984126984,
+          "ci95": [
+            -4.24535796957672,
+            1.7061970899470893
+          ],
+          "excludes_zero": false,
+          "per_build": {
+            "run1": {
+              "lateon": 35.27579365079365,
+              "courier": 35.44014550264551,
+              "delta": -0.16435185185185164,
+              "ci95": [
+                -3.6479753637566135,
+                3.336121858465608
+              ],
+              "excludes_zero": false
+            },
+            "run2": {
+              "lateon": 33.87152777777777,
+              "courier": 35.44014550264551,
+              "delta": -1.5686177248677249,
+              "ci95": [
+                -4.86222552910053,
+                1.6730547288359785
+              ],
+              "excludes_zero": false
+            },
+            "run3": {
+              "lateon": 33.489484126984124,
+              "courier": 35.44014550264551,
+              "delta": -1.9506613756613758,
+              "ci95": [
+                -5.082536375661375,
+                1.150822585978836
+              ],
+              "excludes_zero": false
+            }
+          },
+          "per_build_ci_low_range": [
+            -5.082536375661375,
+            -3.6479753637566135
+          ],
+          "per_build_ci_high_range": [
+            1.150822585978836,
+            3.336121858465608
+          ],
+          "per_build_verdicts_agree": true
+        },
+        {
+          "nbits": 1,
+          "metric": "ndcg_at10",
+          "lateon": 40.758595407943304,
+          "courier": 41.4901014670604,
+          "delta": -0.7315060591170877,
+          "ci95": [
+            -3.5227280917170765,
+            2.0267763284935665
+          ],
+          "excludes_zero": false,
+          "per_build": {
+            "run1": {
+              "lateon": 41.52951461100259,
+              "courier": 41.4901014670604,
+              "delta": 0.039413143942192475,
+              "ci95": [
+                -3.174111719989655,
+                3.251248458697309
+              ],
+              "excludes_zero": false
+            },
+            "run2": {
+              "lateon": 40.667927745796064,
+              "courier": 41.4901014670604,
+              "delta": -0.8221737212643333,
+              "ci95": [
+                -3.908064244944519,
+                2.202776127422494
+              ],
+              "excludes_zero": false
+            },
+            "run3": {
+              "lateon": 40.07834386703128,
+              "courier": 41.4901014670604,
+              "delta": -1.4117576000291217,
+              "ci95": [
+                -4.424208200526009,
+                1.546852887789204
+              ],
+              "excludes_zero": false
+            }
+          },
+          "per_build_ci_low_range": [
+            -4.424208200526009,
+            -3.174111719989655
+          ],
+          "per_build_ci_high_range": [
+            1.546852887789204,
+            3.251248458697309
+          ],
+          "per_build_verdicts_agree": true
+        },
+        {
+          "nbits": 2,
+          "metric": "mrr_at10",
+          "lateon": 35.544080687830686,
+          "courier": 35.44014550264551,
+          "delta": 0.10393518518518541,
+          "ci95": [
+            -2.776407903439153,
+            2.961320271164021
+          ],
+          "excludes_zero": false,
+          "per_build": {
+            "run1": {
+              "lateon": 35.206944444444446,
+              "courier": 35.44014550264551,
+              "delta": -0.23320105820105816,
+              "ci95": [
+                -3.437929894179894,
+                2.8761739417989407
+              ],
+              "excludes_zero": false
+            },
+            "run2": {
+              "lateon": 36.13948412698413,
+              "courier": 35.44014550264551,
+              "delta": 0.6993386243386246,
+              "ci95": [
+                -2.2666385582010586,
+                3.659260085978834
+              ],
+              "excludes_zero": false
+            },
+            "run3": {
+              "lateon": 35.28581349206349,
+              "courier": 35.44014550264551,
+              "delta": -0.1543320105820104,
+              "ci95": [
+                -3.203620205026455,
+                2.9466980820105806
+              ],
+              "excludes_zero": false
+            }
+          },
+          "per_build_ci_low_range": [
+            -3.437929894179894,
+            -2.2666385582010586
+          ],
+          "per_build_ci_high_range": [
+            2.8761739417989407,
+            3.659260085978834
+          ],
+          "per_build_verdicts_agree": true
+        },
+        {
+          "nbits": 2,
+          "metric": "ndcg_at10",
+          "lateon": 42.52191358946871,
+          "courier": 41.4901014670604,
+          "delta": 1.0318121224083157,
+          "ci95": [
+            -1.6797462184626286,
+            3.7320686819499365
+          ],
+          "excludes_zero": false,
+          "per_build": {
+            "run1": {
+              "lateon": 42.26421007203941,
+              "courier": 41.4901014670604,
+              "delta": 0.7741086049790113,
+              "ci95": [
+                -2.209966174933886,
+                3.6482896614160207
+              ],
+              "excludes_zero": false
+            },
+            "run2": {
+              "lateon": 43.10203811409766,
+              "courier": 41.4901014670604,
+              "delta": 1.6119366470372658,
+              "ci95": [
+                -1.2220259078615199,
+                4.376140385732113
+              ],
+              "excludes_zero": false
+            },
+            "run3": {
+              "lateon": 42.19949258226907,
+              "courier": 41.4901014670604,
+              "delta": 0.7093911152086696,
+              "ci95": [
+                -2.211156238135916,
+                3.626331175011676
+              ],
+              "excludes_zero": false
+            }
+          },
+          "per_build_ci_low_range": [
+            -2.211156238135916,
+            -1.2220259078615199
+          ],
+          "per_build_ci_high_range": [
+            3.626331175011676,
+            4.376140385732113
+          ],
+          "per_build_verdicts_agree": true
+        }
+      ]
+    }
+  },
+  "missing": []
+}

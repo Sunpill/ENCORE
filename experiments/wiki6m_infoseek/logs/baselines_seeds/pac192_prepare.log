@@ -1,0 +1,4 @@
+fitting PCA on 6084491 x 768
+variance kept by 192 components: 0.9008 (48s)
+projected in 72s; writing fvecs
+DONE in 78s

@@ -1,0 +1,695 @@
+{
+  "dataset": "nq",
+  "N": 2681468,
+  "full_N": 2681468,
+  "gate": false,
+  "snapshot": "/encore/base/hf_cache/hub/models--lightonai--DenseOn/snapshots/cb9947ebccb33862d24e3c7ca2edb25e51acd887",
+  "checkpoint_sha256": "09485a8757d3e031d7ab9c9c0e77d2f958339b58ce510feafbe5b6d22164d7f2",
+  "source_manifest_sha256": "a4a6f09626b6621c31d9d6a2c1888ff624ad834ce357ffd215fb5f369861eaeb",
+  "source_corpus": "/encore/base/encbench/data/nq/docs_ordered.jsonl",
+  "source_corpus_sha256": "f2323f136a13e5289e96e184035c1a93e6d60e718c0cde21ffca291b1c2bf14b",
+  "output_dtype": "float32",
+  "model_dtype": "torch.float32",
+  "autocast": false,
+  "tf32": false,
+  "max_seq_length": 512,
+  "pooling": "CLS",
+  "normalize_embeddings": true,
+  "batch_size": 64,
+  "prompts": {
+    "query": "query: ",
+    "document": "document: "
+  },
+  "checkpoint_all_tensors_equal": true,
+  "versions": {
+    "torch": "2.11.0+cu126",
+    "transformers": "5.3.0",
+    "sentence-transformers": "5.3.0"
+  },
+  "script_sha256": "fcd9e54303d209053d66b2de9de271bdf7eddddf52c91a140460491396c6c419",
+  "started": 1789486368.4214194,
+  "chunks": [
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000000.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "4a0d478f6b67482610a0e50aff0487ee38b0a772497696975f63e50d7c589df4"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000001.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3aba87f1b695d33982684fc10019617f92ca6b1ec808423938c240fd5c5f02e0"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000002.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "0526bc2fcd511bb9b976919a704d622e2d5843133c5e9c509bb40cf6bde027e2"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000003.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "823633139ce2bedc2b042ecd177f2b43b4d5c744aa1e9294f5e829d5414d3f5b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000004.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a5ef5a7ba185ddf53056e8b985e72491b760a07fe54e62e33f3209c86dc8cac2"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000005.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e4cb1db488dee395842085d8c64ffd5028576a5597202b44b5b11acbcb8739f9"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000006.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "8fcd3e3966a6fa1fb108f7ca2f47863c75408533f8d4cae561ade526a185b863"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000007.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a0a3b14abef389ef140a686e9d217ab835785cda0656e8463a5e8cfbd3611953"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000008.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "6949740cf2fa7daa0093b039f23478d58747227898f16401c8af817a9286cd3e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000009.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "9d51302fbe5152da8b80708c595ffd39ef5e5e732cad7abdebc4044c3fc4ff3e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000010.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7323edc30c902ac40e11dc54956a02ae8cc2f896a5eeb7205d9e37e76bbe1bd5"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000011.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "f76e99af4055a96c0651b2e9bf6590a701b969239e533ff5288434136a9c3af5"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000012.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "0e2eab81d3d10323a3b1704e27e3584959683d2c75961fbc2a472022b4ce662b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000013.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "fff1d36968abba9273703bae6c3b7e4128fe6a0034a8c07f52159cd290e7ee4c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000014.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "11ecd7fd63272ce4ae1c6112c711a48f529ff2b1ce6b7110f20c0ed3972ff4aa"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000015.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "1c11fb3d1320ed674503428f802cdb1ac25a5ae723df009c033af1b4992b7f8e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000016.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "cf2ffffe62c770ddfa6c1ae532711d80600487d3c8b662c4976a87ac7fe0e1e8"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000017.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "356dce5958aecb92f11c36d919921729bb94e8f4c8fc5bfed6d5d83c5c4e0e24"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000018.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e8b316359bfb47466ac42b9e39c858e47b256143f3c7944c6c0850705c4f5484"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000019.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "0f1e4f97b1280c594f4a7bf37a329e1139ca21878a36cdfc184ad9185ccbd3e6"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000020.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a0fd45492f7ff9ca38e949a881b5ac5dfe8634e8048681599649038f44176351"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000021.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "bbf2b229ade82cc45d0326a08c239919821a19b53ec90266afba13501935be45"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000022.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "9d17853655ce409d3a9247acec1624953951cffce0304620a8be64f3b0bc04a4"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000023.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "87279fcd0f780f8ff4d84d3c439e0046d5e73e54aecdf6aaa668d38acb13d4b0"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000024.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "12c6c840e0f626db92c7c5d400ca2b3c4a038128dd4f52a7c3da250ac74d7db6"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000025.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "2898e3d9d49dd9d293996e0c5365528129bf77f83c047e81e035d94789b1a3e1"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000026.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "39348d4002d08f1ddb75271bca66ac72d217196bb18441f50bc44dae02d654f1"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000027.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "2aa5e76982e4afae921bfa2e2f2c7d0b0fec380c0441d65b4da84458c40f5a3b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000028.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "009c62fa1bceb887cea9d7b7b990bf598b31129b4174fec47ef195e106505119"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000029.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b30d60f3fa5c6764d195984aa357e959b49d14ef02baab2f032bacca8e2a5ddb"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000030.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "588411e097f3a2156fc0e8ec4278dd2aeb75d79a73e58e2aa51bb1801cbe2c5d"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000031.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "af8f375d32780b43ebd3bc173180fa97c89637832a10bfe26a442e7d025c3356"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000032.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "8a71382047557a14e43b8a3495e9815d2e4d59b8b78017e1e147399f92e6065d"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000033.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "99339088960ad30b7e5fa30f5bd42cf11c926f7019bbf4fc2d00546263c152ef"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000034.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "acf80aa1f48f09d0ef18392814592c0bb09a1604dbc545256e416cb46cd8e844"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000035.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "6b761f7d886deb51939d2d8d3516ab0de60d2be2ba3fde71b34c6bdf9913e737"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000036.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "21a8a71cdb82c6bdd105b3bb982ef8523f4fa9255fd1a10b8c75420795bd9b88"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000037.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "d36298c0b1a30af9be15bc1e4d61af5978669414ec4d178847851239476b5c33"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000038.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "94e02be11ab1b9b68e056430fb0e8de7b2bd4ab59f0b97aea6661eba85160596"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000039.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "62837262c3df38d632045eb87080875cad60d0af7280c64612530417a6e3f6c4"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000040.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "04f8fae075fa458d49d3acd7c3eb0b57ef8a1a4ecb7ba9b55ed0b2559da83c94"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000041.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "2af2b07c35dcbd3fa444c131800c713e265ba522adadfb213908f5cfeb7a82d0"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000042.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "72918f78a1382e39e2188fef0b1502261c4b0e4aa911f00790117c9a0ae706a9"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000043.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "90d447e594f6b68aea4510900426bf0410f04426d3077238f418633dfbfbb84c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000044.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "bef31764742a0b78aa04fce4b5052385401cf7108b73451c2d8dc09223fb6b59"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000045.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "5cdd1584b1f0b316d5215210cc51443086e767060a4af40347a295fe94d1650a"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000046.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "ae9d9d066ff90474a14ec3258cd6e2f2d3a9f59aee5b968c2986fb6941da5e06"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000047.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "49b2b7236b89537abf2ca07c633db9e2e643fad24a58de28c932bfa438b804b8"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000048.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "2a0c6eaef6677f6842cf34c2f38f2c7439b2385d832c3078e55edc447511b82c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000049.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "ea4c71f47e503a4d587a55d16066de43114369d206236b04ecadd4a1b802721f"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000050.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "f32ccfb647c3ccde552c3ff7818f801a47efe88263e90ebef3351323276a89c1"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000051.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "5e6789b785468f6a83da65fbb1845136f22b01d8e58e43460ae4e26f58feadd8"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000052.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "2933870f5366222ec1fd6ee22a08c6034a90384ce061ad361623c0b629458071"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000053.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "cc031507074d1741549f03aaabc24b9f26391c7dc65b87eab30c5b7566a38337"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000054.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "ab2cb0d8bee7ffdc72e77a7f0548159df83bb7c7b6e9d6e064d8d31e7292dba6"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000055.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b02d8aed2221f82ac71f3ec61b1e8d887622e2283365cf2052cf31a459aa7af3"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000056.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b1957f462bec2c3cbf1bbb6b5589c8cb8c556e3354e07b7471b222a40b3c1f8b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000057.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "c253d13f46a747ce8fd9a3ef9fadc0c67301f7d55c7c59a07c055bd292bf4197"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000058.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a5a3399d42e0c7c7c5038f4098365c2354e312df836abc07944117a0e75db3b2"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000059.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a80d0be9f45a53249d4c084a354b7d941053cd4f0aa8fa87056b865e425b1f8a"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000060.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b896080875198a31e308525d208073438a74925ee54e2d2b4d62f33713675355"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000061.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "156b7c29a35e634c2e23afd39952e878b8ff4ba0fd7d46fc90ba703d934e66af"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000062.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "069d01a865ed30e9f5ddda627f3894047d176339d8c3e50223903eebe551420c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000063.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "d7917b430caeb46b88032ee606ae31ff2345a63a2ca3f9f8299375ea010a619b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000064.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "79ed957a3fb141d475b8beb417afb56876932be0a69ae78586caaa841f895667"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000065.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "220a5c30cb9cff0c5251fbfb1477829119f1c16613c4d2ab7ae40ab80004fb91"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000066.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "4917db2acdf6226d70e4b4796e0219fe52e3c60e7600275181b2b9844637e647"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000067.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "85fdd8cbe74bb8496b4ac1585858abc89b87fdc4427c329a6943535a7ba00803"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000068.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "6ca2e46fba3df1ac66cacdd1bcb4c27db6a4be9419c342620e6ffa0e14c8cf5e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000069.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "4cb4b9e941556347d9fa4dda7ab72231248d32fde76c6913168f067d6cd4ee65"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000070.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "2f4928cdd17e3895a127c47ddddc011214baf25ec070a84af1bbbdeca3cfbd13"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000071.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "85eff3c00d789095fb658f7f50f35ed1fe95dda44975b67a6797596406174a3b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000072.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3189c14fcf42b1d878114ddd48c23041b2fe46a38b4f8eb39bc8de652b1310f8"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000073.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "9f825d6cf30af3562c96da48d4388613fb13ee43da15a3c1d76886d05972a1e5"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000074.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "741356a931d47e3c7a54bacfa6287037f32808191b58bb6c31f68fbcd13bc366"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000075.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "31925b33499c23581671fb646fe6d2fd0005446cb3acfc4f3355dfdf68740b89"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000076.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "6de7eadf4a0d24f65e41e7126599dc66b62421ed3390b602a166632a6f42e68f"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000077.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "fb088c6d978c7108cb7f7f9396eb424c570495b1c2a1619b9a8f46a6ea11bc97"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000078.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "4e48736fb77a3b2806e9cac5136ff4d013ddc127a6ad7bd0fc526b2a86f4429e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000079.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "41635df29b0678d4e451c35dad06d5d3ebcbb3f8e693e433df78c3aab841b1b2"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000080.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "5db6088ac5db2560befb624fb5cdfa635f4b689fc4218091a26761008a798383"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000081.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "90dbd510516e8f8a1dbf731bc8aab01fae70de7190ca2187ea977cc7e808e798"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000082.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e0b1c0374f7e7722598eadfdc43ae2b105e2404dac4032356f093cd1c5889650"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000083.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "66793b5a9447de61239917ae03b6ad74e79b7c2c5d07bafd7aa3496618ed4e04"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000084.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "1fee422033b027be8b9cc5662de0826e11eb404ceaa59854980e7ab3a4ade57e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000085.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "fc7edf06d1ef074e84bb01a046be456384e748291429c3da927ac0a08934189b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000086.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "2240d2893818e624f6052d9114cdcc05e4cc43cfeab24857c9a937bc96da445f"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000087.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "293a6a2b055f6e495da476c5ed1589ab9be5288f83ac34d27697e72f8726af0e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000088.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "cb4ddc180c7355f7c1b86e04b7db42028ee059cf31d76982fe537eb20fd9954c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000089.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e185c024c0e7485933b4268bc6cb4b49af9da22279049294772208969f178c67"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000090.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "4466c374f1fb1db7801790001f139f84ee28ade51c2343b4abb0ef332baa815b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000091.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3856ca8352a02c0b022ed99e05aeea259518abcbb597116c3367d53c926080b8"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000092.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "1adac88b31ab57a487a9e4b26c44e3f0e6463c41b8a7a2214a98dede81c2f2c2"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000093.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3459dca7c2a5339a931c0323e2f64a1433087dc1eb7a11bffe9e2be1834a1ec0"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000094.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "9c56e99b737142ba94ee1d6725be778efd16b2d397e117c6deebefb344d556c5"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000095.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "18ddd27b2023a2c0e1d4a86c97e86e9044ab2451b5bfbe932466a9d42a9ae346"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000096.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7d25fe19e941838fc764a73709c8c3d30ef16642dfa8e1a32ddfc1c50de9df1e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000097.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "44a52a10191c8b469461a4ab6024f208ef00a12c737b80bec831a7376b870a9f"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000098.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7e206573e6036e60f8bd2441f080b24fc945cc2101b635376d447e01fb309fab"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000099.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3d4a3445865e605d49e570953d41009e9418d96447c09865594bfbc1e6c04902"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000100.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "12f1a17635979e6e14b64421416430f6903b690f2dd88ac2d8f99749bb3e4663"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000101.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "229bfb36621e38f6239721f228468822c2d07fed87ea825c1946972e9c5e7fba"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000102.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "0c64b17a33de6ac0bd8e518e1a088837a125eabd2ef6bcad880d84a5954e14c8"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000103.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "256601527a2d502d578e2e29820a2ad4c8bde71cff7fcfcbea1605e3af9122d8"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000104.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a38d5fc7319f5a8182a90e9e917b554bbda72f8bccbae7c13d2aa565207c7576"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000105.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "ad664c41fafbeb07a95fa008221a08a01a8361177d57568e7bb269b912c5c68a"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000106.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "ea151e51dfbe99402ac87a20f18a2eb3305406614c2106d85be83f6df0797f45"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/nq/emb_000107.npy",
+      "rows": 6468,
+      "bytes": 19869824,
+      "sha256": "a167ab8e2e9316536b3c4657d80bfcb8ae0d8d7ded6d4751aedbd1eb46806407"
+    }
+  ],
+  "queries_sha256": "f1c04ada906c1b7de3f027c9f3e4a5265965d15b4d6134979a558a5228b18060",
+  "query_max_abs_difference_from_old": 2.2351741790771484e-06,
+  "precision_control": {
+    "mean_cosine_with_old": 1.0,
+    "min_cosine_with_old": 0.9999998211860657,
+    "max_fp16_rounding_error": 0.00012171268463134766,
+    "components_changed_by_fp16": 19197670,
+    "sample_docs": 25000
+  },
+  "finished": 1789495953.9947212,
+  "encoded_rows": 2681468,
+  "input_bytes_sha256": "f2323f136a13e5289e96e184035c1a93e6d60e718c0cde21ffca291b1c2bf14b",
+  "gpu_peak_allocated_bytes": 1868510208,
+  "status": "PASS"
+}

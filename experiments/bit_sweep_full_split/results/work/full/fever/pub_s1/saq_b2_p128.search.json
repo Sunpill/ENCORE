@@ -1,0 +1,136 @@
+{
+  "status": "complete",
+  "N": 5416568,
+  "NQ": 6666,
+  "p": 128,
+  "chunk_size": 400,
+  "chunks": [
+    {
+      "begin": 0,
+      "end": 400,
+      "pool": 63054124,
+      "retained": 102400,
+      "search_sha256": "aba119954a01feb5c4897538c34e03e7434b234cd39168e54363af148d22e74f"
+    },
+    {
+      "begin": 400,
+      "end": 800,
+      "pool": 63355268,
+      "retained": 102400,
+      "search_sha256": "d66d5933eec1a2926835ea0ef3dd4b24029a896e1b6d08fac2e285d361911455"
+    },
+    {
+      "begin": 800,
+      "end": 1200,
+      "pool": 62908842,
+      "retained": 102400,
+      "search_sha256": "a9e2ece6131d467b32ab1bff262693590dc4f03190c689424390fca9c5f98827"
+    },
+    {
+      "begin": 1200,
+      "end": 1600,
+      "pool": 63355432,
+      "retained": 102400,
+      "search_sha256": "c9f13fe925e1f7a320c61b246ee62ac3b48a3d56f92ef41bf32eb7f1067d1056"
+    },
+    {
+      "begin": 1600,
+      "end": 2000,
+      "pool": 62971649,
+      "retained": 102400,
+      "search_sha256": "103e1f8cb8c0ac75c4c01a859119d8608c4ba5c69e4b309de2fc9f0c36a41d6b"
+    },
+    {
+      "begin": 2000,
+      "end": 2400,
+      "pool": 63510363,
+      "retained": 102400,
+      "search_sha256": "ee6fab9ce5b6b98ac458d368e5b138884736ead959f8e50644230959a6ed6e4b"
+    },
+    {
+      "begin": 2400,
+      "end": 2800,
+      "pool": 63146816,
+      "retained": 102400,
+      "search_sha256": "8c02067ddc708300efffb79bdaf3cf20f3e8b08f0c6425598184f8872b483c94"
+    },
+    {
+      "begin": 2800,
+      "end": 3200,
+      "pool": 63324511,
+      "retained": 102400,
+      "search_sha256": "f9896dd1627bb251d60628964d0fb20c98b267800237399f665f867f719a8cef"
+    },
+    {
+      "begin": 3200,
+      "end": 3600,
+      "pool": 62939762,
+      "retained": 102400,
+      "search_sha256": "2b127d670ecde570115ceffd869b575febeeb9766694e0a262fa7e3e3cd7853e"
+    },
+    {
+      "begin": 3600,
+      "end": 4000,
+      "pool": 62863783,
+      "retained": 102400,
+      "search_sha256": "d24d86312a6d450e169c0246cdc40acf86050effe6bf6dab230ed5e16a8a0933"
+    },
+    {
+      "begin": 4000,
+      "end": 4400,
+      "pool": 62981672,
+      "retained": 102400,
+      "search_sha256": "415e91364e1c8feb9c54e720550b78023fcb41dc4fcf7a69d94258594578ae26"
+    },
+    {
+      "begin": 4400,
+      "end": 4800,
+      "pool": 63073316,
+      "retained": 102400,
+      "search_sha256": "40652fd7e0b72e13f434a861341951c2a3a0599889e16a803d7c9718169d9695"
+    },
+    {
+      "begin": 4800,
+      "end": 5200,
+      "pool": 63152923,
+      "retained": 102400,
+      "search_sha256": "b0673740d50567c4645cb7d5db729b03b182898903c409c20e41dbaf83f8ac3c"
+    },
+    {
+      "begin": 5200,
+      "end": 5600,
+      "pool": 63035865,
+      "retained": 102400,
+      "search_sha256": "c3b3152b3241c46d0ebe0bc1d77a4cff005a925f1ea1a3ab86c6e48dbede2e13"
+    },
+    {
+      "begin": 5600,
+      "end": 6000,
+      "pool": 63122654,
+      "retained": 102400,
+      "search_sha256": "365a9c25161d8c29a1d92566565f7bea373b1be554ed0fa6b6c960616b59ae0b"
+    },
+    {
+      "begin": 6000,
+      "end": 6400,
+      "pool": 63057303,
+      "retained": 102400,
+      "search_sha256": "0a01c42c02309a6c39304d125b96d94858a1b52e69a643094d406d7e6557d9ab"
+    },
+    {
+      "begin": 6400,
+      "end": 6666,
+      "pool": 41863987,
+      "retained": 68096,
+      "search_sha256": "03ee21fc98abd881892739fa5ed1a1bc8786f93667b02590e1856d98fe405490"
+    }
+  ],
+  "candidate_rows": 1706496,
+  "binary": "/encore/runs/eval_0916/quality_source_1789487068/search",
+  "binary_sha256": "ff4316475194d4f56687840d88d8191631230a99a0c978b13157a9fba6616f9b",
+  "codec_prefix": "/encore/runs/bits_full_1029/work/full/fever/pub_s1/codec_b2",
+  "candidates_sha256": "f9a13f7b8890e0a8e9fdc5fcfced31bd3ee5b00fb6116bc20655173307b98d78",
+  "scope": "unmodified campaign search binary, run per 400-query chunk",
+  "started": 1793228410.886583,
+  "finished": 1793228492.6990938
+}

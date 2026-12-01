@@ -1,0 +1,14 @@
+tiptoe_s1 own {"ndcg_at10": 17.324732067588084, "mrr_at10": 24.48839285714285} crec 24.225
+tiptoe_s2 own {"ndcg_at10": 16.312560738245324, "mrr_at10": 25.105555555555547} crec 20.791666666666675
+tiptoe_s3 own {"ndcg_at10": 16.33267698670467, "mrr_at10": 25.004960317460316} crec 22.383333333333336
+texts 11517 in 14s
+device cuda:0 NVIDIA L40S
+Loading weights:   0%|          | 0/44 [00:00<?, ?it/s]Loading weights: 100%|██████████| 44/44 [00:00<00:00, 11035.66it/s]
+ce params 16797440 sentence_transformers 5.7.0
+tiptoe_s1 ce17m {"ndcg_at10": 20.936888732958167, "mrr_at10": 29.569246031746026}
+tiptoe_s2 ce17m {"ndcg_at10": 19.813449788695888, "mrr_at10": 31.08670634920635}
+tiptoe_s3 ce17m {"ndcg_at10": 18.21980866065308, "mrr_at10": 27.918650793650787}
+WROTE /encore/runs/seeds_pacimg_1103/climate-fever/quality/ARMS.json
+tiptoe_s1    own 24.49/17.32  crec 24.23  +CE 29.57/20.94
+tiptoe_s2    own 25.11/16.31  crec 20.79  +CE 31.09/19.81
+tiptoe_s3    own 25.00/16.33  crec 22.38  +CE 27.92/18.22

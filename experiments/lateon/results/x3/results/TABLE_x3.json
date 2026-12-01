@@ -1,0 +1,1041 @@
+{
+  "corpora": {
+    "nq": {
+      "queries": 400,
+      "cells": {
+        "b1": {
+          "runs": [
+            {
+              "run": 1,
+              "seed": 42,
+              "ndcg10": 60.46085227791062,
+              "mrr10": 55.38789682539683,
+              "tokens": 266464562,
+              "documents": 2681468,
+              "index_bytes": 14457558224,
+              "index_gib": 13.464650347828865,
+              "payload_gib": 4.963289238512516,
+              "tokens_equal_published": true,
+              "ndcg_minus_published": 0.8622465581728855,
+              "mrr_minus_published": 1.0150793650793855,
+              "outside_band": false
+            },
+            {
+              "run": 2,
+              "seed": 43,
+              "ndcg10": 59.73688327722706,
+              "mrr10": 54.79275793650794,
+              "tokens": 266464562,
+              "documents": 2681468,
+              "index_bytes": 14457685146,
+              "index_gib": 13.46476855315268,
+              "payload_gib": 4.963289238512516,
+              "tokens_equal_published": true,
+              "ndcg_minus_published": 0.13827755748933024,
+              "mrr_minus_published": 0.41994047619049457,
+              "outside_band": false
+            },
+            {
+              "run": 3,
+              "seed": 44,
+              "ndcg10": 60.06731825693633,
+              "mrr10": 54.630456349206355,
+              "tokens": 266464562,
+              "documents": 2681468,
+              "index_bytes": 14457597428,
+              "index_gib": 13.46468685939908,
+              "payload_gib": 4.963289238512516,
+              "tokens_equal_published": true,
+              "ndcg_minus_published": 0.4687125371986012,
+              "mrr_minus_published": 0.2576388888889114,
+              "outside_band": false
+            }
+          ],
+          "ndcg10": {
+            "mean": 60.08835127069134,
+            "min": 59.73688327722706,
+            "max": 60.46085227791062,
+            "spread": 0.7239690006835602,
+            "sd": 0.36244250473475353,
+            "published": 59.598605719737726
+          },
+          "mrr10": {
+            "mean": 54.937037037037044,
+            "min": 54.630456349206355,
+            "max": 55.38789682539683,
+            "spread": 0.7574404761904745,
+            "sd": 0.3987999033099534,
+            "published": 54.37281746031745
+          },
+          "index_bytes": {
+            "mean": 14457613599.333334,
+            "min": 14457558224,
+            "max": 14457685146,
+            "published": 14457662298
+          },
+          "index_gib": {
+            "mean": 13.464701920126876,
+            "min": 13.464650347828865,
+            "max": 13.46476855315268,
+            "published": 13.464747274294496
+          },
+          "payload_gib": 4.963289238512516,
+          "tokens": 266464562,
+          "tokens_published": 266464562,
+          "token_gate": true,
+          "any_run_outside_band": false,
+          "queries_whose_ndcg_differs_between_runs": 216
+        },
+        "b2": {
+          "runs": [
+            {
+              "run": 1,
+              "seed": 42,
+              "ndcg10": 62.3404257555392,
+              "mrr10": 57.05357142857142,
+              "tokens": 266464562,
+              "documents": 2681468,
+              "index_bytes": 22984392087,
+              "index_gib": 21.40588321443647,
+              "payload_gib": 8.933920629322529,
+              "tokens_equal_published": true,
+              "ndcg_minus_published": 0.6109982268276193,
+              "mrr_minus_published": 0.11150793650792634,
+              "outside_band": false
+            },
+            {
+              "run": 2,
+              "seed": 43,
+              "ndcg10": 61.84760291519922,
+              "mrr10": 57.320138888888884,
+              "tokens": 266464562,
+              "documents": 2681468,
+              "index_bytes": 22984554552,
+              "index_gib": 21.406034521758556,
+              "payload_gib": 8.933920629322529,
+              "tokens_equal_published": true,
+              "ndcg_minus_published": 0.11817538648764003,
+              "mrr_minus_published": 0.3780753968253836,
+              "outside_band": false
+            },
+            {
+              "run": 3,
+              "seed": 44,
+              "ndcg10": 61.85811491316765,
+              "mrr10": 56.936210317460315,
+              "tokens": 266464562,
+              "documents": 2681468,
+              "index_bytes": 22984309030,
+              "index_gib": 21.40580586157739,
+              "payload_gib": 8.933920629322529,
+              "tokens_equal_published": true,
+              "ndcg_minus_published": 0.12868738445607208,
+              "mrr_minus_published": -0.005853174603187572,
+              "outside_band": false
+            }
+          ],
+          "ndcg10": {
+            "mean": 62.01538119463535,
+            "min": 61.84760291519922,
+            "max": 62.3404257555392,
+            "spread": 0.4928228403399828,
+            "sd": 0.28154591180694205,
+            "published": 61.729427528711575
+          },
+          "mrr10": {
+            "mean": 57.103306878306874,
+            "min": 56.936210317460315,
+            "max": 57.320138888888884,
+            "spread": 0.3839285714285694,
+            "sd": 0.19673712971903953,
+            "published": 56.9420634920635
+          },
+          "index_bytes": {
+            "mean": 22984418556.333332,
+            "min": 22984309030,
+            "max": 22984554552,
+            "published": 22984462663
+          },
+          "index_gib": {
+            "mean": 21.40590786592414,
+            "min": 21.40580586157739,
+            "max": 21.406034521758556,
+            "published": 21.405948943458498
+          },
+          "payload_gib": 8.933920629322529,
+          "tokens": 266464562,
+          "tokens_published": 266464562,
+          "token_gate": true,
+          "any_run_outside_band": false,
+          "queries_whose_ndcg_differs_between_runs": 170
+        }
+      }
+    },
+    "climate-fever": {
+      "queries": 400,
+      "cells": {
+        "b1": {
+          "runs": [
+            {
+              "run": 1,
+              "seed": 42,
+              "ndcg10": 31.245022737371436,
+              "mrr10": 41.84007936507936,
+              "tokens": 605272834,
+              "documents": 5416593,
+              "index_bytes": 32786810110,
+              "index_gib": 30.535096405074,
+              "payload_gib": 11.274085082113743,
+              "tokens_equal_published": true,
+              "ndcg_minus_published": -2.124765144629792,
+              "mrr_minus_published": -2.8455357142857016,
+              "outside_band": true
+            },
+            {
+              "run": 2,
+              "seed": 43,
+              "ndcg10": 31.331568039778805,
+              "mrr10": 41.90545634920635,
+              "tokens": 605272834,
+              "documents": 5416593,
+              "index_bytes": 32786539332,
+              "index_gib": 30.53484422340989,
+              "payload_gib": 11.274085082113743,
+              "tokens_equal_published": true,
+              "ndcg_minus_published": -2.038219842222422,
+              "mrr_minus_published": -2.780158730158716,
+              "outside_band": true
+            },
+            {
+              "run": 3,
+              "seed": 44,
+              "ndcg10": 31.603034617090664,
+              "mrr10": 43.25228174603174,
+              "tokens": 605272834,
+              "documents": 5416593,
+              "index_bytes": 32786432341,
+              "index_gib": 30.53474458027631,
+              "payload_gib": 11.274085082113743,
+              "tokens_equal_published": true,
+              "ndcg_minus_published": -1.7667532649105644,
+              "mrr_minus_published": -1.4333333333333254,
+              "outside_band": true
+            }
+          ],
+          "ndcg10": {
+            "mean": 31.393208464746966,
+            "min": 31.245022737371436,
+            "max": 31.603034617090664,
+            "spread": 0.35801187971922843,
+            "sd": 0.1867961000602412,
+            "published": 33.369787882001226
+          },
+          "mrr10": {
+            "mean": 42.33260582010582,
+            "min": 41.84007936507936,
+            "max": 43.25228174603174,
+            "spread": 1.4122023809523796,
+            "sd": 0.7971332348228654,
+            "published": 44.685615079365064
+          },
+          "index_bytes": {
+            "mean": 32786593927.666668,
+            "min": 32786432341,
+            "max": 32786810110,
+            "published": 32786169297
+          },
+          "index_gib": {
+            "mean": 30.534895069586735,
+            "min": 30.53474458027631,
+            "max": 30.535096405074,
+            "published": 30.534499601460993
+          },
+          "payload_gib": 11.274085082113743,
+          "tokens": 605272834,
+          "tokens_published": 605272834,
+          "token_gate": true,
+          "any_run_outside_band": true,
+          "queries_whose_ndcg_differs_between_runs": 241
+        },
+        "b2": {
+          "runs": [
+            {
+              "run": 1,
+              "seed": 42,
+              "ndcg10": 35.01205701051116,
+              "mrr10": 46.20575396825397,
+              "tokens": 605272834,
+              "documents": 5416593,
+              "index_bytes": 52155377450,
+              "index_gib": 48.57348040677607,
+              "payload_gib": 20.293353147804737,
+              "tokens_equal_published": true,
+              "ndcg_minus_published": 0.1471474604498868,
+              "mrr_minus_published": 0.030654761904774785,
+              "outside_band": false
+            },
+            {
+              "run": 2,
+              "seed": 43,
+              "ndcg10": 33.463148335565336,
+              "mrr10": 44.2219246031746,
+              "tokens": 605272834,
+              "documents": 5416593,
+              "index_bytes": 52155144938,
+              "index_gib": 48.5732638631016,
+              "payload_gib": 20.293353147804737,
+              "tokens_equal_published": true,
+              "ndcg_minus_published": -1.4017612144959335,
+              "mrr_minus_published": -1.9531746031745956,
+              "outside_band": false
+            },
+            {
+              "run": 3,
+              "seed": 44,
+              "ndcg10": 34.644168754387394,
+              "mrr10": 46.404761904761905,
+              "tokens": 605272834,
+              "documents": 5416593,
+              "index_bytes": 52155032913,
+              "index_gib": 48.57315953169018,
+              "payload_gib": 20.293353147804737,
+              "tokens_equal_published": true,
+              "ndcg_minus_published": -0.22074079567387384,
+              "mrr_minus_published": 0.22966269841270814,
+              "outside_band": false
+            }
+          ],
+          "ndcg10": {
+            "mean": 34.37312470015463,
+            "min": 33.463148335565336,
+            "max": 35.01205701051116,
+            "spread": 1.548908674945821,
+            "sd": 0.8092454388699422,
+            "published": 34.86490955006127
+          },
+          "mrr10": {
+            "mean": 45.61081349206349,
+            "min": 44.2219246031746,
+            "max": 46.404761904761905,
+            "spread": 2.1828373015873055,
+            "sd": 1.2069218280226577,
+            "published": 46.175099206349195
+          },
+          "index_bytes": {
+            "mean": 52155185100.333336,
+            "min": 52155032913,
+            "max": 52155377450,
+            "published": 52154178210
+          },
+          "index_gib": {
+            "mean": 48.57330126718929,
+            "min": 48.57315953169018,
+            "max": 48.57348040677607,
+            "published": 48.57236352749169
+          },
+          "payload_gib": 20.293353147804737,
+          "tokens": 605272834,
+          "tokens_published": 605272834,
+          "token_gate": true,
+          "any_run_outside_band": false,
+          "queries_whose_ndcg_differs_between_runs": 229
+        }
+      }
+    },
+    "fever": {
+      "queries": 400,
+      "cells": {
+        "b1": {
+          "runs": [
+            {
+              "run": 1,
+              "seed": 42,
+              "ndcg10": 90.82214631769077,
+              "mrr10": 91.8125,
+              "tokens": 605267105,
+              "documents": 5416568,
+              "index_bytes": 32786085271,
+              "index_gib": 30.53442134615034,
+              "payload_gib": 11.273978371173143,
+              "tokens_equal_published": true,
+              "ndcg_minus_published": -0.178662185795464,
+              "mrr_minus_published": 0.023511904761897018,
+              "outside_band": false
+            },
+            {
+              "run": 2,
+              "seed": 43,
+              "ndcg10": 90.65974650622258,
+              "mrr10": 91.80277777777778,
+              "tokens": 605267105,
+              "documents": 5416568,
+              "index_bytes": 32785938427,
+              "index_gib": 30.534284587018192,
+              "payload_gib": 11.273978371173143,
+              "tokens_equal_published": true,
+              "ndcg_minus_published": -0.3410619972636586,
+              "mrr_minus_published": 0.013789682539677717,
+              "outside_band": false
+            },
+            {
+              "run": 3,
+              "seed": 44,
+              "ndcg10": 90.6531113147517,
+              "mrr10": 91.30625,
+              "tokens": 605267105,
+              "documents": 5416568,
+              "index_bytes": 32786329551,
+              "index_gib": 30.534648849628866,
+              "payload_gib": 11.273978371173143,
+              "tokens_equal_published": true,
+              "ndcg_minus_published": -0.34769718873453037,
+              "mrr_minus_published": -0.48273809523808886,
+              "outside_band": false
+            }
+          ],
+          "ndcg10": {
+            "mean": 90.71166804622169,
+            "min": 90.6531113147517,
+            "max": 90.82214631769077,
+            "spread": 0.1690350029390686,
+            "sd": 0.09573449112812836,
+            "published": 91.00080850348623
+          },
+          "mrr10": {
+            "mean": 91.64050925925926,
+            "min": 91.30625,
+            "max": 91.8125,
+            "spread": 0.5062499999999943,
+            "sd": 0.28951782277028143,
+            "published": 91.7889880952381
+          },
+          "index_bytes": {
+            "mean": 32786117749.666668,
+            "min": 32785938427,
+            "max": 32786329551,
+            "published": 32785863267
+          },
+          "index_gib": {
+            "mean": 30.5344515942658,
+            "min": 30.534284587018192,
+            "max": 30.534648849628866,
+            "published": 30.534214588813484
+          },
+          "payload_gib": 11.273978371173143,
+          "tokens": 605267105,
+          "tokens_published": 605267105,
+          "token_gate": true,
+          "any_run_outside_band": false,
+          "queries_whose_ndcg_differs_between_runs": 80
+        },
+        "b2": {
+          "runs": [
+            {
+              "run": 1,
+              "seed": 42,
+              "ndcg10": 92.26218335901795,
+              "mrr10": 93.35059523809524,
+              "tokens": 605267105,
+              "documents": 5416568,
+              "index_bytes": 52154936656,
+              "index_gib": 48.573069885373116,
+              "payload_gib": 20.293161068111658,
+              "tokens_equal_published": true,
+              "ndcg_minus_published": -0.17626237268019151,
+              "mrr_minus_published": -0.2652777777777837,
+              "outside_band": false
+            },
+            {
+              "run": 2,
+              "seed": 43,
+              "ndcg10": 92.22042959470915,
+              "mrr10": 93.49642857142857,
+              "tokens": 605267105,
+              "documents": 5416568,
+              "index_bytes": 52154510297,
+              "index_gib": 48.572672807611525,
+              "payload_gib": 20.293161068111658,
+              "tokens_equal_published": true,
+              "ndcg_minus_published": -0.21801613698900768,
+              "mrr_minus_published": -0.1194444444444498,
+              "outside_band": false
+            },
+            {
+              "run": 3,
+              "seed": 44,
+              "ndcg10": 92.12287547814927,
+              "mrr10": 93.22569444444443,
+              "tokens": 605267105,
+              "documents": 5416568,
+              "index_bytes": 52154209765,
+              "index_gib": 48.57239291537553,
+              "payload_gib": 20.293161068111658,
+              "tokens_equal_published": true,
+              "ndcg_minus_published": -0.31557025354888024,
+              "mrr_minus_published": -0.3901785714285899,
+              "outside_band": false
+            }
+          ],
+          "ndcg10": {
+            "mean": 92.20182947729211,
+            "min": 92.12287547814927,
+            "max": 92.26218335901795,
+            "spread": 0.13930788086868517,
+            "sd": 0.0714922701694122,
+            "published": 92.43844573169815
+          },
+          "mrr10": {
+            "mean": 93.35757275132273,
+            "min": 93.22569444444443,
+            "max": 93.49642857142857,
+            "spread": 0.2707341269841379,
+            "sd": 0.13550186768674388,
+            "published": 93.61587301587302
+          },
+          "index_bytes": {
+            "mean": 52154552239.333336,
+            "min": 52154209765,
+            "max": 52154936656,
+            "published": 52154641453
+          },
+          "index_gib": {
+            "mean": 48.57271186945339,
+            "min": 48.57239291537553,
+            "max": 48.573069885373116,
+            "published": 48.57279495615512
+          },
+          "payload_gib": 20.293161068111658,
+          "tokens": 605267105,
+          "tokens_published": 605267105,
+          "token_gate": true,
+          "any_run_outside_band": false,
+          "queries_whose_ndcg_differs_between_runs": 52
+        }
+      }
+    },
+    "hotpotqa": {
+      "queries": 400,
+      "cells": {
+        "b1": {
+          "runs": [
+            {
+              "run": 1,
+              "seed": 42,
+              "ndcg10": 75.38833400899446,
+              "mrr10": 88.91210317460317,
+              "tokens": 343568091,
+              "documents": 5233329,
+              "index_bytes": 18906560692,
+              "index_gib": 17.608106780797243,
+              "payload_gib": 6.3994543813169,
+              "tokens_equal_published": true,
+              "ndcg_minus_published": 0.7446230900932438,
+              "mrr_minus_published": 0.5201388888888991,
+              "outside_band": false
+            },
+            {
+              "run": 2,
+              "seed": 43,
+              "ndcg10": 74.97536020331093,
+              "mrr10": 89.09126984126983,
+              "tokens": 343568091,
+              "documents": 5233329,
+              "index_bytes": 18907318333,
+              "index_gib": 17.608812388963997,
+              "payload_gib": 6.3994543813169,
+              "tokens_equal_published": true,
+              "ndcg_minus_published": 0.3316492844097074,
+              "mrr_minus_published": 0.6993055555555627,
+              "outside_band": false
+            },
+            {
+              "run": 3,
+              "seed": 44,
+              "ndcg10": 74.78358730266706,
+              "mrr10": 87.92390873015873,
+              "tokens": 343568091,
+              "documents": 5233329,
+              "index_bytes": 18906912109,
+              "index_gib": 17.608434063382447,
+              "payload_gib": 6.3994543813169,
+              "tokens_equal_published": true,
+              "ndcg_minus_published": 0.13987638376583567,
+              "mrr_minus_published": -0.46805555555554657,
+              "outside_band": false
+            }
+          ],
+          "ndcg10": {
+            "mean": 75.04909383832415,
+            "min": 74.78358730266706,
+            "max": 75.38833400899446,
+            "spread": 0.6047467063274041,
+            "sd": 0.3090422809303901,
+            "published": 74.64371091890122
+          },
+          "mrr10": {
+            "mean": 88.64242724867727,
+            "min": 87.92390873015873,
+            "max": 89.09126984126983,
+            "spread": 1.1673611111111057,
+            "sd": 0.628670676667557,
+            "published": 88.39196428571428
+          },
+          "index_bytes": {
+            "mean": 18906930378.0,
+            "min": 18906560692,
+            "max": 18907318333,
+            "published": 18906603268
+          },
+          "index_gib": {
+            "mean": 17.608451077714562,
+            "min": 17.608106780797243,
+            "max": 17.608812388963997,
+            "published": 17.60814643278718
+          },
+          "payload_gib": 6.3994543813169,
+          "tokens": 343568091,
+          "tokens_published": 343568091,
+          "token_gate": true,
+          "any_run_outside_band": false,
+          "queries_whose_ndcg_differs_between_runs": 204
+        },
+        "b2": {
+          "runs": [
+            {
+              "run": 1,
+              "seed": 42,
+              "ndcg10": 78.33073535343536,
+              "mrr10": 91.50238095238095,
+              "tokens": 343568091,
+              "documents": 5233329,
+              "index_bytes": 29901234661,
+              "index_gib": 27.847694848664105,
+              "payload_gib": 11.51901788637042,
+              "tokens_equal_published": true,
+              "ndcg_minus_published": -0.2471453690508163,
+              "mrr_minus_published": -0.2642857142857058,
+              "outside_band": false
+            },
+            {
+              "run": 2,
+              "seed": 43,
+              "ndcg10": 77.51689723239645,
+              "mrr10": 90.70029761904762,
+              "tokens": 343568091,
+              "documents": 5233329,
+              "index_bytes": 29901089607,
+              "index_gib": 27.847559756599367,
+              "payload_gib": 11.51901788637042,
+              "tokens_equal_published": true,
+              "ndcg_minus_published": -1.0609834900897286,
+              "mrr_minus_published": -1.0663690476190313,
+              "outside_band": false
+            },
+            {
+              "run": 3,
+              "seed": 44,
+              "ndcg10": 77.41942335620875,
+              "mrr10": 90.46319444444444,
+              "tokens": 343568091,
+              "documents": 5233329,
+              "index_bytes": 29900844999,
+              "index_gib": 27.847331947647035,
+              "payload_gib": 11.51901788637042,
+              "tokens_equal_published": true,
+              "ndcg_minus_published": -1.1584573662774211,
+              "mrr_minus_published": -1.3034722222222128,
+              "outside_band": false
+            }
+          ],
+          "ndcg10": {
+            "mean": 77.75568531401352,
+            "min": 77.41942335620875,
+            "max": 78.33073535343536,
+            "spread": 0.9113119972266048,
+            "sd": 0.5003870502061953,
+            "published": 78.57788072248617
+          },
+          "mrr10": {
+            "mean": 90.88862433862433,
+            "min": 90.46319444444444,
+            "max": 91.50238095238095,
+            "spread": 1.0391865079365061,
+            "sd": 0.5445891704296121,
+            "published": 91.76666666666665
+          },
+          "index_bytes": {
+            "mean": 29901056422.333332,
+            "min": 29900844999,
+            "max": 29901234661,
+            "published": 29900965744
+          },
+          "index_gib": {
+            "mean": 27.847528850970168,
+            "min": 27.847331947647035,
+            "max": 27.847694848664105,
+            "published": 27.847444400191307
+          },
+          "payload_gib": 11.51901788637042,
+          "tokens": 343568091,
+          "tokens_published": 343568091,
+          "token_gate": true,
+          "any_run_outside_band": false,
+          "queries_whose_ndcg_differs_between_runs": 149
+        }
+      }
+    },
+    "dbpedia": {
+      "queries": 400,
+      "cells": {
+        "b1": {
+          "runs": [
+            {
+              "run": 1,
+              "seed": 42,
+              "ndcg10": 42.66038150491512,
+              "mrr10": 73.0079365079365,
+              "tokens": 328483283,
+              "documents": 4635922,
+              "index_bytes": 18295996592,
+              "index_gib": 17.03947465121746,
+              "payload_gib": 6.118477936834097,
+              "tokens_equal_published": true,
+              "ndcg_minus_published": 0.5122794174095113,
+              "mrr_minus_published": -0.2822420634920553,
+              "outside_band": false
+            },
+            {
+              "run": 2,
+              "seed": 43,
+              "ndcg10": 42.878574595337696,
+              "mrr10": 74.26746031746032,
+              "tokens": 328483283,
+              "documents": 4635922,
+              "index_bytes": 18295921955,
+              "index_gib": 17.03940514009446,
+              "payload_gib": 6.118477936834097,
+              "tokens_equal_published": true,
+              "ndcg_minus_published": 0.7304725078320862,
+              "mrr_minus_published": 0.9772817460317551,
+              "outside_band": false
+            },
+            {
+              "run": 3,
+              "seed": 44,
+              "ndcg10": 42.706963978442225,
+              "mrr10": 73.13353174603175,
+              "tokens": 328483283,
+              "documents": 4635922,
+              "index_bytes": 18295433656,
+              "index_gib": 17.038950376212597,
+              "payload_gib": 6.118477936834097,
+              "tokens_equal_published": true,
+              "ndcg_minus_published": 0.5588618909366128,
+              "mrr_minus_published": -0.15664682539681118,
+              "outside_band": false
+            }
+          ],
+          "ndcg10": {
+            "mean": 42.748640026231676,
+            "min": 42.66038150491512,
+            "max": 42.878574595337696,
+            "spread": 0.21819309042257373,
+            "sd": 0.11491181791508709,
+            "published": 42.14810208750561
+          },
+          "mrr10": {
+            "mean": 73.46964285714286,
+            "min": 73.0079365079365,
+            "max": 74.26746031746032,
+            "spread": 1.259523809523813,
+            "sd": 0.6937781100240931,
+            "published": 73.29017857142857
+          },
+          "index_bytes": {
+            "mean": 18295784067.666668,
+            "min": 18295433656,
+            "max": 18295996592,
+            "published": 18295651055
+          },
+          "index_gib": {
+            "mean": 17.039276722508173,
+            "min": 17.038950376212597,
+            "max": 17.03947465121746,
+            "published": 17.039152844808996
+          },
+          "payload_gib": 6.118477936834097,
+          "tokens": 328483283,
+          "tokens_published": 328483283,
+          "token_gate": true,
+          "any_run_outside_band": false,
+          "queries_whose_ndcg_differs_between_runs": 328
+        },
+        "b2": {
+          "runs": [
+            {
+              "run": 1,
+              "seed": 42,
+              "ndcg10": 44.96598601624373,
+              "mrr10": 76.00962301587302,
+              "tokens": 328483283,
+              "documents": 4635922,
+              "index_bytes": 28807273121,
+              "index_gib": 26.82886377070099,
+              "payload_gib": 11.013260286301374,
+              "tokens_equal_published": true,
+              "ndcg_minus_published": 0.2613017683629315,
+              "mrr_minus_published": 0.19305555555557685,
+              "outside_band": false
+            },
+            {
+              "run": 2,
+              "seed": 43,
+              "ndcg10": 45.43247487375466,
+              "mrr10": 77.6922619047619,
+              "tokens": 328483283,
+              "documents": 4635922,
+              "index_bytes": 28807223972,
+              "index_gib": 26.82881799712777,
+              "payload_gib": 11.013260286301374,
+              "tokens_equal_published": true,
+              "ndcg_minus_published": 0.7277906258738587,
+              "mrr_minus_published": 1.8756944444444645,
+              "outside_band": false
+            },
+            {
+              "run": 3,
+              "seed": 44,
+              "ndcg10": 45.129892396491655,
+              "mrr10": 77.3092261904762,
+              "tokens": 328483283,
+              "documents": 4635922,
+              "index_bytes": 28807081629,
+              "index_gib": 26.828685429878533,
+              "payload_gib": 11.013260286301374,
+              "tokens_equal_published": true,
+              "ndcg_minus_published": 0.4252081486108561,
+              "mrr_minus_published": 1.492658730158758,
+              "outside_band": false
+            }
+          ],
+          "ndcg10": {
+            "mean": 45.17611776216335,
+            "min": 44.96598601624373,
+            "max": 45.43247487375466,
+            "spread": 0.4664888575109245,
+            "sd": 0.23665492149768025,
+            "published": 44.7046842478808
+          },
+          "mrr10": {
+            "mean": 77.0037037037037,
+            "min": 76.00962301587302,
+            "max": 77.6922619047619,
+            "spread": 1.6826388888888886,
+            "sd": 0.8819446694906901,
+            "published": 75.81656746031744
+          },
+          "index_bytes": {
+            "mean": 28807192907.333332,
+            "min": 28807081629,
+            "max": 28807273121,
+            "published": 28807448234
+          },
+          "index_gib": {
+            "mean": 26.82878906590243,
+            "min": 26.828685429878533,
+            "max": 26.82886377070099,
+            "published": 26.829026857391
+          },
+          "payload_gib": 11.013260286301374,
+          "tokens": 328483283,
+          "tokens_published": 328483283,
+          "token_gate": true,
+          "any_run_outside_band": false,
+          "queries_whose_ndcg_differs_between_runs": 320
+        }
+      }
+    },
+    "msmarco": {
+      "queries": 400,
+      "cells": {
+        "b1": {
+          "runs": [
+            {
+              "run": 1,
+              "seed": 42,
+              "ndcg10": 41.52951461100259,
+              "mrr10": 35.27579365079365,
+              "tokens": 626923386,
+              "documents": 8841823,
+              "index_bytes": 33992343049,
+              "index_gib": 31.657836445607245,
+              "payload_gib": 11.677358038723469,
+              "tokens_equal_published": true,
+              "ndcg_minus_published": 1.6806607329318657,
+              "mrr_minus_published": 1.7973214285714356,
+              "outside_band": true
+            },
+            {
+              "run": 2,
+              "seed": 43,
+              "ndcg10": 40.667927745796064,
+              "mrr10": 33.87152777777777,
+              "tokens": 626923386,
+              "documents": 8841823,
+              "index_bytes": 33991808813,
+              "index_gib": 31.657338899560273,
+              "payload_gib": 11.677358038723469,
+              "tokens_equal_published": true,
+              "ndcg_minus_published": 0.8190738677253395,
+              "mrr_minus_published": 0.3930555555555548,
+              "outside_band": false
+            },
+            {
+              "run": 3,
+              "seed": 44,
+              "ndcg10": 40.07834386703128,
+              "mrr10": 33.489484126984124,
+              "tokens": 626923386,
+              "documents": 8841823,
+              "index_bytes": 33992143027,
+              "index_gib": 31.657650160603225,
+              "payload_gib": 11.677358038723469,
+              "tokens_equal_published": true,
+              "ndcg_minus_published": 0.22948998896055728,
+              "mrr_minus_published": 0.011011904761909497,
+              "outside_band": false
+            }
+          ],
+          "ndcg10": {
+            "mean": 40.75859540794331,
+            "min": 40.07834386703128,
+            "max": 41.52951461100259,
+            "spread": 1.4511707439713106,
+            "sd": 0.7298216225619774,
+            "published": 39.84885387807072
+          },
+          "mrr10": {
+            "mean": 34.21226851851851,
+            "min": 33.489484126984124,
+            "max": 35.27579365079365,
+            "spread": 1.7863095238095283,
+            "sd": 0.9406400044722579,
+            "published": 33.478472222222216
+          },
+          "index_bytes": {
+            "mean": 33992098296.333332,
+            "min": 33991808813,
+            "max": 33992343049,
+            "published": 33992249516
+          },
+          "index_gib": {
+            "mean": 31.65760850192358,
+            "min": 31.657338899560273,
+            "max": 31.657836445607245,
+            "published": 31.657749336212873
+          },
+          "payload_gib": 11.677358038723469,
+          "tokens": 626923386,
+          "tokens_published": 626923386,
+          "token_gate": true,
+          "any_run_outside_band": true,
+          "queries_whose_ndcg_differs_between_runs": 219
+        },
+        "b2": {
+          "runs": [
+            {
+              "run": 1,
+              "seed": 42,
+              "ndcg10": 42.26421007203941,
+              "mrr10": 35.206944444444446,
+              "tokens": 626923386,
+              "documents": 8841823,
+              "index_bytes": 54053776482,
+              "index_gib": 50.34150228090584,
+              "payload_gib": 21.019244469702244,
+              "tokens_equal_published": true,
+              "ndcg_minus_published": -0.653836764771315,
+              "mrr_minus_published": -0.643750000000004,
+              "outside_band": false
+            },
+            {
+              "run": 2,
+              "seed": 43,
+              "ndcg10": 43.10203811409766,
+              "mrr10": 36.13948412698413,
+              "tokens": 626923386,
+              "documents": 8841823,
+              "index_bytes": 54053409915,
+              "index_gib": 50.341160888783634,
+              "payload_gib": 21.019244469702244,
+              "tokens_equal_published": true,
+              "ndcg_minus_published": 0.18399127728693232,
+              "mrr_minus_published": 0.28878968253968074,
+              "outside_band": false
+            },
+            {
+              "run": 3,
+              "seed": 44,
+              "ndcg10": 42.19949258226907,
+              "mrr10": 35.28581349206349,
+              "tokens": 626923386,
+              "documents": 8841823,
+              "index_bytes": 54053760167,
+              "index_gib": 50.34148708637804,
+              "payload_gib": 21.019244469702244,
+              "tokens_equal_published": true,
+              "ndcg_minus_published": -0.7185542545416534,
+              "mrr_minus_published": -0.5648809523809584,
+              "outside_band": false
+            }
+          ],
+          "ndcg10": {
+            "mean": 42.52191358946872,
+            "min": 42.19949258226907,
+            "max": 43.10203811409766,
+            "spread": 0.9025455318285864,
+            "sd": 0.5034435781967161,
+            "published": 42.918046836810724
+          },
+          "mrr10": {
+            "mean": 35.54408068783069,
+            "min": 35.206944444444446,
+            "max": 36.13948412698413,
+            "spread": 0.9325396825396837,
+            "sd": 0.5171402355115031,
+            "published": 35.85069444444445
+          },
+          "index_bytes": {
+            "mean": 54053648854.666664,
+            "min": 54053409915,
+            "max": 54053776482,
+            "published": 54053541892
+          },
+          "index_gib": {
+            "mean": 50.34138341868917,
+            "min": 50.341160888783634,
+            "max": 50.34150228090584,
+            "published": 50.341283801943064
+          },
+          "payload_gib": 21.019244469702244,
+          "tokens": 626923386,
+          "tokens_published": 626923386,
+          "token_gate": true,
+          "any_run_outside_band": false,
+          "queries_whose_ndcg_differs_between_runs": 194
+        }
+      }
+    }
+  },
+  "order": [
+    "nq",
+    "climate-fever",
+    "fever",
+    "hotpotqa",
+    "dbpedia",
+    "msmarco"
+  ],
+  "missing": [],
+  "seeds": "run 1: PLAID seed not passed (library default 42); run 2: 43; run 3: 44",
+  "band": "a run is flagged when |nDCG@10 - published| > 1.5 points"
+}

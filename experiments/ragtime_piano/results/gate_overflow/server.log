@@ -1,0 +1,20 @@
+2026/09/23 07:58:26 port number:  50079
+2026/09/23 07:58:26 90301 1211212
+2026/09/23 07:58:26 DB N: 4096, Entry Size 8192 Bytes, DB Size 32 MB
+2026/09/23 07:58:26 Chunk Size: 128 Set Size: 32
+2026/09/23 07:58:26 Processing file /encore/runs/misc_0923/ragtime/gate_overflow/db.txt
+2026/09/23 07:58:26 DB Real N: 4194304
+2026/09/23 07:58:26 Reading number of entries: 4096
+2026/09/23 07:58:26 Expected number of entries: 4096
+Successfully read 4096 entries
+Entry size: 1024
+
+
+Total entries read: 4096
+2026/09/23 07:58:26 DB Ideal N: 4194304
+2026/09/23 07:58:26 DB Real N: 4194304
+2026/09/23 07:58:26 server listening at [::]:50079
+2026/09/23 07:58:26 Starting gRPC server on :50051
+2026/09/23 07:58:36 Received OS interrupt signal
+2026/09/23 07:58:36 Shutting down server...
+2026/09/23 07:58:36 Server stopped successfully

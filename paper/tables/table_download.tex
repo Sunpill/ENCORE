@@ -1,0 +1,19 @@
+\begin{table}[!t]
+\centering\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Searches after which one download of the 2-bit index costs less than the private first stage.}
+\label{tab:eval_download}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{NQ (index 0.61\,GiB)} & \multicolumn{2}{c}{MS~MARCO (2.01\,GiB)} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+First stage & MiB/search & Searches & MiB/search & Searches \\
+\midrule
+Tiptoe~\cite{henzinger2023private} & 40.79 & 15.3 & 40.98 & 50.2 \\
+PACMANN~\cite{zhou2025pacmann} & 1{,}023.75 & 0.6 & 1{,}203.75 & 1.7 \\
+PILLAR~\cite{nguyen2026pillar} & 6{,}143.25 & 0.1 & 6{,}326.35 & 0.3 \\
+\ours{}, $L=4{,}096$ & 198.75 & 3.1 & 260.25 & 7.9 \\
+\ours{}, $N/L=540$, $p=256$ & -- & -- & 348 & 5.9 \\
+\bottomrule
+\end{tabular}
+\end{table}

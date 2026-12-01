@@ -1,0 +1,44 @@
+[2026-11-19 06:59:01] launch pid 2493608 | load average: 36.51, 22.53, 18.53
+[2026-11-19 06:59:01] start rep1_nq_pacmann192_step | load average: 36.51, 22.53, 18.53
+[2026-11-19 06:59:36] ok rep1_nq_pacmann192_step
+[2026-11-19 06:59:36] start rep1_msmarco_pacmann192_step | load average: 24.08, 20.97, 18.15
+[2026-11-19 07:00:20] ok rep1_msmarco_pacmann192_step
+[2026-11-19 07:00:20] start rep1_miracl_pacmann192_step | load average: 19.21, 20.24, 18.04
+[2026-11-19 07:01:56] ok rep1_miracl_pacmann192_step
+[2026-11-19 07:01:56] start rep1_dbpedia_pacmann192_step | load average: 14.73, 18.88, 17.79
+[2026-11-19 07:02:36] ok rep1_dbpedia_pacmann192_step
+[2026-11-19 07:02:36] start rep1_hotpotqa_pacmann192_step | load average: 12.01, 17.66, 17.43
+[2026-11-19 07:03:16] ok rep1_hotpotqa_pacmann192_step
+[2026-11-19 07:03:16] start rep1_fever_pacmann192_step | load average: 10.62, 16.59, 17.08
+[2026-11-19 07:03:55] ok rep1_fever_pacmann192_step
+[2026-11-19 07:03:55] start rep1_climate-fever_pacmann192_step | load average: 10.12, 15.79, 16.79
+[2026-11-19 07:04:36] ok rep1_climate-fever_pacmann192_step
+[2026-11-19 07:04:36] start rep2_nq_pacmann192_step | load average: 9.64, 14.87, 16.43
+[2026-11-19 07:05:11] ok rep2_nq_pacmann192_step
+[2026-11-19 07:05:11] start rep2_msmarco_pacmann192_step | load average: 9.10, 14.16, 16.13
+[2026-11-19 07:05:55] ok rep2_msmarco_pacmann192_step
+[2026-11-19 07:05:55] start rep2_miracl_pacmann192_step | load average: 13.65, 14.59, 16.19
+[2026-11-19 07:07:32] ok rep2_miracl_pacmann192_step
+[2026-11-19 07:07:32] start rep2_dbpedia_pacmann192_step | load average: 10.19, 13.05, 15.47
+[2026-11-19 07:08:11] ok rep2_dbpedia_pacmann192_step
+[2026-11-19 07:08:11] start rep2_hotpotqa_pacmann192_step | load average: 9.69, 12.56, 15.20
+[2026-11-19 07:08:50] ok rep2_hotpotqa_pacmann192_step
+[2026-11-19 07:08:50] start rep2_fever_pacmann192_step | load average: 9.55, 12.20, 14.98
+[2026-11-19 07:09:29] ok rep2_fever_pacmann192_step
+[2026-11-19 07:09:29] start rep2_climate-fever_pacmann192_step | load average: 13.74, 12.84, 15.07
+[2026-11-19 07:10:08] ok rep2_climate-fever_pacmann192_step
+[2026-11-19 07:10:08] start rep3_nq_pacmann192_step | load average: 11.43, 12.36, 14.81
+[2026-11-19 07:10:43] ok rep3_nq_pacmann192_step
+[2026-11-19 07:10:43] start rep3_msmarco_pacmann192_step | load average: 16.83, 13.88, 15.24
+[2026-11-19 07:11:27] ok rep3_msmarco_pacmann192_step
+[2026-11-19 07:11:27] start rep3_miracl_pacmann192_step | load average: 12.73, 13.20, 14.95
+[2026-11-19 07:12:59] ok rep3_miracl_pacmann192_step
+[2026-11-19 07:12:59] start rep3_dbpedia_pacmann192_step | load average: 14.32, 13.13, 14.73
+[2026-11-19 07:13:37] ok rep3_dbpedia_pacmann192_step
+[2026-11-19 07:13:37] start rep3_hotpotqa_pacmann192_step | load average: 11.80, 12.63, 14.49
+[2026-11-19 07:14:17] ok rep3_hotpotqa_pacmann192_step
+[2026-11-19 07:14:17] start rep3_fever_pacmann192_step | load average: 10.70, 12.23, 14.28
+[2026-11-19 07:14:56] ok rep3_fever_pacmann192_step
+[2026-11-19 07:14:56] start rep3_climate-fever_pacmann192_step | load average: 9.94, 11.84, 14.06
+[2026-11-19 07:15:35] ok rep3_climate-fever_pacmann192_step
+[2026-11-19 07:15:35] ALL_DONE

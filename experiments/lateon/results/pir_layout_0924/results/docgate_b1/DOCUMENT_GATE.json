@@ -1,0 +1,40 @@
+{
+  "export": "/encore/runs/lateon_pir_b_0924/work/pages_nq_b1/EXPORT_COMPLETE.json",
+  "nbits": 1,
+  "documents": 2681468,
+  "record_bytes": 6004,
+  "doc_maxlen": 300,
+  "store": "/encore/runs/lateon_pir_b_0924/work/pages_nq_b1/document.bin",
+  "token_count": 266464562,
+  "store_sha256_recomputed": "4b08f4684f542471bb589951564482ae0a1dc11bbafdafcf6861f9213cf1a0bb",
+  "store_sha256_matches_manifest": true,
+  "A_length_headers": {
+    "documents_checked": 2681468,
+    "equal": true,
+    "sum_equals_tokens": true,
+    "max": 300,
+    "min": 5
+  },
+  "B_zero_fill": {
+    "nonzero_bytes_past_length": 0,
+    "all_zero": true,
+    "slot_bytes": 20
+  },
+  "C_full_field": {
+    "tokens_checked": 266464562,
+    "chunks": 328,
+    "centroid_residual_all_equal": true
+  },
+  "D_recovery": {
+    "documents_sampled": 4100,
+    "tokens_recovered_through_layout": 406433,
+    "recovered_full_field_equal": true,
+    "records_byte_compared": 4100,
+    "records_byte_equal": 4100,
+    "byte_parity_all_equal": true,
+    "longest_and_shortest_document_included": true
+  },
+  "status": "PASS",
+  "elapsed_s": 37.745941400527954,
+  "scope": "Independent re-read of the finished per-document store. A/B/C cover every document and every token; D recovers sampled records through the layout and compares raw record bytes."
+}

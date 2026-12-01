@@ -1,0 +1,19 @@
+[
+  "/encore/runs/followup_0917/client_cost_v2/compile_preflight_v1/inspire_actor",
+  "--socket",
+  "/tmp/bcpu_2563923_rep1_nq_pillar_c3_level1.sock",
+  "--record-count",
+  "46916",
+  "--record-bytes",
+  "136",
+  "--dim0",
+  "2048",
+  "--warmup-trials",
+  "1",
+  "--out",
+  "/encore/runs/inspire_swap_1119/out_rep2/rep1_nq_pillar_c3_level1",
+  "--role",
+  "client",
+  "--target-records",
+  "0,5213,10426,15638,20851,26064,31277,36489,41702,46915"
+]

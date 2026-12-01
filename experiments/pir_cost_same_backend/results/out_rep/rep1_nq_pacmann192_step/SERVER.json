@@ -1,0 +1,108 @@
+{
+  "memory_kib": {
+    "AnonHugePages": 0,
+    "Anonymous": 1544580,
+    "FilePmdMapped": 0,
+    "KSM": 0,
+    "LazyFree": 0,
+    "Locked": 0,
+    "Private_Clean": 20,
+    "Private_Dirty": 1544580,
+    "Private_Hugetlb": 0,
+    "Pss": 1545266,
+    "Pss_Anon": 1544580,
+    "Pss_Dirty": 1544580,
+    "Pss_File": 686,
+    "Pss_Shmem": 0,
+    "Referenced": 1548284,
+    "Rss": 1548284,
+    "Shared_Clean": 3684,
+    "Shared_Dirty": 0,
+    "Shared_Hugetlb": 0,
+    "ShmemPmdMapped": 0,
+    "Swap": 0,
+    "SwapPss": 0
+  },
+  "scope": "Database-dependent preprocessing excluded from every online timer; local Unix socket transport, no WAN.",
+  "server_public_params_cached": true,
+  "status": "COMPLETED_PENDING_EXTERNAL_PARITY",
+  "trials": [
+    {
+      "response_bytes": 12288,
+      "server_evaluate_and_response_encode_s": 0.15382264,
+      "server_request_deserialize_s": 0.066701861,
+      "server_response_write_s": 0.000018681,
+      "trial": 0
+    },
+    {
+      "response_bytes": 12288,
+      "server_evaluate_and_response_encode_s": 0.153015004,
+      "server_request_deserialize_s": 0.022305989,
+      "server_response_write_s": 0.000013572,
+      "trial": 1
+    },
+    {
+      "response_bytes": 12288,
+      "server_evaluate_and_response_encode_s": 0.153440387,
+      "server_request_deserialize_s": 0.022385024,
+      "server_response_write_s": 0.000013344,
+      "trial": 2
+    },
+    {
+      "response_bytes": 12288,
+      "server_evaluate_and_response_encode_s": 0.154348144,
+      "server_request_deserialize_s": 0.022610578,
+      "server_response_write_s": 0.000012884,
+      "trial": 3
+    },
+    {
+      "response_bytes": 12288,
+      "server_evaluate_and_response_encode_s": 0.153133336,
+      "server_request_deserialize_s": 0.023557685,
+      "server_response_write_s": 0.000013657,
+      "trial": 4
+    },
+    {
+      "response_bytes": 12288,
+      "server_evaluate_and_response_encode_s": 0.155325835,
+      "server_request_deserialize_s": 0.022594009,
+      "server_response_write_s": 0.000013321,
+      "trial": 5
+    },
+    {
+      "response_bytes": 12288,
+      "server_evaluate_and_response_encode_s": 0.15504606,
+      "server_request_deserialize_s": 0.022488624,
+      "server_response_write_s": 0.000013806,
+      "trial": 6
+    },
+    {
+      "response_bytes": 12288,
+      "server_evaluate_and_response_encode_s": 0.155990424,
+      "server_request_deserialize_s": 0.022397622,
+      "server_response_write_s": 0.000015087,
+      "trial": 7
+    },
+    {
+      "response_bytes": 12288,
+      "server_evaluate_and_response_encode_s": 0.155027906,
+      "server_request_deserialize_s": 0.023111602,
+      "server_response_write_s": 0.000012425,
+      "trial": 8
+    },
+    {
+      "response_bytes": 12288,
+      "server_evaluate_and_response_encode_s": 0.155272494,
+      "server_request_deserialize_s": 0.022711013,
+      "server_response_write_s": 0.000013701,
+      "trial": 9
+    },
+    {
+      "response_bytes": 12288,
+      "server_evaluate_and_response_encode_s": 0.155009423,
+      "server_request_deserialize_s": 0.023199803,
+      "server_response_write_s": 0.000014269,
+      "trial": 10
+    }
+  ]
+}

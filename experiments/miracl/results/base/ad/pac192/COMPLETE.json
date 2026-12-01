@@ -1,0 +1,29 @@
+{
+  "documents": 32893221,
+  "queries": 799,
+  "dimension": 192,
+  "source": "/encore/archive/miracl/prepared",
+  "transform": "PCA 768->192 fitted on the corpus and applied to documents and queries, as in Pacmann's own embedding pipeline; no quantization",
+  "variance_kept": 0.6377216514874039,
+  "doc_norm_mean": 0.7905515432357788,
+  "query_norm_mean": 0.8077395558357239,
+  "files": {
+    "pacmann_documents.fvecs": {
+      "bytes": 25393566612,
+      "sha256": "67f97bc223537d40a8b10fdf67fc9a56317b1fe3636dcbebd41f900b9726e443"
+    },
+    "pacmann_queries.fvecs": {
+      "bytes": 616828,
+      "sha256": "6da505b90f788b0bb289c80694baab3477ed1c09b6556dc8f46e857f0e82b70b"
+    },
+    "pca_components.npy": {
+      "bytes": 589952,
+      "sha256": "80dae57adf74de7e08b997caec0ac9d3604bd08d0c1e346368fcea8058e94537"
+    },
+    "pca_mean.npy": {
+      "bytes": 3200,
+      "sha256": "ae8cb25878657865bbf9f9536b06396a5744834ef65984283731021129eb4cc7"
+    }
+  },
+  "elapsed_s": 623.184182882309
+}

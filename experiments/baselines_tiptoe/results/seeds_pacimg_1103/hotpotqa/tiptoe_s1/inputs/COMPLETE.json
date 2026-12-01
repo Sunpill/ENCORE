@@ -1,0 +1,79 @@
+{
+  "documents": 5233329,
+  "queries": 400,
+  "dimension": 192,
+  "slot_bits": 5,
+  "clusters": 2560,
+  "probes": 1,
+  "duplicate_percentile": 20,
+  "source": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_hotpotqa/sweep_prepared",
+  "s0": 354.0,
+  "t_native": 15.962950996372157,
+  "t_range": 10.133307967684782,
+  "rms_target": 1.33,
+  "records_rms": 1.3322606521230032,
+  "records_clip_fraction": 0.0,
+  "variance_kept_by_192": 0.6473765130116119,
+  "encoder": "Same normalized DenseOn FP32 embeddings as COURIER (fresh_msmarco sweep_prepared, full orthogonal rotation)",
+  "transform": "rint(x*s0) @ PCA192 (fitted on rint(x*s0), uncentered), / t, clip [-16,15]; routing k-means on rint(x*s0)",
+  "quality_plaintext": {
+    "pca192_5bit_native_rms": {
+      "t": 15.962950996372157,
+      "rms": 1.3322606521230032,
+      "clip_fraction": 0.0,
+      "mrr_at10": 0.30001289682539684,
+      "ndcg_at10": 0.22005301000746247
+    },
+    "pca192_5bit_range_filling": {
+      "t": 10.133307967684782,
+      "rms": 2.0378357429965526,
+      "clip_fraction": 0.00014120234621850324,
+      "mrr_at10": 0.3088184523809524,
+      "ndcg_at10": 0.22498164200745394
+    },
+    "pca192_float": {
+      "mrr_at10": 0.32265873015873014,
+      "ndcg_at10": 0.23264358326655227
+    },
+    "full768_float_same_routing": {
+      "mrr_at10": 0.3697321428571428,
+      "ndcg_at10": 0.26658982459319697
+    }
+  },
+  "elapsed_s": 592.4261403083801,
+  "script_sha256": "bd1459ca6487530c8fa496ee81f493848f0ed228c6d5b6bb24bb84d1606596d0",
+  "files": {
+    "tiptoe_rows.u32": {
+      "bytes": 25119976,
+      "sha256": "7478d8ac5a8483d280e8dd489780add9d9f4a97e6feecf975544dbf7a1582b3a"
+    },
+    "tiptoe_records.i8": {
+      "bytes": 1205758848,
+      "sha256": "a55b619295e9ddf9bd160ca5397be1e45fd3b855521f3a64ccb75ab7d9be4cf3"
+    },
+    "quality_plaintext.json": {
+      "bytes": 624,
+      "sha256": "0fad6d1c4656e9fb0ea9a3c4fb603b5a5740599ad597befa347ecdfeee30ccea"
+    },
+    "tiptoe_pca.npy": {
+      "bytes": 1179776,
+      "sha256": "cc66c69fa2d7d1d76836b1f298092fa8af6f32f48d35b7d970f0c3b1693b5184"
+    },
+    "tiptoe_bounds.json": {
+      "bytes": 22598,
+      "sha256": "9603605aa5c53ed7b27fe5bdb57d50887e995ac1c521aae2690beef045a20134"
+    },
+    "tiptoe_centroids.npy": {
+      "bytes": 7864448,
+      "sha256": "d23df1bb6540786a249fcf9d3fbb98fba61b526ca8fc87a4ddb2d2a666150b41"
+    },
+    "tiptoe_plaintext_oracle.json": {
+      "bytes": 351306,
+      "sha256": "bc6989c8343501a5eb828ee7f8ca26cec9c0b9401a36a2bb91f6dd9b2aedb61c"
+    },
+    "tiptoe_queries.json": {
+      "bytes": 269015,
+      "sha256": "c8bc7a65a231751f861f295fa6b63c33115ef2cef1b5052116b2075ca7e78802"
+    }
+  }
+}

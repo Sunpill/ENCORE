@@ -1,0 +1,20 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Physical first-stage storage. Entry sizes include identifiers and SAQ metadata. Database sizes include capacity padding, before PBC replication and cryptographic encoding; document text is a separate database.}
+\label{tab:supp_storage}
+\begin{tabular}{lrrrr}
+\toprule
+& Entry bytes & \multicolumn{2}{c}{Cluster database (GiB)} & Reduction \\
+Corpus & SAQ1/2 & FP32 & SAQ2 & FP32/SAQ2 \\
+\midrule
+NQ & 140/244 & 11.52 & 0.91 & 12.61$\times$ \\
+HotpotQA & 132/244 & 22.49 & 1.78 & 12.61$\times$ \\
+MS~MARCO & 132/244 & 37.99 & 3.01 & 12.61$\times$ \\
+FEVER & 140/244 & 23.28 & 1.85 & 12.61$\times$ \\
+Climate-FEVER & 140/244 & 23.28 & 1.85 & 12.61$\times$ \\
+DBpedia & 132/236 & 19.92 & 1.53 & 13.03$\times$ \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,100 @@
+Working directory:  /encore/runs/released_beir5_1103/hotpotqa/tiptoe_s1/inputs/hotpotqa
+Data name:  pacmann_documents
+Dataset name:  pacmann_documents_5233329_192_32
+2026/11/03 17:20:08 Loading vectors from file: /encore/runs/released_beir5_1103/hotpotqa/tiptoe_s1/inputs/hotpotqa/pacmann_documents.fvecs
+2026/11/03 17:20:17 Loading graph from file /encore/runs/released_beir5_1103/hotpotqa/tiptoe_s1/inputs/hotpotqa/pacmann_documents_5233329_192_32_graph.npy
+2026/11/03 17:20:20 Loading queries from file: /encore/runs/released_beir5_1103/hotpotqa/tiptoe_s1/inputs/hotpotqa/pacmann_queries.fvecs
+DBEntryByteNum:  896
+DB Entry Number:  5233329
+The raw DB has size (GB):  4.367030024528503
+DB size:  586132848
+-----------BatchPIR config --------
+DB size in MB = 4471.8387451171875
+DBSize: 5233329, DBEntryByteNum: 896, BatchSize: 32, PartitionNum: 16, PartitionSize: 327084, ThreadNum: 1, FailureProbLog2: 8
+max query num = 3631
+max query per chunk = 136
+total storage = 799.8125 MB
+comm cost per batch = 48 KB
+amortized preprocessing comm cost = 1261.1299573120352 KB
+total amortized comm cost = 1309.1299573120352 KB
+-----------------------------
+2026/11/03 17:20:43 Preprocessing time = 12.510754879s
+2026/11/03 17:20:43 Preprocessing time:  22.931345034s
+2026/11/03 17:20:43 Processing query 0
+-----------BatchPIR config --------
+DB size in MB = 4471.8387451171875
+DBSize: 5233329, DBEntryByteNum: 896, BatchSize: 32, PartitionNum: 16, PartitionSize: 327084, ThreadNum: 1, FailureProbLog2: 8
+max query num = 3631
+max query per chunk = 136
+total storage = 799.8125 MB
+comm cost per batch = 48 KB
+amortized preprocessing comm cost = 1261.1299573120352 KB
+total amortized comm cost = 1309.1299573120352 KB
+-----------------------------
+2026/11/03 17:21:10 Preprocessing time = 16.309456435s
+2026/11/03 17:21:16 Processing query 100
+-----------BatchPIR config --------
+DB size in MB = 4471.8387451171875
+DBSize: 5233329, DBEntryByteNum: 896, BatchSize: 32, PartitionNum: 16, PartitionSize: 327084, ThreadNum: 1, FailureProbLog2: 8
+max query num = 3631
+max query per chunk = 136
+total storage = 799.8125 MB
+comm cost per batch = 48 KB
+amortized preprocessing comm cost = 1261.1299573120352 KB
+total amortized comm cost = 1309.1299573120352 KB
+-----------------------------
+2026/11/03 17:21:32 Preprocessing time = 13.630080569s
+-----------BatchPIR config --------
+DB size in MB = 4471.8387451171875
+DBSize: 5233329, DBEntryByteNum: 896, BatchSize: 32, PartitionNum: 16, PartitionSize: 327084, ThreadNum: 1, FailureProbLog2: 8
+max query num = 3631
+max query per chunk = 136
+total storage = 799.8125 MB
+comm cost per batch = 48 KB
+amortized preprocessing comm cost = 1261.1299573120352 KB
+total amortized comm cost = 1309.1299573120352 KB
+-----------------------------
+2026/11/03 17:21:55 Preprocessing time = 15.127815083s
+2026/11/03 17:21:58 Processing query 200
+-----------BatchPIR config --------
+DB size in MB = 4471.8387451171875
+DBSize: 5233329, DBEntryByteNum: 896, BatchSize: 32, PartitionNum: 16, PartitionSize: 327084, ThreadNum: 1, FailureProbLog2: 8
+max query num = 3631
+max query per chunk = 136
+total storage = 799.8125 MB
+comm cost per batch = 48 KB
+amortized preprocessing comm cost = 1261.1299573120352 KB
+total amortized comm cost = 1309.1299573120352 KB
+-----------------------------
+2026/11/03 17:22:17 Preprocessing time = 13.943974664s
+-----------BatchPIR config --------
+DB size in MB = 4471.8387451171875
+DBSize: 5233329, DBEntryByteNum: 896, BatchSize: 32, PartitionNum: 16, PartitionSize: 327084, ThreadNum: 1, FailureProbLog2: 8
+max query num = 3631
+max query per chunk = 136
+total storage = 799.8125 MB
+comm cost per batch = 48 KB
+amortized preprocessing comm cost = 1261.1299573120352 KB
+total amortized comm cost = 1309.1299573120352 KB
+-----------------------------
+2026/11/03 17:22:43 Preprocessing time = 15.15728577s
+2026/11/03 17:22:43 Processing query 300
+-----------BatchPIR config --------
+DB size in MB = 4471.8387451171875
+DBSize: 5233329, DBEntryByteNum: 896, BatchSize: 32, PartitionNum: 16, PartitionSize: 327084, ThreadNum: 1, FailureProbLog2: 8
+max query num = 3631
+max query per chunk = 136
+total storage = 799.8125 MB
+comm cost per batch = 48 KB
+amortized preprocessing comm cost = 1261.1299573120352 KB
+total amortized comm cost = 1309.1299573120352 KB
+-----------------------------
+2026/11/03 17:23:10 Preprocessing time = 16.347231383s
+2026/11/03 17:23:16 Total Online time:  1m2.370353002s
+2026/11/03 17:23:16 Average search time:  0.155925882505  seconds per query
+2026/11/03 17:23:16 Average maintainence time:  0.2262915854325  seconds per query
+2026/11/03 17:23:16 Total query number:  768000
+2026/11/03 17:23:16 Successful query number:  601443
+2026/11/03 17:23:16 Success rate:  0.7831289
+2026/11/03 17:23:16 Writing answers to the output file:  /encore/runs/released_beir5_1103/hotpotqa/pacmann_s1/rankings.txt
+2026/11/03 17:23:16 Writing the report to the file: /encore/runs/released_beir5_1103/hotpotqa/pacmann_s1/cost_report.txt

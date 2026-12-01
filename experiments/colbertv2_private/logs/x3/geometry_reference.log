@@ -1,0 +1,41 @@
+{
+ "all_reproduced": true,
+ "totals": {
+  "b1_R8192": {
+   "bytes": 4491964416,
+   "mib": 4283.87,
+   "published": 4283.87,
+   "reproduced": true
+  },
+  "b1_R256": {
+   "bytes": 537784320,
+   "mib": 512.87,
+   "published": 512.87,
+   "reproduced": true
+  },
+  "b1_stage1": {
+   "bytes": 356229120,
+   "mib": 339.73,
+   "published": 339.73,
+   "reproduced": true
+  },
+  "b2_R8192": {
+   "bytes": 4863406080,
+   "mib": 4638.11,
+   "published": 4638.11,
+   "reproduced": true
+  },
+  "b2_R256": {
+   "bytes": 762949632,
+   "mib": 727.61,
+   "published": 727.61,
+   "reproduced": true
+  },
+  "b2_stage1": {
+   "bytes": 576675840,
+   "mib": 549.96,
+   "published": 549.96,
+   "reproduced": true
+  }
+ }
+}

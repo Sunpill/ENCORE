@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "binary": "/encore/runs/followup_0917/client_cost_v2/compile_preflight_v1/inspire_actor",
+  "binary_sha256": "6e6010abc7b8499e205a0e2f0084e86af2e110ea10a6f0d7b6cc149cda9c87c8",
+  "scope": "Compile/link only; correctness and timing gates remain queued."
+}

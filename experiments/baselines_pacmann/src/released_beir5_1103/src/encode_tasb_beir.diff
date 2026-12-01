@@ -1,0 +1,8 @@
+36c36
+<     p.add_argument('--dataset', choices=['nq', 'msmarco'], required=True)
+---
+>     p.add_argument('--dataset', required=True)
+58c58
+<     assert shutil.disk_usage(args.root).free > (60 << 30) + (hi - lo) * 768 * 4
+---
+>     assert shutil.disk_usage(args.root).free > (8 << 30) + (hi - lo) * 768 * 4

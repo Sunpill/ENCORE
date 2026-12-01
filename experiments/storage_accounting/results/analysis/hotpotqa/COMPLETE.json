@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "dataset": "hotpotqa",
+  "precision": "fresh_fp32",
+  "rows": 15,
+  "source_complete_sha256": "3aebb33608b6361027cb93a97ff91f0e82fc681069493e5e1e1e1b6f4984a47d",
+  "contrasts": 45,
+  "byte_scope": "Actual serialized embedding DB includes cell length, IDs, SAQ factors, and fixed cell padding. Separate text DB uses 2048-byte records. Fetched plaintext bytes exclude PIR expansion and are not measured communication or latency.",
+  "metric_note": "ann_top10_agreement is ANN Recall@10 against exhaustive top10. ann_recall_at10 is legacy field name for coverage of exhaustive top10 within R=256, not ANN top10 agreement.",
+  "finished": 1789498110.78508
+}

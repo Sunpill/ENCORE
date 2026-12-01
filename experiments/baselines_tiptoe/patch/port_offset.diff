@@ -1,0 +1,32 @@
+Written for the artifact release; it is not part of any measured pipeline.
+Reconstructed from the as-run source trees.
+Tiptoe, https://github.com/ahenzinger/tiptoe, commit ba7cae43ab8686328897aabd3b7f861622d8ac8a.
+File search/utils/rpc.go: the three fixed TCP ports take the offset TIPTOE_PORT_OFFSET, so that several runs can share
+one machine. Same change as the as-run src/seeds_pacimg_1103/build_ports.sh makes (its own record of the change is
+src/seeds_pacimg_1103/build/rpc.diff); one line of context. Unmodified file sha256
+531b38de7886c52c649b8783768d7c2cc6ce9c71579bfc1a83493361fab710b6, patched file sha256
+6a80b0ed43302e519051622ac7b853f58bb6e1dde827e59bf16190a83d56dc4c.
+Apply in the root of the checkout:  patch -p1 < port_offset.diff
+
+--- a/search/utils/rpc.go
++++ b/search/utils/rpc.go
+@@ -8,2 +8,3 @@
+   "net"
++  "os"
+   "strconv"
+@@ -32,7 +33,11 @@
+ `
+-const (
+-  ServerPort = 1234
+-  ServerPort2 = 1235
+-  CoordinatorPort = 1237
++var portOffset, _ = strconv.Atoi(os.Getenv("TIPTOE_PORT_OFFSET"))
++
++var (
++  ServerPort = 1234 + portOffset
++  ServerPort2 = 1235 + portOffset
++  CoordinatorPort = 1237 + portOffset
++)
+ 
++const (
+   EmbServerPortStart = 1240

@@ -1,0 +1,15 @@
+Loading weights:   0%|          | 0/44 [00:00<?, ?it/s]Loading weights: 100%|██████████| 44/44 [00:00<00:00, 9075.01it/s]
+/encore/runs/pillar_cmp_1104/src/pl_score.py:84: DeprecationWarning: The `max_length` property was renamed and is now deprecated. Please use `max_seq_length` instead.
+  assert ce.max_length == identity['max_length']
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]Loading weights: 100%|██████████| 134/134 [00:00<00:00, 10322.07it/s]
+{"phase": "scored", "dataset": "climate-fever", "pairs": 104168, "cached17": 55958}
+{"dataset": "climate-fever", "variant": "tree_C1_allterms", "runs": 3, "pool": 512.0, "own_ndcg": 23.57, "crec": 31.54, "ce17": 26.93, "ce150": 28.71}
+{"dataset": "climate-fever", "variant": "tree_C1_qstar", "runs": 3, "pool": 512.0, "own_ndcg": 11.09, "crec": 12.4, "ce17": 12.42, "ce150": 12.88}
+{"dataset": "climate-fever", "variant": "tree_C2_allterms", "runs": 3, "pool": 1024.0, "own_ndcg": 24.71, "crec": 34.01, "ce17": 28.67, "ce150": 30.47}
+{"dataset": "climate-fever", "variant": "tree_C2_qstar", "runs": 3, "pool": 1024.0, "own_ndcg": 17.24, "crec": 21.16, "ce17": 18.98, "ce150": 20.4}
+{"dataset": "climate-fever", "variant": "tree_C3_allterms", "runs": 3, "pool": 2048.0, "own_ndcg": 30.99, "crec": 44.15, "ce17": 36.17, "ce150": 38.58}
+{"dataset": "climate-fever", "variant": "tree_C3_qstar", "runs": 3, "pool": 2048.0, "own_ndcg": 28.03, "crec": 37.62, "ce17": 31.9, "ce150": 34.13}
+{"dataset": "climate-fever", "variant": "tree_C4_allterms", "runs": 3, "pool": 1024.0, "own_ndcg": 30.79, "crec": 44.6, "ce17": 36.18, "ce150": 38.59}
+{"dataset": "climate-fever", "variant": "tree_C4_qstar", "runs": 3, "pool": 1024.0, "own_ndcg": 28.27, "crec": 37.3, "ce17": 31.92, "ce150": 34.28}
+{"dataset": "climate-fever", "variant": "tree_C5_allterms", "runs": 3, "pool": 4096.0, "own_ndcg": 30.55, "crec": 44.21, "ce17": 35.98, "ce150": 38.38}
+{"dataset": "climate-fever", "variant": "tree_C5_qstar", "runs": 3, "pool": 4096.0, "own_ndcg": 28.09, "crec": 38.6, "ce17": 32.32, "ce150": 34.74}

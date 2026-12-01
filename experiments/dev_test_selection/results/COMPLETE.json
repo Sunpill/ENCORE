@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "datasets": {
+    "nq": {
+      "running": false,
+      "complete": true,
+      "output": "/encore/runs/followup_0917/quality_new_queries_v2/nq"
+    },
+    "hotpotqa": {
+      "running": false,
+      "complete": true,
+      "output": "/encore/runs/followup_0917/quality_parallel_queries/hotpotqa"
+    },
+    "climate-fever": {
+      "running": false,
+      "complete": true,
+      "output": "/encore/runs/followup_0917/quality_parallel_queries/climate-fever"
+    }
+  },
+  "peak_combined_RSS_bytes": 5359960064,
+  "finished": 1789599990.6328497
+}

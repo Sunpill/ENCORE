@@ -1,0 +1,32 @@
+[dbpedia] waiting for the legacy input 2026-10-01T15:35:30
+[dbpedia] input gate PASS; k-means 2026-10-01T15:35:43
+[dbpedia] centroid gate PASS; chain 2026-10-01T15:35:43
+[dbpedia] extended scoring (leg builds only) 2026-10-01T15:36:12
+[dbpedia] deleting its legacy chunks (NQ's are kept) 2026-10-01T15:36:45
+[dbpedia] DONE 2026-10-01T15:36:46
+[hotpotqa] waiting for the legacy input 2026-10-01T15:36:46
+[hotpotqa] input gate PASS; k-means 2026-10-01T15:37:00
+[hotpotqa] centroid gate PASS; chain 2026-10-01T15:43:44
+[hotpotqa] extended scoring (leg builds only) 2026-10-01T15:59:53
+[hotpotqa] deleting its legacy chunks (NQ's are kept) 2026-10-01T16:00:22
+[hotpotqa] DONE 2026-10-01T16:00:23
+[fever] waiting for the legacy input 2026-10-01T16:00:23
+[fever] input gate PASS; k-means 2026-10-01T16:18:39
+[fever] centroid gate PASS; chain 2026-10-01T16:25:22
+[fever] extended scoring (leg builds only) 2026-10-01T16:44:08
+[fever] deleting its legacy chunks (NQ's are kept) 2026-10-01T16:44:45
+[fever] DONE 2026-10-01T16:44:46
+[climate-fever] waiting for the legacy input 2026-10-01T16:44:46
+[climate-fever] input gate PASS; k-means 2026-10-01T17:06:02
+[climate-fever] centroid gate PASS; chain 2026-10-01T17:12:46
+[climate-fever] extended scoring (leg builds only) 2026-10-01T17:30:46
+[climate-fever] deleting its legacy chunks (NQ's are kept) 2026-10-01T17:31:21
+[climate-fever] DONE 2026-10-01T17:31:22
+[msmarco] waiting for the legacy input 2026-10-01T17:31:22
+[msmarco] input gate PASS; k-means 2026-10-01T17:49:47
+[msmarco] centroid gate PASS; chain 2026-10-01T17:56:32
+[msmarco] extended scoring (leg builds only) 2026-10-01T18:31:03
+[msmarco] deleting its legacy chunks (NQ's are kept) 2026-10-01T18:31:37
+[msmarco] DONE 2026-10-01T18:31:39
+=== all corpora handled; aggregation 2026-10-01T18:31:39
+=== a2_pipeline finished 2026-10-01T18:31:54

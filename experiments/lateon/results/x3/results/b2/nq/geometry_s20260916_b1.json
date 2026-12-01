@@ -1,0 +1,108 @@
+{
+  "nbits": 1,
+  "cells": 131072,
+  "tokens": 266464562,
+  "page_capacity": 2730,
+  "page_count": 173828,
+  "max_pages_per_cell": 23,
+  "cell_capacity": 61749,
+  "nonempty_cells": 131055,
+  "padded_page_store_bytes": 11391991808,
+  "nprobe": [
+    {
+      "nprobe": 1,
+      "max_selected_unique_cells": 32,
+      "fixed_page_batch": 329,
+      "stage1_buckets": 494,
+      "max_occupancy_bucket": 172,
+      "bucket_records": 1145,
+      "dim0": 2048,
+      "record_bytes": 65536,
+      "directory_sha256": "c5bd99a0da05a2afd9e34500c32804928cce6d19a07a05d6683a2d84e16b0fba",
+      "occupancy": {
+        "max": 1145,
+        "min": 961,
+        "mean": 1053.431174089069
+      },
+      "shape_equals_measured_shape": true,
+      "stage1_bytes": 263045120,
+      "stage1_mib": 250.859375,
+      "stage1_label": "ARITHMETIC: buckets x published measured per-bucket lengths"
+    },
+    {
+      "nprobe": 2,
+      "max_selected_unique_cells": 64,
+      "fixed_page_batch": 518,
+      "stage1_buckets": 777,
+      "max_occupancy_bucket": 560,
+      "bucket_records": 741,
+      "dim0": 2048,
+      "record_bytes": 65536,
+      "directory_sha256": "b6fee65f0cf4886b733e0aa4bf9910c35dbf2148e7d8afda0e2614ce8d0c96d0",
+      "occupancy": {
+        "max": 741,
+        "min": 573,
+        "mean": 670.2522522522522
+      },
+      "shape_equals_measured_shape": true,
+      "stage1_bytes": 413736960,
+      "stage1_mib": 394.5703125,
+      "stage1_label": "ARITHMETIC: buckets x published measured per-bucket lengths"
+    },
+    {
+      "nprobe": 4,
+      "max_selected_unique_cells": 128,
+      "fixed_page_batch": 838,
+      "stage1_buckets": 1257,
+      "max_occupancy_bucket": 407,
+      "bucket_records": 475,
+      "dim0": 2048,
+      "record_bytes": 65536,
+      "directory_sha256": "174a54668737eb3acbf9d2bfafd9d70bcf9965b8d2a6cc2a7cdb8929bd7fe4fb",
+      "occupancy": {
+        "max": 475,
+        "min": 345,
+        "mean": 414.5497215592681
+      },
+      "shape_equals_measured_shape": true,
+      "stage1_bytes": 669327360,
+      "stage1_mib": 638.3203125,
+      "stage1_label": "ARITHMETIC: buckets x published measured per-bucket lengths"
+    },
+    {
+      "nprobe": 8,
+      "max_selected_unique_cells": 256,
+      "fixed_page_batch": 1417,
+      "stage1_buckets": 2126,
+      "max_occupancy_bucket": 1458,
+      "bucket_records": 298,
+      "dim0": 2048,
+      "record_bytes": 65536,
+      "directory_sha256": "199e01fe4c7cba399931227cd8eafe6400b1c828b359c5e704e51613f9d0b2d1",
+      "occupancy": {
+        "max": 298,
+        "min": 199,
+        "mean": 245.17262464722484
+      },
+      "shape_equals_measured_shape": true,
+      "stage1_bytes": 1132052480,
+      "stage1_mib": 1079.609375,
+      "stage1_label": "ARITHMETIC: buckets x published measured per-bucket lengths"
+    }
+  ],
+  "measured_shape": {
+    "dim0": 2048,
+    "record_bytes": 65536,
+    "request": 311296,
+    "response": 221184,
+    "source": "lateon_pir_b_0924, 16 cluster cases, min = mean = max"
+  },
+  "pbc_rule": "buckets = ceil(1.5 * fixed_page_batch)",
+  "dim0_rule": "parallel_pir.public_dim0(bucket_records, record_bytes), imported",
+  "label": "nq_quality_s20260916_b1",
+  "directory": "/encore/runs/lateon_x3_0930/work/b2/nq/pages_s20260916_b1/page_directory.npz",
+  "directory_sha256": "2efca6b7005b83e4e0672c29f1f5f4b229b4f1c9ab4757434cd92fd4c5647252",
+  "export_cross_check": "page_count, tokens, cells, capacity and all four fixed_page_batch equal",
+  "cluster_store_sha256": "11fbd27e97670dee970621b99be6c974d4996e68584f98ff5c674aeafca360b2",
+  "codec_sha256": "2c2f4edf562279bf87f0c48692b2143493d78ead4c8329bc726c622b79fd5c82"
+}

@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{2.4pt}
+\caption{Text-to-image retrieval on AToMiC ($\times100$, means of three runs). Own: the system's ranking; + CE: its top 32 reranked. Bold: best PR protocol.}
+\label{tab:eval_atomic}
+\begin{tabular}{@{}l rr rr rr r@{}}
+\toprule
+& \multicolumn{2}{c}{nDCG@10} & \multicolumn{2}{c}{nDCG$'$@10} & \multicolumn{2}{c}{Judged@10} & \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+System & Own & + CE & Own & + CE & Own & + CE & Crec.@32 \\
+\midrule
+Exhaustive & 11.62 & 15.23 & 20.33 & 21.51 & 38.11 & 45.81 & 7.04 \\
+Tiptoe & 2.86 & 5.22 & 7.79 & 8.58 & 13.60 & 17.16 & 1.81 \\
+PACMANN & 6.38 & 8.16 & 12.21 & 13.26 & 24.59 & 29.23 & 3.59 \\
+PILLAR & 7.54 & 11.90 & 15.40 & 16.71 & 20.05 & 26.98 & 5.05 \\
+\ours{}, $p=64$ & 10.18 & 13.56 & 18.49 & 19.77 & 36.22 & 42.48 & 6.21 \\
+\ours{}, $p=128$ & \textbf{10.46} & \textbf{13.63} & \textbf{18.93} & \textbf{20.07} & 36.40 & 42.97 & \textbf{6.33} \\
+\bottomrule
+\end{tabular}
+\end{table}

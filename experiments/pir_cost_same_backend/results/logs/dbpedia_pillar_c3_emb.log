@@ -1,0 +1,2 @@
+dbpedia_pillar_c3_emb {'records': 4729, 'mean_bucket': 4515.377604166667, 'bucket_rule': 'fullest bucket of the public directory', 'width': 6144, 'dim0': 4096}
+DONE dbpedia_pillar_c3_emb

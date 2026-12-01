@@ -1,0 +1,8 @@
+NGT index file name:  /encore/runs/msmarco_baselines_1103/inputs_pac192/pacmann_documents_8841823_192_32.ngt
+NGT index created, time = 6m46.453075255s
+Hit rate for NGT: 0.798
+Number of threads: 16
+First pass done
+Min inbound: 0, Max inbound: 71
+Graph built, time =  11m25.076711283s
+Hit rate: 0.98 Average steps: 5.163265306122449

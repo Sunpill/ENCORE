@@ -1,0 +1,2 @@
+fever_pillar_c3_level3 {'records': 85583, 'mean_bucket': 84420.574375, 'bucket_rule': 'mean + 4 sd', 'width': 10, 'dim0': 2048}
+DONE fever_pillar_c3_level3

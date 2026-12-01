@@ -1,0 +1,138 @@
+{
+  "unique_cases": [
+    {
+      "id": "lateon_b2_R8192_document",
+      "labels": [
+        "lateon_b2_R8192_document"
+      ],
+      "stage": "document",
+      "manifest": "/encore/runs/lateon_pir_b_0924/work/docs_nq_b2/EXPORT_COMPLETE.json",
+      "manifest_sha256": "35c68ffe60d3833d7f0aa1cc42333bd7f8215ff56819e56275ed2f3a1fccf452",
+      "store_path": "/encore/runs/lateon_pir_b_0924/work/docs_nq_b2/document.bin",
+      "store_recorded_sha256": "4bfc16a5f5241ba7daf35c6b29ca493cc400a8b44f704b224f76564a9c8ad19f",
+      "full_store_rehashed": false,
+      "buckets": 12288,
+      "bucket": 8378,
+      "records": 746,
+      "record_bytes": 10804,
+      "dim0": 2048,
+      "directory_sha256": "acf1c45d2b9b74ac88cbe00fa63c349043f9af611e16b7ef9441f74ec49a1e1a",
+      "occupancy": {
+        "max": 746,
+        "min": 568,
+        "mean": 654.603515625
+      },
+      "pbc_batch": 8192,
+      "pbc_rule": "buckets = ceil(1.5 * batch)",
+      "dim0_rule": "parallel_pir.public_dim0(bucket_records, record_bytes)",
+      "distinct_targets": 30,
+      "repetitions": 3,
+      "excluded_warmups": 1,
+      "system": "lateon_b2",
+      "nbits": 2,
+      "candidates": 8192,
+      "batch_source": "candidate budget R",
+      "selected_input_sha256": "7188d3b7492c4c6591a68607331d1bdd3b7a2a9916de177b5f603855d12e19c2",
+      "source_store_stat": {
+        "bytes": 28970580272,
+        "mtime_ns": 1790225063683639707
+      }
+    },
+    {
+      "id": "lateon_b2_R256_document",
+      "labels": [
+        "lateon_b2_R256_document"
+      ],
+      "stage": "document",
+      "manifest": "/encore/runs/lateon_pir_b_0924/work/docs_nq_b2/EXPORT_COMPLETE.json",
+      "manifest_sha256": "35c68ffe60d3833d7f0aa1cc42333bd7f8215ff56819e56275ed2f3a1fccf452",
+      "store_path": "/encore/runs/lateon_pir_b_0924/work/docs_nq_b2/document.bin",
+      "store_recorded_sha256": "4bfc16a5f5241ba7daf35c6b29ca493cc400a8b44f704b224f76564a9c8ad19f",
+      "full_store_rehashed": false,
+      "buckets": 384,
+      "bucket": 382,
+      "records": 21277,
+      "record_bytes": 10804,
+      "dim0": 16384,
+      "directory_sha256": "736ede5bcd358090e25e154911450c6701452e0d247f39f00e1981467b003183",
+      "occupancy": {
+        "max": 21277,
+        "min": 20414,
+        "mean": 20894.0625
+      },
+      "pbc_batch": 256,
+      "pbc_rule": "buckets = ceil(1.5 * batch)",
+      "dim0_rule": "parallel_pir.public_dim0(bucket_records, record_bytes)",
+      "distinct_targets": 30,
+      "repetitions": 3,
+      "excluded_warmups": 1,
+      "system": "lateon_b2",
+      "nbits": 2,
+      "candidates": 256,
+      "batch_source": "candidate budget R",
+      "selected_input_sha256": "fee4121bf4df5129704fd8b462523e352e4e4d03f96b279d2fa67feb55f50196",
+      "source_store_stat": {
+        "bytes": 28970580272,
+        "mtime_ns": 1790225063683639707
+      }
+    },
+    {
+      "id": "lateon_b2_R32_document",
+      "labels": [
+        "lateon_b2_R32_document"
+      ],
+      "stage": "document",
+      "manifest": "/encore/runs/lateon_pir_b_0924/work/docs_nq_b2/EXPORT_COMPLETE.json",
+      "manifest_sha256": "35c68ffe60d3833d7f0aa1cc42333bd7f8215ff56819e56275ed2f3a1fccf452",
+      "store_path": "/encore/runs/lateon_pir_b_0924/work/docs_nq_b2/document.bin",
+      "store_recorded_sha256": "4bfc16a5f5241ba7daf35c6b29ca493cc400a8b44f704b224f76564a9c8ad19f",
+      "full_store_rehashed": false,
+      "buckets": 48,
+      "bucket": 46,
+      "records": 164995,
+      "record_bytes": 10804,
+      "dim0": 32768,
+      "directory_sha256": "f4f1c1a457e8126cefd4d44f135c72ecbfa450b51c01882e36dd35ce18c4b6b2",
+      "occupancy": {
+        "max": 164995,
+        "min": 163194,
+        "mean": 164122.0
+      },
+      "pbc_batch": 32,
+      "pbc_rule": "buckets = ceil(1.5 * batch)",
+      "dim0_rule": "parallel_pir.public_dim0(bucket_records, record_bytes)",
+      "distinct_targets": 30,
+      "repetitions": 3,
+      "excluded_warmups": 1,
+      "system": "lateon_b2",
+      "nbits": 2,
+      "candidates": 32,
+      "batch_source": "candidate budget R",
+      "selected_input_sha256": "d32f4d2de159175117f93997de8b8a6f5f90f6f53f1b68d7b43d25349393e78e",
+      "source_store_stat": {
+        "bytes": 28970580272,
+        "mtime_ns": 1790225063683639707
+      }
+    }
+  ],
+  "label_mapping": {
+    "lateon_b2_R8192_document": "lateon_b2_R8192_document",
+    "lateon_b2_R256_document": "lateon_b2_R256_document",
+    "lateon_b2_R32_document": "lateon_b2_R32_document"
+  },
+  "manifest_hashes": {
+    "/encore/runs/lateon_pir_b_0924/work/docs_nq_b2/EXPORT_COMPLETE.json": "35c68ffe60d3833d7f0aa1cc42333bd7f8215ff56819e56275ed2f3a1fccf452"
+  },
+  "binary": "/encore/runs/followup_0917/client_cost_v2/compile_preflight_v1/inspire_actor",
+  "binary_sha256": "6e6010abc7b8499e205a0e2f0084e86af2e110ea10a6f0d7b6cc149cda9c87c8",
+  "actor_source_sha256": "0db623003e887318c860f114d05b0f0427baf377000fd3b8f58ffae84479dd96",
+  "source_hashes": {
+    "/encore/runs/lateon_pir_b_0924/scripts/run_actor_bench.py": "c9e66aa1c105c0b3a4409c0c6b2b5235c735a4d362f5ac83090f70692da1819f",
+    "/encore/runs/lateon_pir_b_0924/scripts/memory_monitor.py": "3f298b7fb5673f992a5f86bb0cce4a536d97e617b42d6cc9c065f700c8feb5bb",
+    "/encore/runs/lateon_pir_b_0924/scripts/inspire_actor.rs": "0db623003e887318c860f114d05b0f0427baf377000fd3b8f58ffae84479dd96"
+  },
+  "status": "PLANNED",
+  "full_database_executed": false,
+  "neural_models_included": false,
+  "scope": "LateOn NQ nbits=2: per-bucket warm PIR measurement for the padded 64 KiB page layout. One maximum-occupancy bucket per distinct public shape."
+}

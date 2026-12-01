@@ -1,0 +1,2 @@
+msmarco_ours_cluster {'records': 147, 'mean_bucket': 126.77083333333333, 'bucket_rule': 'fullest bucket of the public directory', 'width': 790076, 'dim0': 2048}
+DONE msmarco_ours_cluster

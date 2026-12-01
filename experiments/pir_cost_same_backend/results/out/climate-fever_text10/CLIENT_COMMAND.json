@@ -1,0 +1,19 @@
+[
+  "/encore/runs/followup_0917/client_cost_v2/compile_preflight_v1/inspire_actor",
+  "--socket",
+  "/tmp/bcpu_2484559_climate-fever_text10.sock",
+  "--record-count",
+  "1013903",
+  "--record-bytes",
+  "2048",
+  "--dim0",
+  "65536",
+  "--warmup-trials",
+  "1",
+  "--out",
+  "/encore/runs/inspire_swap_1119/out/climate-fever_text10",
+  "--role",
+  "client",
+  "--target-records",
+  "0,112656,225312,337967,450623,563279,675935,788590,901246,1013902"
+]

@@ -1,0 +1,26 @@
+Loading weights:   0%|          | 0/44 [00:00<?, ?it/s]Loading weights: 100%|██████████| 44/44 [00:00<00:00, 14060.90it/s]
+/encore/runs/pillar_cmp_1104/src/pl_score.py:82: DeprecationWarning: The `max_length` property was renamed and is now deprecated. Please use `max_seq_length` instead.
+  assert ce.max_length == identity['max_length']
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]Loading weights: 100%|██████████| 134/134 [00:00<00:00, 6766.07it/s]
+{"phase": "scored", "dataset": "climate-fever", "pairs": 122610, "cached17": 66516}
+{"dataset": "climate-fever", "variant": "bin_allterms_t1000", "runs": 1, "pool": 13279.1175, "own_ndcg": 34.75, "crec": 50.66, "ce17": 39.79, "ce150": 42.42}
+{"dataset": "climate-fever", "variant": "bin_allterms_t1500", "runs": 1, "pool": 19646.605, "own_ndcg": 35.3, "crec": 52.23, "ce17": 40.98, "ce150": 43.57}
+{"dataset": "climate-fever", "variant": "bin_allterms_t2000", "runs": 1, "pool": 25898.71, "own_ndcg": 35.54, "crec": 52.38, "ce17": 41.04, "ce150": 43.83}
+{"dataset": "climate-fever", "variant": "bin_allterms_t250", "runs": 1, "pool": 3409.74, "own_ndcg": 32.38, "crec": 42.58, "ce17": 36.01, "ce150": 38.52}
+{"dataset": "climate-fever", "variant": "bin_allterms_t2500", "runs": 1, "pool": 32026.5575, "own_ndcg": 36.09, "crec": 53.37, "ce17": 41.81, "ce150": 44.54}
+{"dataset": "climate-fever", "variant": "bin_beta3_t1000", "runs": 1, "pool": 2898.0525, "own_ndcg": 18.15, "crec": 21.21, "ce17": 19.93, "ce150": 20.62}
+{"dataset": "climate-fever", "variant": "bin_beta3_t1500", "runs": 1, "pool": 4289.9325, "own_ndcg": 19.7, "crec": 23.43, "ce17": 21.48, "ce150": 22.22}
+{"dataset": "climate-fever", "variant": "bin_beta3_t2000", "runs": 1, "pool": 5662.7125, "own_ndcg": 20.01, "crec": 24.22, "ce17": 22.16, "ce150": 22.9}
+{"dataset": "climate-fever", "variant": "bin_beta3_t250", "runs": 1, "pool": 740.745, "own_ndcg": 14.78, "crec": 15.95, "ce17": 16.07, "ce150": 16.57}
+{"dataset": "climate-fever", "variant": "bin_beta3_t2500", "runs": 1, "pool": 7015.34, "own_ndcg": 20.27, "crec": 25.09, "ce17": 22.53, "ce150": 23.51}
+{"dataset": "climate-fever", "variant": "bm25", "runs": 1, "pool": null, "own_ndcg": 15.7, "crec": 31.6, "ce17": 29.45, "ce150": 30.96}
+{"dataset": "climate-fever", "variant": "tree_C1_allterms", "runs": 3, "pool": 512.0, "own_ndcg": 25.19, "crec": 33.22, "ce17": 27.01, "ce150": 29.02}
+{"dataset": "climate-fever", "variant": "tree_C1_qstar", "runs": 3, "pool": 512.0, "own_ndcg": 11.5, "crec": 12.47, "ce17": 12.43, "ce150": 12.97}
+{"dataset": "climate-fever", "variant": "tree_C2_allterms", "runs": 3, "pool": 1024.0, "own_ndcg": 26.61, "crec": 36.72, "ce17": 29.08, "ce150": 31.27}
+{"dataset": "climate-fever", "variant": "tree_C2_qstar", "runs": 3, "pool": 1024.0, "own_ndcg": 18.21, "crec": 21.51, "ce17": 19.1, "ce150": 20.55}
+{"dataset": "climate-fever", "variant": "tree_C3_allterms", "runs": 3, "pool": 2048.0, "own_ndcg": 33.2, "crec": 48.01, "ce17": 37.12, "ce150": 40.02}
+{"dataset": "climate-fever", "variant": "tree_C3_qstar", "runs": 3, "pool": 2048.0, "own_ndcg": 29.74, "crec": 39.67, "ce17": 32.45, "ce150": 34.84}
+{"dataset": "climate-fever", "variant": "tree_C4_allterms", "runs": 3, "pool": 1024.0, "own_ndcg": 33.09, "crec": 47.64, "ce17": 36.69, "ce150": 39.67}
+{"dataset": "climate-fever", "variant": "tree_C4_qstar", "runs": 3, "pool": 1024.0, "own_ndcg": 29.67, "crec": 39.17, "ce17": 32.25, "ce150": 34.77}
+{"dataset": "climate-fever", "variant": "tree_C5_allterms", "runs": 3, "pool": 4096.0, "own_ndcg": 33.32, "crec": 48.26, "ce17": 36.98, "ce150": 40.16}
+{"dataset": "climate-fever", "variant": "tree_C5_qstar", "runs": 3, "pool": 4096.0, "own_ndcg": 29.99, "crec": 41.29, "ce17": 33.21, "ce150": 35.89}

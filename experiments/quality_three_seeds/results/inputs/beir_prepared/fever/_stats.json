@@ -1,0 +1,11 @@
+{
+ "name": "fever",
+ "beir_name": "fever",
+ "split": "test",
+ "n_docs": 5416568,
+ "n_queries": 6666,
+ "n_qrels": 7937,
+ "n_empty_docs": 0,
+ "corpus_sha256": "f7ddf098ead635e46242c435547215f48ed2fe3eeeab6ffdc2d0833d43174858",
+ "docs_ordered_bytes": 3250049421
+}

@@ -1,0 +1,2 @@
+climate-fever_pillar_c3_level3 {'records': 85581, 'mean_bucket': 84418.041875, 'bucket_rule': 'mean + 4 sd', 'width': 10, 'dim0': 2048}
+DONE climate-fever_pillar_c3_level3

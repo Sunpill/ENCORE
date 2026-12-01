@@ -1,0 +1,31 @@
+{
+  "dataset": "nq",
+  "N": 2681468,
+  "full_N": 2681468,
+  "gate": false,
+  "snapshot": "/encore/base/hf_cache/hub/models--lightonai--DenseOn/snapshots/cb9947ebccb33862d24e3c7ca2edb25e51acd887",
+  "checkpoint_sha256": "09485a8757d3e031d7ab9c9c0e77d2f958339b58ce510feafbe5b6d22164d7f2",
+  "source_manifest_sha256": "a4a6f09626b6621c31d9d6a2c1888ff624ad834ce357ffd215fb5f369861eaeb",
+  "source_corpus": "/encore/base/encbench/data/nq/docs_ordered.jsonl",
+  "source_corpus_sha256": "f2323f136a13e5289e96e184035c1a93e6d60e718c0cde21ffca291b1c2bf14b",
+  "output_dtype": "float32",
+  "model_dtype": "torch.float32",
+  "autocast": false,
+  "tf32": false,
+  "max_seq_length": 512,
+  "pooling": "CLS",
+  "normalize_embeddings": true,
+  "batch_size": 64,
+  "prompts": {
+    "query": "query: ",
+    "document": "document: "
+  },
+  "checkpoint_all_tensors_equal": true,
+  "versions": {
+    "torch": "2.11.0+cu126",
+    "transformers": "5.3.0",
+    "sentence-transformers": "5.3.0"
+  },
+  "script_sha256": "fcd9e54303d209053d66b2de9de271bdf7eddddf52c91a140460491396c6c419",
+  "started": 1789486368.4214194
+}

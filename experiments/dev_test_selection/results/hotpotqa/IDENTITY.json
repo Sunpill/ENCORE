@@ -1,0 +1,13 @@
+{
+  "dataset": "hotpotqa",
+  "query_manifest_sha256": "3d43ab9b04885128067cfd175c4a80178ab7f71a0300b41fc16960889a52c040",
+  "source_manifest_sha256": "ea4f9b70c3b171f028022432c957007782fed287c2d883b88465caefddf78e6b",
+  "cpu": 66,
+  "gpu_uuid": "GPU-c31444b5-df45-f5d6-341c-a3a2ba21c625",
+  "host_RAM_budget_bytes": 8589934592,
+  "disk_budget_bytes": 2147483648,
+  "model": "fresh actual FP32 DenseOn + fixed FP32 Ettin17M",
+  "scope": "held out from fresh400 p/R/bit sweep only; earlier canonical routing exposure recorded; not a globally pristine benchmark test",
+  "started": 1789598948.7551353,
+  "pid": 3583038
+}

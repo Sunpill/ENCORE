@@ -1,0 +1,21 @@
+\begin{table}[!htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\caption{Pipeline nDCG@10. \emph{Reported}: ColBERTv2's published BEIR values~\cite{santhanam2022colbertv2} on all test queries, none for MS~MARCO. CB1, CB2: its released checkpoint with 1- and 2-bit residuals in our private instantiation, 400 queries, at its released and at our candidate budget. \ours{}: SAQ2, $R=32$.}
+\label{tab:eval_native}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+& & \multicolumn{2}{c}{Released} & \multicolumn{2}{c}{Ours} & \\
+& & \multicolumn{2}{c}{$R=8{,}192$} & \multicolumn{2}{c}{$R=256$} & \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Corpus & Reported & CB1 & CB2 & CB1 & CB2 & \ours{} \\
+\midrule
+NQ & 56.2 & 54.58 & 56.35 & 54.18 & 56.25 & 61.24 \\
+HotpotQA & 66.7 & 65.16 & 66.45 & 62.57 & 64.05 & 76.31 \\
+MS~MARCO & -- & 44.24 & 44.83 & 43.04 & 43.92 & 41.49 \\
+FEVER & 78.5 & 77.83 & 79.23 & 77.04 & 78.59 & 89.33 \\
+Climate-FEVER & 17.6 & 16.89 & 18.12 & 17.06 & 18.12 & 40.20 \\
+DBpedia & 44.6 & 43.37 & 44.33 & 41.01 & 42.31 & 42.81 \\
+\bottomrule
+\end{tabular}
+\end{table}

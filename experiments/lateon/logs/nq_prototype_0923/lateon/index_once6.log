@@ -1,0 +1,104 @@
+{"phase": "wait_for_chunks", "chunk_count": 108}
+{"phase": "load", "batch": 0, "chunk": 0, "buffered": 25000, "seconds": 1.7}
+{"phase": "load", "batch": 0, "chunk": 1, "buffered": 50000, "seconds": 3.3}
+{"phase": "load", "batch": 0, "chunk": 2, "buffered": 75000, "seconds": 5.2}
+{"phase": "load", "batch": 0, "chunk": 3, "buffered": 100000, "seconds": 7.0}
+{"phase": "load", "batch": 0, "chunk": 4, "buffered": 125000, "seconds": 8.6}
+{"phase": "load", "batch": 0, "chunk": 5, "buffered": 150000, "seconds": 10.1}
+{"phase": "load", "batch": 0, "chunk": 6, "buffered": 175000, "seconds": 11.5}
+{"phase": "load", "batch": 0, "chunk": 7, "buffered": 200000, "seconds": 12.9}
+{"phase": "load", "batch": 0, "chunk": 8, "buffered": 225000, "seconds": 14.3}
+{"phase": "load", "batch": 0, "chunk": 9, "buffered": 250000, "seconds": 15.7}
+{"phase": "load", "batch": 0, "chunk": 10, "buffered": 275000, "seconds": 17.2}
+{"phase": "load", "batch": 0, "chunk": 11, "buffered": 300000, "seconds": 18.6}
+{"phase": "load", "batch": 0, "chunk": 12, "buffered": 325000, "seconds": 20.1}
+{"phase": "load", "batch": 0, "chunk": 13, "buffered": 350000, "seconds": 21.4}
+{"phase": "load", "batch": 0, "chunk": 14, "buffered": 375000, "seconds": 22.7}
+{"phase": "load", "batch": 0, "chunk": 15, "buffered": 400000, "seconds": 24.1}
+{"phase": "load", "batch": 0, "chunk": 16, "buffered": 425000, "seconds": 25.5}
+{"phase": "load", "batch": 0, "chunk": 17, "buffered": 450000, "seconds": 26.9}
+{"phase": "add_documents", "batch": 0, "documents": 450000, "seconds": 26.9}
+{"phase": "added", "batch": 0, "done": 450000, "index_bytes": 3880623663, "seconds": 79.3}
+{"phase": "load", "batch": 1, "chunk": 18, "buffered": 25000, "seconds": 80.6}
+{"phase": "load", "batch": 1, "chunk": 19, "buffered": 50000, "seconds": 81.8}
+{"phase": "load", "batch": 1, "chunk": 20, "buffered": 75000, "seconds": 82.8}
+{"phase": "load", "batch": 1, "chunk": 21, "buffered": 100000, "seconds": 83.7}
+{"phase": "load", "batch": 1, "chunk": 22, "buffered": 125000, "seconds": 84.6}
+{"phase": "load", "batch": 1, "chunk": 23, "buffered": 150000, "seconds": 85.5}
+{"phase": "load", "batch": 1, "chunk": 24, "buffered": 175000, "seconds": 86.4}
+{"phase": "load", "batch": 1, "chunk": 25, "buffered": 200000, "seconds": 87.3}
+{"phase": "load", "batch": 1, "chunk": 26, "buffered": 225000, "seconds": 88.1}
+{"phase": "load", "batch": 1, "chunk": 27, "buffered": 250000, "seconds": 89.0}
+{"phase": "load", "batch": 1, "chunk": 28, "buffered": 275000, "seconds": 89.9}
+{"phase": "load", "batch": 1, "chunk": 29, "buffered": 300000, "seconds": 90.8}
+{"phase": "load", "batch": 1, "chunk": 30, "buffered": 325000, "seconds": 91.7}
+{"phase": "load", "batch": 1, "chunk": 31, "buffered": 350000, "seconds": 92.6}
+{"phase": "load", "batch": 1, "chunk": 32, "buffered": 375000, "seconds": 93.5}
+{"phase": "load", "batch": 1, "chunk": 33, "buffered": 400000, "seconds": 94.4}
+{"phase": "load", "batch": 1, "chunk": 34, "buffered": 425000, "seconds": 95.2}
+{"phase": "load", "batch": 1, "chunk": 35, "buffered": 450000, "seconds": 96.2}
+{"phase": "add_documents", "batch": 1, "documents": 450000, "seconds": 96.2}
+WARNING:pylate.indexes.fast_plaid:Adding documents to existing index. This uses fast-plaid's update method which does not recompute centroids and may result in slightly lower accuracy.
+{"phase": "added", "batch": 1, "done": 900000, "index_bytes": 7821824394, "seconds": 368.1}
+{"phase": "load", "batch": 2, "chunk": 36, "buffered": 25000, "seconds": 369.2}
+{"phase": "load", "batch": 2, "chunk": 37, "buffered": 50000, "seconds": 370.4}
+{"phase": "load", "batch": 2, "chunk": 38, "buffered": 75000, "seconds": 371.4}
+{"phase": "load", "batch": 2, "chunk": 39, "buffered": 100000, "seconds": 372.4}
+{"phase": "load", "batch": 2, "chunk": 40, "buffered": 125000, "seconds": 373.5}
+{"phase": "load", "batch": 2, "chunk": 41, "buffered": 150000, "seconds": 374.9}
+{"phase": "load", "batch": 2, "chunk": 42, "buffered": 175000, "seconds": 376.1}
+{"phase": "load", "batch": 2, "chunk": 43, "buffered": 200000, "seconds": 377.0}
+{"phase": "load", "batch": 2, "chunk": 44, "buffered": 225000, "seconds": 377.9}
+{"phase": "load", "batch": 2, "chunk": 45, "buffered": 250000, "seconds": 378.8}
+{"phase": "load", "batch": 2, "chunk": 46, "buffered": 275000, "seconds": 379.9}
+{"phase": "load", "batch": 2, "chunk": 47, "buffered": 300000, "seconds": 380.8}
+{"phase": "load", "batch": 2, "chunk": 48, "buffered": 325000, "seconds": 381.6}
+{"phase": "load", "batch": 2, "chunk": 49, "buffered": 350000, "seconds": 382.4}
+{"phase": "load", "batch": 2, "chunk": 50, "buffered": 375000, "seconds": 383.3}
+{"phase": "load", "batch": 2, "chunk": 51, "buffered": 400000, "seconds": 384.4}
+{"phase": "load", "batch": 2, "chunk": 52, "buffered": 425000, "seconds": 385.2}
+{"phase": "load", "batch": 2, "chunk": 53, "buffered": 450000, "seconds": 386.1}
+{"phase": "add_documents", "batch": 2, "documents": 450000, "seconds": 386.1}
+WARNING:pylate.indexes.fast_plaid:Adding documents to existing index. This uses fast-plaid's update method which does not recompute centroids and may result in slightly lower accuracy.
+{"phase": "added", "batch": 2, "done": 1350000, "index_bytes": 11694556979, "seconds": 1133.7}
+{"phase": "load", "batch": 3, "chunk": 54, "buffered": 25000, "seconds": 1134.6}
+{"phase": "load", "batch": 3, "chunk": 55, "buffered": 50000, "seconds": 1135.5}
+{"phase": "load", "batch": 3, "chunk": 56, "buffered": 75000, "seconds": 1136.9}
+{"phase": "load", "batch": 3, "chunk": 57, "buffered": 100000, "seconds": 1138.1}
+{"phase": "load", "batch": 3, "chunk": 58, "buffered": 125000, "seconds": 1139.2}
+{"phase": "load", "batch": 3, "chunk": 59, "buffered": 150000, "seconds": 1140.4}
+{"phase": "load", "batch": 3, "chunk": 60, "buffered": 175000, "seconds": 1141.3}
+{"phase": "load", "batch": 3, "chunk": 61, "buffered": 200000, "seconds": 1142.5}
+{"phase": "load", "batch": 3, "chunk": 62, "buffered": 225000, "seconds": 1143.6}
+{"phase": "load", "batch": 3, "chunk": 63, "buffered": 250000, "seconds": 1144.4}
+{"phase": "load", "batch": 3, "chunk": 64, "buffered": 275000, "seconds": 1145.4}
+{"phase": "load", "batch": 3, "chunk": 65, "buffered": 300000, "seconds": 1146.3}
+{"phase": "load", "batch": 3, "chunk": 66, "buffered": 325000, "seconds": 1147.2}
+{"phase": "load", "batch": 3, "chunk": 67, "buffered": 350000, "seconds": 1148.1}
+{"phase": "load", "batch": 3, "chunk": 68, "buffered": 375000, "seconds": 1149.0}
+{"phase": "load", "batch": 3, "chunk": 69, "buffered": 400000, "seconds": 1149.9}
+{"phase": "load", "batch": 3, "chunk": 70, "buffered": 425000, "seconds": 1150.8}
+{"phase": "load", "batch": 3, "chunk": 71, "buffered": 450000, "seconds": 1151.7}
+{"phase": "add_documents", "batch": 3, "documents": 450000, "seconds": 1151.7}
+WARNING:pylate.indexes.fast_plaid:Adding documents to existing index. This uses fast-plaid's update method which does not recompute centroids and may result in slightly lower accuracy.
+Traceback (most recent call last):
+  File "/encore/runs/misc_0923/lateon_index_once.py", line 128, in <module>
+    main()
+  File "/encore/runs/misc_0923/lateon_index_once.py", line 81, in main
+    index.add_documents(documents_ids=ids, documents_embeddings=emb)
+  File "/encore/base/micromamba/envs/encbench/lib/python3.11/site-packages/pylate/indexes/plaid.py", line 236, in add_documents
+    self._index.add_documents(
+  File "/encore/base/micromamba/envs/encbench/lib/python3.11/site-packages/pylate/indexes/fast_plaid.py", line 210, in add_documents
+    self.fast_plaid.update(
+  File "/encore/base/micromamba/envs/encbench/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/encore/base/micromamba/envs/encbench/lib/python3.11/site-packages/fast_plaid/search/fast_plaid.py", line 686, in update
+    new_indices = process_update(
+                  ^^^^^^^^^^^^^^^
+  File "/encore/base/micromamba/envs/encbench/lib/python3.11/site-packages/fast_plaid/search/update.py", line 391, in process_update
+    update_centroids(
+  File "/encore/base/micromamba/envs/encbench/lib/python3.11/site-packages/fast_plaid/search/update.py", line 148, in update_centroids
+    dists_sq = x2 + y2 - 2 * torch.matmul(batch, existing_centroids.T)
+                         ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 6.52 GiB. GPU 0 has a total capacity of 44.39 GiB of which 3.77 GiB is free. Including non-PyTorch memory, this process has 40.60 GiB memory in use. Of the allocated memory 40.03 GiB is allocated by PyTorch, and 72.67 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

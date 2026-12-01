@@ -1,0 +1,29 @@
+{
+ "dataset": "climate-fever",
+ "N": 5416593,
+ "model": "/encore/base/hf_cache/hub/models--sentence-transformers--msmarco-MiniLM-L-6-v3/snapshots/fea93b3df3924e5649a4e322c345f951239d2c13",
+ "pca_fit": 100000,
+ "dim": 192,
+ "encode_s": 2469.524428129196,
+ "kmeans": {
+  "1": {
+   "obj": 224132.9814221263,
+   "splits": 0,
+   "max": 8451,
+   "empty": 0
+  },
+  "2": {
+   "obj": 224125.24854171276,
+   "splits": 0,
+   "max": 4741,
+   "empty": 0
+  },
+  "3": {
+   "obj": 223844.27124983072,
+   "splits": 0,
+   "max": 5512,
+   "empty": 0
+  }
+ },
+ "seconds": 2476.68869638443
+}

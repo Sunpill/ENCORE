@@ -1,0 +1,29 @@
+\begin{table}[t]
+\centering
+\caption{Comparison of previous private retrieval protocols with \ours{}.
+Scored per query: what a query is scored against; \ours{} scores $p$ clusters with the SAQ estimator, then $R$ documents with the cross-encoder.
+Scorer: $\mathsf{tf\mathrm{-}idf}$ denotes the tf-idf scorer, $\mathsf{BM25}$ the BM25 scorer, $\mathsf{bi}$ a bi-encoder, and $\mathsf{cross}$ a cross-encoder.
+$\bigcirc$: query privacy in Definition~\ref{def:query-privacy}; $\triangle$: differential privacy.}
+
+\label{tab:previous}
+\renewcommand{\arraystretch}{1.1}
+\setlength{\tabcolsep}{2.5pt}
+\footnotesize
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{l|lccc}
+\hline
+Protocol & Scored per query & Scorer & Rounds & Privacy \\
+\hline
+Wally~\cite{asi2024wally}     & 1 cluster & $\mathsf{bi}$ & 2 & $\triangle$ \\
+RemoteRAG~\cite{cheng2025remoterag} & DP candidate set & $\mathsf{bi}$ & 2 & $\triangle$ \\
+Coeus~\cite{ahmad2021coeus}     & all documents & $\mathsf{tf\mathrm{-}idf}$ & 3 & $\bigcirc$ \\
+Tiptoe~\cite{henzinger2023private}    & 1 cluster & $\mathsf{bi}$ & 2 & $\bigcirc$ \\
+PACMANN~\cite{zhou2025pacmann}   & $\ell$-hop graph walk & $\mathsf{bi}$ & $\ell + 1$ & $\bigcirc$ \\
+PIR-RAG~\cite{wang2025pir}   & 1 cluster & $\mathsf{bi}$ & $1$ & $\bigcirc$ \\
+RAGtime-PIANO~\cite{januszewicz2026ragtime}   & $p$ clusters & $\mathsf{bi}$ & $3$ & $\bigcirc$ \\
+PILLAR~\cite{nguyen2026pillar}   & $h$-level tree $\rightarrow$ leaf documents & $\mathsf{BM25}$, $\mathsf{bi}$ & $h + 2$ & $\bigcirc$ \\
+\hline
+\textbf{\ours{}}     & $p$ clusters $\rightarrow$ $R$ documents & $\mathsf{bi}$, $\mathsf{cross}$ & $2$ & $\bigcirc$ \\
+\hline
+\end{tabular}}
+\end{table}

@@ -1,0 +1,20 @@
+\begin{table}[!htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{The released RAGtime-PIANO backend at two database sizes, one 8\,KiB record per vector. \emph{Budget}: accesses per hint epoch, $\lfloor\sqrt{n}\ln n\rfloor$; \emph{Hint}: the persistent client storage the client reports; \emph{Peak}: its measured resident set. The larger size needed the transport constant raised from 12 to 96\,MiB.}
+\label{tab:supp_ragtime}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+& $n=1{,}048{,}576$ & $n=2{,}681{,}468$ \\
+\midrule
+Epoch budget & 14{,}195 & 24{,}238 \\
+Local sets & 77{,}824 & 159{,}744 \\
+Backup sets & 49{,}152 & 73{,}472 \\
+Hint (GiB) & 1.35 & 2.34 \\
+Client peak (GiB) & -- & 5.01 \\
+Database (GiB) & 8.00 & 20.46 \\
+Setup (s) & 20.9 & 45.9 \\
+Setup streamed (MiB) & 8{,}192 & 20{,}949 \\
+\bottomrule
+\end{tabular}
+\end{table}

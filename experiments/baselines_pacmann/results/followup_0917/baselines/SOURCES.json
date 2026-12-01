@@ -1,0 +1,16 @@
+{
+  "root": "/encore/runs/followup_0917/baselines",
+  "repos": {
+    "tiptoe": {
+      "url": "https://github.com/ahenzinger/tiptoe.git",
+      "commit": "ba7cae43ab8686328897aabd3b7f861622d8ac8a",
+      "path": "/encore/runs/followup_0917/baselines/repos/tiptoe"
+    },
+    "pacmann": {
+      "url": "https://github.com/wuwuz/Pacmann.git",
+      "commit": "ac59599146e24dce6b75ddcff26ea3389bd36798",
+      "path": "/encore/runs/followup_0917/baselines/repos/pacmann"
+    }
+  },
+  "disk_free_bytes": 121007906816
+}

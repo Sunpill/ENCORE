@@ -1,0 +1,58 @@
+{
+ "dataset": "msmarco",
+ "R": 32,
+ "selected_p": 64,
+ "model": "/encore/base/hf_cache/hub/models--lightonai--LateOn/snapshots/62911e105059585d244384c7d17826e35f669c17",
+ "document_length": 300,
+ "query_length": 32,
+ "docs_encoded": 16966,
+ "runs": {
+  "courier": {
+   "pub_s1": {
+    "ndcg_at10": 0.42745418782249983,
+    "mrr_at10": 0.3676488095238095,
+    "qrels_candidate_recall": 0.7625
+   },
+   "leg_s2": {
+    "ndcg_at10": 0.4194093746354403,
+    "mrr_at10": 0.3574117063492064,
+    "qrels_candidate_recall": 0.7575
+   },
+   "leg_s3": {
+    "ndcg_at10": 0.4203010119725688,
+    "mrr_at10": 0.3611378968253969,
+    "qrels_candidate_recall": 0.7525
+   }
+  },
+  "exhaustive": {
+   "pub_s1": {
+    "ndcg_at10": 0.4495620022739733,
+    "mrr_at10": 0.38452083333333337,
+    "qrels_candidate_recall": 0.8175
+   },
+   "leg_s2": {
+    "ndcg_at10": 0.45360309022660855,
+    "mrr_at10": 0.38752380952380944,
+    "qrels_candidate_recall": 0.82375
+   },
+   "leg_s3": {
+    "ndcg_at10": 0.45501374364792574,
+    "mrr_at10": 0.3889742063492064,
+    "qrels_candidate_recall": 0.825
+   }
+  }
+ },
+ "means": {
+  "courier": {
+   "ndcg_at10": 0.4223881914768363,
+   "mrr_at10": 0.3620661375661376,
+   "qrels_candidate_recall": 0.7575
+  },
+  "exhaustive": {
+   "ndcg_at10": 0.4527262787161692,
+   "mrr_at10": 0.38700628306878304,
+   "qrels_candidate_recall": 0.8220833333333332
+  }
+ },
+ "elapsed_s": 44.27198338508606
+}

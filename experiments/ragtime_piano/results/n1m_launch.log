@@ -1,0 +1,10 @@
+{
+ "n": 1048576,
+ "k": 20,
+ "db_bytes": 61914560,
+ "epoch_query_budget": 14195,
+ "entry_bytes": 8192,
+ "padded_db_bytes": 8589934592
+}
+server up
+client exit 0

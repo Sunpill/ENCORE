@@ -1,0 +1,52 @@
+{
+  "cluster_saq1": {
+    "wall_s": 0.8262197971343994,
+    "capacity": 982,
+    "record_bytes": 137484,
+    "store_bytes": 563134464,
+    "sha256": "c1de27759f333e85f3b50191f5e35f25eac37c9998d76b51e71e6388454ca1a3",
+    "published_sha256": "c1de27759f333e85f3b50191f5e35f25eac37c9998d76b51e71e6388454ca1a3",
+    "identical": true
+  },
+  "cluster_saq2": {
+    "wall_s": 1.1146996021270752,
+    "capacity": 982,
+    "record_bytes": 239612,
+    "store_bytes": 981450752,
+    "sha256": "2bf13bfa0e32c9d93504c36b8b9d0759c5e0cea82c6228912f8f812cd29a2eeb",
+    "published_sha256": "2bf13bfa0e32c9d93504c36b8b9d0759c5e0cea82c6228912f8f812cd29a2eeb",
+    "identical": true
+  },
+  "text": {
+    "wall_s": 13.226540565490723,
+    "records": 2681468,
+    "record_bytes": 2048,
+    "store_bytes": 5491646464,
+    "utf8_prefix_truncated": 8929,
+    "sha256": "062a44cb8beb58c566ea4b511d280bec187f68f1dc88652ee220252c2d49255e",
+    "published_sha256": "062a44cb8beb58c566ea4b511d280bec187f68f1dc88652ee220252c2d49255e",
+    "identical": true
+  },
+  "directory_cluster": {
+    "wall_s": 0.028964996337890625,
+    "buckets": 192,
+    "entries": 12230,
+    "bytes_u32": 48920,
+    "mib_u32": 0.04665374755859375,
+    "cap": 88
+  },
+  "directory_text": {
+    "wall_s": 0.5441575050354004,
+    "buckets": 48,
+    "entries": 7877856,
+    "bytes_u32": 31511424,
+    "mib_u32": 30.0516357421875,
+    "cap": 164995
+  },
+  "public_client_state_bytes": {
+    "centroids_pca_f32": 12582912,
+    "pca_basis_f32": 2359296,
+    "saq1_parameters": 887975,
+    "saq2_parameters": 691404
+  }
+}

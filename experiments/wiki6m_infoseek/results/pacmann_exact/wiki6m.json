@@ -1,0 +1,36 @@
+{
+ "workload": "wiki6m",
+ "regenerated_inputs": "identical",
+ "seeds": [
+  {
+   "seed": 1,
+   "queries": 400,
+   "top10_list_differs": 14,
+   "top32_set_differs": 25,
+   "top32_list_differs": 29,
+   "top100_list_differs": 66,
+   "private_short_lists": 0,
+   "exact_short_lists": 0
+  },
+  {
+   "seed": 2,
+   "queries": 400,
+   "top10_list_differs": 12,
+   "top32_set_differs": 12,
+   "top32_list_differs": 22,
+   "top100_list_differs": 41,
+   "private_short_lists": 0,
+   "exact_short_lists": 0
+  },
+  {
+   "seed": 3,
+   "queries": 400,
+   "top10_list_differs": 17,
+   "top32_set_differs": 37,
+   "top32_list_differs": 47,
+   "top100_list_differs": 78,
+   "private_short_lists": 0,
+   "exact_short_lists": 0
+  }
+ ]
+}

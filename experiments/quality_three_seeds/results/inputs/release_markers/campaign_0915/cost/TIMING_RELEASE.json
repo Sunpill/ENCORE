@@ -1,0 +1,13 @@
+{
+  "released": true,
+  "status": "complete",
+  "at": "2026-09-15T01:51:53.030238+00:00",
+  "completed_stages": [
+    "codec_shapes_1m",
+    "scale_884m_shapes",
+    "resident_1m_timing"
+  ],
+  "next_owner": "root client full matrix",
+  "remaining_running_cost_timing_jobs": 0,
+  "scope": "All scheduled cost timing complete. 8.84M evidence is synthetic-shape measurement; actual-record E2E is 1M."
+}

@@ -1,0 +1,1397 @@
+{
+  "status": "PASS",
+  "case": "nq_b2_p64_r32",
+  "dataset": "nq",
+  "bits": 2,
+  "p": 64,
+  "R": 32,
+  "N": 2681468,
+  "query_indices": [
+    0,
+    200,
+    399
+  ],
+  "repetitions": 1,
+  "observations": [
+    {
+      "query_index": 0,
+      "qid": "test0",
+      "repetition": 0,
+      "query_encode_s": 0.027804750949144363,
+      "route_s": 0.005457710009068251,
+      "query_rotation_s": 0.00570707896258682,
+      "saq_process_wall_s": 0.052916546002961695,
+      "saq_internal_load_score_select_s": 0.048801112,
+      "text_decode_pairs_s": 0.0001628209138289094,
+      "ce_predict_s": 0.7985711990622804,
+      "final_ranking_s": 7.307401392608881e-05,
+      "ce_total_s": 0.7988070939900354,
+      "component_sum_s": 0.8906931799137965,
+      "pool_size": 48530,
+      "candidate_ids_sha256": "76a2d710d1b3d46e01a92c1ea4e647e48dc67ee9fe93acf6e12b04bb3292a7c3",
+      "scores_sha256": "3743d9b46e42553677af2a49c8a6b348662d1f80d636c22903d56005536d42b3",
+      "top10": [
+        2125913,
+        0,
+        1,
+        1863825,
+        1863969,
+        973981,
+        1214236,
+        63721,
+        1492465,
+        508548
+      ],
+      "top10_scores": [
+        10.923212051391602,
+        10.20790958404541,
+        9.554645538330078,
+        9.104063987731934,
+        8.864384651184082,
+        8.445310592651367,
+        8.270943641662598,
+        8.154091835021973,
+        8.005127906799316,
+        7.907207012176514
+      ],
+      "python_peak_RSS_KiB": 1641012,
+      "scorer_child_peak_RSS_KiB": 1621444
+    },
+    {
+      "query_index": 200,
+      "qid": "test2551",
+      "repetition": 0,
+      "query_encode_s": 0.03013512899633497,
+      "route_s": 0.0036193979904055595,
+      "query_rotation_s": 0.003129563992843032,
+      "saq_process_wall_s": 0.03318338096141815,
+      "saq_internal_load_score_select_s": 0.028105639,
+      "text_decode_pairs_s": 0.00019351299852132797,
+      "ce_predict_s": 0.6039886310463771,
+      "final_ranking_s": 9.599793702363968e-05,
+      "ce_total_s": 0.6042781419819221,
+      "component_sum_s": 0.6743456139229238,
+      "pool_size": 39754,
+      "candidate_ids_sha256": "742f499e73e0dc33cbf1204656ff6a093f5c3a77ea65a30775ff757a41c03f4c",
+      "scores_sha256": "281b802a193437fb32830b257a0eb346c251ae5a4b2611c322fbdb5346e76b2d",
+      "top10": [
+        2544903,
+        2544937,
+        2545026,
+        2236540,
+        443363,
+        1963107,
+        2544915,
+        2544970,
+        2545148,
+        2545492
+      ],
+      "top10_scores": [
+        11.235617637634277,
+        10.706151008605957,
+        9.768916130065918,
+        9.163270950317383,
+        8.642216682434082,
+        8.595147132873535,
+        8.527912139892578,
+        8.475593566894531,
+        8.45153522491455,
+        8.289920806884766
+      ],
+      "python_peak_RSS_KiB": 1641012,
+      "scorer_child_peak_RSS_KiB": 1641012
+    },
+    {
+      "query_index": 399,
+      "qid": "test991",
+      "repetition": 0,
+      "query_encode_s": 0.04610246606171131,
+      "route_s": 0.0012083789333701134,
+      "query_rotation_s": 5.903106648474932e-05,
+      "saq_process_wall_s": 0.03708397294394672,
+      "saq_internal_load_score_select_s": 0.02906522,
+      "text_decode_pairs_s": 0.00017600797582417727,
+      "ce_predict_s": 1.0520712709985673,
+      "final_ranking_s": 6.823299918323755e-05,
+      "ce_total_s": 1.0523155119735748,
+      "component_sum_s": 1.1367693609790877,
+      "pool_size": 36777,
+      "candidate_ids_sha256": "9666f3313492fa3463783d4b3ff7251cfcca14218ed0d648d6d609294afa9dd0",
+      "scores_sha256": "d4a0cdeff64ccea32a2f168b990859480ca6b43240a70ec94726ea52d4be10dd",
+      "top10": [
+        2359412,
+        1289860,
+        1958271,
+        2359418,
+        1958237,
+        1292474,
+        2359420,
+        472541,
+        1289867,
+        1958382
+      ],
+      "top10_scores": [
+        10.361912727355957,
+        10.046003341674805,
+        9.93384075164795,
+        9.391679763793945,
+        9.354299545288086,
+        9.285862922668457,
+        9.217510223388672,
+        9.105498313903809,
+        8.915377616882324,
+        8.642601013183594
+      ],
+      "python_peak_RSS_KiB": 1691812,
+      "scorer_child_peak_RSS_KiB": 1641012
+    }
+  ],
+  "summaries_seconds": {
+    "query_encode_s": {
+      "mean": 0.03468078200239688,
+      "median": 0.03013512899633497,
+      "minimum": 0.027804750949144363,
+      "maximum": 0.04610246606171131
+    },
+    "route_s": {
+      "mean": 0.0034284956442813077,
+      "median": 0.0036193979904055595,
+      "minimum": 0.0012083789333701134,
+      "maximum": 0.005457710009068251
+    },
+    "query_rotation_s": {
+      "mean": 0.0029652246739715338,
+      "median": 0.003129563992843032,
+      "minimum": 5.903106648474932e-05,
+      "maximum": 0.00570707896258682
+    },
+    "saq_process_wall_s": {
+      "mean": 0.04106129996944219,
+      "median": 0.03708397294394672,
+      "minimum": 0.03318338096141815,
+      "maximum": 0.052916546002961695
+    },
+    "saq_internal_load_score_select_s": {
+      "mean": 0.03532399033333333,
+      "median": 0.02906522,
+      "minimum": 0.028105639,
+      "maximum": 0.048801112
+    },
+    "ce_predict_s": {
+      "mean": 0.8182103670357416,
+      "median": 0.7985711990622804,
+      "minimum": 0.6039886310463771,
+      "maximum": 1.0520712709985673
+    },
+    "ce_total_s": {
+      "mean": 0.8184669159818441,
+      "median": 0.7988070939900354,
+      "minimum": 0.6042781419819221,
+      "maximum": 1.0523155119735748
+    },
+    "component_sum_s": {
+      "mean": 0.9006027182719359,
+      "median": 0.8906931799137965,
+      "minimum": 0.6743456139229238,
+      "maximum": 1.1367693609790877
+    }
+  },
+  "inputs_sha256": "05f76b0f18a798840d2428c62a3a7c5ccc71b38a505b5cc2ecae1e3afef756bd",
+  "script_sha256": "51d3494aa290caa5751632bbddd3197668fa5ea0526b9173fc2e7de88ba7d1f9",
+  "encoder": {
+    "snapshot": "/encore/base/hf_cache/hub/models--lightonai--DenseOn/snapshots/cb9947ebccb33862d24e3c7ca2edb25e51acd887",
+    "revision": "cb9947ebccb33862d24e3c7ca2edb25e51acd887",
+    "checkpoint_sha256": "09485a8757d3e031d7ab9c9c0e77d2f958339b58ce510feafbe5b6d22164d7f2",
+    "model_load_and_hash_s": 0.8420089309802279,
+    "device": "cpu",
+    "dtype": "float32",
+    "prompt_name": "query",
+    "max_seq_length": 512,
+    "normalize_embeddings": true,
+    "batch_size": 1
+  },
+  "ce": {
+    "snapshot": "/encore/base/hf_cache/hub/models--cross-encoder--ettin-reranker-17m-v1/snapshots/9e4aa35321a6dd1a43ca313f500c4b4f7cfb5cc6",
+    "revision": "9e4aa35321a6dd1a43ca313f500c4b4f7cfb5cc6",
+    "max_length": 7999,
+    "dtype": "float32",
+    "batch_size": 32,
+    "model_files_sha256": {
+      "1_Pooling/config.json": "343d502263e29ac81758d9d8f250e52d9420ecc3dfc771303e7d91f56bad5ef2",
+      "2_Dense/config.json": "acea183be3358e74570d01645bf1688fea67bd54cb3043b46c4a898950f43462",
+      "2_Dense/model.safetensors": "85e9596d9250a871deb159fb5db6979e910b4cf181d05c806733c49bc43d47c8",
+      "3_LayerNorm/config.json": "d0db57df3d6d4cce730fd010f7dadbd6b3ad36277c9e66cb2077ebcbe68f8b75",
+      "3_LayerNorm/model.safetensors": "de99fa351fb4badb74b56e85fa70b5bbd3fcf4d0e74de79eb749dba1e9e28b4a",
+      "4_Dense/config.json": "b6e9ce4b52d9801d2d2dcc9da7bbcfbb75aae11aefe616af75d1f58f8cc2482b",
+      "4_Dense/model.safetensors": "654827171b89c76d19d663162243f38d63d1ba812ac1ec9c1b36512f1a8e9ce8",
+      "README.md": "49ba569c156baeafdbe0ca6c902f0eee796bf8f597e607c4c16c1405f99d1a65",
+      "config.json": "f83c222e8684701525bfa5e0aaa2371724974dc7fb728174cca02e280feda1ad",
+      "config_sentence_transformers.json": "58704a86e4fe20f511de172ce623498c68991abfa7b330740d642d8e049affb7",
+      "model.safetensors": "f970cbb7ae7f14082852ca6fb91a3171b346bdd9c78e871e1e8a0fdbde98ceb3",
+      "modules.json": "d8394ab6c24cb0fb80229dafb886fac022ff489e757e3e6ed7d69603d5ae5942",
+      "sentence_bert_config.json": "3084164002c0bca01b0259c5327123803fce32e660a57feb93184ffead186fc8",
+      "tokenizer.json": "28c5e078e4c52aa37cf0e6de1a212878f3dbd58dd1c70466298efe0b6b86db35",
+      "tokenizer_config.json": "2b85302525d8c528a9e1fbaea2733472bd00d4755eae881441c8c52b90e2d600"
+    },
+    "load_s": 0.26492412702646106
+  },
+  "environment": {
+    "host": "SERVER",
+    "python": "3.11.15",
+    "torch": "2.13.0+cu130",
+    "sentence_transformers": "5.7.0",
+    "cpu_affinity": [
+      28,
+      29,
+      30,
+      31
+    ],
+    "torch_threads": 4,
+    "interop_threads": 1,
+    "cpu_model": "Intel(R) Xeon(R) Gold 6448H"
+  },
+  "cpu_vs_frozen_gpu": [
+    {
+      "query_index": 0,
+      "query_max_abs_error": 5.811452865600586e-07,
+      "probe_set_overlap": 64,
+      "probe_count": 64,
+      "candidate_overlap": 32,
+      "candidate_count": 32,
+      "candidate_sequence_exact": true
+    },
+    {
+      "query_index": 200,
+      "query_max_abs_error": 1.0603107511997223e-06,
+      "probe_set_overlap": 64,
+      "probe_count": 64,
+      "candidate_overlap": 32,
+      "candidate_count": 32,
+      "candidate_sequence_exact": true
+    },
+    {
+      "query_index": 399,
+      "query_max_abs_error": 3.2491516321897507e-07,
+      "probe_set_overlap": 64,
+      "probe_count": 64,
+      "candidate_overlap": 32,
+      "candidate_count": 32,
+      "candidate_sequence_exact": true
+    }
+  ],
+  "python_peak_RSS_KiB": 1691812,
+  "scorer_child_peak_RSS_KiB": 1641012,
+  "sampled_python_plus_scorer_RSS_KiB": 1697908,
+  "client_tree_memory": {
+    "interval_seconds": 0.05,
+    "samples": [
+      {
+        "monotonic": 744339.270257694,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 785076,
+            "pss_kib": 770881,
+            "private_kib": 765604
+          }
+        ],
+        "rss_kib": 785076,
+        "pss_kib": 770881,
+        "private_kib": 765604
+      },
+      {
+        "monotonic": 744339.334434479,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 807944,
+            "pss_kib": 793749,
+            "private_kib": 788472
+          }
+        ],
+        "rss_kib": 807944,
+        "pss_kib": 793749,
+        "private_kib": 788472
+      },
+      {
+        "monotonic": 744339.395938818,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 812996,
+            "pss_kib": 798801,
+            "private_kib": 793524
+          }
+        ],
+        "rss_kib": 812996,
+        "pss_kib": 798801,
+        "private_kib": 793524
+      },
+      {
+        "monotonic": 744339.45583433,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 815180,
+            "pss_kib": 800714,
+            "private_kib": 795708
+          }
+        ],
+        "rss_kib": 815180,
+        "pss_kib": 800714,
+        "private_kib": 795708
+      },
+      {
+        "monotonic": 744339.682949448,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 874820,
+            "pss_kib": 860503,
+            "private_kib": 855220
+          }
+        ],
+        "rss_kib": 874820,
+        "pss_kib": 860503,
+        "private_kib": 855220
+      },
+      {
+        "monotonic": 744339.745951248,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 891204,
+            "pss_kib": 876887,
+            "private_kib": 871604
+          }
+        ],
+        "rss_kib": 891204,
+        "pss_kib": 876887,
+        "private_kib": 871604
+      },
+      {
+        "monotonic": 744339.807753354,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 891208,
+            "pss_kib": 876891,
+            "private_kib": 871608
+          }
+        ],
+        "rss_kib": 891208,
+        "pss_kib": 876891,
+        "private_kib": 871608
+      },
+      {
+        "monotonic": 744339.869709874,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 891208,
+            "pss_kib": 876891,
+            "private_kib": 871608
+          }
+        ],
+        "rss_kib": 891208,
+        "pss_kib": 876891,
+        "private_kib": 871608
+      },
+      {
+        "monotonic": 744339.930713684,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 891208,
+            "pss_kib": 876891,
+            "private_kib": 871608
+          }
+        ],
+        "rss_kib": 891208,
+        "pss_kib": 876891,
+        "private_kib": 871608
+      },
+      {
+        "monotonic": 744339.992085233,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 891208,
+            "pss_kib": 876891,
+            "private_kib": 871608
+          }
+        ],
+        "rss_kib": 891208,
+        "pss_kib": 876891,
+        "private_kib": 871608
+      },
+      {
+        "monotonic": 744340.052854623,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 891208,
+            "pss_kib": 876891,
+            "private_kib": 871608
+          }
+        ],
+        "rss_kib": 891208,
+        "pss_kib": 876891,
+        "private_kib": 871608
+      },
+      {
+        "monotonic": 744340.112906114,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 891208,
+            "pss_kib": 876891,
+            "private_kib": 871608
+          }
+        ],
+        "rss_kib": 891208,
+        "pss_kib": 876891,
+        "private_kib": 871608
+      },
+      {
+        "monotonic": 744340.172546201,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 891208,
+            "pss_kib": 876891,
+            "private_kib": 871608
+          }
+        ],
+        "rss_kib": 891208,
+        "pss_kib": 876891,
+        "private_kib": 871608
+      },
+      {
+        "monotonic": 744340.233448068,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 891208,
+            "pss_kib": 876891,
+            "private_kib": 871608
+          }
+        ],
+        "rss_kib": 891208,
+        "pss_kib": 876891,
+        "private_kib": 871608
+      },
+      {
+        "monotonic": 744340.486884606,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 895452,
+            "pss_kib": 881135,
+            "private_kib": 875852
+          }
+        ],
+        "rss_kib": 895452,
+        "pss_kib": 881135,
+        "private_kib": 875852
+      },
+      {
+        "monotonic": 744340.550027855,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 904916,
+            "pss_kib": 890328,
+            "private_kib": 885316
+          }
+        ],
+        "rss_kib": 904916,
+        "pss_kib": 890328,
+        "private_kib": 885316
+      },
+      {
+        "monotonic": 744340.612504138,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 904916,
+            "pss_kib": 890328,
+            "private_kib": 885316
+          }
+        ],
+        "rss_kib": 904916,
+        "pss_kib": 890328,
+        "private_kib": 885316
+      },
+      {
+        "monotonic": 744340.673131344,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 904916,
+            "pss_kib": 890599,
+            "private_kib": 885316
+          }
+        ],
+        "rss_kib": 904916,
+        "pss_kib": 890599,
+        "private_kib": 885316
+      },
+      {
+        "monotonic": 744340.733334677,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 904916,
+            "pss_kib": 890599,
+            "private_kib": 885316
+          }
+        ],
+        "rss_kib": 904916,
+        "pss_kib": 890599,
+        "private_kib": 885316
+      },
+      {
+        "monotonic": 744340.792657828,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 904916,
+            "pss_kib": 890599,
+            "private_kib": 885316
+          }
+        ],
+        "rss_kib": 904916,
+        "pss_kib": 890599,
+        "private_kib": 885316
+      },
+      {
+        "monotonic": 744340.851701606,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 904928,
+            "pss_kib": 890611,
+            "private_kib": 885328
+          }
+        ],
+        "rss_kib": 904928,
+        "pss_kib": 890611,
+        "private_kib": 885328
+      },
+      {
+        "monotonic": 744340.910715219,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 904928,
+            "pss_kib": 890611,
+            "private_kib": 885328
+          }
+        ],
+        "rss_kib": 904928,
+        "pss_kib": 890611,
+        "private_kib": 885328
+      },
+      {
+        "monotonic": 744340.970306907,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 905272,
+            "pss_kib": 890955,
+            "private_kib": 885672
+          }
+        ],
+        "rss_kib": 905272,
+        "pss_kib": 890955,
+        "private_kib": 885672
+      },
+      {
+        "monotonic": 744341.029287958,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 909864,
+            "pss_kib": 895547,
+            "private_kib": 890264
+          }
+        ],
+        "rss_kib": 909864,
+        "pss_kib": 895547,
+        "private_kib": 890264
+      },
+      {
+        "monotonic": 744341.088333913,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 909892,
+            "pss_kib": 895575,
+            "private_kib": 890292
+          }
+        ],
+        "rss_kib": 909892,
+        "pss_kib": 895575,
+        "private_kib": 890292
+      },
+      {
+        "monotonic": 744341.147395313,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 914556,
+            "pss_kib": 900239,
+            "private_kib": 894956
+          }
+        ],
+        "rss_kib": 914556,
+        "pss_kib": 900239,
+        "private_kib": 894956
+      },
+      {
+        "monotonic": 744341.207812875,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 929424,
+            "pss_kib": 915107,
+            "private_kib": 909824
+          }
+        ],
+        "rss_kib": 929424,
+        "pss_kib": 915107,
+        "private_kib": 909824
+      },
+      {
+        "monotonic": 744341.286187927,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 936588,
+            "pss_kib": 921777,
+            "private_kib": 916000
+          }
+        ],
+        "rss_kib": 936588,
+        "pss_kib": 921777,
+        "private_kib": 916000
+      },
+      {
+        "monotonic": 744341.3451072,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 958064,
+            "pss_kib": 943253,
+            "private_kib": 937476
+          }
+        ],
+        "rss_kib": 958064,
+        "pss_kib": 943253,
+        "private_kib": 937476
+      },
+      {
+        "monotonic": 744341.4031068,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 985968,
+            "pss_kib": 971157,
+            "private_kib": 965380
+          }
+        ],
+        "rss_kib": 985968,
+        "pss_kib": 971157,
+        "private_kib": 965380
+      },
+      {
+        "monotonic": 744341.462081002,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1012656,
+            "pss_kib": 997845,
+            "private_kib": 992068
+          }
+        ],
+        "rss_kib": 1012656,
+        "pss_kib": 997845,
+        "private_kib": 992068
+      },
+      {
+        "monotonic": 744341.547859114,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1364896,
+            "pss_kib": 1350085,
+            "private_kib": 1344308
+          }
+        ],
+        "rss_kib": 1364896,
+        "pss_kib": 1350085,
+        "private_kib": 1344308
+      },
+      {
+        "monotonic": 744341.62703455,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1409272,
+            "pss_kib": 1394461,
+            "private_kib": 1388684
+          }
+        ],
+        "rss_kib": 1409272,
+        "pss_kib": 1394461,
+        "private_kib": 1388684
+      },
+      {
+        "monotonic": 744341.697435717,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1474756,
+            "pss_kib": 1459530,
+            "private_kib": 1454168
+          }
+        ],
+        "rss_kib": 1474756,
+        "pss_kib": 1459530,
+        "private_kib": 1454168
+      },
+      {
+        "monotonic": 744341.778602162,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1543952,
+            "pss_kib": 1529141,
+            "private_kib": 1523364
+          }
+        ],
+        "rss_kib": 1543952,
+        "pss_kib": 1529141,
+        "private_kib": 1523364
+      },
+      {
+        "monotonic": 744341.86005187,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1538928,
+            "pss_kib": 1524117,
+            "private_kib": 1518340
+          }
+        ],
+        "rss_kib": 1538928,
+        "pss_kib": 1524117,
+        "private_kib": 1518340
+      },
+      {
+        "monotonic": 744341.932017986,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1548788,
+            "pss_kib": 1533977,
+            "private_kib": 1528200
+          }
+        ],
+        "rss_kib": 1548788,
+        "pss_kib": 1533977,
+        "private_kib": 1528200
+      },
+      {
+        "monotonic": 744342.006452019,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1563604,
+            "pss_kib": 1548793,
+            "private_kib": 1543016
+          }
+        ],
+        "rss_kib": 1563604,
+        "pss_kib": 1548793,
+        "private_kib": 1543016
+      },
+      {
+        "monotonic": 744342.09551796,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1592976,
+            "pss_kib": 1578165,
+            "private_kib": 1572388
+          }
+        ],
+        "rss_kib": 1592976,
+        "pss_kib": 1578165,
+        "private_kib": 1572388
+      },
+      {
+        "monotonic": 744342.176637265,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1612912,
+            "pss_kib": 1598101,
+            "private_kib": 1592324
+          }
+        ],
+        "rss_kib": 1612912,
+        "pss_kib": 1598101,
+        "private_kib": 1592324
+      },
+      {
+        "monotonic": 744342.25530652,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1601036,
+            "pss_kib": 1586225,
+            "private_kib": 1580448
+          }
+        ],
+        "rss_kib": 1601036,
+        "pss_kib": 1586225,
+        "private_kib": 1580448
+      },
+      {
+        "monotonic": 744342.336666365,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1592152,
+            "pss_kib": 1577341,
+            "private_kib": 1571564
+          }
+        ],
+        "rss_kib": 1592152,
+        "pss_kib": 1577341,
+        "private_kib": 1571564
+      },
+      {
+        "monotonic": 744342.427908476,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1549840,
+            "pss_kib": 1535029,
+            "private_kib": 1529252
+          }
+        ],
+        "rss_kib": 1549840,
+        "pss_kib": 1535029,
+        "private_kib": 1529252
+      },
+      {
+        "monotonic": 744342.497968756,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1523468,
+            "pss_kib": 1508657,
+            "private_kib": 1502880
+          }
+        ],
+        "rss_kib": 1523468,
+        "pss_kib": 1508657,
+        "private_kib": 1502880
+      },
+      {
+        "monotonic": 744342.587204638,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1443768,
+            "pss_kib": 1428955,
+            "private_kib": 1423180
+          },
+          {
+            "pid": 4040077,
+            "rss_kib": 33948,
+            "pss_kib": 31001,
+            "private_kib": 30212
+          }
+        ],
+        "rss_kib": 1477716,
+        "pss_kib": 1459956,
+        "private_kib": 1453392
+      },
+      {
+        "monotonic": 744342.669118522,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1471224,
+            "pss_kib": 1456413,
+            "private_kib": 1450636
+          }
+        ],
+        "rss_kib": 1471224,
+        "pss_kib": 1456413,
+        "private_kib": 1450636
+      },
+      {
+        "monotonic": 744342.743467242,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1563404,
+            "pss_kib": 1548589,
+            "private_kib": 1542816
+          }
+        ],
+        "rss_kib": 1563404,
+        "pss_kib": 1548589,
+        "private_kib": 1542816
+      },
+      {
+        "monotonic": 744342.833541008,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1618572,
+            "pss_kib": 1603759,
+            "private_kib": 1597984
+          }
+        ],
+        "rss_kib": 1618572,
+        "pss_kib": 1603759,
+        "private_kib": 1597984
+      },
+      {
+        "monotonic": 744342.915659612,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1636732,
+            "pss_kib": 1621921,
+            "private_kib": 1616144
+          }
+        ],
+        "rss_kib": 1636732,
+        "pss_kib": 1621921,
+        "private_kib": 1616144
+      },
+      {
+        "monotonic": 744343.005993808,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1622936,
+            "pss_kib": 1608125,
+            "private_kib": 1602348
+          }
+        ],
+        "rss_kib": 1622936,
+        "pss_kib": 1608125,
+        "private_kib": 1602348
+      },
+      {
+        "monotonic": 744343.082324635,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1609148,
+            "pss_kib": 1594337,
+            "private_kib": 1588560
+          }
+        ],
+        "rss_kib": 1609148,
+        "pss_kib": 1594337,
+        "private_kib": 1588560
+      },
+      {
+        "monotonic": 744343.155007639,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1646160,
+            "pss_kib": 1631349,
+            "private_kib": 1625572
+          }
+        ],
+        "rss_kib": 1646160,
+        "pss_kib": 1631349,
+        "private_kib": 1625572
+      },
+      {
+        "monotonic": 744343.238810358,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1622940,
+            "pss_kib": 1608129,
+            "private_kib": 1602352
+          }
+        ],
+        "rss_kib": 1622940,
+        "pss_kib": 1608129,
+        "private_kib": 1602352
+      },
+      {
+        "monotonic": 744343.321303633,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1609148,
+            "pss_kib": 1594337,
+            "private_kib": 1588560
+          }
+        ],
+        "rss_kib": 1609148,
+        "pss_kib": 1594337,
+        "private_kib": 1588560
+      },
+      {
+        "monotonic": 744343.397943147,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1526520,
+            "pss_kib": 1511709,
+            "private_kib": 1505932
+          }
+        ],
+        "rss_kib": 1526520,
+        "pss_kib": 1511709,
+        "private_kib": 1505932
+      },
+      {
+        "monotonic": 744343.475812854,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1444216,
+            "pss_kib": 1429405,
+            "private_kib": 1423628
+          }
+        ],
+        "rss_kib": 1444216,
+        "pss_kib": 1429405,
+        "private_kib": 1423628
+      },
+      {
+        "monotonic": 744343.558548957,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1455992,
+            "pss_kib": 1441181,
+            "private_kib": 1435404
+          }
+        ],
+        "rss_kib": 1455992,
+        "pss_kib": 1441181,
+        "private_kib": 1435404
+      },
+      {
+        "monotonic": 744343.629293147,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1485884,
+            "pss_kib": 1471073,
+            "private_kib": 1465296
+          }
+        ],
+        "rss_kib": 1485884,
+        "pss_kib": 1471073,
+        "private_kib": 1465296
+      },
+      {
+        "monotonic": 744343.712994627,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1533064,
+            "pss_kib": 1518253,
+            "private_kib": 1512476
+          }
+        ],
+        "rss_kib": 1533064,
+        "pss_kib": 1518253,
+        "private_kib": 1512476
+      },
+      {
+        "monotonic": 744343.805595225,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1550616,
+            "pss_kib": 1535805,
+            "private_kib": 1530028
+          }
+        ],
+        "rss_kib": 1550616,
+        "pss_kib": 1535805,
+        "private_kib": 1530028
+      },
+      {
+        "monotonic": 744343.882957768,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1541640,
+            "pss_kib": 1526414,
+            "private_kib": 1521052
+          }
+        ],
+        "rss_kib": 1541640,
+        "pss_kib": 1526414,
+        "private_kib": 1521052
+      },
+      {
+        "monotonic": 744343.965396481,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1545872,
+            "pss_kib": 1531061,
+            "private_kib": 1525284
+          }
+        ],
+        "rss_kib": 1545872,
+        "pss_kib": 1531061,
+        "private_kib": 1525284
+      },
+      {
+        "monotonic": 744344.037254876,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1550616,
+            "pss_kib": 1535805,
+            "private_kib": 1530028
+          }
+        ],
+        "rss_kib": 1550616,
+        "pss_kib": 1535805,
+        "private_kib": 1530028
+      },
+      {
+        "monotonic": 744344.126400795,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1456264,
+            "pss_kib": 1441451,
+            "private_kib": 1435676
+          }
+        ],
+        "rss_kib": 1456264,
+        "pss_kib": 1441451,
+        "private_kib": 1435676
+      },
+      {
+        "monotonic": 744344.216874979,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1491976,
+            "pss_kib": 1477165,
+            "private_kib": 1471388
+          }
+        ],
+        "rss_kib": 1491976,
+        "pss_kib": 1477165,
+        "private_kib": 1471388
+      },
+      {
+        "monotonic": 744344.296618465,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1650488,
+            "pss_kib": 1635677,
+            "private_kib": 1629900
+          }
+        ],
+        "rss_kib": 1650488,
+        "pss_kib": 1635677,
+        "private_kib": 1629900
+      },
+      {
+        "monotonic": 744344.36948618,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1610624,
+            "pss_kib": 1595813,
+            "private_kib": 1590036
+          }
+        ],
+        "rss_kib": 1610624,
+        "pss_kib": 1595813,
+        "private_kib": 1590036
+      },
+      {
+        "monotonic": 744344.444547971,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1604172,
+            "pss_kib": 1589361,
+            "private_kib": 1583584
+          }
+        ],
+        "rss_kib": 1604172,
+        "pss_kib": 1589361,
+        "private_kib": 1583584
+      },
+      {
+        "monotonic": 744344.520386399,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1650480,
+            "pss_kib": 1635669,
+            "private_kib": 1629892
+          }
+        ],
+        "rss_kib": 1650480,
+        "pss_kib": 1635669,
+        "private_kib": 1629892
+      },
+      {
+        "monotonic": 744344.605640766,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1667404,
+            "pss_kib": 1652593,
+            "private_kib": 1646816
+          }
+        ],
+        "rss_kib": 1667404,
+        "pss_kib": 1652593,
+        "private_kib": 1646816
+      },
+      {
+        "monotonic": 744344.688332911,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1620108,
+            "pss_kib": 1605297,
+            "private_kib": 1599520
+          }
+        ],
+        "rss_kib": 1620108,
+        "pss_kib": 1605297,
+        "private_kib": 1599520
+      },
+      {
+        "monotonic": 744344.76642289,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1650480,
+            "pss_kib": 1635669,
+            "private_kib": 1629892
+          }
+        ],
+        "rss_kib": 1650480,
+        "pss_kib": 1635669,
+        "private_kib": 1629892
+      },
+      {
+        "monotonic": 744344.851464336,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1651596,
+            "pss_kib": 1636785,
+            "private_kib": 1631008
+          }
+        ],
+        "rss_kib": 1651596,
+        "pss_kib": 1636785,
+        "private_kib": 1631008
+      },
+      {
+        "monotonic": 744344.921855732,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1572680,
+            "pss_kib": 1557869,
+            "private_kib": 1552092
+          }
+        ],
+        "rss_kib": 1572680,
+        "pss_kib": 1557869,
+        "private_kib": 1552092
+      },
+      {
+        "monotonic": 744345.000527205,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1697908,
+            "pss_kib": 1682661,
+            "private_kib": 1677320
+          }
+        ],
+        "rss_kib": 1697908,
+        "pss_kib": 1682661,
+        "private_kib": 1677320
+      },
+      {
+        "monotonic": 744345.075679293,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1604300,
+            "pss_kib": 1589489,
+            "private_kib": 1583712
+          }
+        ],
+        "rss_kib": 1604300,
+        "pss_kib": 1589489,
+        "private_kib": 1583712
+      },
+      {
+        "monotonic": 744345.161934546,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1667404,
+            "pss_kib": 1652593,
+            "private_kib": 1646816
+          }
+        ],
+        "rss_kib": 1667404,
+        "pss_kib": 1652593,
+        "private_kib": 1646816
+      },
+      {
+        "monotonic": 744345.231045829,
+        "processes": [
+          {
+            "pid": 4040025,
+            "rss_kib": 1462032,
+            "pss_kib": 1447221,
+            "private_kib": 1441444
+          }
+        ],
+        "rss_kib": 1462032,
+        "pss_kib": 1447221,
+        "private_kib": 1441444
+      }
+    ],
+    "maximum_rss_kib": 1697908,
+    "maximum_pss_kib": 1682661,
+    "maximum_private_kib": 1677320,
+    "scope": "Concurrent process-tree samples. RSS may double-count shared pages; PSS sums proportional shares. Sampling can miss brief peaks. No subtraction of separate high-water values."
+  },
+  "public_directory_payload_bytes": 32142312,
+  "memory_scope": "Public PBC directories are resident. Crypto/network/LLM still excluded. Fresh measurement process per case, including model/public state and setup/validation high-water. Python and scorer peaks are individual, not additive concurrent peaks. 10ms sampled concurrent RSS sum double-counts shared pages and can miss brief peaks. Excludes crypto/PIR query state, networking and LLM; not whole-client RSS.",
+  "timing_scope": "Warm CPU components on a shared server, three fixed queries and three repetitions by default. Actual CPU query encoding feeds cosine routing and full PCA rotation, then official SAQ on harness-materialized cluster responses, then 17M CPU CE on matching 2048-byte text responses. Scorer process wall includes launch, public parameter and payload file load; internal time includes scorer load/scan/selection. Component sum excludes fixture retrieval, crypto, network, model setup, hashes and validation. It is not continuous end-to-end private retrieval latency.",
+  "evidence_scope": "Response fixtures are selected from existing archived stores by a trusted preparation harness. No new PIR or full-source hash audit. CPU-vs-GPU differences reported rather than silently replacing CPU vectors. Three fixed queries are a descriptive sample, not population latency statistics.",
+  "completed": 1789636575.442419
+}

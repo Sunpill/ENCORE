@@ -1,0 +1,10 @@
+52a53
+>     p.add_argument('--seed', type=int, default=1234)
+74c75
+<     kmeans = faiss.Kmeans(768, args.clusters, nredo=3, niter=25, seed=1234, verbose=True)
+---
+>     kmeans = faiss.Kmeans(768, args.clusters, nredo=3, niter=25, seed=args.seed, verbose=True)
+104c105
+<     manifest = dict(dataset=args.dataset, documents=len(x), query_count=400, sampled=metas[0]['sampled'],
+---
+>     manifest = dict(kmeans_seed=args.seed, dataset=args.dataset, documents=len(x), query_count=400, sampled=metas[0]['sampled'],

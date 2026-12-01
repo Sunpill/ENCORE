@@ -1,0 +1,14 @@
+{
+ "dataset": "hotpotqa",
+ "cells": 11,
+ "worst_abs_per_query_difference": 0.0,
+ "centroids_sha256_equal": true,
+ "pub_centroids_sha256": "2d3f89c9ae790168e24ee4bf8b0130d08a6e45f8f931f3559f9299ed372edc65",
+ "leg_centroids_sha256": "2d3f89c9ae790168e24ee4bf8b0130d08a6e45f8f931f3559f9299ed372edc65",
+ "assignment_spill_equal": true,
+ "saq_srand_seed": [
+  20260915,
+  20260915
+ ],
+ "status": "PASS"
+}

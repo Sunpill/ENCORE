@@ -1,0 +1,280 @@
+{
+  "kmeans_seed": 1236,
+  "tiptoe_only": true,
+  "dataset": "climate-fever",
+  "documents": 5416593,
+  "query_count": 400,
+  "sampled": false,
+  "encoder": "sentence-transformers/msmarco-distilbert-base-tas-b",
+  "encoder_revision": "b12d9352e776979147078a8975a4885042984fd1",
+  "source_shards": [
+    {
+      "dataset": "climate-fever",
+      "model": "sentence-transformers/msmarco-distilbert-base-tas-b",
+      "model_revision": "b12d9352e776979147078a8975a4885042984fd1",
+      "row_start": 0,
+      "row_end": 773799,
+      "full_documents": 5416593,
+      "sampled": false,
+      "document_max_tokens": 512,
+      "document_word_prefix": 512,
+      "query_max_tokens": 512,
+      "normalize": false,
+      "dtype": "float32",
+      "autocast": false,
+      "scope": "Official Tiptoe encoder applied to shared BEIR document text and fixed 400 query cohort; new-corpus adaptation",
+      "elapsed_s": 2936.0320506095886,
+      "sources": {
+        "prepared.done.json": "206dd204024776e329d5345df5dc0e25064aedfc3768761b417f9a707bf03d81",
+        "query_ids.json": "bffc616bff55bdd778745874c2e1e5e7939a4cd99c8f27bea7e874d20f3cfe66",
+        "qrels.json": "b7d088accc31461a9e77de41dc03fdcbd1a049d90f11df52b75d31ecf09f3ca3",
+        "query_texts.json": "a19ab50256c6f11f10fecdffabfa713641fe47271b36438c1793b42dab639f02"
+      },
+      "files": {
+        "documents.npy": {
+          "bytes": 2377110656,
+          "sha256": "70f21a2bbcc1606d99c49e2f32a0cf0aa25fc5a3d76f933e6d88e0c53376021c"
+        },
+        "queries.npy": {
+          "bytes": 1228928,
+          "sha256": "7cacb3de1b04a0ca70057b65672c559057603f74ddfd98c1b77144e16bef4b73"
+        }
+      },
+      "script_sha256": "3c961cde8c86057ca9ef7db01ced1e865ff6837357e1bfe99139d574dd8a4d3c"
+    },
+    {
+      "dataset": "climate-fever",
+      "model": "sentence-transformers/msmarco-distilbert-base-tas-b",
+      "model_revision": "b12d9352e776979147078a8975a4885042984fd1",
+      "row_start": 773799,
+      "row_end": 1547598,
+      "full_documents": 5416593,
+      "sampled": false,
+      "document_max_tokens": 512,
+      "document_word_prefix": 512,
+      "query_max_tokens": 512,
+      "normalize": false,
+      "dtype": "float32",
+      "autocast": false,
+      "scope": "Official Tiptoe encoder applied to shared BEIR document text and fixed 400 query cohort; new-corpus adaptation",
+      "elapsed_s": 1809.8241174221039,
+      "sources": {
+        "prepared.done.json": "206dd204024776e329d5345df5dc0e25064aedfc3768761b417f9a707bf03d81",
+        "query_ids.json": "bffc616bff55bdd778745874c2e1e5e7939a4cd99c8f27bea7e874d20f3cfe66",
+        "qrels.json": "b7d088accc31461a9e77de41dc03fdcbd1a049d90f11df52b75d31ecf09f3ca3",
+        "query_texts.json": "a19ab50256c6f11f10fecdffabfa713641fe47271b36438c1793b42dab639f02"
+      },
+      "files": {
+        "documents.npy": {
+          "bytes": 2377110656,
+          "sha256": "f2bdd1c4b8afacbf9bb2aed5e72b4cb91addaeb1f6d9ac939934297ad0a0367b"
+        }
+      },
+      "script_sha256": "3c961cde8c86057ca9ef7db01ced1e865ff6837357e1bfe99139d574dd8a4d3c"
+    },
+    {
+      "dataset": "climate-fever",
+      "model": "sentence-transformers/msmarco-distilbert-base-tas-b",
+      "model_revision": "b12d9352e776979147078a8975a4885042984fd1",
+      "row_start": 1547598,
+      "row_end": 2321397,
+      "full_documents": 5416593,
+      "sampled": false,
+      "document_max_tokens": 512,
+      "document_word_prefix": 512,
+      "query_max_tokens": 512,
+      "normalize": false,
+      "dtype": "float32",
+      "autocast": false,
+      "scope": "Official Tiptoe encoder applied to shared BEIR document text and fixed 400 query cohort; new-corpus adaptation",
+      "elapsed_s": 1869.1057789325714,
+      "sources": {
+        "prepared.done.json": "206dd204024776e329d5345df5dc0e25064aedfc3768761b417f9a707bf03d81",
+        "query_ids.json": "bffc616bff55bdd778745874c2e1e5e7939a4cd99c8f27bea7e874d20f3cfe66",
+        "qrels.json": "b7d088accc31461a9e77de41dc03fdcbd1a049d90f11df52b75d31ecf09f3ca3",
+        "query_texts.json": "a19ab50256c6f11f10fecdffabfa713641fe47271b36438c1793b42dab639f02"
+      },
+      "files": {
+        "documents.npy": {
+          "bytes": 2377110656,
+          "sha256": "94c3f2e043d40bc34bc67d74d575491a195a9d4980326d67d43ec5d22e1b4e7d"
+        }
+      },
+      "script_sha256": "3c961cde8c86057ca9ef7db01ced1e865ff6837357e1bfe99139d574dd8a4d3c"
+    },
+    {
+      "dataset": "climate-fever",
+      "model": "sentence-transformers/msmarco-distilbert-base-tas-b",
+      "model_revision": "b12d9352e776979147078a8975a4885042984fd1",
+      "row_start": 2321397,
+      "row_end": 3095196,
+      "full_documents": 5416593,
+      "sampled": false,
+      "document_max_tokens": 512,
+      "document_word_prefix": 512,
+      "query_max_tokens": 512,
+      "normalize": false,
+      "dtype": "float32",
+      "autocast": false,
+      "scope": "Official Tiptoe encoder applied to shared BEIR document text and fixed 400 query cohort; new-corpus adaptation",
+      "elapsed_s": 2988.330812931061,
+      "sources": {
+        "prepared.done.json": "206dd204024776e329d5345df5dc0e25064aedfc3768761b417f9a707bf03d81",
+        "query_ids.json": "bffc616bff55bdd778745874c2e1e5e7939a4cd99c8f27bea7e874d20f3cfe66",
+        "qrels.json": "b7d088accc31461a9e77de41dc03fdcbd1a049d90f11df52b75d31ecf09f3ca3",
+        "query_texts.json": "a19ab50256c6f11f10fecdffabfa713641fe47271b36438c1793b42dab639f02"
+      },
+      "files": {
+        "documents.npy": {
+          "bytes": 2377110656,
+          "sha256": "92d184c5e0e993afecfc86c72431116a6b8ff1a2967396218e5206c0cadbe1fb"
+        }
+      },
+      "script_sha256": "3c961cde8c86057ca9ef7db01ced1e865ff6837357e1bfe99139d574dd8a4d3c"
+    },
+    {
+      "dataset": "climate-fever",
+      "model": "sentence-transformers/msmarco-distilbert-base-tas-b",
+      "model_revision": "b12d9352e776979147078a8975a4885042984fd1",
+      "row_start": 3095196,
+      "row_end": 3868995,
+      "full_documents": 5416593,
+      "sampled": false,
+      "document_max_tokens": 512,
+      "document_word_prefix": 512,
+      "query_max_tokens": 512,
+      "normalize": false,
+      "dtype": "float32",
+      "autocast": false,
+      "scope": "Official Tiptoe encoder applied to shared BEIR document text and fixed 400 query cohort; new-corpus adaptation",
+      "elapsed_s": 1828.9496433734894,
+      "sources": {
+        "prepared.done.json": "206dd204024776e329d5345df5dc0e25064aedfc3768761b417f9a707bf03d81",
+        "query_ids.json": "bffc616bff55bdd778745874c2e1e5e7939a4cd99c8f27bea7e874d20f3cfe66",
+        "qrels.json": "b7d088accc31461a9e77de41dc03fdcbd1a049d90f11df52b75d31ecf09f3ca3",
+        "query_texts.json": "a19ab50256c6f11f10fecdffabfa713641fe47271b36438c1793b42dab639f02"
+      },
+      "files": {
+        "documents.npy": {
+          "bytes": 2377110656,
+          "sha256": "baff5fdf44bfa0e09b01a4d5cec42419d74ec1e713315432f09fcc1ced3e23ae"
+        }
+      },
+      "script_sha256": "3c961cde8c86057ca9ef7db01ced1e865ff6837357e1bfe99139d574dd8a4d3c"
+    },
+    {
+      "dataset": "climate-fever",
+      "model": "sentence-transformers/msmarco-distilbert-base-tas-b",
+      "model_revision": "b12d9352e776979147078a8975a4885042984fd1",
+      "row_start": 3868995,
+      "row_end": 4642794,
+      "full_documents": 5416593,
+      "sampled": false,
+      "document_max_tokens": 512,
+      "document_word_prefix": 512,
+      "query_max_tokens": 512,
+      "normalize": false,
+      "dtype": "float32",
+      "autocast": false,
+      "scope": "Official Tiptoe encoder applied to shared BEIR document text and fixed 400 query cohort; new-corpus adaptation",
+      "elapsed_s": 1823.2520277500153,
+      "sources": {
+        "prepared.done.json": "206dd204024776e329d5345df5dc0e25064aedfc3768761b417f9a707bf03d81",
+        "query_ids.json": "bffc616bff55bdd778745874c2e1e5e7939a4cd99c8f27bea7e874d20f3cfe66",
+        "qrels.json": "b7d088accc31461a9e77de41dc03fdcbd1a049d90f11df52b75d31ecf09f3ca3",
+        "query_texts.json": "a19ab50256c6f11f10fecdffabfa713641fe47271b36438c1793b42dab639f02"
+      },
+      "files": {
+        "documents.npy": {
+          "bytes": 2377110656,
+          "sha256": "bc649e8f480616c98e4e7a255ea78ae32c3db14782f48e6594bfd0cea3d4df33"
+        }
+      },
+      "script_sha256": "3c961cde8c86057ca9ef7db01ced1e865ff6837357e1bfe99139d574dd8a4d3c"
+    },
+    {
+      "dataset": "climate-fever",
+      "model": "sentence-transformers/msmarco-distilbert-base-tas-b",
+      "model_revision": "b12d9352e776979147078a8975a4885042984fd1",
+      "row_start": 4642794,
+      "row_end": 5416593,
+      "full_documents": 5416593,
+      "sampled": false,
+      "document_max_tokens": 512,
+      "document_word_prefix": 512,
+      "query_max_tokens": 512,
+      "normalize": false,
+      "dtype": "float32",
+      "autocast": false,
+      "scope": "Official Tiptoe encoder applied to shared BEIR document text and fixed 400 query cohort; new-corpus adaptation",
+      "elapsed_s": 1829.447603225708,
+      "sources": {
+        "prepared.done.json": "206dd204024776e329d5345df5dc0e25064aedfc3768761b417f9a707bf03d81",
+        "query_ids.json": "bffc616bff55bdd778745874c2e1e5e7939a4cd99c8f27bea7e874d20f3cfe66",
+        "qrels.json": "b7d088accc31461a9e77de41dc03fdcbd1a049d90f11df52b75d31ecf09f3ca3",
+        "query_texts.json": "a19ab50256c6f11f10fecdffabfa713641fe47271b36438c1793b42dab639f02"
+      },
+      "files": {
+        "documents.npy": {
+          "bytes": 2377110656,
+          "sha256": "9caf16fb45b9ad4a1634f278c88549c93be02871e05cfc0d896bcd4cd3897700"
+        }
+      },
+      "script_sha256": "3c961cde8c86057ca9ef7db01ced1e865ff6837357e1bfe99139d574dd8a4d3c"
+    }
+  ],
+  "tiptoe": {
+    "dim": 192,
+    "slot_bits": 5,
+    "clusters": 2624,
+    "probes": 1,
+    "duplicate_percentile": 20,
+    "query_routing_metric": "inner_product",
+    "quantization": "clip(round(round(x*32)@P/10),-16,15)",
+    "pca": "Population covariance of rounded32 vectors; uncentered projection, matching official formula",
+    "adaptation": "New BEIR corpus and new 1280-cluster index; precision-adjusted coordinate system consistent for corpus and query; native LHE+underhood ranking, no URL payload stage"
+  },
+  "pacmann": {
+    "dim": 192,
+    "precision": "float32",
+    "pca": "Centered PCA of native TAS-B float32 vectors",
+    "metric": "Native unmodified L2",
+    "graph_degree": 32,
+    "hops": 20,
+    "parallel": 3,
+    "rtt_ms": 0,
+    "adaptation": "New BEIR corpus with refitted PCA; native NGT graph and Piano; no claim to reproduce original 3.2M-document MS MARCO corpus"
+  },
+  "elapsed_s": 1169.346471786499,
+  "script_sha256": "f864340bafdc860590639ef71a71530d6e91bcdb48d2ea31a8c23efc208b7a6b",
+  "files": {
+    "tiptoe_rows.u32": {
+      "bytes": 25999552,
+      "sha256": "424529ead4ee40d83a7fdfe8818cdae28c555de1607456b6c6d831e4c7923e28"
+    },
+    "tiptoe_records.i8": {
+      "bytes": 1247978496,
+      "sha256": "74e0992cc1aee92b24f485e4d42c64abad54bf5a222857dea940ab29b45d23c0"
+    },
+    "tiptoe_pca.npy": {
+      "bytes": 1179776,
+      "sha256": "741c168f1a8738a4c4928ba7941b52d5c9d8a1fb0bdf80b062d08fe4a98d547a"
+    },
+    "tiptoe_bounds.json": {
+      "bytes": 23189,
+      "sha256": "e15e7d199e32590573dad3cbaef307bc00c319c9f9286035faa2b2ab9cc1a2fa"
+    },
+    "tiptoe_centroids.npy": {
+      "bytes": 8061056,
+      "sha256": "f3d42606ae1e5c8e40477db00fb23edfc91443bbb5e8e4c0ea279a5da66f2eb3"
+    },
+    "tiptoe_plaintext_oracle.json": {
+      "bytes": 265237,
+      "sha256": "7252d4e76509ea09bc0763dd4eef826d86aaa1ef13e4ee077b806f62c26c0b1e"
+    },
+    "tiptoe_queries.json": {
+      "bytes": 268077,
+      "sha256": "9099ee758328f6d6b0929e1a6521bf0c26bbe3b4e951d75673a61549f8a57d05"
+    }
+  }
+}

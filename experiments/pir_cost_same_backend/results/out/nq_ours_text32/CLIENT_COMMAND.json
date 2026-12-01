@@ -1,0 +1,19 @@
+[
+  "/encore/runs/followup_0917/client_cost_v2/compile_preflight_v1/inspire_actor",
+  "--socket",
+  "/tmp/bcpu_2164094_nq_ours_text32.sock",
+  "--record-count",
+  "164995",
+  "--record-bytes",
+  "2048",
+  "--dim0",
+  "16384",
+  "--warmup-trials",
+  "1",
+  "--out",
+  "/encore/runs/inspire_swap_1119/out/nq_ours_text32",
+  "--role",
+  "client",
+  "--target-records",
+  "0,18333,36665,54998,73331,91663,109996,128329,146661,164994"
+]

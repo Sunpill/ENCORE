@@ -1,0 +1,18 @@
+\begin{table}[!htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{MRR@10 for matched pipelines, and the nDCG effect of adding the default cross-encoder to SAQ2 estimator-only ranking at selected $p$, $R=32$. $\Delta_{CE}$ is CE minus estimator-only.}
+\label{tab:supp_mrr_ablation}
+\begin{tabular}{lrrrr}
+\toprule
+Corpus & FP32 & SAQ1 & SAQ2 & $\Delta_{CE}$ \\
+\midrule
+NQ & 57.64 & 57.15 & 57.60 & +7.27 \\
+HotpotQA & 91.48 & 91.33 & 91.40 & +6.26 \\
+MS~MARCO & 35.44 & 34.35 & 35.44 & -0.09 \\
+FEVER & 90.80 & 90.90 & 90.92 & +1.78 \\
+Climate-FEVER & 53.33 & 53.46 & 52.95 & +3.55 \\
+DBpedia & 75.89 & 75.66 & 75.27 & +2.16 \\
+\bottomrule
+\end{tabular}
+\end{table}

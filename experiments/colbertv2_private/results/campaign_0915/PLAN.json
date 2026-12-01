@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "name": "native_colbertv2_full_quality_20260915",
+  "scope": "Six full-corpus native ColBERTv2 1/2-bit quality studies and independent metric audits. PIR/E2E runs are scheduled separately.",
+  "faiss_prefix": "../faiss_gpu_env",
+  "disk_reserve_gib": 60,
+  "gates": [
+    {
+      "name": "gpu_encoder_parity",
+      "path": "/encore/runs/campaign_0915/native_colbertv2_20260915_221131/parity_1789478885/GPU_NATIVE_PARITY.json",
+      "sha256": "1fc245728eec72d55d3145f1203b5870ca5ab11d6a0c01b8e6aa1293e28e2562",
+      "checks": [
+        {
+          "pointer": "/status",
+          "equals": "PASS"
+        }
+      ]
+    },
+    {
+      "name": "independent_real_pilot",
+      "path": "/encore/runs/campaign_0915/native_colbertv2_20260915_221131/pilot_audit_1789479348/TINY_VERIFIED.json",
+      "sha256": "11143c5773864a500e5df79709ffabba82a631b886a752b3bfff2241ebe728ca",
+      "checks": [
+        {
+          "pointer": "/status",
+          "equals": "PASS"
+        },
+        {
+          "pointer": "/documents",
+          "equals": 2000
+        },
+        {
+          "pointer": "/raw_metric_cells",
+          "equals": 768
+        },
+        {
+          "pointer": "/discrepancies",
+          "equals": []
+        }
+      ]
+    },
+    {
+      "name": "crypto_roundtrip",
+      "path": "/encore/runs/campaign_0915/native_colbertv2_20260915_221131/gates/native_layout_run/COMPLETE.json",
+      "sha256": "f86af496abc05d9715523d18837d717b8551fbb6bdfb6e8c816cf0e9bf4e4d05",
+      "checks": [
+        {
+          "pointer": "/status",
+          "equals": "complete"
+        },
+        {
+          "pointer": "/query_cases",
+          "equals": 18
+        },
+        {
+          "pointer": "/byte_exact_records",
+          "equals": 56
+        }
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "gpu": 0,
+      "cpu_cores": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "datasets": [
+        "nq",
+        "msmarco",
+        "climate-fever"
+      ]
+    },
+    {
+      "gpu": 1,
+      "cpu_cores": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "datasets": [
+        "hotpotqa",
+        "fever",
+        "dbpedia"
+      ]
+    }
+  ],
+  "quality": {
+    "query_count": 400,
+    "bits": [
+      1,
+      2
+    ],
+    "nprobe": [
+      1,
+      2,
+      4
+    ],
+    "matched_candidates": [
+      256,
+      1024
+    ],
+    "paper_candidate_multipliers": [
+      4096,
+      16384
+    ],
+    "configurations_per_dataset": 24
+  },
+  "policy": {
+    "finite_jobs_only": true,
+    "automatic_retries": false,
+    "resume_requires_explicit_flag": true,
+    "failures_preserved": true,
+    "all_quality_audits_required_for_complete": true,
+    "shared_gpu_timing_is_performance_claim": false,
+    "pir_e2e_claim": false
+  }
+}

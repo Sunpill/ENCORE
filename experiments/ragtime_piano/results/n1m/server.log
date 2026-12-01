@@ -1,0 +1,20 @@
+2026/09/23 08:08:22 port number:  50083
+2026/09/23 08:08:22 90301 1211212
+2026/09/23 08:08:22 DB N: 1048576, Entry Size 8192 Bytes, DB Size 8192 MB
+2026/09/23 08:08:22 Chunk Size: 2048 Set Size: 512
+2026/09/23 08:08:22 Processing file /encore/runs/misc_0923/ragtime/n1m/db.txt
+2026/09/23 08:08:45 DB Real N: 1073741824
+2026/09/23 08:08:45 Reading number of entries: 1048576
+2026/09/23 08:08:45 Expected number of entries: 1048576
+Successfully read 1048576 entries
+Entry size: 1024
+
+
+Total entries read: 1048576
+2026/09/23 08:08:51 DB Ideal N: 1073741824
+2026/09/23 08:08:51 DB Real N: 1073741824
+2026/09/23 08:08:51 server listening at [::]:50083
+2026/09/23 08:08:51 Starting gRPC server on :50051
+2026/09/23 08:09:28 Received OS interrupt signal
+2026/09/23 08:09:28 Shutting down server...
+2026/09/23 08:09:28 Server stopped successfully

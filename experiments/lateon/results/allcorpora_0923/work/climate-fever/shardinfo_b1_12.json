@@ -1,0 +1,13 @@
+{
+  "shard": 12,
+  "chunk_lo": 204,
+  "chunk_hi": 217,
+  "documents": 316593,
+  "tokens": 35450688,
+  "index_bytes": 1925670092,
+  "nbits": 1,
+  "threads": 32,
+  "load_seconds": 20.208083629608154,
+  "build_seconds": 38.67604160308838,
+  "seconds": 58.88412547111511
+}

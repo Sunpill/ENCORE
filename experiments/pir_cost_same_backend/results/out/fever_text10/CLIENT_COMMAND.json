@@ -1,0 +1,19 @@
+[
+  "/encore/runs/followup_0917/client_cost_v2/compile_preflight_v1/inspire_actor",
+  "--socket",
+  "/tmp/bcpu_2472836_fever_text10.sock",
+  "--record-count",
+  "1013899",
+  "--record-bytes",
+  "2048",
+  "--dim0",
+  "65536",
+  "--warmup-trials",
+  "1",
+  "--out",
+  "/encore/runs/inspire_swap_1119/out/fever_text10",
+  "--role",
+  "client",
+  "--target-records",
+  "0,112655,225311,337966,450621,563277,675932,788587,901243,1013898"
+]

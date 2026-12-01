@@ -1,0 +1,19 @@
+/encore/base/hf_cache/modules/transformers_modules/jinaai/jina-clip-implementation/39e6a55ae971b59bea6e44675d237c99762e7ee2/modeling_clip.py:140: UserWarning: Flash attention is not installed. Check https://github.com/Dao-AILab/flash-attention?tab=readme-ov-file#installation-and-features for installation instructions, disabling
+  warnings.warn(
+/encore/base/hf_cache/modules/transformers_modules/jinaai/jina-clip-implementation/39e6a55ae971b59bea6e44675d237c99762e7ee2/modeling_clip.py:175: UserWarning: xFormers is not installed. Check https://github.com/facebookresearch/xformers?tab=readme-ov-file#installing-xformers for installation instructions, disabling
+  warnings.warn(
+{
+ "pixel_max_abs_diff_single_vs_batch_preprocess": 0.0,
+ "pixel_dtype_batch": "torch.float32",
+ "pixel_dtype_ours": "torch.float32",
+ "min_cos a_ours_fused vs b_ours_naive": 0.999941,
+ "min_cos a_ours_fused vs c_encode_naive": 0.997602,
+ "min_cos a_ours_fused vs d_encode_fused": 0.997379,
+ "min_cos a_ours_fused vs e_ours_encode_order": 0.999941,
+ "min_cos b_ours_naive vs c_encode_naive": 0.997628,
+ "min_cos b_ours_naive vs d_encode_fused": 0.997352,
+ "min_cos b_ours_naive vs e_ours_encode_order": 1.0,
+ "min_cos c_encode_naive vs d_encode_fused": 0.995366,
+ "min_cos c_encode_naive vs e_ours_encode_order": 0.997628,
+ "min_cos d_encode_fused vs e_ours_encode_order": 0.997352
+}

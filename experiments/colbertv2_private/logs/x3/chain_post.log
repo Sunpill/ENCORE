@@ -1,0 +1,41 @@
+2026-09-30T10:21:13+09:00 post start nq
+2026-09-30T10:22:13+09:00 finalize complete nq
+2026-09-30T10:22:13+09:00 search nq r1 try 1 on GPU-224a38c7-fbb9-b46a-e2a0-1ecc8926c528
+2026-09-30T10:30:07+09:00 search nq r2 try 1 on GPU-224a38c7-fbb9-b46a-e2a0-1ecc8926c528
+2026-09-30T10:35:12+09:00 search nq r3 try 1 on GPU-224a38c7-fbb9-b46a-e2a0-1ecc8926c528
+2026-09-30T10:47:53+09:00 post complete nq
+2026-09-30T12:26:54+09:00 post start climate-fever
+2026-09-30T12:28:54+09:00 finalize complete climate-fever
+2026-09-30T12:28:54+09:00 search climate-fever r1 try 1 on GPU-4ed2b07d-8b87-040c-7d41-069f56a7e760
+2026-09-30T12:48:32+09:00 search climate-fever r2 try 1 on GPU-4ed2b07d-8b87-040c-7d41-069f56a7e760
+2026-09-30T13:10:19+09:00 search climate-fever r3 try 1 on GPU-5f7b28a5-501a-06c6-f0c2-8deef48d2abe
+2026-09-30T13:31:54+09:00 indexes of climate-fever deleted
+2026-09-30T13:31:54+09:00 post complete climate-fever
+2026-09-30T14:06:25+09:00 post start fever
+2026-09-30T14:08:14+09:00 finalize complete fever
+2026-09-30T14:08:15+09:00 search fever r1 try 1 on GPU-4ed2b07d-8b87-040c-7d41-069f56a7e760
+2026-09-30T14:19:51+09:00 search fever r2 try 1 on GPU-224a38c7-fbb9-b46a-e2a0-1ecc8926c528
+2026-09-30T14:31:51+09:00 search fever r3 try 1 on GPU-224a38c7-fbb9-b46a-e2a0-1ecc8926c528
+2026-09-30T14:44:02+09:00 indexes of fever deleted
+2026-09-30T14:44:02+09:00 post complete fever
+2026-09-30T15:06:02+09:00 post start hotpotqa
+2026-09-30T15:07:13+09:00 finalize complete hotpotqa
+2026-09-30T15:07:13+09:00 search hotpotqa r1 try 1 on GPU-5f7b28a5-501a-06c6-f0c2-8deef48d2abe
+2026-09-30T15:15:35+09:00 search hotpotqa r2 try 1 on GPU-5f7b28a5-501a-06c6-f0c2-8deef48d2abe
+2026-09-30T15:24:35+09:00 search hotpotqa r3 try 1 on GPU-4ed2b07d-8b87-040c-7d41-069f56a7e760
+2026-09-30T15:33:57+09:00 indexes of hotpotqa deleted
+2026-09-30T15:33:57+09:00 post complete hotpotqa
+2026-09-30T15:55:57+09:00 post start dbpedia
+2026-09-30T15:57:04+09:00 finalize complete dbpedia
+2026-09-30T15:57:05+09:00 search dbpedia r1 try 1 on GPU-5f7b28a5-501a-06c6-f0c2-8deef48d2abe
+2026-09-30T16:01:35+09:00 search dbpedia r2 try 1 on GPU-5f7b28a5-501a-06c6-f0c2-8deef48d2abe
+2026-09-30T16:06:26+09:00 search dbpedia r3 try 1 on GPU-5f7b28a5-501a-06c6-f0c2-8deef48d2abe
+2026-09-30T16:11:48+09:00 indexes of dbpedia deleted
+2026-09-30T16:11:48+09:00 post complete dbpedia
+2026-09-30T17:33:48+09:00 post start msmarco
+2026-09-30T17:36:05+09:00 finalize complete msmarco
+2026-09-30T17:36:05+09:00 search msmarco r1 try 1 on GPU-5f7b28a5-501a-06c6-f0c2-8deef48d2abe
+2026-09-30T17:36:05+09:00 search msmarco r2 try 1 on GPU-224a38c7-fbb9-b46a-e2a0-1ecc8926c528
+2026-09-30T17:40:34+09:00 search msmarco r3 try 1 on GPU-5f7b28a5-501a-06c6-f0c2-8deef48d2abe
+2026-09-30T17:45:22+09:00 indexes of msmarco deleted
+2026-09-30T17:45:22+09:00 post complete msmarco

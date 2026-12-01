@@ -1,0 +1,3 @@
+{"dataset": "climate-fever", "encoder": "minilm", "tag": "s1", "s": 363, "leaf_pairs": {"s1_B64_r128": 111663026, "s1_B16_r128": 157634985, "s1_B16_r8": 157634985}}
+{"dataset": "climate-fever", "encoder": "minilm", "tag": "s2", "s": 702, "leaf_pairs": {"s2_B64_r128": 111688775, "s2_B16_r128": 157657411, "s2_B16_r8": 157657411}}
+{"dataset": "climate-fever", "encoder": "minilm", "tag": "s3", "s": 1006, "leaf_pairs": {"s3_B64_r128": 111703632, "s3_B16_r128": 157683937, "s3_B16_r8": 157683937}}

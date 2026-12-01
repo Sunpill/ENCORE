@@ -1,0 +1,205 @@
+--- inspire_record_measured.rs
++++ inspire_record_cached.rs
+@@ -1,4 +1,4 @@
+-// Separate measured derivative of passed gate; original file preserved.
++// Public deterministic PackParams cache derivative; fresh keys and crypto kernels unchanged.
+ // Derived from reviewed upstream src/bin/inspire.rs SHA256 be58237d578862d0dc4f97d93d258f94c457f774c7062f5bb51bfc73a293b6bd
+ use inspire::packing::ToStr;
+ 
+@@ -389,6 +389,7 @@
+ pub fn deserialize_everything<'a>(
+     params: &'a Params,
+     all_u8: Vec<u8>,
++    public_packing_params: &PackParams<'a>,
+ ) -> (PackingKeys<'a>, AlignedMemory64, PolyMatrixNTT<'a>) {
+ 
+     let all_u64: Vec<_> = all_u8.as_slice()
+@@ -399,7 +400,9 @@
+ 
+     let mut cnt = 0; 
+     let db_rows = 1 << (params.db_dim_1 + params.poly_len_log2);
+-    let packing_params = PackParams::new(&params, params.poly_len);
++    assert_eq!(public_packing_params.num_to_pack, params.poly_len);
++    assert!(std::ptr::eq(public_packing_params.params, params));
++    let packing_params = public_packing_params.clone();
+ 
+     let mut y_body_condensed = PolyMatrixNTT::zero(&params, 1, params.t_exp_left);
+     let mut z_body_condensed = PolyMatrixNTT::zero(&params, 1, params.t_exp_left);
+@@ -456,6 +459,7 @@
+     input_path: String,
+     parity_path: String,
+     recovered_path: String,
++    warmup_trials: usize,
+ }
+ 
+ fn encode_record_15(bytes: &[u8]) -> Vec<u16> {
+@@ -518,6 +522,7 @@
+     online_only: bool,
+     gate: &RecordGate,
+ ) -> Measurement {
++    let bucket_cold_started = Instant::now();
+     let gamma = params.poly_len;
+     let packing_type = PackingType::InspiRING;
+ 
+@@ -558,6 +563,7 @@
+             actual_db[col * db_rows + row] = limb;
+         }
+     }
++    let input_and_matrix_encoding_wall_s = now.elapsed().as_secs_f64();
+     let mut byte_parity_trials = Vec::new();
+     let mut recovered_measured_records = Vec::new();
+     let start_encode_comp = Instant::now();
+@@ -566,6 +572,7 @@
+         &actual_db,
+         interpolate_degree,
+     );
++    let server_context_init_wall_s = start_encode_comp.elapsed().as_secs_f64();
+     let encode_server_time_ms = start_encode_comp.elapsed().as_millis();
+     println!("Done encode...");
+ 
+@@ -583,16 +590,22 @@
+     // ================================================================
+     // OFFLINE PHASE
+     // ================================================================
+-    let mut measurements = vec![Measurement::default(); trials + 1];
++    let mut measurements = vec![Measurement::default(); trials + gate.warmup_trials];
+ 
+     println!("Starting offline...");
+     let start_offline_comp = Instant::now();
+     let offline_values = y_server
+         .perform_offline_precomputation_simplepir(gamma, Some(&mut measurements[0]), online_only);
++    let offline_precompute_wall_s = start_offline_comp.elapsed().as_secs_f64();
+     let offline_server_time_ms = start_offline_comp.elapsed().as_millis();
++    let precomp_limb_bytes: usize = offline_values.precomp_inspir_vec.iter().map(|p|
++        (p.a_hat.data.len() + p.bold_t_condensed.data.len() +
++         p.bold_t_bar_condensed.data.len() + p.bold_t_hat_condensed.data.len()) * 8
++    ).sum();
++    let resident_after_offline_kib = resident_kib();
+     println!("Done offline...");
+ 
+-    for trial in 0..trials + 1 {
++    for trial in 0..trials + gate.warmup_trials {
+         debug!("trial: {}", trial);
+         let mut measurement = &mut measurements[trial];
+         measurement.offline.encode_time_ms = encode_server_time_ms as usize;
+@@ -603,10 +616,13 @@
+         // ================================================================
+         // let mut queries = Vec::new();
+ 
++        let bucket_online_started = Instant::now();
++        let client_init_started = Instant::now();
+         let mut client = Client::init(&params);
+-
+-        // Trial zero is warmup; each following trial checks one requested record.
+-        let target_record = gate.targets[if trial == 0 { 0 } else { (trial - 1) % gate.targets.len() }];
++        let client_init_wall_s = client_init_started.elapsed().as_secs_f64();
++
++        // Optional one warmup; every measured trial corresponds to one requested record.
++        let target_record = gate.targets[if trial < gate.warmup_trials { 0 } else { trial - gate.warmup_trials }];
+         let wanted_row = target_record % db_rows;
+         let wanted_sub_col = (target_record / db_rows) % interpolate_degree;
+         let record_limb_offset = (target_record / logical_slots) * record_limbs;
+@@ -705,7 +721,7 @@
+         let mut key_hasher = std::collections::hash_map::DefaultHasher::new();
+         std::hash::Hasher::write(&mut key_hasher, &serialized[..actual_serialized_key_bytes]);
+         let public_key_fingerprint64 = std::hash::Hasher::finish(&key_hasher);
+-        let (mut packing_keys, packed_query_row, ct_gsw_body) = deserialize_everything(&params, serialized);
++        let (mut packing_keys, packed_query_row, ct_gsw_body) = deserialize_everything(&params, serialized, &y_server.packing_params_set[&gamma]);
+         let serialization_roundtrip_wall_s = serialization_started.elapsed().as_secs_f64();
+ 
+         // ================================================================
+@@ -773,9 +789,10 @@
+         let source_record = &gate.records[target_record * gate.record_bytes..(target_record + 1) * gate.record_bytes];
+         assert!(recovered.as_slice() == source_record, "Real record byte parity failed");
+         let byte_decode_and_parity_wall_s = byte_decode_started.elapsed().as_secs_f64();
+-        if trial != 0 { recovered_measured_records.extend_from_slice(&recovered); }
++        let bucket_online_including_validation_wall_s = bucket_online_started.elapsed().as_secs_f64();
++        if trial >= gate.warmup_trials { recovered_measured_records.extend_from_slice(&recovered); }
+         byte_parity_trials.push(serde_json::json!({
+-            "trial": trial, "warmup": trial == 0,
++            "trial": trial, "warmup": trial < gate.warmup_trials,
+             "local_record_id": target_record, "row": wanted_row,
+             "interpolation_subcolumn": wanted_sub_col, "response_limb_offset": record_limb_offset,
+             "record_bytes": gate.record_bytes, "record_limbs": record_limbs,
+@@ -784,7 +801,11 @@
+             "serialized_key_payload_bytes": actual_serialized_key_bytes,
+             "serialized_query_without_keys_bytes": actual_serialized_upload_bytes - actual_serialized_key_bytes,
+             "serialized_response_bytes": actual_serialized_response_bytes,
++            "client_init_wall_s": client_init_wall_s,
+             "client_query_gen_including_keys_wall_s": client_query_gen_wall_s,
++            "bucket_online_including_validation_wall_s": bucket_online_including_validation_wall_s,
++            "public_packing_params_cached": true,
++            "resident_after_trial_kib": resident_kib(),
+             "serialization_and_server_deserialization_wall_s": serialization_roundtrip_wall_s,
+             "server_online_wall_s": server_online_wall_s,
+             "crypto_decode_wall_s": crypto_decode_wall_s,
+@@ -802,9 +823,8 @@
+         measurement.online.server_time_ms = online_server_time_ms as usize;
+     }
+ 
+-    // discard the first measurement (if there were multiple trials)
+-    // copy offline values from the first measurement to the second measurement
+-    if trials > 1 {
++    // Preserve offline accounting when excluding the explicitly requested warmup.
++    if gate.warmup_trials == 1 {
+         measurements[1].offline = measurements[0].offline.clone();
+         measurements.remove(0);
+     }
+@@ -830,10 +850,19 @@
+     std::fs::write(&gate.recovered_path, &recovered_measured_records).unwrap();
+     let parity_report = serde_json::json!({
+         "status": "PASS", "input_file": gate.input_path,
+-        "scope": "Real arbitrary-record single-bucket correctness gate; no full PBC, no reranking or CE replay, no network",
++        "warmup_trials": gate.warmup_trials,
++        "measured_trials": trials,
++        "bucket_cold_including_validation_wall_s": bucket_cold_started.elapsed().as_secs_f64(),
++        "scope": "Real arbitrary-record single-bucket correctness gate; deterministic public PackParams reused; no full PBC, no reranking or CE replay, no network",
++        "optimization": "Only deserialize PackParams::new replaced by cloning immutable server public PackParams. Official crypto kernels and fresh secret/key/query generation unchanged.",
++        "input_and_matrix_encoding_wall_s": input_and_matrix_encoding_wall_s,
++        "server_context_init_wall_s": server_context_init_wall_s,
++        "offline_precompute_wall_s": offline_precompute_wall_s,
++        "precomp_array_payload_bytes": precomp_limb_bytes,
++        "resident_after_offline_kib": resident_after_offline_kib,
+         "actual_variant": "InsPIRe; official src/bin/inspire.rs interpolation + InspiRING + RGSW path",
+         "wire_scope": "Lengths measured on the actual serialized byte vectors; packing-key payload included; excludes transport framing, already-public deterministic seeds and measurement warmup",
+-        "timing_scope": "Per-trial direct wall clocks. Serialization includes simulated server deserialization and diagnostic public-key hash. Byte decode includes equality validation. Combined process, no network. Existing upstream measurement fields retained separately.",
++        "timing_scope": "Per-trial direct wall clocks. Serialization includes public-cache clone, simulated server deserialization and diagnostic public-key hash. Whole bucket online includes client init and correctness validation. Offline DB preparation is separate. Combined process, no network. Existing upstream measurement fields retained separately.",
+         "key_fingerprint_scope": "Noncryptographic 64-bit fingerprint of public packing-key payload, for duplicate detection only; not a security claim",
+         "measurement_caveat": "Inherited specs.protocol_type and packing fields are upstream hardcoded metadata; identify variant by entrypoint and provenance hashes",
+         "codec": "Canonical little-endian 15-bit limbs; field modulus 65535; all unused matrix entries zero",
+@@ -1049,9 +1078,16 @@
+     #[clap(long)] record_bytes: usize,
+     #[clap(long, value_delimiter = ',')] target_records: Vec<usize>,
+     #[clap(long, default_value_t = 2048)] dim0: usize,
++    #[clap(long, default_value_t = 1)] warmup_trials: usize,
+     #[clap(long)] out_report_json: String,
+     #[clap(long)] out_parity_json: String,
+     #[clap(long)] out_recovered_file: String,
++}
++
++fn resident_kib() -> usize {
++    std::fs::read_to_string("/proc/self/status").unwrap().lines()
++        .find(|line| line.starts_with("VmRSS:")).unwrap()
++        .split_whitespace().nth(1).unwrap().parse().unwrap()
+ }
+ 
+ fn main() {
+@@ -1059,7 +1095,8 @@
+     env_logger::init();
+     record_codec_selftest();
+     assert!(args.dim0 >= 2048 && args.dim0.is_power_of_two());
+-    assert!(args.record_bytes > 0 && args.target_records.len() >= 2);
++    assert!(args.record_bytes > 0 && !args.target_records.is_empty());
++    assert!(args.warmup_trials <= 1);
+     let records = std::fs::read(&args.record_file).unwrap();
+     assert!(!records.is_empty());
+     assert_eq!(records.len() % args.record_bytes, 0);
+@@ -1071,7 +1108,7 @@
+     let gate = RecordGate {
+         records, record_bytes: args.record_bytes, targets: args.target_records,
+         input_path: args.record_file, parity_path: args.out_parity_json,
+-        recovered_path: args.out_recovered_file,
++        recovered_path: args.out_recovered_file, warmup_trials: args.warmup_trials,
+     };
+     let (params, degree, (rows, second_dim, resized_bits)) =
+         params_rgswpir_given_input_size_and_dim0(num_items, item_size_bits, args.dim0);

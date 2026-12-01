@@ -1,0 +1,38 @@
+{
+  "documents": {
+    "measured": 2681468,
+    "control": 2681468,
+    "equal": true
+  },
+  "tokens": {
+    "measured": 266464562,
+    "control": 266464562,
+    "equal": true,
+    "delta": 0
+  },
+  "tokens_per_doc": {
+    "measured": 99.3726,
+    "control": 99.3726,
+    "equal": true
+  },
+  "payload_gib": {
+    "1": {
+      "measured": 4.96,
+      "control": 4.96
+    },
+    "2": {
+      "measured": 8.93,
+      "control": 8.93
+    }
+  },
+  "cells": {
+    "measured": 131072,
+    "rule": "floor power of two of 16 * sqrt(estimated corpus tokens)"
+  },
+  "cell_token_counts": {
+    "max": 61749,
+    "min": 0,
+    "mean": 2032.9632720947266,
+    "empty_cells": 17
+  }
+}

@@ -1,0 +1,14 @@
+{
+ "dataset": "fever",
+ "cells": 11,
+ "worst_abs_per_query_difference": 0.0,
+ "centroids_sha256_equal": true,
+ "pub_centroids_sha256": "0ae7753a6daa82f4f8be8be679d6c1c188c29106c291a13ed3d79afb9a3011cd",
+ "leg_centroids_sha256": "0ae7753a6daa82f4f8be8be679d6c1c188c29106c291a13ed3d79afb9a3011cd",
+ "assignment_spill_equal": true,
+ "saq_srand_seed": [
+  20260915,
+  20260915
+ ],
+ "status": "PASS"
+}

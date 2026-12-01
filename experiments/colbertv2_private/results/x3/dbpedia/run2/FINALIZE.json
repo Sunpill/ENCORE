@@ -1,0 +1,20 @@
+{
+  "dataset": "dbpedia",
+  "run": 2,
+  "seed": 20260916,
+  "documents": 4635922,
+  "tokens": 297587225,
+  "published_tokens": 297587225,
+  "chunks": 566,
+  "cells": 262144,
+  "max_cell_tokens": 24649,
+  "empty_cells": 0,
+  "codec_sha256": "8221e47165db0fb17b371f4f6c4ceee4b74774f91a6ef1bc20f46c28887f27b3",
+  "codec_equals_published": false,
+  "token_counts_and_doclens_equal_published_every_chunk": true,
+  "chunks_with_packer_cross_check": 12,
+  "chunks_compared_with_published_bytes": 0,
+  "chunks_byte_identical_to_published": 0,
+  "chunks_not_identical": [],
+  "elapsed_s": 52.40391683578491
+}

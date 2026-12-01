@@ -1,0 +1,49 @@
+{
+  "unique_cases": [
+    {
+      "id": "lateon_K10_text",
+      "labels": [
+        "lateon_K10_text"
+      ],
+      "stage": "text",
+      "manifest": "/encore/runs/lateon_pir_b_0924/work/TEXT_MANIFEST.json",
+      "manifest_sha256": "0542e4d236ae137bf91bc1f8d1591e0c5175a81e4ee82e2b8af912d6a8c9557a",
+      "store_path": "/encore/runs/eval_0916/native_export_recovery_run_1789512353/nq/pages_b1/export/text.bin",
+      "store_recorded_sha256": "062a44cb8beb58c566ea4b511d280bec187f68f1dc88652ee220252c2d49255e",
+      "full_store_rehashed": false,
+      "selected_input_sha256": "cf98222351fd9801dbf31cc12d9365950fa1f0643ea4928e54ca9db4e8e43f6c",
+      "directory_sha256": "66a8290677934815cfbb45c782b4acee263334b81afa410d460934a1f0efdb41",
+      "buckets": 15,
+      "bucket": 11,
+      "records": 502243,
+      "record_bytes": 2048,
+      "dim0": 32768,
+      "distinct_targets": 30,
+      "repetitions": 3,
+      "excluded_warmups": 1,
+      "topK": 10,
+      "pbc_batch": 10,
+      "pbc_rule": "buckets = ceil(1.5 * batch)",
+      "system": "shared_text",
+      "note": "Stage-3 store is the corpus text prefix and is identical for ColBERTv2 and LateOn; its directory sha256 matches the recorded ColBERTv2 value exactly"
+    }
+  ],
+  "label_mapping": {
+    "lateon_K10_text": "lateon_K10_text"
+  },
+  "manifest_hashes": {
+    "/encore/runs/lateon_pir_b_0924/work/TEXT_MANIFEST.json": "0542e4d236ae137bf91bc1f8d1591e0c5175a81e4ee82e2b8af912d6a8c9557a"
+  },
+  "binary": "/encore/runs/followup_0917/client_cost_v2/compile_preflight_v1/inspire_actor",
+  "binary_sha256": "6e6010abc7b8499e205a0e2f0084e86af2e110ea10a6f0d7b6cc149cda9c87c8",
+  "actor_source_sha256": "0db623003e887318c860f114d05b0f0427baf377000fd3b8f58ffae84479dd96",
+  "source_hashes": {
+    "/encore/runs/lateon_pir_b_0924/scripts/run_actor_bench.py": "c9e66aa1c105c0b3a4409c0c6b2b5235c735a4d362f5ac83090f70692da1819f",
+    "/encore/runs/lateon_pir_b_0924/scripts/memory_monitor.py": "3f298b7fb5673f992a5f86bb0cce4a536d97e617b42d6cc9c065f700c8feb5bb",
+    "/encore/runs/lateon_pir_b_0924/scripts/inspire_actor.rs": "0db623003e887318c860f114d05b0f0427baf377000fd3b8f58ffae84479dd96"
+  },
+  "status": "PLANNED",
+  "full_database_executed": false,
+  "neural_models_included": false,
+  "scope": "Stage-3 text per-bucket warm PIR measurement, shared by both models"
+}

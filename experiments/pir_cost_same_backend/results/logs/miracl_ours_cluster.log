@@ -1,0 +1,2 @@
+miracl_ours_cluster {'records': 286, 'mean_bucket': 254.66666666666666, 'bucket_rule': 'fullest bucket of the public directory', 'width': 734932, 'dim0': 2048}
+DONE miracl_ours_cluster

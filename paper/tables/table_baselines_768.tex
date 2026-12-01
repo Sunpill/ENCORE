@@ -1,0 +1,21 @@
+\begin{table*}[!t]
+\centering\small
+\setlength{\tabcolsep}{2.6pt}
+\caption{768-dimensional configurations of PACMANN and PILLAR, which we built: our embeddings without the PCA-192 transform, otherwise as the adaptations of Table~\ref{tab:eval_headline}, whose format this table follows; the two \ours{} rows are repeated from it for reference. Bold: the best value of each column, lowest for MiB and GiB.}
+\label{tab:supp_768}
+\begin{tabular}{@{}l *{7}{rr} rr@{}}
+\toprule
+& \multicolumn{2}{c}{NQ} & \multicolumn{2}{c}{HotpotQA} & \multicolumn{2}{c}{MS~MARCO} & \multicolumn{2}{c}{FEVER} & \multicolumn{2}{c}{C-FEVER} & \multicolumn{2}{c}{DBpedia} & \multicolumn{2}{c}{Wiki6M} & \multicolumn{2}{c}{NQ} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}\cmidrule(lr){12-13}\cmidrule(lr){14-15}\cmidrule(l){16-17}
+System & nDCG & Crec. & nDCG & Crec. & nDCG & Crec. & nDCG & Crec. & nDCG & Crec. & nDCG & Crec. & nDCG & Crec. & MiB & GiB \\
+\midrule
+\cite{zhou2025pacmann} 768 & 50.41 & \multirow{2}{*}{78.00} & 50.25 & \multirow{2}{*}{54.21} & 39.17 & \multirow{2}{*}{72.42} & 73.94 & \multirow{2}{*}{78.93} & 34.76 & \multirow{2}{*}{51.56} & 38.83 & \multirow{2}{*}{34.30} & 14.41 & \multirow{2}{*}{32.83} & 320.54 & \multirow{2}{*}{1.85} \\
+\cite{zhou2025pacmann} 768 + CE & 55.75 & & 54.59 & & 38.76 & & 75.44 & & 38.62 & & 40.55 & & 20.46 & & 332.46 & \\[2pt]
+\cite{nguyen2026pillar} 768 & 51.98 & \multirow{2}{*}{77.24} & 64.07 & \multirow{2}{*}{66.08} & \textbf{42.23} & \multirow{2}{*}{75.17} & 84.86 & \multirow{2}{*}{89.59} & 29.74 & \multirow{2}{*}{39.67} & 43.51 & \multirow{2}{*}{\textbf{39.12}} & n/a & \multirow{2}{*}{n/a} & \textbf{98.34} & \multirow{2}{*}{62.56} \\
+\cite{nguyen2026pillar} 768 + CE & 56.44 &  & 68.25 &  & 41.25 &  & 86.52 &  & 32.45 &  & \textbf{45.07} &  & n/a & & 110.26 & \\
+\midrule
+Ours SAQ1 & 60.54 & 81.35 & 75.73 & 75.50 & 40.11 & 72.42 & \textbf{89.33} & 92.92 & \textbf{40.26} & 51.48 & 42.80 & 34.10 & 21.62 & 34.08 & 158.06 & \textbf{0.04} \\
+Ours SAQ2 & \textbf{61.24} & \textbf{84.04} & \textbf{76.31} & \textbf{76.79} & 41.49 & \textbf{75.75} & \textbf{89.33} & \textbf{93.07} & 40.20 & \textbf{52.74} & 42.81 & 34.97 & \textbf{22.11} & \textbf{34.42} & 218.81 & \textbf{0.04} \\
+\bottomrule
+\end{tabular}
+\end{table*}

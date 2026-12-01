@@ -1,0 +1,36 @@
+{
+ "workload": "miracl",
+ "regenerated_inputs": "stored",
+ "seeds": [
+  {
+   "seed": 1,
+   "queries": 799,
+   "top10_list_differs": 20,
+   "top32_set_differs": 45,
+   "top32_list_differs": 47,
+   "top100_list_differs": 108,
+   "private_short_lists": 0,
+   "exact_short_lists": 0
+  },
+  {
+   "seed": 2,
+   "queries": 799,
+   "top10_list_differs": 23,
+   "top32_set_differs": 54,
+   "top32_list_differs": 54,
+   "top100_list_differs": 109,
+   "private_short_lists": 0,
+   "exact_short_lists": 0
+  },
+  {
+   "seed": 3,
+   "queries": 799,
+   "top10_list_differs": 30,
+   "top32_set_differs": 60,
+   "top32_list_differs": 62,
+   "top100_list_differs": 122,
+   "private_short_lists": 0,
+   "exact_short_lists": 0
+  }
+ ]
+}

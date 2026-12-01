@@ -1,0 +1,45 @@
+{"t": 1793769567, "phase": "loaded", "dataset": "dbpedia", "N": 4635922, "vocab": 2061191, "s": 6}
+{"t": 1793769573, "phase": "bin", "variant": "beta3_t250", "mean_pool": 686.9}
+{"t": 1793769575, "phase": "bin", "variant": "beta3_t1000", "mean_pool": 2660.56}
+{"t": 1793769578, "phase": "bin", "variant": "beta3_t1500", "mean_pool": 3931.83}
+{"t": 1793769581, "phase": "bin", "variant": "beta3_t2000", "mean_pool": 5180.2075}
+{"t": 1793769585, "phase": "bin", "variant": "beta3_t2500", "mean_pool": 6411.4025}
+{"t": 1793769588, "phase": "bin", "variant": "allterms_t250", "mean_pool": 1099.2725}
+{"t": 1793769591, "phase": "bin", "variant": "allterms_t1000", "mean_pool": 4229.0775}
+{"t": 1793769596, "phase": "bin", "variant": "allterms_t1500", "mean_pool": 6232.205}
+{"t": 1793769600, "phase": "bin", "variant": "allterms_t2000", "mean_pool": 8192.1325}
+{"t": 1793769606, "phase": "bin", "variant": "allterms_t2500", "mean_pool": 10122.525}
+{"t": 1793769845, "phase": "tree_order", "tag": "s1"}
+{"t": 1793769849, "phase": "tree", "variant": "C1_qstar_s1", "mean_pool": 512.0}
+{"t": 1793769849, "phase": "tree", "variant": "C1_allterms_s1", "mean_pool": 512.0}
+{"t": 1793769852, "phase": "tree", "variant": "C2_qstar_s1", "mean_pool": 1024.0}
+{"t": 1793769852, "phase": "tree", "variant": "C2_allterms_s1", "mean_pool": 1024.0}
+{"t": 1793769861, "phase": "tree", "variant": "C3_qstar_s1", "mean_pool": 2048.0}
+{"t": 1793769861, "phase": "tree", "variant": "C3_allterms_s1", "mean_pool": 2048.0}
+{"t": 1793769869, "phase": "tree", "variant": "C4_qstar_s1", "mean_pool": 1024.0}
+{"t": 1793769869, "phase": "tree", "variant": "C4_allterms_s1", "mean_pool": 1024.0}
+{"t": 1793769880, "phase": "tree", "variant": "C5_qstar_s1", "mean_pool": 4096.0}
+{"t": 1793769880, "phase": "tree", "variant": "C5_allterms_s1", "mean_pool": 4096.0}
+{"t": 1793770124, "phase": "tree_order", "tag": "s2"}
+{"t": 1793770127, "phase": "tree", "variant": "C1_qstar_s2", "mean_pool": 512.0}
+{"t": 1793770127, "phase": "tree", "variant": "C1_allterms_s2", "mean_pool": 512.0}
+{"t": 1793770131, "phase": "tree", "variant": "C2_qstar_s2", "mean_pool": 1024.0}
+{"t": 1793770131, "phase": "tree", "variant": "C2_allterms_s2", "mean_pool": 1024.0}
+{"t": 1793770139, "phase": "tree", "variant": "C3_qstar_s2", "mean_pool": 2048.0}
+{"t": 1793770139, "phase": "tree", "variant": "C3_allterms_s2", "mean_pool": 2048.0}
+{"t": 1793770147, "phase": "tree", "variant": "C4_qstar_s2", "mean_pool": 1024.0}
+{"t": 1793770147, "phase": "tree", "variant": "C4_allterms_s2", "mean_pool": 1024.0}
+{"t": 1793770157, "phase": "tree", "variant": "C5_qstar_s2", "mean_pool": 4096.0}
+{"t": 1793770157, "phase": "tree", "variant": "C5_allterms_s2", "mean_pool": 4096.0}
+{"t": 1793770403, "phase": "tree_order", "tag": "s3"}
+{"t": 1793770406, "phase": "tree", "variant": "C1_qstar_s3", "mean_pool": 512.0}
+{"t": 1793770406, "phase": "tree", "variant": "C1_allterms_s3", "mean_pool": 512.0}
+{"t": 1793770410, "phase": "tree", "variant": "C2_qstar_s3", "mean_pool": 1024.0}
+{"t": 1793770410, "phase": "tree", "variant": "C2_allterms_s3", "mean_pool": 1024.0}
+{"t": 1793770418, "phase": "tree", "variant": "C3_qstar_s3", "mean_pool": 2048.0}
+{"t": 1793770418, "phase": "tree", "variant": "C3_allterms_s3", "mean_pool": 2048.0}
+{"t": 1793770427, "phase": "tree", "variant": "C4_qstar_s3", "mean_pool": 1024.0}
+{"t": 1793770427, "phase": "tree", "variant": "C4_allterms_s3", "mean_pool": 1024.0}
+{"t": 1793770438, "phase": "tree", "variant": "C5_qstar_s3", "mean_pool": 4096.0}
+{"t": 1793770438, "phase": "tree", "variant": "C5_allterms_s3", "mean_pool": 4096.0}
+{"t": 1793770439, "phase": "complete", "dataset": "dbpedia", "seconds": 877}

@@ -1,0 +1,2 @@
+hotpotqa_ours_text32 {'records': 321557, 'mean_bucket': 320315.0833333333, 'bucket_rule': 'fullest bucket of the public directory', 'width': 2048, 'dim0': 32768}
+DONE hotpotqa_ours_text32

@@ -1,0 +1,30 @@
+{
+  "dataset": "miracl",
+  "model": "sentence-transformers/msmarco-distilbert-base-tas-b",
+  "model_revision": "b12d9352e776979147078a8975a4885042984fd1",
+  "row_start": 21928814,
+  "row_end": 24669915,
+  "full_documents": 32893221,
+  "sampled": false,
+  "document_max_tokens": 512,
+  "document_word_prefix": 512,
+  "query_max_tokens": 512,
+  "normalize": false,
+  "dtype": "float32",
+  "autocast": false,
+  "scope": "Official Tiptoe encoder applied to shared BEIR document text and MIRACL-en dev queries; new-corpus adaptation",
+  "elapsed_s": 6852.7344834804535,
+  "sources": {
+    "PREPARED.json": "49eb72f4a79b41f82c4d2451ba9f4853a251f317bd968da63e6b3761a47ba9bc",
+    "query_ids.json": "943142e323eff505d5bfbaedbb64fb973457142bf80403adead8a7a39b98616b",
+    "qrels.json": "2f6f5cef78bda0ce8cb11e633d4decf44d85e97f7dcedde7b41071f4089d5652",
+    "query_texts.json": "e0406b724feedc20a274d19abcedb45994dc52106decfe1780c19d539bc98e96"
+  },
+  "files": {
+    "documents.npy": {
+      "bytes": 8420662400,
+      "sha256": "c8c4bae34682b877ec2a2a574b6921ce3bb5df93748e1950204afe48bd28500e"
+    }
+  },
+  "script_sha256": "8a82b53012192b211f427f1cafe910425d31f79b85fc434f86f00377926ed7b4"
+}

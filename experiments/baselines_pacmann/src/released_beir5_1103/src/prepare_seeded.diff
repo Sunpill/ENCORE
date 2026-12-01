@@ -1,0 +1,24 @@
+49c49
+<     p.add_argument('--dataset', choices=['nq', 'msmarco'], required=True)
+---
+>     p.add_argument('--dataset', required=True)
+52a53,54
+>     p.add_argument('--seed', type=int, default=1234)
+>     p.add_argument('--tiptoe-only', action='store_true')
+74c76
+<     kmeans = faiss.Kmeans(768, args.clusters, nredo=3, niter=25, seed=1234, verbose=True)
+---
+>     kmeans = faiss.Kmeans(768, args.clusters, nredo=3, niter=25, seed=args.seed, verbose=True)
+100,104c102,107
+<     pc_float, mean_float = pca_components(x, rounded=False)
+<     np.savez(out/'pacmann_pca.npz', components=pc_float, mean=mean_float)
+<     fvecs(out/'pacmann_documents.fvecs', x, pc_float, mean_float)
+<     fvecs(out/'pacmann_queries.fvecs', q, pc_float, mean_float)
+<     manifest = dict(dataset=args.dataset, documents=len(x), query_count=400, sampled=metas[0]['sampled'],
+---
+>     if not args.tiptoe_only:
+>         pc_float, mean_float = pca_components(x, rounded=False)
+>         np.savez(out/'pacmann_pca.npz', components=pc_float, mean=mean_float)
+>         fvecs(out/'pacmann_documents.fvecs', x, pc_float, mean_float)
+>         fvecs(out/'pacmann_queries.fvecs', q, pc_float, mean_float)
+>     manifest = dict(kmeans_seed=args.seed, tiptoe_only=args.tiptoe_only, dataset=args.dataset, documents=len(x), query_count=400, sampled=metas[0]['sampled'],

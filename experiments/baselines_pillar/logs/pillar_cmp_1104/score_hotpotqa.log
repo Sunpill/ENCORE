@@ -1,0 +1,26 @@
+Loading weights:   0%|          | 0/44 [00:00<?, ?it/s]Loading weights: 100%|██████████| 44/44 [00:00<00:00, 4393.72it/s]
+/encore/runs/pillar_cmp_1104/src/pl_score.py:82: DeprecationWarning: The `max_length` property was renamed and is now deprecated. Please use `max_seq_length` instead.
+  assert ce.max_length == identity['max_length']
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]Loading weights: 100%|██████████| 134/134 [00:00<00:00, 12044.59it/s]
+{"phase": "scored", "dataset": "hotpotqa", "pairs": 153183, "cached17": 73041}
+{"dataset": "hotpotqa", "variant": "bin_allterms_t1000", "runs": 1, "pool": 10055.035, "own_ndcg": 67.11, "crec": 70.12, "ce17": 71.3, "ce150": 72.0}
+{"dataset": "hotpotqa", "variant": "bin_allterms_t1500", "runs": 1, "pool": 14848.265, "own_ndcg": 69.52, "crec": 73.62, "ce17": 73.91, "ce150": 74.82}
+{"dataset": "hotpotqa", "variant": "bin_allterms_t2000", "runs": 1, "pool": 19549.8425, "own_ndcg": 71.2, "crec": 76.25, "ce17": 76.39, "ce150": 77.16}
+{"dataset": "hotpotqa", "variant": "bin_allterms_t250", "runs": 1, "pool": 2615.8875, "own_ndcg": 53.86, "crec": 54.5, "ce17": 56.94, "ce150": 57.59}
+{"dataset": "hotpotqa", "variant": "bin_allterms_t2500", "runs": 1, "pool": 24176.8925, "own_ndcg": 72.43, "crec": 77.88, "ce17": 78.01, "ce150": 78.85}
+{"dataset": "hotpotqa", "variant": "bin_beta3_t1000", "runs": 1, "pool": 2755.7575, "own_ndcg": 27.51, "crec": 25.37, "ce17": 28.35, "ce150": 28.43}
+{"dataset": "hotpotqa", "variant": "bin_beta3_t1500", "runs": 1, "pool": 4080.395, "own_ndcg": 30.03, "crec": 27.88, "ce17": 31.14, "ce150": 31.22}
+{"dataset": "hotpotqa", "variant": "bin_beta3_t2000", "runs": 1, "pool": 5383.075, "own_ndcg": 30.96, "crec": 29.0, "ce17": 32.23, "ce150": 32.28}
+{"dataset": "hotpotqa", "variant": "bin_beta3_t250", "runs": 1, "pool": 713.7625, "own_ndcg": 18.31, "crec": 16.75, "ce17": 18.88, "ce150": 18.87}
+{"dataset": "hotpotqa", "variant": "bin_beta3_t2500", "runs": 1, "pool": 6668.8975, "own_ndcg": 32.45, "crec": 30.5, "ce17": 33.91, "ce150": 34.03}
+{"dataset": "hotpotqa", "variant": "bm25", "runs": 1, "pool": null, "own_ndcg": 63.34, "crec": 74.5, "ce17": 76.42, "ce150": 76.91}
+{"dataset": "hotpotqa", "variant": "tree_C1_allterms", "runs": 3, "pool": 512.0, "own_ndcg": 56.95, "crec": 56.54, "ce17": 59.62, "ce150": 60.16}
+{"dataset": "hotpotqa", "variant": "tree_C1_qstar", "runs": 3, "pool": 512.0, "own_ndcg": 15.77, "crec": 14.04, "ce17": 15.98, "ce150": 16.1}
+{"dataset": "hotpotqa", "variant": "tree_C2_allterms", "runs": 3, "pool": 1024.0, "own_ndcg": 57.76, "crec": 58.33, "ce17": 60.84, "ce150": 61.49}
+{"dataset": "hotpotqa", "variant": "tree_C2_qstar", "runs": 3, "pool": 1024.0, "own_ndcg": 29.08, "crec": 27.33, "ce17": 30.05, "ce150": 30.16}
+{"dataset": "hotpotqa", "variant": "tree_C3_allterms", "runs": 3, "pool": 2048.0, "own_ndcg": 71.09, "crec": 75.62, "ce17": 76.38, "ce150": 77.01}
+{"dataset": "hotpotqa", "variant": "tree_C3_qstar", "runs": 3, "pool": 2048.0, "own_ndcg": 64.07, "crec": 66.08, "ce17": 68.25, "ce150": 69.27}
+{"dataset": "hotpotqa", "variant": "tree_C4_allterms", "runs": 3, "pool": 1024.0, "own_ndcg": 70.8, "crec": 74.96, "ce17": 76.07, "ce150": 76.67}
+{"dataset": "hotpotqa", "variant": "tree_C4_qstar", "runs": 3, "pool": 1024.0, "own_ndcg": 63.36, "crec": 64.96, "ce17": 67.44, "ce150": 68.28}
+{"dataset": "hotpotqa", "variant": "tree_C5_allterms", "runs": 3, "pool": 4096.0, "own_ndcg": 69.48, "crec": 73.12, "ce17": 74.39, "ce150": 75.15}
+{"dataset": "hotpotqa", "variant": "tree_C5_qstar", "runs": 3, "pool": 4096.0, "own_ndcg": 64.01, "crec": 66.04, "ce17": 68.26, "ce150": 69.22}

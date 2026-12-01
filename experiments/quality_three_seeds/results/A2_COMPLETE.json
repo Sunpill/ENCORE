@@ -1,0 +1,81 @@
+{
+ "status": "PASS",
+ "finished": 1790847114.5054145,
+ "usable": [
+  {
+   "dataset": "nq",
+   "legacy_core": true,
+   "legacy_extended": true,
+   "centroid_gate": true,
+   "usable": true
+  },
+  {
+   "dataset": "hotpotqa",
+   "legacy_core": true,
+   "legacy_extended": true,
+   "centroid_gate": true,
+   "usable": true
+  },
+  {
+   "dataset": "msmarco",
+   "legacy_core": true,
+   "legacy_extended": true,
+   "centroid_gate": true,
+   "usable": true
+  },
+  {
+   "dataset": "fever",
+   "legacy_core": true,
+   "legacy_extended": true,
+   "centroid_gate": true,
+   "usable": true
+  },
+  {
+   "dataset": "climate-fever",
+   "legacy_core": true,
+   "legacy_extended": true,
+   "centroid_gate": true,
+   "usable": true
+  },
+  {
+   "dataset": "dbpedia",
+   "legacy_core": true,
+   "legacy_extended": true,
+   "centroid_gate": true,
+   "usable": true
+  }
+ ],
+ "primary": {
+  "nq": {
+   "1": "pub_s1",
+   "2": "leg_s2",
+   "3": "leg_s3"
+  },
+  "hotpotqa": {
+   "1": "pub_s1",
+   "2": "leg_s2",
+   "3": "leg_s3"
+  },
+  "msmarco": {
+   "1": "pub_s1",
+   "2": "leg_s2",
+   "3": "leg_s3"
+  },
+  "fever": {
+   "1": "pub_s1",
+   "2": "leg_s2",
+   "3": "leg_s3"
+  },
+  "climate-fever": {
+   "1": "pub_s1",
+   "2": "leg_s2",
+   "3": "leg_s3"
+  },
+  "dbpedia": {
+   "1": "pub_s1",
+   "2": "leg_s2",
+   "3": "leg_s3"
+  }
+ },
+ "note": "A2: the five non-NQ corpora re-measured on the regenerated published legacy FP16 k-means training input; the substitute-input results are kept in results/control_subinput/ and the 2026-09-30 primary in results/archive_20260930/."
+}

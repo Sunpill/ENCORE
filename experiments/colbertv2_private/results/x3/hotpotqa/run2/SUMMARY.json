@@ -1,0 +1,47 @@
+{
+  "index": "/encore/runs/colbert_x3_0930/work/hotpotqa/r2/index",
+  "dataset": "hotpotqa",
+  "elapsed_s": 537.7429306507111,
+  "means": {
+    "b1_p2_r256": {
+      "ndcg_at10": 63.16718840323033,
+      "mrr_at10": 83.23105158730158,
+      "candidate_recall": 71.875
+    },
+    "b1_p2_r1024": {
+      "ndcg_at10": 64.15164064247054,
+      "mrr_at10": 84.31309523809524,
+      "candidate_recall": 77.125
+    },
+    "b1_p2_r8192": {
+      "ndcg_at10": 65.56457492631137,
+      "mrr_at10": 85.41071428571429,
+      "candidate_recall": 86.5
+    },
+    "b1_p2_r32768": {
+      "ndcg_at10": 66.01860675410501,
+      "mrr_at10": 86.07113095238094,
+      "candidate_recall": 93.375
+    },
+    "b2_p2_r256": {
+      "ndcg_at10": 64.57496696047988,
+      "mrr_at10": 85.13948412698412,
+      "candidate_recall": 73.375
+    },
+    "b2_p2_r1024": {
+      "ndcg_at10": 65.4671397954319,
+      "mrr_at10": 85.82896825396824,
+      "candidate_recall": 78.125
+    },
+    "b2_p2_r8192": {
+      "ndcg_at10": 66.66586701736452,
+      "mrr_at10": 86.64821428571429,
+      "candidate_recall": 87.125
+    },
+    "b2_p2_r32768": {
+      "ndcg_at10": 67.11271730792141,
+      "mrr_at10": 87.16319444444444,
+      "candidate_recall": 93.625
+    }
+  }
+}

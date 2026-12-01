@@ -1,0 +1,88 @@
+{
+  "gate": "passed",
+  "original_sha256": "3f11fae432c1e868f1d163ad38b74758b580317cf12f6b23cf878758a595c0bc",
+  "fixed_sha256": "04ee9cec7d8a45406d1a6cc8f48e1898bacc8a5aa75942513254e8d2bdced3d4",
+  "tests": [
+    {
+      "kind": "original",
+      "bits": 0,
+      "exit_code": 0,
+      "stdout": "{\"bits\":0,\"rows\":33,\"max_abs_distance_error\":3.05176e-05,\"unused_nonfinite_error_factors\":0,\"gate\":\"passed\"}\n",
+      "stderr": ""
+    },
+    {
+      "kind": "original",
+      "bits": 1,
+      "exit_code": 3,
+      "stdout": "{\"bits\":1,\"code_size\":0,\"required\":320,\"gate\":\"missing_code\"}\n",
+      "stderr": ""
+    },
+    {
+      "kind": "original",
+      "bits": 2,
+      "exit_code": 0,
+      "stdout": "{\"bits\":2,\"rows\":33,\"max_abs_distance_error\":4.15127e-05,\"unused_nonfinite_error_factors\":1,\"gate\":\"passed\"}\n",
+      "stderr": ""
+    },
+    {
+      "kind": "original",
+      "bits": 3,
+      "exit_code": 0,
+      "stdout": "{\"bits\":3,\"rows\":33,\"max_abs_distance_error\":3.47916e-05,\"unused_nonfinite_error_factors\":1,\"gate\":\"passed\"}\n",
+      "stderr": ""
+    },
+    {
+      "kind": "fixed",
+      "bits": 0,
+      "exit_code": 0,
+      "stdout": "{\"bits\":0,\"rows\":33,\"max_abs_distance_error\":3.05176e-05,\"unused_nonfinite_error_factors\":0,\"gate\":\"passed\"}\n",
+      "stderr": ""
+    },
+    {
+      "kind": "fixed",
+      "bits": 1,
+      "exit_code": 0,
+      "stdout": "{\"bits\":1,\"rows\":33,\"max_abs_distance_error\":3.89197e-05,\"unused_nonfinite_error_factors\":1,\"gate\":\"passed\"}\n",
+      "stderr": ""
+    },
+    {
+      "kind": "fixed",
+      "bits": 2,
+      "exit_code": 0,
+      "stdout": "{\"bits\":2,\"rows\":33,\"max_abs_distance_error\":4.15127e-05,\"unused_nonfinite_error_factors\":1,\"gate\":\"passed\"}\n",
+      "stderr": ""
+    },
+    {
+      "kind": "fixed",
+      "bits": 3,
+      "exit_code": 0,
+      "stdout": "{\"bits\":3,\"rows\":33,\"max_abs_distance_error\":3.47916e-05,\"unused_nonfinite_error_factors\":1,\"gate\":\"passed\"}\n",
+      "stderr": ""
+    }
+  ],
+  "unchanged_record_bits": [
+    0,
+    2,
+    3
+  ],
+  "build_command": [
+    "g++",
+    "-I/encore/runs/campaign_0915/codec/saq_onebit_fix/include",
+    "-std=c++20",
+    "-O3",
+    "-march=native",
+    "-ffp-contract=off",
+    "-I/encore/runs/campaign_0915/vendor/SAQ/saqlib",
+    "-I/encore/runs/campaign_0915/codec_deps/usr/include",
+    "-I/encore/runs/campaign_0915/codec_deps/usr/include/eigen3",
+    "/encore/runs/campaign_0915/codec/saq_onebit_fix/saq_probe_onebit_fix.cpp",
+    "-o",
+    "/encore/runs/campaign_0915/codec/saq_onebit_fix/saq_probe_onebit_fix",
+    "-L/encore/runs/campaign_0915/codec_deps/usr/lib/x86_64-linux-gnu",
+    "-lfmt",
+    "-lglog",
+    "-lgflags",
+    "-lunwind"
+  ],
+  "scope": "Separate header overlay; official source and failed NQ run preserved. No pruning guarantees tested."
+}

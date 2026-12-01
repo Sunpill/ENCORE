@@ -1,0 +1,28 @@
+[
+  {
+    "command": [
+      "/encore/runs/followup_0917/baselines/bin/tiptoe.test",
+      "-test.run",
+      "^TestMatchedBaseline$",
+      "-test.v",
+      "-test.timeout",
+      "12h"
+    ],
+    "cwd": "/encore/runs/followup_0917/baselines"
+  },
+  {
+    "command": [
+      "/encore/base/micromamba/envs/encbench/bin/python",
+      "/encore/runs/followup_0917/baselines/source_v13/collect_quality.py",
+      "--root",
+      "/encore/runs/followup_0917/baselines",
+      "--dataset",
+      "nq",
+      "--system",
+      "tiptoe",
+      "--output",
+      "/encore/runs/followup_0917/baselines/results/tiptoe_nq"
+    ],
+    "cwd": "/encore/runs/followup_0917/baselines"
+  }
+]

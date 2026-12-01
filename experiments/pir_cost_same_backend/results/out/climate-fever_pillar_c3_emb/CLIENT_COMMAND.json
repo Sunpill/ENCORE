@@ -1,0 +1,19 @@
+[
+  "/encore/runs/followup_0917/client_cost_v2/compile_preflight_v1/inspire_actor",
+  "--socket",
+  "/tmp/bcpu_2478201_climate-fever_pillar_c3_emb.sock",
+  "--record-count",
+  "5503",
+  "--record-bytes",
+  "6144",
+  "--dim0",
+  "8192",
+  "--warmup-trials",
+  "1",
+  "--out",
+  "/encore/runs/inspire_swap_1119/out/climate-fever_pillar_c3_emb",
+  "--role",
+  "client",
+  "--target-records",
+  "0,611,1223,1834,2445,3057,3668,4279,4891,5502"
+]

@@ -1,0 +1,19 @@
+{
+  "dataset": "nq",
+  "N": 2681468,
+  "full_N": 2681468,
+  "L": 4096,
+  "D": 768,
+  "NQ": 400,
+  "gate": false,
+  "probe_stride": 512,
+  "source_prepared": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_nq/sweep_prepared",
+  "source_prepared_sha256": "d7b6895329ed7b2e8536cf6f1ba00fd8c01e2a14f83134dd445a7db8f3bf37fd",
+  "query_manifest_sha256": "3d43ab9b04885128067cfd175c4a80178ab7f71a0300b41fc16960889a52c040",
+  "encoder_checkpoint_sha256": "09485a8757d3e031d7ab9c9c0e77d2f958339b58ce510feafbe5b6d22164d7f2",
+  "query_dtype": "float32",
+  "corpus_precision": "fresh actual FP32, reused read-only",
+  "GPU_peak_bytes": 9281121280,
+  "status": "PASS",
+  "finished": 1789598684.945893
+}

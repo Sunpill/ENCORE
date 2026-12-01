@@ -1,0 +1,3 @@
+{"dataset": "nq", "encoder": "minilm", "tag": "s1", "s": 157, "leaf_pairs": {"s1_B64_r128": 54710826, "s1_B16_r128": 79884670, "s1_B16_r8": 79884670}}
+{"dataset": "nq", "encoder": "minilm", "tag": "s2", "s": 304, "leaf_pairs": {"s2_B64_r128": 54713479, "s2_B16_r128": 79892593, "s2_B16_r8": 79892593}}
+{"dataset": "nq", "encoder": "minilm", "tag": "s3", "s": 452, "leaf_pairs": {"s3_B64_r128": 54729138, "s3_B16_r128": 79897235, "s3_B16_r8": 79897235}}

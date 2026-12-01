@@ -1,0 +1,209 @@
+ENCORE: the numbers of the paper recomputed from the raw files of this repository
+  run          2026-12-01 06:14:28 UTC
+  python       CPython 3.12.10, Windows AMD64
+  manuscript   commit ef20a8a8741b7c9c088aa57637f57f510cee87bf (paper/MANUSCRIPT_COMMIT.txt; paper/tables/*.tex are its tables)
+
+TABLES
+  ok  table_atomic                       46 values: 46 exact, 0 by a rounding rule, 0 known, 0 mismatched
+  ok  table_baseline_traffic_new         30 values: 30 exact, 0 by a rounding rule, 0 known, 0 mismatched
+  ok  table_baselines_768                70 values: 70 exact, 0 by a rounding rule, 0 known, 0 mismatched, 8 cells with digits not covered by this module
+  ok  table_baselines_768_crossmodal      8 values: 8 exact, 0 by a rounding rule, 0 known, 0 mismatched, 70 cells with digits not covered by this module
+  ok  table_baselines_new               140 values: 140 exact, 0 by a rounding rule, 0 known, 0 mismatched, 26 cells with digits not covered by this module
+  ok  table_baselines_new_crossmodal     26 values: 26 exact, 0 by a rounding rule, 0 known, 0 mismatched, 140 cells with digits not covered by this module
+  ok  table_bits_full                   108 values: 106 exact, 2 by a rounding rule, 0 known, 0 mismatched
+  ok  table_ce_ladder                    57 values: 57 exact, 0 by a rounding rule, 0 known, 0 mismatched
+  ok  table_comm_all                     69 values: 69 exact, 0 by a rounding rule, 0 known, 0 mismatched
+  ok  table_comm_select                  48 values: 48 exact, 0 by a rounding rule, 0 known, 0 mismatched
+  ok  table_cost                         21 values: 21 exact, 0 by a rounding rule, 0 known, 0 mismatched
+  ok  table_development_inline           18 values: 18 exact, 0 by a rounding rule, 0 known, 0 mismatched
+  ok  table_download                     20 values: 18 exact, 2 by a rounding rule, 0 known, 0 mismatched
+  ok  table_fullsplit                    32 values: 30 exact, 2 by a rounding rule, 0 known, 0 mismatched
+  ok  table_lateon                       39 values: 39 exact, 0 by a rounding rule, 0 known, 0 mismatched
+  ok  table_mrr_ablation                 27 values: 26 exact, 1 by a rounding rule, 0 known, 0 mismatched
+  ok  table_native_new                   41 values: 41 exact, 0 by a rounding rule, 0 known, 0 mismatched
+  ok  table_native_storage               27 values: 27 exact, 0 by a rounding rule, 0 known, 0 mismatched
+  ok  table_precision_intervals          21 values: 18 exact, 3 by a rounding rule, 0 known, 0 mismatched
+  ok  table_quality                      52 values: 52 exact, 0 by a rounding rule, 0 known, 0 mismatched
+  ok  table_r_budget                     20 values: 18 exact, 2 by a rounding rule, 0 known, 0 mismatched
+  ok  table_r_full                      112 values: 112 exact, 0 by a rounding rule, 0 known, 0 mismatched
+  ok  table_ragtime                      17 values: 17 exact, 0 by a rounding rule, 0 known, 0 mismatched
+  ok  table_storage                      34 values: 34 exact, 0 by a rounding rule, 0 known, 0 mismatched
+  ok  table_swap_all                     45 values: 45 exact, 0 by a rounding rule, 0 known, 0 mismatched
+  ok  table_swap_buckets                247 values: 247 exact, 0 by a rounding rule, 0 known, 0 mismatched
+  ok  table_swap_buckets_more           308 values: 308 exact, 0 by a rounding rule, 0 known, 0 mismatched
+  ok  table_swap_cost                    24 values: 24 exact, 0 by a rounding rule, 0 known, 0 mismatched
+  ok  table_sweeps_all                  162 values: 159 exact, 3 by a rounding rule, 0 known, 0 mismatched
+  ok  table_warm_pir                     70 values: 70 exact, 0 by a rounding rule, 0 known, 0 mismatched
+COVERAGE PER PAPER TABLE (all modules of a table together)
+  --  tab_previous.tex                   no measurement: Table 1 compares protocols described in the literature.
+  ok  table_atomic.tex                   every cell with digits covered (table_atomic)
+  ok  table_baseline_traffic_new.tex     every cell with digits covered (table_baseline_traffic_new)
+  ok  table_baselines_768.tex            every cell with digits covered (table_baselines_768, table_baselines_768_crossmodal)
+  ok  table_baselines_new.tex            every cell with digits covered (table_baselines_new, table_baselines_new_crossmodal)
+  ok  table_bits_full.tex                every cell with digits covered (table_bits_full)
+  ok  table_ce_ladder.tex                every cell with digits covered (table_ce_ladder)
+  ok  table_comm_all.tex                 every cell with digits covered (table_comm_all)
+  ok  table_comm_select.tex              every cell with digits covered (table_comm_select)
+  ok  table_cost.tex                     every cell with digits covered (table_cost)
+  ok  table_development_inline.tex       every cell with digits covered (table_development_inline)
+  ok  table_download.tex                 every cell with digits covered (table_download)
+  ok  table_fullsplit.tex                every cell with digits covered (table_fullsplit)
+  ok  table_lateon.tex                   every cell with digits covered (table_lateon)
+  ok  table_mrr_ablation.tex             every cell with digits covered (table_mrr_ablation)
+  ok  table_native_new.tex               every cell with digits covered (table_native_new)
+  ok  table_native_storage.tex           every cell with digits covered (table_native_storage)
+  ok  table_precision_intervals.tex      every cell with digits covered (table_precision_intervals)
+  ok  table_quality.tex                  every cell with digits covered (table_quality)
+  ok  table_r_budget.tex                 every cell with digits covered (table_r_budget)
+  ok  table_r_full.tex                   every cell with digits covered (table_r_full)
+  ok  table_ragtime.tex                  every cell with digits covered (table_ragtime)
+  ok  table_storage.tex                  every cell with digits covered (table_storage)
+  ok  table_swap_all.tex                 every cell with digits covered (table_swap_all)
+  ok  table_swap_buckets.tex             every cell with digits covered (table_swap_buckets)
+  ok  table_swap_buckets_more.tex        every cell with digits covered (table_swap_buckets_more)
+  ok  table_swap_cost.tex                every cell with digits covered (table_swap_cost)
+  ok  table_sweeps_all.tex               every cell with digits covered (table_sweeps_all)
+  ok  table_warm_pir.tex                 every cell with digits covered (table_warm_pir)
+NUMBERS IN THE TEXT
+  ok  baselines_text                    30 statements, 95 values: 87 exact, 8 by a rounding rule, 0 recorded only, 0 known, 0 mismatched; 7 cited; 0 not reproduced; 0 cross-check values
+  ok  cost                              66 statements, 172 values: 170 exact, 2 by a rounding rule, 0 recorded only, 0 known, 0 mismatched; 3 cited; 0 not reproduced; 4 cross-check values
+  ok  crossmodal_lateinteraction        79 statements, 237 values: 227 exact, 9 by a rounding rule, 1 recorded only, 0 known, 0 mismatched; 9 cited; 0 not reproduced; 30 cross-check values
+  ok  quality                           45 statements, 95 values: 87 exact, 8 by a rounding rule, 0 recorded only, 0 known, 0 mismatched; 0 cited; 0 not reproduced; 0 cross-check values
+ROUNDING CONVENTIONS (the raw files give these printed values only through the rule named; tools/conventions.json)
+  Table S2 (table_bits_full.tex), 0.5 bits, NQ, ANN Recall@10
+      printed 54.17; unrounded 54.175, halfway between two printed values; exact tie: exact value 6501/120 = 54.175 (ANN Recall@10 moves in steps of 1/120 point over three builds of 400 queries); 54.17 and 54.18 are both correct roundings, the paper prints the one of the run's floating-point mean
+  Table S2 (table_bits_full.tex), 4 bits, HotpotQA, ANN Recall@10
+      printed 87.78; unrounded 87.775, halfway between two printed values; exact tie: exact value 10533/120 = 87.775; 87.77 and 87.78 are both correct roundings, the paper prints the one of the run's floating-point mean
+  Table 8 (table_download.tex), Tiptoe, NQ, MiB/search
+      printed 40.79; unrounded 40.7844, which rounds to 40.78; difference of printed values: 48.93 - 8.14: the rounded Tiptoe cell of Table 4 minus the rounded K = 10 document round; the measured first stage, 40.7844 MiB, prints as 40.78
+  Table 8 (table_download.tex), PILLAR, MS MARCO, MiB/search
+      printed 6326.35; unrounded 6326.34375, which rounds to 6326.34; difference of printed values: 6,338.24 - 11.89: the rounded PILLAR cell of Table 4 minus the rounded K = 10 document round; the exact first stage, 6,326.34375 MiB, prints as 6,326.34
+  Table S8 (table_fullsplit.tex), HotpotQA, Delta_CE
+      printed +6.17; unrounded 6.1765, which rounds to 6.18; difference of printed values: 75.07 - 68.90: SAQ2 with the cross-encoder minus the same candidates in estimator order, both rounded first
+  Table S8 (table_fullsplit.tex), Climate-FEVER, Delta_CE
+      printed +5.16; unrounded 5.1670, which rounds to 5.17; difference of printed values: 42.46 - 37.30: SAQ2 with the cross-encoder minus the estimator order, both rounded first
+  Table S6 (table_mrr_ablation.tex), FEVER, Delta_CE
+      printed +1.78; unrounded 1.7883, which rounds to 1.79; difference of printed values: 89.33 - 87.55, the FEVER cells SAQ2 and Estimator of Table 2
+  Table S7 (table_precision_intervals.tex), FEVER, SAQ2-SAQ1
+      printed 0.00; unrounded 0.0066, which rounds to 0.01; difference of printed values: 89.33 - 89.33, the FEVER cells SAQ2 and SAQ1 of Table 2
+  Table S7 (table_precision_intervals.tex), Climate-FEVER, SAQ2-SAQ1
+      printed -0.06; unrounded -0.0668, which rounds to -0.07; difference of printed values: 40.20 - 40.26, the Climate-FEVER cells SAQ2 and SAQ1 of Table 2
+  Table S7 (table_precision_intervals.tex), DBpedia, SAQ4-SAQ1
+      printed -0.03; unrounded -0.0358, which rounds to -0.04; difference of printed values: 42.77 - 42.80, the DBpedia nDCG@10 at 4 bits and 1 bit of Table S2
+  Table S4 (table_r_budget.tex), NQ, Delta
+      printed +0.65; unrounded 0.6425, which rounds to 0.64; difference of printed values: 61.24 - 60.59, the cells R=32 and R=256 of the same row
+  Table S4 (table_r_budget.tex), DBpedia, Delta
+      printed +1.48; unrounded 1.4873, which rounds to 1.49; difference of printed values: 42.81 - 41.33, the cells R=32 and R=256 of the same row
+  Table S1 (table_sweeps_all.tex), p = 64, DBpedia, ANN Recall@10
+      printed 78.93; unrounded 78.925, halfway between two printed values; exact tie: exact value 9471/120 = 78.925; 78.92 and 78.93 are both correct roundings, the paper prints the one of the run's floating-point mean
+  Table S1 (table_sweeps_all.tex), p = 100, NQ, ANN Recall@10
+      printed 90.72; unrounded 90.725, halfway between two printed values; exact tie: exact value 10887/120 = 90.725; 90.72 and 90.73 are both correct roundings, the paper prints the one of the run's floating-point mean
+  Table S1 (table_sweeps_all.tex), p = 512, Climate-FEVER, ANN Recall@10
+      printed 98.32; unrounded 98.325, halfway between two printed values; exact tie: exact value 11799/120 = 98.325; 98.32 and 98.33 are both correct roundings, the paper prints the one of the run's floating-point mean
+  Section 6.3, sec6.3-margin-best-baseline: 'by 0.52 to 10.77 points' (upper end, HotpotQA)
+      printed 10.77; unrounded 10.7775, which rounds to 10.78; difference of printed values: 76.31 - 65.54, ENCORE SAQ2 and PILLAR + CE on HotpotQA in Table 3
+  Section 6.3, sec6.3-margin-best-baseline: 'PILLAR with the same cross-encoder scores 1.71 points higher' (DBpedia)
+      printed 1.71; unrounded 1.7025, which rounds to 1.70; difference of printed values: 44.52 - 42.81, PILLAR + CE and ENCORE SAQ2 on DBpedia in Table 3
+  Sections 1.1, 6.3 and 8, sec6.3-ce-gap-tiptoe: 'Tiptoe stays 8.34--50.64 points below' (lower end, AToMiC)
+      printed 8.34; unrounded 8.3305, which rounds to 8.33; difference of printed values: 13.56 - 5.22, ENCORE SAQ2 and Tiptoe + CE on AToMiC in Table 3
+  Sections 1.1, 6.3 and 8, sec6.3-ce-gap-pillar: 'PILLAR stays 0.52--10.77 points below' (upper end, HotpotQA)
+      printed 10.77; unrounded 10.7775, which rounds to 10.78; difference of printed values: 76.31 - 65.54, as sec6.3-margin-best-baseline
+  Sections 1.1, 6.3 and 8, sec6.3-ce-gap-pillar: 'leads by 1.71 points on DBpedia'
+      printed 1.71; unrounded 1.7025, which rounds to 1.70; difference of printed values: 44.52 - 42.81, as sec6.3-margin-best-baseline
+  Section 6.3, sec6.3-released-to-adaptation: 'PILLAR by 0.63 to 20.45' (upper end, FEVER)
+      printed 20.45; unrounded 20.4550, which rounds to 20.46; difference of printed values: 82.37 - 61.92, PILLAR adaptation and released-style PILLAR on FEVER in Table 3
+  Section 6.3, sec6.3-narrowest-widest: 'narrowest on MS MARCO and AToMiC, 0.52 and 1.66 points' (AToMiC)
+      printed 1.66; unrounded 1.6521, which rounds to 1.65; difference of printed values: 13.56 - 11.90, ENCORE SAQ2 and PILLAR + CE on AToMiC in Table 3
+  Section 6.3, sec6.3-narrowest-widest: 'widest on HotpotQA, 10.77'
+      printed 10.77; unrounded 10.7775, which rounds to 10.78; difference of printed values: 76.31 - 65.54, as sec6.3-margin-best-baseline
+  Section 6.1, sec6.1-pillar-bin-300x: 'about 300 times the PIR database of ENCORE on NQ'
+      printed 300; unrounded 298.16, which rounds to 298; round number: the ratio 298.16 stated as 'about 300' (the claim's tolerance 2)
+  Section 6.5, sec6.5-tiptoe-first-stage: 'Tiptoe's is 40.79 MiB on NQ'
+      printed 40.79; unrounded 40.7844, which rounds to 40.78; difference of printed values: 48.93 - 8.14, as the Tiptoe NQ cell of Table 8
+  Section 6.3, sec6.3-margin-best-row (cross-check of sec6.3-margin-best-baseline): upper end 10.77  [cross-check]
+      printed 10.77; unrounded 10.7775, which rounds to 10.78; difference of printed values: 76.31 - 65.54
+  Sections 1, 6.3 and 8, t3-ce-gaps (cross-check of sec6.3-ce-gap-tiptoe): Tiptoe lower end 8.34  [cross-check]
+      printed 8.34; unrounded 8.3305, which rounds to 8.33; difference of printed values: 13.56 - 5.22
+  Sections 1, 6.3 and 8, t3-ce-gaps (cross-check of sec6.3-ce-gap-pillar): PILLAR upper end 10.77  [cross-check]
+      printed 10.77; unrounded 10.7775, which rounds to 10.78; difference of printed values: 76.31 - 65.54
+  Sections 1, 6.3 and 8, t3-ce-gaps (cross-check of sec6.3-ce-gap-pillar): PILLAR lead 1.71 on DBpedia  [cross-check]
+      printed 1.71; unrounded 1.7025, which rounds to 1.70; difference of printed values: 44.52 - 42.81
+  Section 6.3, sec6.3-pillar-margins (cross-check of sec6.3-narrowest-widest): AToMiC 1.66  [cross-check]
+      printed 1.66; unrounded 1.6521, which rounds to 1.65; difference of printed values: 13.56 - 11.90
+  Section 6.3, sec6.3-pillar-margins (cross-check of sec6.3-narrowest-widest): HotpotQA 10.77  [cross-check]
+      printed 10.77; unrounded 10.7775, which rounds to 10.78; difference of printed values: 76.31 - 65.54
+  Section 6.3, sec6.3-atomic-gaps: 'then PACMANN, 4.08 to 6.81 below' (lower end)
+      printed 4.08; unrounded 4.0864, which rounds to 4.09; difference of printed values: 10.46 - 6.38, ENCORE p=128 and PACMANN nDCG@10 without the reranker in Table 5
+  Supplement C.4, suppC4-colbert-keys: '1,216.13 and 1,254.94 MiB of the totals' (one bit)
+      printed 1,216.13; unrounded 1216.125, halfway between two printed values; exact tie: exactly 12,972 x 98,304 B / 2^20 = 1,216.125 MiB, printed rounded half up (rounding half to even gives 1,216.12)
+  Section 6.4, sec6.4-lateon-quality: 'above ENCORE on FEVER and DBpedia, by 2.87 and 2.37' (DBpedia)
+      printed 2.37; unrounded 2.3616, which rounds to 2.36; difference of printed values: 45.18 - 42.81, LateOn 2-bit and ENCORE on DBpedia in Table S13
+  Section 6.4, sec6.4-lateon-quality: 'below us on Climate-FEVER by 5.83'
+      printed 5.83; unrounded 5.8241, which rounds to 5.82; difference of printed values: 40.20 - 34.37, ENCORE and LateOn 2-bit on Climate-FEVER in Table S13
+  Section 1, sec1-lateon-quality: '5.83 below on the sixth'
+      printed 5.83; unrounded 5.8241, which rounds to 5.82; difference of printed values: 40.20 - 34.37, as sec6.4-lateon-quality
+  Supplement C.5, suppC5-lateon-diffs: '+2.37 DBpedia'
+      printed +2.37; unrounded 2.3616, which rounds to 2.36; difference of printed values: 45.18 - 42.81
+  Supplement C.5, suppC5-lateon-diffs: '-5.83 Climate-FEVER'
+      printed -5.83; unrounded -5.8241, which rounds to -5.82; difference of printed values: 34.37 - 40.20
+  Supplement C.5, suppC5-lateon-diffs: '+1.45 HotpotQA'
+      printed +1.45; unrounded 1.4432, which rounds to 1.44; difference of printed values: 77.76 - 76.31, LateOn 2-bit and ENCORE on HotpotQA in Table S13
+  Supplement C.5, suppC5-lateon-diffs: 'at one bit LateOn loses Climate-FEVER by 8.81 points'
+      printed 8.81; unrounded 8.8040, which rounds to 8.80; difference of printed values: 40.20 - 31.39, ENCORE and LateOn 1-bit on Climate-FEVER in Table S13
+  Section 6.2, sec6.2-saq2-loss: 'SAQ2 loses at most 0.33 points of nDCG@10' (Climate-FEVER)
+      printed 0.33; unrounded 0.3374, which rounds to 0.34; difference of printed values: 40.53 - 40.20, the Climate-FEVER cells FP32 and SAQ2 of Table 2
+  Section 6.2, sec6.2-ce-gain: 'raises nDCG@10 by 1.78--7.27 points' (lower end, FEVER)
+      printed 1.78; unrounded 1.7883, which rounds to 1.79; difference of printed values: 89.33 - 87.55, the FEVER cells SAQ2 and Estimator of Table 2 (as Table S6)
+  Supplement C.2, suppC.2-min-retention: 'minimum retention ... is 99.19%' (Climate-FEVER)
+      printed 99.19; unrounded 99.1675, which rounds to 99.17; ratio of printed values: 100 x 40.20 / 40.53 = 99.186, the Climate-FEVER cells SAQ2 and FP32 of Table 2
+  Section 6.2, sec6.2-p-doubling: 'improves nDCG@10 by only 1.97' (NQ, p 64 -> 128)
+      printed 1.97; unrounded 1.9641, which rounds to 1.96; difference of printed values: 61.28 - 59.31, the NQ FP32 nDCG@10 at p = 128 and 64 of Table S1
+  Section 6.2, sec6.2-p-doubling: '1.33' (NQ, p 128 -> 256)
+      printed 1.33; unrounded 1.3358, which rounds to 1.34; difference of printed values: 62.61 - 61.28, Table S1
+  Section 6.2, sec6.2-p-doubling: '0.67' (NQ, p 256 -> 512)
+      printed 0.67; unrounded 0.6650, which rounds to 0.66; difference of printed values: 63.28 - 62.61, Table S1; the unrounded difference 0.66495 rounds to 0.66
+  Section 6.1, sec6.1-capacity-ndcg-fp32: 'changes nDCG@10 by -0.25 to +0.06 points' (upper end, HotpotQA)
+      printed 0.06; unrounded 0.0653, which rounds to 0.07; difference of printed values: 76.56 - 76.50, FP32 with the capacity-constrained and with the nearest-centroid assignment on HotpotQA, both rounded first
+  Section 8, sec8-retention: 'preserves at least 99.1% ... on our 400-query subsets'
+      printed 99.1; unrounded 99.1675, which rounds to 99.2; truncation: the lower bound 99.19% (the ratio of printed values of suppC.2-min-retention) truncated to one decimal; the unrounded ratio 99.1675% rounds to 99.2
+  listed for information (standard rounding of the unrounded value gives the printed value):
+  Section 4.4, sec4.4-epoch-searches: 'every 82 on MS MARCO'
+      printed 82; unrounded 81.9, which rounds to 82; rounded count: the Piano epoch of PACMANN on MS MARCO lasts 81.9 searches' worth of batches (cost model), which rounds to 82; PACMANN's own cost report floors the window to 81 complete searches
+  Supplement C.3, suppC.3-nq-contrast: '1.85 points higher nDCG than FP32 at p=512, R=256'
+      printed 1.85; unrounded 1.8521, which rounds to 1.85; difference of unrounded values: the mean per-query difference over the 200 test queries, which equals the difference of the unrounded means; the difference of the two-decimal means, 59.96 (Table S9) - 58.10 (FP32 at p=512, R=256, not printed), would give 1.86, the convention the paper uses elsewhere
+KNOWN DIFFERENCES (the printed value and the raw files disagree; the reason is the module's)
+RECORDED ONLY (the printed value matches a script comment or a record; no raw output supports it)
+  Supplement C.6, suppC6-transport-chunk: 16,471,425
+NOT REPRODUCED (stated in the paper; no file of this repository supports the number)
+CITED (taken from other work; not measured here)
+  Section 6.1, sec6.1-pillar-bin-config: 2,500, 10^6
+  Section 4.1, sec4.1-pacmann-rounds: 20, 3M, 32, 100M, 90%
+  Section 6.1, sec6.1-inspire-security: 128
+  Section 6.5, sec6.5-tiptoe-paper: 56.9, 364
+  Supplement C.4, suppC4-colbert-published-values: 56.2, 66.7, 78.5, 17.6, 44.6
+  Supplement C.6, suppC6-ragtime-paper-layout: 4,096, 100, 65,000
+  Supplement C.6, suppC6-768-doubles: 768
+CROSS-CHECKS (second derivations of numbers counted above; checked, not counted again)
+  cost c4-piano-on-ours recomputes suppC4-piano-on-cluster: ok, 4 values
+  crossmodal_lateinteraction t3-best-eight-of-nine recomputes abs-best-on-eight-of-nine (baselines_text): ok, 2 values
+  crossmodal_lateinteraction sec6.3-margin-best-row recomputes sec6.3-margin-best-baseline (baselines_text): ok, rounding convention, 2 values
+  crossmodal_lateinteraction t3-ce-gaps recomputes sec6.3-ce-gap-tiptoe, sec6.3-ce-gap-pacmann, sec6.3-ce-gap-pillar (baselines_text): ok, rounding convention, 10 values
+  crossmodal_lateinteraction sec6.3-crecall-except-dbpedia recomputes sec6.3-crec-dbpedia (baselines_text): ok, 3 values
+  crossmodal_lateinteraction sec6.3-crecall-gaps recomputes sec6.3-crec-lead (baselines_text): ok, 4 values
+  crossmodal_lateinteraction sec6.3-pillar-margins recomputes sec6.3-narrowest-widest (baselines_text): ok, rounding convention, 9 values
+wrote CLAIMS_TEXT.md
+wrote CLAIMS.md
+
+SUMMARY
+  values compared                                   2538  (1939 in tables, 599 in the text)
+    exact reproductions                             2495  (tables 1924; text 571: measured 182, derived 318, modelled 12, assumed 8, configured 51)
+    reproductions that rely on a rounding rule        42  (tables 15; text 27: derived 26, modelled 1); listed with their unrounded values
+    matched only to a script comment or record         1  (kind recorded; no raw output)
+    known differences                                  0
+    mismatches                                         0
+  numbers not reproduced (no file supports them)       0
+  cited numbers                                       19
+  cross-check values, not counted above               34  (28 exact, 6 by a rounding rule, 0 known, 0 mismatched)
+  table cells with digits not covered by a module      0
+  problems with tools/conventions.json                 0
+  exit status 0: no unexplained mismatch

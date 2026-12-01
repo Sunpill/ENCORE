@@ -1,0 +1,20 @@
+[2026-11-03 14:18:56] launch pid 3215462
+[2026-11-03 14:18:56] setup done
+[2026-11-03 14:18:56] image saq1 s1 search
+[2026-11-03 14:18:56] released pacmann s2 run (cores 16-23)
+[2026-11-03 14:18:56] released pacmann s3 run (cores 24-31)
+[2026-11-03 14:18:56] released tiptoe s3 prepare (k-means seed 1236, cores 8-15)
+[2026-11-03 14:18:56] released tiptoe s2 prepare (k-means seed 1235, cores 0-7)
+[2026-11-03 14:19:41] image saq1 s2 search
+[2026-11-03 14:20:31] image saq1 s3 search
+[2026-11-03 14:21:05] released pacmann s2 done
+[2026-11-03 14:21:05] released pacmann s3 done
+[2026-11-03 14:21:28] image saq1 pairs
+[2026-11-03 14:24:03] released tiptoe s3 run (cores 8-15, port offset 20100)
+[2026-11-03 14:24:06] released tiptoe s2 run (cores 0-7, port offset 20000)
+[2026-11-03 14:25:25] image saq1 done
+[2026-11-03 15:03:36] released tiptoe s3 done
+[2026-11-03 15:04:18] released tiptoe s2 done
+[2026-11-03 15:04:18] released score
+[2026-11-03 15:06:14] released score done
+[2026-11-03 15:06:14] ALL DONE

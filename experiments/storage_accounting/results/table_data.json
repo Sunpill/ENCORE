@@ -1,0 +1,1052 @@
+{
+  "schema": "courier-table-data-v2-r32",
+  "R": 32,
+  "probe_cap": 128,
+  "sources": {
+    "r32_extract.json": "7e839a9406b5e14b0629e77dbb0891b1aacdd832230b0e38c688088000080647",
+    "native_sweep_data.json": "d0df30376cca6cc05ae8fee73f1097b533cdfdd220dfdab08dd47888bfb3020f",
+    "previous_table_data.json": "0dff3feb18b8fc044a7c6e587491af62152fe768407e17a72d0b800cc0744107"
+  },
+  "fresh": {
+    "nq": {
+      "N": 2681468,
+      "p": 128,
+      "R": 32,
+      "rows": [
+        {
+          "selector": "exact_fp32",
+          "p": 128,
+          "R": 32,
+          "means": {
+            "mrr_at10": 0.5803452380952381,
+            "ndcg_at10": 0.6176277066610578,
+            "ann_top10_agreement": 0.925,
+            "ann_recall_at10": 0.925,
+            "qrels_candidate_recall": 0.8470833333333333
+          }
+        },
+        {
+          "selector": "saq_b1",
+          "p": 128,
+          "R": 32,
+          "means": {
+            "mrr_at10": 0.5795525793650793,
+            "ndcg_at10": 0.6130683663196435,
+            "ann_top10_agreement": 0.74225,
+            "ann_recall_at10": 0.91125,
+            "qrels_candidate_recall": 0.82125
+          }
+        },
+        {
+          "selector": "saq_b2",
+          "p": 128,
+          "R": 32,
+          "means": {
+            "mrr_at10": 0.5792242063492063,
+            "ndcg_at10": 0.6165463601856606,
+            "ann_top10_agreement": 0.84375,
+            "ann_recall_at10": 0.92475,
+            "qrels_candidate_recall": 0.845
+          }
+        }
+      ],
+      "storage": [
+        {
+          "phase": "A2",
+          "dataset": "nq",
+          "precision": "fresh_fp32",
+          "p": 256,
+          "R": 256,
+          "nominal_average_bits": 1.0,
+          "actual_average_code_bits": 0.9166666666666666,
+          "record_bytes": 140,
+          "embedding_db_bytes": 563134464,
+          "text_db_bytes": 5491646464,
+          "fp32_padded_embedding_db_bytes": 12372525056,
+          "nominal_fp32_value_compression": 32.0,
+          "actual_embedding_db_compression": 21.970818422507346,
+          "fetched_plaintext_bytes": 35720192,
+          "public_saq_parameter_bytes": 887975,
+          "ann_top10_agreement": 0.759,
+          "ann_recall_at10": 0.9555,
+          "qrels_candidate_recall": 0.9316666666666668,
+          "mrr_at10": 0.5844474206349206,
+          "ndcg_at10": 0.6205832741231861,
+          "codec_source_path": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_nq/codecs/b1_INVENTORY.json",
+          "codec_source_sha256": "5ea8d2bb52fd099b614454b9a5415c02d324c8dab41f587a70f270819b51e9cc",
+          "source_path": "/encore/runs/eval_0916/analysis_run_1789488748/fresh_nq/quality_and_bytes.csv",
+          "source_sha256": "d3b61800f794e61f61425d07e73c8127449cdb3c94b22ee7a35c57c6615e5dfb"
+        },
+        {
+          "phase": "A2",
+          "dataset": "nq",
+          "precision": "fresh_fp32",
+          "p": 256,
+          "R": 256,
+          "nominal_average_bits": 2.0,
+          "actual_average_code_bits": 1.8333333333333333,
+          "record_bytes": 244,
+          "embedding_db_bytes": 981450752,
+          "text_db_bytes": 5491646464,
+          "fp32_padded_embedding_db_bytes": 12372525056,
+          "nominal_fp32_value_compression": 16.0,
+          "actual_embedding_db_compression": 12.606363621187587,
+          "fetched_plaintext_bytes": 61864960,
+          "public_saq_parameter_bytes": 691404,
+          "ann_top10_agreement": 0.8657500000000001,
+          "ann_recall_at10": 0.9555,
+          "qrels_candidate_recall": 0.9354166666666667,
+          "mrr_at10": 0.5824573412698413,
+          "ndcg_at10": 0.6185416301449242,
+          "codec_source_path": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_nq/codecs/b2_INVENTORY.json",
+          "codec_source_sha256": "f88fac707642b754145e338143808f7c75c8096c1024cbcf96c4edc9ae4170b6",
+          "source_path": "/encore/runs/eval_0916/analysis_run_1789488748/fresh_nq/quality_and_bytes.csv",
+          "source_sha256": "d3b61800f794e61f61425d07e73c8127449cdb3c94b22ee7a35c57c6615e5dfb"
+        }
+      ],
+      "sources": {
+        "A1": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_nq/A1/results.json",
+        "A1_sha256": "0b2c51882d55e9e585c7ebe92125eb7017ae8bbfa35ad2bb9b6de9682f6e42fe",
+        "new": "/encore/runs/r32_sweep_0922/bitsweep/nq/R32/results.json",
+        "new_sha256": "9cb704e86c553cf4f2240131c33459c5d770ea49bcef904a7c63133ee06da8bb"
+      }
+    },
+    "hotpotqa": {
+      "N": 5233329,
+      "p": 128,
+      "R": 32,
+      "rows": [
+        {
+          "selector": "exact_fp32",
+          "p": 128,
+          "R": 32,
+          "means": {
+            "mrr_at10": 0.9158125000000001,
+            "ndcg_at10": 0.7654932992787351,
+            "ann_top10_agreement": 0.9055000000000001,
+            "ann_recall_at10": 0.9055000000000001,
+            "qrels_candidate_recall": 0.76875
+          }
+        },
+        {
+          "selector": "saq_b1",
+          "p": 128,
+          "R": 32,
+          "means": {
+            "mrr_at10": 0.9136250000000001,
+            "ndcg_at10": 0.7571247762611978,
+            "ann_top10_agreement": 0.6542500000000001,
+            "ann_recall_at10": 0.8482500000000001,
+            "qrels_candidate_recall": 0.75375
+          }
+        },
+        {
+          "selector": "saq_b2",
+          "p": 128,
+          "R": 32,
+          "means": {
+            "mrr_at10": 0.9135,
+            "ndcg_at10": 0.7625216501467684,
+            "ann_top10_agreement": 0.7802500000000001,
+            "ann_recall_at10": 0.90075,
+            "qrels_candidate_recall": 0.76625
+          }
+        }
+      ],
+      "storage": [
+        {
+          "phase": "A2",
+          "dataset": "hotpotqa",
+          "precision": "fresh_fp32",
+          "p": 512,
+          "R": 256,
+          "nominal_average_bits": 1.0,
+          "actual_average_code_bits": 1.0,
+          "record_bytes": 132,
+          "embedding_db_bytes": 1036484608,
+          "text_db_bytes": 10717857792,
+          "fp32_padded_embedding_db_bytes": 24152866816,
+          "nominal_fp32_value_compression": 32.0,
+          "actual_embedding_db_compression": 23.302677752837408,
+          "fetched_plaintext_bytes": 130084864,
+          "public_saq_parameter_bytes": 1182850,
+          "ann_top10_agreement": 0.6825,
+          "ann_recall_at10": 0.971,
+          "qrels_candidate_recall": 0.87,
+          "mrr_at10": 0.9291666666666667,
+          "ndcg_at10": 0.8141233603954106,
+          "codec_source_path": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_hotpotqa/codecs/b1_INVENTORY.json",
+          "codec_source_sha256": "35aaab105d3fe4389e44f02806b0e81619a92ca3ec2540d6b23b78cd84c9dcee",
+          "source_path": "/encore/runs/eval_0916/analysis_run_1789488748/fresh_hotpotqa/quality_and_bytes.csv",
+          "source_sha256": "0a00623b9170bcf457d92ef10cdb2b0e6285b8260626af22b7677700c2cf7afe"
+        },
+        {
+          "phase": "A2",
+          "dataset": "hotpotqa",
+          "precision": "fresh_fp32",
+          "p": 512,
+          "R": 256,
+          "nominal_average_bits": 2.0,
+          "actual_average_code_bits": 1.8333333333333333,
+          "record_bytes": 244,
+          "embedding_db_bytes": 1915912192,
+          "text_db_bytes": 10717857792,
+          "fp32_padded_embedding_db_bytes": 24152866816,
+          "nominal_fp32_value_compression": 16.0,
+          "actual_embedding_db_compression": 12.606458123107972,
+          "fetched_plaintext_bytes": 240013312,
+          "public_saq_parameter_bytes": 691404,
+          "ann_top10_agreement": 0.8240000000000001,
+          "ann_recall_at10": 0.9747499999999999,
+          "qrels_candidate_recall": 0.88625,
+          "mrr_at10": 0.9340694444444445,
+          "ndcg_at10": 0.8192651897094276,
+          "codec_source_path": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_hotpotqa/codecs/b2_INVENTORY.json",
+          "codec_source_sha256": "3727dc27289416cb411f0b7a1d22a4cd9f5077368b729051292a57da9d0ad449",
+          "source_path": "/encore/runs/eval_0916/analysis_run_1789488748/fresh_hotpotqa/quality_and_bytes.csv",
+          "source_sha256": "0a00623b9170bcf457d92ef10cdb2b0e6285b8260626af22b7677700c2cf7afe"
+        }
+      ],
+      "sources": {
+        "A1": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_hotpotqa/A1/results.json",
+        "A1_sha256": "3e0b6b64cf8b818824e25a1e59a98ae0995fbe7cce8904d0b2656b25729d91df",
+        "new": "/encore/runs/r32_sweep_0922/bitsweep/hotpotqa/R32/results.json",
+        "new_sha256": "d02766a6ab02e8e3bc5fc335bcdcc5745e3661b381673870cfb03fed18a0b6c5"
+      }
+    },
+    "msmarco": {
+      "N": 8841823,
+      "p": 64,
+      "R": 32,
+      "rows": [
+        {
+          "selector": "exact_fp32",
+          "p": 64,
+          "R": 32,
+          "means": {
+            "mrr_at10": 0.3583521825396825,
+            "ndcg_at10": 0.41932991881154863,
+            "ann_top10_agreement": 0.90625,
+            "ann_recall_at10": 0.90625,
+            "qrels_candidate_recall": 0.76375
+          }
+        },
+        {
+          "selector": "saq_b1",
+          "p": 64,
+          "R": 32,
+          "means": {
+            "mrr_at10": 0.3494345238095238,
+            "ndcg_at10": 0.4072485101866984,
+            "ann_top10_agreement": 0.67775,
+            "ann_recall_at10": 0.8517500000000001,
+            "qrels_candidate_recall": 0.73125
+          }
+        },
+        {
+          "selector": "saq_b2",
+          "p": 64,
+          "R": 32,
+          "means": {
+            "mrr_at10": 0.35848710317460314,
+            "ndcg_at10": 0.4195996074631013,
+            "ann_top10_agreement": 0.8367500000000001,
+            "ann_recall_at10": 0.90625,
+            "qrels_candidate_recall": 0.7625
+          }
+        }
+      ],
+      "storage": [
+        {
+          "phase": "A2",
+          "dataset": "msmarco",
+          "precision": "fresh_fp32",
+          "p": 512,
+          "R": 256,
+          "nominal_average_bits": 1.0,
+          "actual_average_code_bits": 1.0,
+          "record_bytes": 132,
+          "embedding_db_bytes": 1750712320,
+          "text_db_bytes": 18108053504,
+          "fp32_padded_embedding_db_bytes": 40796536832,
+          "nominal_fp32_value_compression": 32.0,
+          "actual_embedding_db_compression": 23.302821580646672,
+          "fetched_plaintext_bytes": 219363328,
+          "public_saq_parameter_bytes": 1313922,
+          "ann_top10_agreement": 0.71325,
+          "ann_recall_at10": 0.96525,
+          "qrels_candidate_recall": 0.92,
+          "mrr_at10": 0.3626934523809524,
+          "ndcg_at10": 0.42329104627847924,
+          "codec_source_path": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_msmarco/codecs/b1_INVENTORY.json",
+          "codec_source_sha256": "bf4dce28b6a7dc4e306e13f8727bb177946783effe12890d304d84e2e83c77bf",
+          "source_path": "/encore/runs/eval_0916/analysis_run_1789488748/fresh_msmarco/quality_and_bytes.csv",
+          "source_sha256": "07e3487a1933caf744efa687a764e269ae9bc15660fad307548a9eecc7692658"
+        },
+        {
+          "phase": "A2",
+          "dataset": "msmarco",
+          "precision": "fresh_fp32",
+          "p": 512,
+          "R": 256,
+          "nominal_average_bits": 2.0,
+          "actual_average_code_bits": 1.8333333333333333,
+          "record_bytes": 244,
+          "embedding_db_bytes": 3236151296,
+          "text_db_bytes": 18108053504,
+          "fp32_padded_embedding_db_bytes": 40796536832,
+          "nominal_fp32_value_compression": 16.0,
+          "actual_embedding_db_compression": 12.606498615323083,
+          "fetched_plaintext_bytes": 405043200,
+          "public_saq_parameter_bytes": 691404,
+          "ann_top10_agreement": 0.8935000000000001,
+          "ann_recall_at10": 0.9765,
+          "qrels_candidate_recall": 0.95125,
+          "mrr_at10": 0.3706587301587301,
+          "ndcg_at10": 0.43286424813058433,
+          "codec_source_path": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_msmarco/codecs/b2_INVENTORY.json",
+          "codec_source_sha256": "dbf6353de4860c4db492b04478593051784789d2944357a671924109852d60de",
+          "source_path": "/encore/runs/eval_0916/analysis_run_1789488748/fresh_msmarco/quality_and_bytes.csv",
+          "source_sha256": "07e3487a1933caf744efa687a764e269ae9bc15660fad307548a9eecc7692658"
+        }
+      ],
+      "sources": {
+        "A1": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_msmarco/A1/results.json",
+        "A1_sha256": "fab83662c36dbd513416f5052377e039aa55c06a458ba233f945ae93dc9b302b",
+        "new": "/encore/runs/r32_sweep_0922/bitsweep/msmarco/R32/results.json",
+        "new_sha256": "75fa49dcf1e22c31505fe341545f987a866e606a6734d71e2e5d22219c68604e"
+      }
+    },
+    "fever": {
+      "N": 5416568,
+      "p": 128,
+      "R": 32,
+      "rows": [
+        {
+          "selector": "exact_fp32",
+          "p": 128,
+          "R": 32,
+          "means": {
+            "mrr_at10": 0.9039166666666668,
+            "ndcg_at10": 0.8904121232203711,
+            "ann_top10_agreement": 0.85775,
+            "ann_recall_at10": 0.85775,
+            "qrels_candidate_recall": 0.9260416666666668
+          }
+        },
+        {
+          "selector": "saq_b1",
+          "p": 128,
+          "R": 32,
+          "means": {
+            "mrr_at10": 0.9041875,
+            "ndcg_at10": 0.8887572729507441,
+            "ann_top10_agreement": 0.67975,
+            "ann_recall_at10": 0.8377499999999999,
+            "qrels_candidate_recall": 0.9229166666666667
+          }
+        },
+        {
+          "selector": "saq_b2",
+          "p": 128,
+          "R": 32,
+          "means": {
+            "mrr_at10": 0.9050833333333332,
+            "ndcg_at10": 0.8895566338015467,
+            "ann_top10_agreement": 0.7855000000000001,
+            "ann_recall_at10": 0.8575,
+            "qrels_candidate_recall": 0.925625
+          }
+        }
+      ],
+      "storage": [
+        {
+          "phase": "A2",
+          "dataset": "fever",
+          "precision": "fresh_fp32",
+          "p": 512,
+          "R": 256,
+          "nominal_average_bits": 1.0,
+          "actual_average_code_bits": 0.9166666666666666,
+          "record_bytes": 140,
+          "embedding_db_bytes": 1137721344,
+          "text_db_bytes": 11093131264,
+          "fp32_padded_embedding_db_bytes": 24997019648,
+          "nominal_fp32_value_compression": 32.0,
+          "actual_embedding_db_compression": 21.971126567877768,
+          "fetched_plaintext_bytes": 142739456,
+          "public_saq_parameter_bytes": 887975,
+          "ann_top10_agreement": 0.72775,
+          "ann_recall_at10": 0.95025,
+          "qrels_candidate_recall": 0.973125,
+          "mrr_at10": 0.9286250000000001,
+          "ndcg_at10": 0.9130777687028302,
+          "codec_source_path": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_fever/codecs/b1_INVENTORY.json",
+          "codec_source_sha256": "777006242abb4593b1f49cfaf2ae48d9a6ef9db686cd1cf5a02f27f2b615082e",
+          "source_path": "/encore/runs/eval_0916/analysis_run_1789488748/fresh_fever/quality_and_bytes.csv",
+          "source_sha256": "1b7d2a24752b9d477b453718b3f534463b16cd87842fede61d062fb16b34998e"
+        },
+        {
+          "phase": "A2",
+          "dataset": "fever",
+          "precision": "fresh_fp32",
+          "p": 512,
+          "R": 256,
+          "nominal_average_bits": 2.0,
+          "actual_average_code_bits": 1.8333333333333333,
+          "record_bytes": 244,
+          "embedding_db_bytes": 1982873600,
+          "text_db_bytes": 11093131264,
+          "fp32_padded_embedding_db_bytes": 24997019648,
+          "nominal_fp32_value_compression": 16.0,
+          "actual_embedding_db_compression": 12.606461474901879,
+          "fetched_plaintext_bytes": 248383488,
+          "public_saq_parameter_bytes": 691404,
+          "ann_top10_agreement": 0.8502500000000001,
+          "ann_recall_at10": 0.95125,
+          "qrels_candidate_recall": 0.97625,
+          "mrr_at10": 0.9254791666666666,
+          "ndcg_at10": 0.912738321935768,
+          "codec_source_path": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_fever/codecs/b2_INVENTORY.json",
+          "codec_source_sha256": "b491135ddf23c2ccfafab0ae8b80aa4348a6f115e858759a58c0c3bc55e59d8b",
+          "source_path": "/encore/runs/eval_0916/analysis_run_1789488748/fresh_fever/quality_and_bytes.csv",
+          "source_sha256": "1b7d2a24752b9d477b453718b3f534463b16cd87842fede61d062fb16b34998e"
+        }
+      ],
+      "sources": {
+        "A1": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_fever/A1/results.json",
+        "A1_sha256": "6a02b557ba89f2c9e9accdb905dfafc2b4d8b3116aee882a85e47f88770592ad",
+        "new": "/encore/runs/r32_sweep_0922/bitsweep/fever/R32/results.json",
+        "new_sha256": "18d411a9a6be618e605ce1c6fdd0891120ddefe88280b220ec329b16bf6e7f22"
+      }
+    },
+    "climate-fever": {
+      "N": 5416593,
+      "p": 64,
+      "R": 32,
+      "rows": [
+        {
+          "selector": "exact_fp32",
+          "p": 64,
+          "R": 32,
+          "means": {
+            "mrr_at10": 0.5395664682539681,
+            "ndcg_at10": 0.4079614800084326,
+            "ann_top10_agreement": 0.9292500000000001,
+            "ann_recall_at10": 0.9292500000000001,
+            "qrels_candidate_recall": 0.5405
+          }
+        },
+        {
+          "selector": "saq_b1",
+          "p": 64,
+          "R": 32,
+          "means": {
+            "mrr_at10": 0.5376458333333334,
+            "ndcg_at10": 0.4019233965974048,
+            "ann_top10_agreement": 0.68625,
+            "ann_recall_at10": 0.89275,
+            "qrels_candidate_recall": 0.5088750000000001
+          }
+        },
+        {
+          "selector": "saq_b2",
+          "p": 64,
+          "R": 32,
+          "means": {
+            "mrr_at10": 0.5333789682539682,
+            "ndcg_at10": 0.4033460292159934,
+            "ann_top10_agreement": 0.8195,
+            "ann_recall_at10": 0.9277500000000001,
+            "qrels_candidate_recall": 0.5270833333333332
+          }
+        }
+      ],
+      "storage": [
+        {
+          "phase": "A2",
+          "dataset": "climate-fever",
+          "precision": "fresh_fp32",
+          "p": 64,
+          "R": 256,
+          "nominal_average_bits": 1.0,
+          "actual_average_code_bits": 0.9166666666666666,
+          "record_bytes": 140,
+          "embedding_db_bytes": 1137721344,
+          "text_db_bytes": 11093182464,
+          "fp32_padded_embedding_db_bytes": 24997019648,
+          "nominal_fp32_value_compression": 32.0,
+          "actual_embedding_db_compression": 21.971126567877768,
+          "fetched_plaintext_bytes": 18301184,
+          "public_saq_parameter_bytes": 887975,
+          "ann_top10_agreement": 0.68625,
+          "ann_recall_at10": 0.92875,
+          "qrels_candidate_recall": 0.6872083333333333,
+          "mrr_at10": 0.513655753968254,
+          "ndcg_at10": 0.37957019390885405,
+          "codec_source_path": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_climate-fever/codecs/b1_INVENTORY.json",
+          "codec_source_sha256": "c8b70940f6524adb03a3e889050c08aa00d78bd57adb7e09a9e1a940829b85ff",
+          "source_path": "/encore/runs/eval_0916/analysis_run_1789488748/fresh_climate-fever/quality_and_bytes.csv",
+          "source_sha256": "930f19c15441c3e9e877ecc1fcd7fd79c4f19d3a46c47037682e6093869ab916"
+        },
+        {
+          "phase": "A2",
+          "dataset": "climate-fever",
+          "precision": "fresh_fp32",
+          "p": 64,
+          "R": 256,
+          "nominal_average_bits": 2.0,
+          "actual_average_code_bits": 1.8333333333333333,
+          "record_bytes": 244,
+          "embedding_db_bytes": 1982873600,
+          "text_db_bytes": 11093182464,
+          "fp32_padded_embedding_db_bytes": 24997019648,
+          "nominal_fp32_value_compression": 16.0,
+          "actual_embedding_db_compression": 12.606461474901879,
+          "fetched_plaintext_bytes": 31506688,
+          "public_saq_parameter_bytes": 691404,
+          "ann_top10_agreement": 0.8195,
+          "ann_recall_at10": 0.9292500000000001,
+          "qrels_candidate_recall": 0.711625,
+          "mrr_at10": 0.5151954365079365,
+          "ndcg_at10": 0.3836210795547956,
+          "codec_source_path": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_climate-fever/codecs/b2_INVENTORY.json",
+          "codec_source_sha256": "6c444ef3916600b048501e0f72d220d910388719d7e4a9894f1604a261f29406",
+          "source_path": "/encore/runs/eval_0916/analysis_run_1789488748/fresh_climate-fever/quality_and_bytes.csv",
+          "source_sha256": "930f19c15441c3e9e877ecc1fcd7fd79c4f19d3a46c47037682e6093869ab916"
+        }
+      ],
+      "sources": {
+        "A1": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_climate-fever/A1/results.json",
+        "A1_sha256": "4b6d54dfe145e343f624c7e1f281a60c8e44822b7d3d07938c3884bc13ec63a1",
+        "new": "/encore/runs/r32_sweep_0922/bitsweep/climate-fever/R32/results.json",
+        "new_sha256": "cbd943087bb6ebf4f09d3f30422673bdfffb67e25722582f948d3db9d463b018"
+      }
+    },
+    "dbpedia": {
+      "N": 4635922,
+      "p": 128,
+      "R": 32,
+      "rows": [
+        {
+          "selector": "exact_fp32",
+          "p": 128,
+          "R": 32,
+          "means": {
+            "mrr_at10": 0.7451339285714286,
+            "ndcg_at10": 0.42030535554039317,
+            "ann_top10_agreement": 0.8440000000000001,
+            "ann_recall_at10": 0.8440000000000001,
+            "qrels_candidate_recall": 0.3479366138284272
+          }
+        },
+        {
+          "selector": "saq_b1",
+          "p": 128,
+          "R": 32,
+          "means": {
+            "mrr_at10": 0.7473313492063491,
+            "ndcg_at10": 0.4196620020695069,
+            "ann_top10_agreement": 0.66175,
+            "ann_recall_at10": 0.8210000000000001,
+            "qrels_candidate_recall": 0.3344497301885683
+          }
+        },
+        {
+          "selector": "saq_b2",
+          "p": 128,
+          "R": 32,
+          "means": {
+            "mrr_at10": 0.7367728174603175,
+            "ndcg_at10": 0.42130007055503993,
+            "ann_top10_agreement": 0.75375,
+            "ann_recall_at10": 0.8422499999999999,
+            "qrels_candidate_recall": 0.344283036995841
+          }
+        }
+      ],
+      "storage": [
+        {
+          "phase": "A2",
+          "dataset": "dbpedia",
+          "precision": "fresh_fp32",
+          "p": 512,
+          "R": 256,
+          "nominal_average_bits": 1.0,
+          "actual_average_code_bits": 1.0,
+          "record_bytes": 132,
+          "embedding_db_bytes": 918077440,
+          "text_db_bytes": 9494368256,
+          "fp32_padded_embedding_db_bytes": 21393620992,
+          "nominal_fp32_value_compression": 32.0,
+          "actual_embedding_db_compression": 23.302632283394306,
+          "fetched_plaintext_bytes": 115283968,
+          "public_saq_parameter_bytes": 1182850,
+          "ann_top10_agreement": 0.7055000000000001,
+          "ann_recall_at10": 0.93425,
+          "qrels_candidate_recall": 0.6017172278926932,
+          "mrr_at10": 0.758514880952381,
+          "ndcg_at10": 0.4353225902680951,
+          "codec_source_path": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_dbpedia/codecs/b1_INVENTORY.json",
+          "codec_source_sha256": "aed170abc43f18164d4d3692e59e997c0bbef17b7f8842a46e82a9efe0498caf",
+          "source_path": "/encore/runs/eval_0916/analysis_run_1789488748/fresh_dbpedia/quality_and_bytes.csv",
+          "source_sha256": "31a202fa9746359c46e7216f3a76322c9230f0def1fbcd5be9d6c8ae48b93ee1"
+        },
+        {
+          "phase": "A2",
+          "dataset": "dbpedia",
+          "precision": "fresh_fp32",
+          "p": 512,
+          "R": 256,
+          "nominal_average_bits": 2.0,
+          "actual_average_code_bits": 1.9166666666666667,
+          "record_bytes": 236,
+          "embedding_db_bytes": 1641398272,
+          "text_db_bytes": 9494368256,
+          "fp32_padded_embedding_db_bytes": 21393620992,
+          "nominal_fp32_value_compression": 16.0,
+          "actual_embedding_db_compression": 13.033778185919767,
+          "fetched_plaintext_bytes": 205699072,
+          "public_saq_parameter_bytes": 1019047,
+          "ann_top10_agreement": 0.8160000000000001,
+          "ann_recall_at10": 0.935,
+          "qrels_candidate_recall": 0.6151766032409595,
+          "mrr_at10": 0.7632132936507936,
+          "ndcg_at10": 0.4378253109111909,
+          "codec_source_path": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_dbpedia/codecs/b2_INVENTORY.json",
+          "codec_source_sha256": "1f406cdffcaabe96df7a64cb0cd2705ea965bdc80fb857b0d84731af1be71cad",
+          "source_path": "/encore/runs/eval_0916/analysis_run_1789488748/fresh_dbpedia/quality_and_bytes.csv",
+          "source_sha256": "31a202fa9746359c46e7216f3a76322c9230f0def1fbcd5be9d6c8ae48b93ee1"
+        }
+      ],
+      "sources": {
+        "A1": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_dbpedia/A1/results.json",
+        "A1_sha256": "663bb434424b271bebf1325d170bd759ad443882b3b9370ce424d035df8b9da5",
+        "new": "/encore/runs/r32_sweep_0922/bitsweep/dbpedia/R32/results.json",
+        "new_sha256": "3306b07b1152ffda338c19cc38c5b4c9b357cad9a349f3256d2679a923d0e0be"
+      }
+    }
+  },
+  "native": {
+    "nq": {
+      "matched": [
+        {
+          "bits": 1,
+          "nprobe": 2,
+          "ncandidate": 8192,
+          "means": {
+            "ndcg_at10": 0.550840126847245,
+            "recall_at10": 0.7420833333333334,
+            "hit_at10": 0.7725,
+            "mrr_at10": 0.5035079365079366,
+            "candidate_recall": 0.97625,
+            "candidate_hit": 0.98,
+            "oracle_ndcg_at10": 0.9772730727593283,
+            "actual_candidates": 8192.0,
+            "selected_cells": 21.185,
+            "selected_tokens": 63215.44,
+            "pool_documents": 35087.3075
+          }
+        },
+        {
+          "bits": 2,
+          "nprobe": 2,
+          "ncandidate": 8192,
+          "means": {
+            "ndcg_at10": 0.5655823101881444,
+            "recall_at10": 0.7670833333333333,
+            "hit_at10": 0.8,
+            "mrr_at10": 0.5143144841269841,
+            "candidate_recall": 0.97875,
+            "candidate_hit": 0.9825,
+            "oracle_ndcg_at10": 0.9797730727593283,
+            "actual_candidates": 8192.0,
+            "selected_cells": 21.185,
+            "selected_tokens": 63215.44,
+            "pool_documents": 35087.3075
+          }
+        }
+      ],
+      "courier": {
+        "selector": "saq_b2",
+        "p": 128,
+        "R": 32,
+        "means": {
+          "mrr_at10": 0.5792242063492063,
+          "ndcg_at10": 0.6165463601856606,
+          "ann_top10_agreement": 0.84375,
+          "ann_recall_at10": 0.92475,
+          "qrels_candidate_recall": 0.845
+        }
+      },
+      "alignment": {
+        "same_query_ids_and_order": true,
+        "same_selected_qrels": true,
+        "native_query_ids_sha256": "6337d6a2d23771afadc7a26d16eefc7405407dd2bbe61bb6e551197982321443",
+        "fresh_query_ids_sha256": "6337d6a2d23771afadc7a26d16eefc7405407dd2bbe61bb6e551197982321443",
+        "native_qrels_file_sha256": "d08672f8d1293bdbb9affb5c41455f3807fbeef3e4fc212457121821bba53933",
+        "fresh_qrels_file_sha256": "d08672f8d1293bdbb9affb5c41455f3807fbeef3e4fc212457121821bba53933",
+        "selected_qrels_canonical_sha256": "3f049bd3b46d43dde80d45805a11352af5c7ad60fa121f15496959b3fb774a1f",
+        "fresh_selected_qrels_canonical_sha256": "3f049bd3b46d43dde80d45805a11352af5c7ad60fa121f15496959b3fb774a1f",
+        "native_original_query_texts_sha256": "9b1062ea4a4f7768f91008585cd02b36d351e811d283fdd40bd3bc34fdb56062",
+        "fresh_query_texts_sha256": "9b1062ea4a4f7768f91008585cd02b36d351e811d283fdd40bd3bc34fdb56062",
+        "fresh_results_qids_equal": true,
+        "query_count": 400,
+        "same_query_texts_hash": true
+      },
+      "audit_sha256": "8ee14339fff5af980b8488b6ae0265620a37cdc41399a1a01bf55eae8044c2b7",
+      "source_path": "/encore/runs/eval_0916/native_quality_recovery_1789489041/nq/search/RESULTS.json",
+      "source_sha256": "29554516e58e8a5d0a00e4e18421269bb10ac3df54243cfdddcf23391a08617d"
+    },
+    "hotpotqa": {
+      "matched": [
+        {
+          "bits": 1,
+          "nprobe": 2,
+          "ncandidate": 8192,
+          "means": {
+            "ndcg_at10": 0.6510301187789053,
+            "recall_at10": 0.65,
+            "hit_at10": 0.935,
+            "mrr_at10": 0.8574057539682539,
+            "candidate_recall": 0.8675,
+            "candidate_hit": 0.99,
+            "oracle_ndcg_at10": 0.8952210622275374,
+            "actual_candidates": 8192.0,
+            "selected_cells": 35.6325,
+            "selected_tokens": 71329.3275,
+            "pool_documents": 42070.59
+          }
+        },
+        {
+          "bits": 2,
+          "nprobe": 2,
+          "ncandidate": 8192,
+          "means": {
+            "ndcg_at10": 0.6652249872863217,
+            "recall_at10": 0.66875,
+            "hit_at10": 0.94,
+            "mrr_at10": 0.8650099206349204,
+            "candidate_recall": 0.8725,
+            "candidate_hit": 0.99,
+            "oracle_ndcg_at10": 0.8990895902998827,
+            "actual_candidates": 8192.0,
+            "selected_cells": 35.6325,
+            "selected_tokens": 71329.3275,
+            "pool_documents": 42070.59
+          }
+        }
+      ],
+      "courier": {
+        "selector": "saq_b2",
+        "p": 128,
+        "R": 32,
+        "means": {
+          "mrr_at10": 0.9135,
+          "ndcg_at10": 0.7625216501467684,
+          "ann_top10_agreement": 0.7802500000000001,
+          "ann_recall_at10": 0.90075,
+          "qrels_candidate_recall": 0.76625
+        }
+      },
+      "alignment": {
+        "same_query_ids_and_order": true,
+        "same_selected_qrels": true,
+        "native_query_ids_sha256": "3a6bdf3cd4d8b72bc10838468fa0923aa1ac8d4baf9774063a2f4eb895b245be",
+        "fresh_query_ids_sha256": "3a6bdf3cd4d8b72bc10838468fa0923aa1ac8d4baf9774063a2f4eb895b245be",
+        "native_qrels_file_sha256": "968c687eb0ce1bab9f7503b4a4d3722579193a37f8cd93a93551f20d6b551c59",
+        "fresh_qrels_file_sha256": "968c687eb0ce1bab9f7503b4a4d3722579193a37f8cd93a93551f20d6b551c59",
+        "selected_qrels_canonical_sha256": "458c5cce848ab82ab00d711b92f8059d0a3eebf3731def3a474adeb0e8968695",
+        "fresh_selected_qrels_canonical_sha256": "458c5cce848ab82ab00d711b92f8059d0a3eebf3731def3a474adeb0e8968695",
+        "native_original_query_texts_sha256": "7a9f15aea71bf5a6d65e2eaffede9f3845e2474c8b18e1b50b0b8ea65ed2e33e",
+        "fresh_query_texts_sha256": "7a9f15aea71bf5a6d65e2eaffede9f3845e2474c8b18e1b50b0b8ea65ed2e33e",
+        "fresh_results_qids_equal": true,
+        "query_count": 400,
+        "same_query_texts_hash": true
+      },
+      "audit_sha256": "467ebf3494e96a18b0bf42670fb424846f1cfe7e9c11d685312c6cfcb8d7a312",
+      "source_path": "/encore/runs/campaign_0915/native_colbertv2_20260915_221131/quality_run_1789479563/hotpotqa/search/RESULTS.json",
+      "source_sha256": "2db9f0c0c0d97262c303cf042d7faa6ddc0d3aa3b44d0aed24314b00c53af94d"
+    },
+    "msmarco": {
+      "matched": [
+        {
+          "bits": 1,
+          "nprobe": 2,
+          "ncandidate": 8192,
+          "means": {
+            "ndcg_at10": 0.43738925040748117,
+            "recall_at10": 0.655,
+            "hit_at10": 0.6625,
+            "mrr_at10": 0.3720555555555556,
+            "candidate_recall": 0.975,
+            "candidate_hit": 0.975,
+            "oracle_ndcg_at10": 0.975,
+            "actual_candidates": 8182.5675,
+            "selected_cells": 17.755,
+            "selected_tokens": 72866.2525,
+            "pool_documents": 36588.54
+          }
+        },
+        {
+          "bits": 2,
+          "nprobe": 2,
+          "ncandidate": 8192,
+          "means": {
+            "ndcg_at10": 0.44570408497515757,
+            "recall_at10": 0.67125,
+            "hit_at10": 0.6825,
+            "mrr_at10": 0.3792142857142857,
+            "candidate_recall": 0.9775,
+            "candidate_hit": 0.9775,
+            "oracle_ndcg_at10": 0.9775,
+            "actual_candidates": 8182.5675,
+            "selected_cells": 17.755,
+            "selected_tokens": 72866.2525,
+            "pool_documents": 36588.54
+          }
+        }
+      ],
+      "courier": {
+        "selector": "saq_b2",
+        "p": 64,
+        "R": 32,
+        "means": {
+          "mrr_at10": 0.35848710317460314,
+          "ndcg_at10": 0.4195996074631013,
+          "ann_top10_agreement": 0.8367500000000001,
+          "ann_recall_at10": 0.90625,
+          "qrels_candidate_recall": 0.7625
+        }
+      },
+      "alignment": {
+        "same_query_ids_and_order": true,
+        "same_selected_qrels": true,
+        "native_query_ids_sha256": "9fbf35ed7c011b0678bff4738290b4bc916dc87486273aa6f69e536e7bfb520c",
+        "fresh_query_ids_sha256": "9fbf35ed7c011b0678bff4738290b4bc916dc87486273aa6f69e536e7bfb520c",
+        "native_qrels_file_sha256": "0d9c25a845928dce6c832bde00c738bcaa1025a45b41c4452addfeca4f2791e5",
+        "fresh_qrels_file_sha256": "0d9c25a845928dce6c832bde00c738bcaa1025a45b41c4452addfeca4f2791e5",
+        "selected_qrels_canonical_sha256": "a6022f7e07ca077a50997f8311fa1d7d948df7b4380c91f78a17fd0250dbfa08",
+        "fresh_selected_qrels_canonical_sha256": "a6022f7e07ca077a50997f8311fa1d7d948df7b4380c91f78a17fd0250dbfa08",
+        "native_original_query_texts_sha256": "7bc6ed44d2b7e21f757c32d6e3009484f7454adaf7724760be509f9a88fb7ff6",
+        "fresh_query_texts_sha256": "7bc6ed44d2b7e21f757c32d6e3009484f7454adaf7724760be509f9a88fb7ff6",
+        "fresh_results_qids_equal": true,
+        "query_count": 400,
+        "same_query_texts_hash": true
+      },
+      "audit_sha256": "eeb603f059bc04d3207501591838f4db7304f87e611eed9c86d853d51abbe38f",
+      "source_path": "/encore/runs/campaign_0915/native_colbertv2_20260915_221131/quality_run_1789479563/msmarco/search/RESULTS.json",
+      "source_sha256": "93ccc2b5e400bbc7e1f8f73a2229370a5a640c0ee2c5c2178882d6ffa4c86c6d"
+    },
+    "fever": {
+      "matched": [
+        {
+          "bits": 1,
+          "nprobe": 2,
+          "ncandidate": 8192,
+          "means": {
+            "ndcg_at10": 0.7794407364905679,
+            "recall_at10": 0.8579166666666665,
+            "hit_at10": 0.91,
+            "mrr_at10": 0.7812450396825397,
+            "candidate_recall": 0.97,
+            "candidate_hit": 0.995,
+            "oracle_ndcg_at10": 0.975664927654845,
+            "actual_candidates": 8192.0,
+            "selected_cells": 23.86,
+            "selected_tokens": 74617.2075,
+            "pool_documents": 40631.0075
+          }
+        },
+        {
+          "bits": 2,
+          "nprobe": 2,
+          "ncandidate": 8192,
+          "means": {
+            "ndcg_at10": 0.7905619398383101,
+            "recall_at10": 0.8716666666666666,
+            "hit_at10": 0.9225,
+            "mrr_at10": 0.7917103174603173,
+            "candidate_recall": 0.97125,
+            "candidate_hit": 0.995,
+            "oracle_ndcg_at10": 0.9766320596729312,
+            "actual_candidates": 8192.0,
+            "selected_cells": 23.86,
+            "selected_tokens": 74617.2075,
+            "pool_documents": 40631.0075
+          }
+        }
+      ],
+      "courier": {
+        "selector": "saq_b2",
+        "p": 128,
+        "R": 32,
+        "means": {
+          "mrr_at10": 0.9050833333333332,
+          "ndcg_at10": 0.8895566338015467,
+          "ann_top10_agreement": 0.7855000000000001,
+          "ann_recall_at10": 0.8575,
+          "qrels_candidate_recall": 0.925625
+        }
+      },
+      "alignment": {
+        "same_query_ids_and_order": true,
+        "same_selected_qrels": true,
+        "native_query_ids_sha256": "12e16847225f41a90fdd2daf1dcf0417230b1be7caa9f03c5a62e00e6f5431eb",
+        "fresh_query_ids_sha256": "12e16847225f41a90fdd2daf1dcf0417230b1be7caa9f03c5a62e00e6f5431eb",
+        "native_qrels_file_sha256": "f6e46dcfa7f88835cc794583d7c5ab3466b30bb725569df2e319f2c892e5b0e3",
+        "fresh_qrels_file_sha256": "96b77640b1505b80b53bd192afddda10c08d5b4c99c0dd2cb61d429cdfc3b80b",
+        "selected_qrels_canonical_sha256": "9d27fd36e52c86d4c7b4f09f9828a92ffd91d4ad1587fa5da136ad940d85daa3",
+        "fresh_selected_qrels_canonical_sha256": "9d27fd36e52c86d4c7b4f09f9828a92ffd91d4ad1587fa5da136ad940d85daa3",
+        "native_original_query_texts_sha256": "059f5ced65fd3cc6c0620a6f740811510021f362bd3807301d80fb0a0206f0a4",
+        "fresh_query_texts_sha256": "059f5ced65fd3cc6c0620a6f740811510021f362bd3807301d80fb0a0206f0a4",
+        "fresh_results_qids_equal": true,
+        "query_count": 400,
+        "same_query_texts_hash": true
+      },
+      "audit_sha256": "69f40f6b71baf8378caedb0bc2f532018cbacea74acd1134fccd801ebf09a619",
+      "source_path": "/encore/runs/campaign_0915/native_colbertv2_20260915_221131/quality_run_1789479563/fever/search/RESULTS.json",
+      "source_sha256": "62feb97f2ff69b0948b4a237bd78b0a8fc1d535c4a16dedac611581cc9f2f60d"
+    },
+    "climate-fever": {
+      "matched": [
+        {
+          "bits": 1,
+          "nprobe": 2,
+          "ncandidate": 8192,
+          "means": {
+            "ndcg_at10": 0.16942834234259338,
+            "recall_at10": 0.214125,
+            "hit_at10": 0.445,
+            "mrr_at10": 0.23679761904761903,
+            "candidate_recall": 0.7040833333333333,
+            "candidate_hit": 0.905,
+            "oracle_ndcg_at10": 0.7549840700122116,
+            "actual_candidates": 8192.0,
+            "selected_cells": 43.1375,
+            "selected_tokens": 102054.945,
+            "pool_documents": 58583.405
+          }
+        },
+        {
+          "bits": 2,
+          "nprobe": 2,
+          "ncandidate": 8192,
+          "means": {
+            "ndcg_at10": 0.18169370497285617,
+            "recall_at10": 0.215375,
+            "hit_at10": 0.45,
+            "mrr_at10": 0.26221825396825393,
+            "candidate_recall": 0.7095833333333332,
+            "candidate_hit": 0.915,
+            "oracle_ndcg_at10": 0.7611103068376031,
+            "actual_candidates": 8192.0,
+            "selected_cells": 43.1375,
+            "selected_tokens": 102054.945,
+            "pool_documents": 58583.405
+          }
+        }
+      ],
+      "courier": {
+        "selector": "saq_b2",
+        "p": 64,
+        "R": 32,
+        "means": {
+          "mrr_at10": 0.5333789682539682,
+          "ndcg_at10": 0.4033460292159934,
+          "ann_top10_agreement": 0.8195,
+          "ann_recall_at10": 0.9277500000000001,
+          "qrels_candidate_recall": 0.5270833333333332
+        }
+      },
+      "alignment": {
+        "same_query_ids_and_order": true,
+        "same_selected_qrels": true,
+        "native_query_ids_sha256": "bffc616bff55bdd778745874c2e1e5e7939a4cd99c8f27bea7e874d20f3cfe66",
+        "fresh_query_ids_sha256": "bffc616bff55bdd778745874c2e1e5e7939a4cd99c8f27bea7e874d20f3cfe66",
+        "native_qrels_file_sha256": "d50fa2b703ad2ceb95ac31f9c6ff5b2e1405bb0cdced23d49ca6defb4c135683",
+        "fresh_qrels_file_sha256": "b7d088accc31461a9e77de41dc03fdcbd1a049d90f11df52b75d31ecf09f3ca3",
+        "selected_qrels_canonical_sha256": "b9dd37541eb17a336bb7b45d47813e4b01ddffc3b18dfd61dce21d9cde367182",
+        "fresh_selected_qrels_canonical_sha256": "b9dd37541eb17a336bb7b45d47813e4b01ddffc3b18dfd61dce21d9cde367182",
+        "native_original_query_texts_sha256": "a19ab50256c6f11f10fecdffabfa713641fe47271b36438c1793b42dab639f02",
+        "fresh_query_texts_sha256": "a19ab50256c6f11f10fecdffabfa713641fe47271b36438c1793b42dab639f02",
+        "fresh_results_qids_equal": true,
+        "query_count": 400,
+        "same_query_texts_hash": true
+      },
+      "audit_sha256": "873346812c77776aea8ed11bbdd00569ee6e82dc2b0bb2ac7a92a790c8c64c71",
+      "source_path": "/encore/runs/eval_0916/fast_native_parallel_run_1789555608/completed/climate-fever/search/RESULTS.json",
+      "source_sha256": "ddbe457a73fc91b2402a7098cbb395d1763d837a106c8f0f65013501d1d63695"
+    },
+    "dbpedia": {
+      "matched": [
+        {
+          "bits": 1,
+          "nprobe": 2,
+          "ncandidate": 8192,
+          "means": {
+            "ndcg_at10": 0.4313183848000751,
+            "recall_at10": 0.25676573407038,
+            "hit_at10": 0.895,
+            "mrr_at10": 0.725953373015873,
+            "candidate_recall": 0.7612395335064298,
+            "candidate_hit": 0.99,
+            "oracle_ndcg_at10": 0.8952166545038497,
+            "actual_candidates": 7918.515,
+            "selected_cells": 18.7875,
+            "selected_tokens": 33494.3575,
+            "pool_documents": 18106.0
+          }
+        },
+        {
+          "bits": 2,
+          "nprobe": 2,
+          "ncandidate": 8192,
+          "means": {
+            "ndcg_at10": 0.4398567948859358,
+            "recall_at10": 0.2603949876951136,
+            "hit_at10": 0.905,
+            "mrr_at10": 0.7443908730158729,
+            "candidate_recall": 0.7667874887457018,
+            "candidate_hit": 0.99,
+            "oracle_ndcg_at10": 0.8986188977242486,
+            "actual_candidates": 7918.515,
+            "selected_cells": 18.7875,
+            "selected_tokens": 33494.3575,
+            "pool_documents": 18106.0
+          }
+        }
+      ],
+      "courier": {
+        "selector": "saq_b2",
+        "p": 128,
+        "R": 32,
+        "means": {
+          "mrr_at10": 0.7367728174603175,
+          "ndcg_at10": 0.42130007055503993,
+          "ann_top10_agreement": 0.75375,
+          "ann_recall_at10": 0.8422499999999999,
+          "qrels_candidate_recall": 0.344283036995841
+        }
+      },
+      "alignment": {
+        "same_query_ids_and_order": true,
+        "same_selected_qrels": true,
+        "native_query_ids_sha256": "6e7a6e5da538ec959e274ccf031e7d6a2743c026175b6103e242d3ca75e297b6",
+        "fresh_query_ids_sha256": "6e7a6e5da538ec959e274ccf031e7d6a2743c026175b6103e242d3ca75e297b6",
+        "native_qrels_file_sha256": "aaf804e651d67ff2e74a09df4f4c6b6c9f4df5654883074ba687b29bcef1f37e",
+        "fresh_qrels_file_sha256": "19eeb65771c766de7720c65bc15a7d0240bf550e058da851ba915f671d13d9b5",
+        "selected_qrels_canonical_sha256": "202bb086874b41b0f5dba1a0adada5de8511f4cb37438bf4c26e53c2b704db79",
+        "fresh_selected_qrels_canonical_sha256": "202bb086874b41b0f5dba1a0adada5de8511f4cb37438bf4c26e53c2b704db79",
+        "native_original_query_texts_sha256": "180b6d2ac94c69ac27c600aec6657625c5724b11e1f5083d43fbc8caa59f55d9",
+        "fresh_query_texts_sha256": "180b6d2ac94c69ac27c600aec6657625c5724b11e1f5083d43fbc8caa59f55d9",
+        "fresh_results_qids_equal": true,
+        "query_count": 400,
+        "same_query_texts_hash": true
+      },
+      "audit_sha256": "012820d94cbedac692de55e5f2f2fd09bddffaf6cb96b4e9b2c6ee50727c00e6",
+      "source_path": "/encore/runs/eval_0916/fast_native_parallel_run_1789555608/completed/dbpedia/search/RESULTS.json",
+      "source_sha256": "340a07e4785a4441c2453bd998fd6d49d31b8014956c1e3cd14d8cc1a5363d4f"
+    }
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "dataset": "nq",
+  "run": 1,
+  "seed": 20260915,
+  "nbits": 2,
+  "nprobe": 2,
+  "page_bytes": 65536,
+  "page_header_bytes": 8,
+  "page_capacity": 1638,
+  "cells": 131072,
+  "token_count": 248073752,
+  "page_count": 222472,
+  "max_pages_per_cell": 18,
+  "cell_capacity": 29240,
+  "nonempty_cells": 131072,
+  "page_store_bytes": 14579924992,
+  "page_store_sha256": "e48246e3b44a8c69d722febafb7710b4827ceefe4ea7a1530b7034a3cd37df24",
+  "fixed_page_batch": {
+    "1": 412,
+    "2": 722,
+    "4": 1268,
+    "8": 2235
+  },
+  "fixed_page_batch_nprobe2": 722,
+  "stage1_buckets": 1083,
+  "stage1_bucket_records": 695,
+  "stage1_dim0": 2048,
+  "stage1_shape_equals_published": true,
+  "layout_gate": {
+    "status": "PASS",
+    "file": "/encore/runs/colbert_x3_0930/results/geometry/gate_nq_r1_b2.json",
+    "sha256": "65c2dcd0f4a69a2417f797901e99825d33e99a4dfafce19d97895acb08e740a3",
+    "tokens_checked": 248073752,
+    "pages_byte_compared": 462
+  },
+  "stages": {
+    "cluster": {
+      "geometry": {
+        "records_in_store": 222472,
+        "buckets": 1083,
+        "bucket": 86,
+        "records": 695,
+        "directory_sha256": "3834f0c388f09245098b81337856a1932bb76849363a58b25b6832d4a5b16672",
+        "dim0": 2048,
+        "record_bytes": 65536,
+        "occupancy": {
+          "max": 695,
+          "min": 526,
+          "mean": 615.7322253000923
+        }
+      },
+      "shape": [
+        "cluster",
+        2048,
+        65536
+      ],
+      "shape_has_published_measurement": true,
+      "request_bytes": 311296,
+      "key_bytes": 98304,
+      "response_bytes": 221184,
+      "per_bucket_source": "client_cost_warm_v3 (20260917), R-independent",
+      "stage_total_bytes": 576675840,
+      "stage_total_mib": 549.9609375,
+      "label": "ARITHMETIC over MEASURED per-bucket lengths"
+    },
+    "document_R8192": {
+      "geometry": {
+        "records_in_store": 2681468,
+        "buckets": 12288,
+        "bucket": 8378,
+        "records": 746,
+        "directory_sha256": "acf1c45d2b9b74ac88cbe00fa63c349043f9af611e16b7ef9441f74ec49a1e1a",
+        "dim0": 2048,
+        "record_bytes": 10804,
+        "occupancy": {
+          "max": 746,
+          "min": 568,
+          "mean": 654.603515625
+        }
+      },
+      "shape": [
+        "document",
+        2048,
+        10804
+      ],
+      "shape_has_published_measurement": true,
+      "request_bytes": 311296,
+      "key_bytes": 98304,
+      "response_bytes": 36864,
+      "per_bucket_source": "client_cost_warm_v3",
+      "stage_total_bytes": 4278190080,
+      "stage_total_mib": 4080.0,
+      "label": "ARITHMETIC over MEASURED per-bucket lengths",
+      "depends_on_codebook": false,
+      "why": "record count = documents, record width = 4 + doc_maxlen*(4+16*nbits)"
+    },
+    "document_R256": {
+      "geometry": {
+        "records_in_store": 2681468,
+        "buckets": 384,
+        "bucket": 382,
+        "records": 21277,
+        "directory_sha256": "736ede5bcd358090e25e154911450c6701452e0d247f39f00e1981467b003183",
+        "dim0": 16384,
+        "record_bytes": 10804,
+        "occupancy": {
+          "max": 21277,
+          "min": 20414,
+          "mean": 20894.0625
+        }
+      },
+      "shape": [
+        "document",
+        16384,
+        10804
+      ],
+      "shape_has_published_measurement": true,
+      "request_bytes": 425984,
+      "key_bytes": 98304,
+      "response_bytes": 36864,
+      "per_bucket_source": "colbert_r256_0923",
+      "stage_total_bytes": 177733632,
+      "stage_total_mib": 169.5,
+      "label": "ARITHMETIC over MEASURED per-bucket lengths",
+      "depends_on_codebook": false,
+      "why": "record count = documents, record width = 4 + doc_maxlen*(4+16*nbits)"
+    },
+    "text": {
+      "geometry": {
+        "records_in_store": 2681468,
+        "buckets": 15,
+        "bucket": 11,
+        "records": 502243,
+        "directory_sha256": "66a8290677934815cfbb45c782b4acee263334b81afa410d460934a1f0efdb41",
+        "dim0": 32768,
+        "record_bytes": 2048,
+        "occupancy": {
+          "max": 502243,
+          "min": 500356,
+          "mean": 501414.4666666667
+        }
+      },
+      "shape": [
+        "text",
+        32768,
+        2048
+      ],
+      "shape_has_published_measurement": true,
+      "request_bytes": 557056,
+      "key_bytes": 98304,
+      "response_bytes": 12288,
+      "per_bucket_source": "client_cost_warm_v3",
+      "stage_total_bytes": 8540160,
+      "stage_total_mib": 8.14453125,
+      "label": "ARITHMETIC over MEASURED per-bucket lengths",
+      "depends_on_codebook": false,
+      "why": "record count = documents, width 2048, topK = 10"
+    }
+  },
+  "totals": {
+    "R8192": {
+      "bytes": 4863406080,
+      "mib": 4638.10546875
+    },
+    "R256": {
+      "bytes": 762949632,
+      "mib": 727.60546875
+    }
+  },
+  "all_shapes_have_published_measurement": true,
+  "published": {
+    "cluster": {
+      "page_count": 222472,
+      "fixed_page_batch": 722,
+      "buckets": 1083,
+      "bucket": 86,
+      "records": 695,
+      "dim0": 2048,
+      "record_bytes": 65536,
+      "directory_sha256": "3834f0c388f09245098b81337856a1932bb76849363a58b25b6832d4a5b16672"
+    },
+    "totals_mib": {
+      "R8192": 4638.11,
+      "R256": 727.61
+    },
+    "stage1_mib": 549.96
+  },
+  "codec_sha256": "fcd8ea0f9a3c0692f4deb1d6be76c58ef43c4b7f35e979dd4a2fc47bf9872b00",
+  "run1_vs_published": {
+    "page_store_sha256": "e48246e3b44a8c69d722febafb7710b4827ceefe4ea7a1530b7034a3cd37df24",
+    "published_page_store_sha256": "e48246e3b44a8c69d722febafb7710b4827ceefe4ea7a1530b7034a3cd37df24",
+    "page_store_sha256_equal": true,
+    "cell_token_counts_equal": true,
+    "cell_page_counts_equal": true,
+    "page_count_equal": true,
+    "codec_sha256_equal": true
+  }
+}

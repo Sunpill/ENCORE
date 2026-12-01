@@ -1,0 +1,2 @@
+rep1_dbpedia_pacmann192_step {'records': 96704, 'mean_bucket': 95913.26388888889, 'bucket_rule': 'fullest bucket of the public directory', 'width': 896, 'dim0': 8192}
+DONE rep1_dbpedia_pacmann192_step

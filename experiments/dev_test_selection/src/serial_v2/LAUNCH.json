@@ -1,0 +1,20 @@
+{
+  "pid": 3575513,
+  "start_ticks": 70641649,
+  "boot_id": "40e8261b-0eeb-4cfd-893a-da87730a5293",
+  "started": 1789598646.7295794,
+  "command": [
+    "nice",
+    "-n",
+    "10",
+    "taskset",
+    "-c",
+    "67",
+    "/encore/base/micromamba/envs/ce_eval/bin/python",
+    "-u",
+    "/encore/runs/followup_0917/quality_heldout_source_v2/heldout_queue.py"
+  ],
+  "source": "/encore/runs/followup_0917/quality_heldout_source_v2",
+  "output": "/encore/runs/followup_0917/quality_new_queries_v2",
+  "preserved_failed_attempt": "/encore/runs/followup_0917/quality_new_queries"
+}

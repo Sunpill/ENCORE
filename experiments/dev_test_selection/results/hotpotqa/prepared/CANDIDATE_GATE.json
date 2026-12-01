@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "queries": 20,
+  "configurations": 18,
+  "exact_order_mismatches": [],
+  "routing_exact": true,
+  "scope": "Cached original projected FP32 queries/probes and original 16-query/65536-doc block GEMM isolate retrieval implementation; new400 queries are actually freshly encoded. Encoder checked separately."
+}

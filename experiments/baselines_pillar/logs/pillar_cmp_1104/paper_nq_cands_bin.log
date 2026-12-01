@@ -1,0 +1,12 @@
+{"t": 1793770357, "phase": "loaded", "dataset": "nq", "N": 2681468, "vocab": 821820, "s": 4}
+{"t": 1793770361, "phase": "bin", "variant": "beta3_t250", "mean_pool": 727.8025}
+{"t": 1793770364, "phase": "bin", "variant": "beta3_t1000", "mean_pool": 2801.4425}
+{"t": 1793770367, "phase": "bin", "variant": "beta3_t1500", "mean_pool": 4126.9175}
+{"t": 1793770370, "phase": "bin", "variant": "beta3_t2000", "mean_pool": 5415.3025}
+{"t": 1793770374, "phase": "bin", "variant": "beta3_t2500", "mean_pool": 6673.7175}
+{"t": 1793770377, "phase": "bin", "variant": "code14_t250", "mean_pool": 1145.93}
+{"t": 1793770381, "phase": "bin", "variant": "code14_t1000", "mean_pool": 4409.955}
+{"t": 1793770386, "phase": "bin", "variant": "code14_t1500", "mean_pool": 6501.415}
+{"t": 1793770391, "phase": "bin", "variant": "code14_t2000", "mean_pool": 8533.84}
+{"t": 1793770396, "phase": "bin", "variant": "code14_t2500", "mean_pool": 10521.495}
+{"t": 1793770397, "phase": "complete", "dataset": "nq", "seconds": 43}

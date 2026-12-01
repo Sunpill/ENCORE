@@ -1,0 +1,10 @@
+{
+ "dataset": "miracl",
+ "analyzer": "lucene",
+ "N": 32893221,
+ "vocab": 4697840,
+ "nnz": 1203903413,
+ "avgdl": 46.23283113563126,
+ "workers": 96,
+ "seconds": 152.60012030601501
+}

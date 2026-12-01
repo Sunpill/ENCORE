@@ -1,0 +1,19 @@
+[
+  "/encore/runs/followup_0917/client_cost_v2/compile_preflight_v1/inspire_actor",
+  "--socket",
+  "/tmp/bcpu_2306022_msmarco_text10.sock",
+  "--record-count",
+  "1654074",
+  "--record-bytes",
+  "2048",
+  "--dim0",
+  "65536",
+  "--warmup-trials",
+  "1",
+  "--out",
+  "/encore/runs/inspire_swap_1119/out/msmarco_text10",
+  "--role",
+  "client",
+  "--target-records",
+  "0,183786,367572,551358,735144,918929,1102715,1286501,1470287,1654073"
+]

@@ -1,0 +1,2 @@
+dbpedia_ours_text32 {'records': 284939, 'mean_bucket': 283750.2083333333, 'bucket_rule': 'fullest bucket of the public directory', 'width': 2048, 'dim0': 32768}
+DONE dbpedia_ours_text32

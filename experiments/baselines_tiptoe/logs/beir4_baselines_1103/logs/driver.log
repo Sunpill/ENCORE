@@ -1,0 +1,55 @@
+[2026-11-03 03:30:14] launch pid 2810012
+[2026-11-03 03:30:14] setup hotpotqa N=5233329 clusters=2560
+[2026-11-03 03:30:14] setup fever N=5416568 clusters=2624
+[2026-11-03 03:30:14] setup climate-fever N=5416593 clusters=2624
+[2026-11-03 03:30:14] setup dbpedia N=4635922 clusters=2240
+[2026-11-03 03:30:14] hotpotqa tiptoe prepare
+[2026-11-03 03:40:09] fever tiptoe prepare
+[2026-11-03 03:47:14] hotpotqa tiptoe run on SERVER (waiting for port lock)
+[2026-11-03 03:47:14] hotpotqa pacmann waiting for 60 GB
+[2026-11-03 03:47:14] hotpotqa pacmann start (free 119 GB)
+[2026-11-03 03:48:02] msmarco tiptoe collect+score done
+[2026-11-03 03:50:42] climate-fever tiptoe prepare
+[2026-11-03 04:00:23] hotpotqa pacmann192 graph done
+[2026-11-03 04:01:29] dbpedia tiptoe prepare
+[2026-11-03 04:02:15] climate-fever tiptoe run on SERVER2
+[2026-11-03 04:11:59] hotpotqa pacmann192 runs done
+[2026-11-03 04:18:15] setup imgquery N=6084491 clusters=2944
+[2026-11-03 04:18:15] imgquery tiptoe prepare
+[2026-11-03 04:34:44] imgquery tiptoe run on SERVER (waiting for port lock)
+[2026-11-03 04:36:38] hotpotqa pacmann768 graph done
+[2026-11-03 04:37:15] fever pacmann waiting for 61 GB
+[2026-11-03 04:37:15] fever pacmann start (free 73 GB)
+[2026-11-03 04:50:36] fever pacmann192 graph done
+[2026-11-03 04:53:59] hotpotqa tiptoe done
+[2026-11-03 04:53:59] fever tiptoe run on SERVER (waiting for port lock)
+[2026-11-03 05:08:13] fever pacmann192 runs done
+[2026-11-03 05:10:54] hotpotqa pacmann768 runs done
+[2026-11-03 05:10:54] climate-fever pacmann waiting for 61 GB
+[2026-11-03 05:11:15] hotpotqa score: pac192_s1=/encore/runs/beir4_baselines_1103/hotpotqa/pacmann_runs/pac192_s1/rankings.txt pac192_s2=/encore/runs/beir4_baselines_1103/hotpotqa/pacmann_runs/pac192_s2/rankings.txt pac192_s3=/encore/runs/beir4_baselines_1103/hotpotqa/pacmann_runs/pac192_s3/rankings.txt pac768_s1=/encore/runs/beir4_baselines_1103/hotpotqa/pacmann_runs/pac768_s1/rankings.txt pac768_s2=/encore/runs/beir4_baselines_1103/hotpotqa/pacmann_runs/pac768_s2/rankings.txt pac768_s3=/encore/runs/beir4_baselines_1103/hotpotqa/pacmann_runs/pac768_s3/rankings.txt tiptoe=/encore/runs/beir4_baselines_1103/hotpotqa/tiptoe/rankings.txt
+[2026-11-03 05:11:54] climate-fever pacmann start (free 73 GB)
+[2026-11-03 05:13:36] hotpotqa score done
+[2026-11-03 05:22:55] climate-fever pacmann192 graph done
+[2026-11-03 05:36:03] fever pacmann768 graph done
+[2026-11-03 05:38:56] climate-fever pacmann192 runs done
+[2026-11-03 06:04:52] climate-fever pacmann768 graph done
+[2026-11-03 06:08:20] fever pacmann768 runs done
+[2026-11-03 06:08:20] dbpedia pacmann waiting for 56 GB
+[2026-11-03 06:08:20] dbpedia pacmann start (free 56 GB)
+[2026-11-03 06:16:07] dbpedia pacmann192 graph done
+[2026-11-03 06:24:51] climate-fever tiptoe done
+[2026-11-03 06:24:51] dbpedia tiptoe run on SERVER2
+[2026-11-03 06:26:37] dbpedia pacmann192 runs done
+[2026-11-03 06:29:26] imgquery tiptoe done
+[2026-11-03 06:35:01] climate-fever pacmann768 runs done
+[2026-11-03 06:35:15] climate-fever score: pac192_s1=/encore/runs/beir4_baselines_1103/climate-fever/pacmann_runs/pac192_s1/rankings.txt pac192_s2=/encore/runs/beir4_baselines_1103/climate-fever/pacmann_runs/pac192_s2/rankings.txt pac192_s3=/encore/runs/beir4_baselines_1103/climate-fever/pacmann_runs/pac192_s3/rankings.txt pac768_s1=/encore/runs/beir4_baselines_1103/climate-fever/pacmann_runs/pac768_s1/rankings.txt pac768_s2=/encore/runs/beir4_baselines_1103/climate-fever/pacmann_runs/pac768_s2/rankings.txt pac768_s3=/encore/runs/beir4_baselines_1103/climate-fever/pacmann_runs/pac768_s3/rankings.txt tiptoe=/encore/runs/beir4_baselines_1103/climate-fever/tiptoe/rankings.txt
+[2026-11-03 06:37:51] climate-fever score done
+[2026-11-03 06:48:24] dbpedia pacmann768 graph done
+[2026-11-03 06:57:48] fever tiptoe done
+[2026-11-03 06:58:15] fever score: pac192_s1=/encore/runs/beir4_baselines_1103/fever/pacmann_runs/pac192_s1/rankings.txt pac192_s2=/encore/runs/beir4_baselines_1103/fever/pacmann_runs/pac192_s2/rankings.txt pac192_s3=/encore/runs/beir4_baselines_1103/fever/pacmann_runs/pac192_s3/rankings.txt pac768_s1=/encore/runs/beir4_baselines_1103/fever/pacmann_runs/pac768_s1/rankings.txt pac768_s2=/encore/runs/beir4_baselines_1103/fever/pacmann_runs/pac768_s2/rankings.txt pac768_s3=/encore/runs/beir4_baselines_1103/fever/pacmann_runs/pac768_s3/rankings.txt tiptoe=/encore/runs/beir4_baselines_1103/fever/tiptoe/rankings.txt
+[2026-11-03 07:00:39] fever score done
+[2026-11-03 07:08:21] dbpedia pacmann768 runs done
+[2026-11-03 08:41:25] dbpedia tiptoe done
+[2026-11-03 08:42:15] dbpedia score: pac192_s1=/encore/runs/beir4_baselines_1103/dbpedia/pacmann_runs/pac192_s1/rankings.txt pac192_s2=/encore/runs/beir4_baselines_1103/dbpedia/pacmann_runs/pac192_s2/rankings.txt pac192_s3=/encore/runs/beir4_baselines_1103/dbpedia/pacmann_runs/pac192_s3/rankings.txt pac768_s1=/encore/runs/beir4_baselines_1103/dbpedia/pacmann_runs/pac768_s1/rankings.txt pac768_s2=/encore/runs/beir4_baselines_1103/dbpedia/pacmann_runs/pac768_s2/rankings.txt pac768_s3=/encore/runs/beir4_baselines_1103/dbpedia/pacmann_runs/pac768_s3/rankings.txt tiptoe=/encore/runs/beir4_baselines_1103/dbpedia/tiptoe/rankings.txt
+[2026-11-03 08:44:27] dbpedia score done
+[2026-11-03 08:44:27] ALL DONE

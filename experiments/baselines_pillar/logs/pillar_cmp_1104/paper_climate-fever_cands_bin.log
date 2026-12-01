@@ -1,0 +1,12 @@
+{"t": 1793770446, "phase": "loaded", "dataset": "climate-fever", "N": 5416593, "vocab": 2930104, "s": 24}
+{"t": 1793770455, "phase": "bin", "variant": "beta3_t250", "mean_pool": 740.4975}
+{"t": 1793770459, "phase": "bin", "variant": "beta3_t1000", "mean_pool": 2892.9925}
+{"t": 1793770464, "phase": "bin", "variant": "beta3_t1500", "mean_pool": 4294.0225}
+{"t": 1793770469, "phase": "bin", "variant": "beta3_t2000", "mean_pool": 5669.8175}
+{"t": 1793770474, "phase": "bin", "variant": "beta3_t2500", "mean_pool": 7020.7375}
+{"t": 1793770481, "phase": "bin", "variant": "code14_t250", "mean_pool": 2557.32}
+{"t": 1793770489, "phase": "bin", "variant": "code14_t1000", "mean_pool": 9942.945}
+{"t": 1793770498, "phase": "bin", "variant": "code14_t1500", "mean_pool": 14734.435}
+{"t": 1793770509, "phase": "bin", "variant": "code14_t2000", "mean_pool": 19440.1175}
+{"t": 1793770523, "phase": "bin", "variant": "code14_t2500", "mean_pool": 24034.7225}
+{"t": 1793770523, "phase": "complete", "dataset": "climate-fever", "seconds": 101}

@@ -1,0 +1,83 @@
+{
+  "dataset": "nq",
+  "codec": "published codec.npz of lateon_pir_b_0924 (read only)",
+  "tokens": {
+    "measured": 266464562,
+    "published": 266464562,
+    "equal": true
+  },
+  "documents": {
+    "measured": 2681468,
+    "published": 2681468,
+    "equal": true
+  },
+  "per_document_token_counts_equal": true,
+  "per_document_token_counts_differing": 0,
+  "published_chunks": 328,
+  "published_chunks_same_token_count": 328,
+  "published_chunks_same_codes_sha256": 0,
+  "cell_counts": {
+    "cells": 131072,
+    "identical": false,
+    "cells_differing": 17071,
+    "tokens_moved_lower_bound": 9575,
+    "tokens_moved_fraction_lower_bound": 3.59334837178086e-05,
+    "max_abs_cell_difference": 14,
+    "max_cell_measured": 56668,
+    "max_cell_published": 56675,
+    "empty_measured": 13,
+    "empty_published": 13
+  },
+  "geometry": {
+    "b1": {
+      "measured": {
+        "page_capacity": 2730,
+        "page_count": 173458,
+        "max_pages_per_cell": 21,
+        "fixed_page_batch": {
+          "1": 306,
+          "2": 488,
+          "4": 808,
+          "8": 1383
+        }
+      },
+      "published": {
+        "page_capacity": 2730,
+        "page_count": 173458,
+        "max_pages_per_cell": 21,
+        "fixed_page_batch": {
+          "1": 306,
+          "2": 488,
+          "4": 808,
+          "8": 1383
+        }
+      },
+      "identical": true
+    },
+    "b2": {
+      "measured": {
+        "page_capacity": 1638,
+        "page_count": 234736,
+        "max_pages_per_cell": 35,
+        "fixed_page_batch": {
+          "1": 499,
+          "2": 800,
+          "4": 1312,
+          "8": 2224
+        }
+      },
+      "published": {
+        "page_capacity": 1638,
+        "page_count": 234734,
+        "max_pages_per_cell": 35,
+        "fixed_page_batch": {
+          "1": 499,
+          "2": 800,
+          "4": 1312,
+          "8": 2224
+        }
+      },
+      "identical": false
+    }
+  }
+}

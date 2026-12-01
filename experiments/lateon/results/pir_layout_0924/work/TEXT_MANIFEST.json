@@ -1,0 +1,13 @@
+{
+  "stores": {
+    "text": {
+      "records": 2681468,
+      "record_bytes": 2048,
+      "path": "/encore/runs/eval_0916/native_export_recovery_run_1789512353/nq/pages_b1/export/text.bin",
+      "bytes": 5491646464,
+      "sha256": "062a44cb8beb58c566ea4b511d280bec187f68f1dc88652ee220252c2d49255e",
+      "provenance": "corpus text prefix from docs_ordered.jsonl; model-independent, shared by ColBERTv2 and LateOn"
+    }
+  },
+  "note": "minimal manifest for the Stage-3 text case only"
+}

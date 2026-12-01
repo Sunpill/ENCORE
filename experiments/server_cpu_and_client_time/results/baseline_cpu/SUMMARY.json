@@ -1,0 +1,831 @@
+{
+  "pacmann192": {
+    "runs": [
+      {
+        "dir": "/encore/runs/baseline_cpu_0924/results/pacmann192_rep1",
+        "online_server_cpu": {
+          "mean": 0.0335005900275,
+          "median": 0.030375628000000002,
+          "minimum": 0.020781438,
+          "maximum": 0.124213523,
+          "n": 400
+        },
+        "online_client_cpu": {
+          "mean": 0.052480961535,
+          "median": 0.049036224,
+          "minimum": 0.024245905,
+          "maximum": 0.186701957,
+          "n": 400
+        },
+        "online_total_cpu": {
+          "mean": 0.0859815515625,
+          "median": 0.08039947850000001,
+          "minimum": 0.052931175,
+          "maximum": 0.258086836,
+          "n": 400
+        },
+        "online_wall": {
+          "mean": 0.083154108885,
+          "median": 0.07988241,
+          "minimum": 0.052832461,
+          "maximum": 0.192153888,
+          "n": 400
+        },
+        "server_pir_calls": {
+          "mean": 1472.1425,
+          "median": 1484.5,
+          "minimum": 1063,
+          "maximum": 1781,
+          "n": 400
+        },
+        "epoch_client_hint_cpu_s": 5.296304801,
+        "epoch_client_hint_wall_s": 4.956708693,
+        "maintenance_events": [
+          {
+            "wall_s": 4.8920806500000005,
+            "cpu_total_s": 4.899495762,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 4.897323774,
+            "cpu_total_s": 4.904913262,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 5.160637745,
+            "cpu_total_s": 5.53091359,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 5.661388693,
+            "cpu_total_s": 5.670663096,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 5.212217444,
+            "cpu_total_s": 5.221512278,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 5.231783459,
+            "cpu_total_s": 5.657106109,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 5.384469006,
+            "cpu_total_s": 5.774074197,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 5.178037509,
+            "cpu_total_s": 5.186490349,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 5.54169214,
+            "cpu_total_s": 5.550612325,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 5.859455296,
+            "cpu_total_s": 6.281227445,
+            "cpu_server_s": 0
+          }
+        ],
+        "searches_per_epoch": 41.03333333333333,
+        "support_batch_num": 2462,
+        "onetime_server_rawdb_build_cpu_s": 5.160207051,
+        "amortized_epoch_client_cpu_per_search_s": 0.12907322829406986,
+        "whole_process_cpu_s": 106.139935286,
+        "avg_online_wall_reported_s": 0.08315695524000001,
+        "record_recovery": 0.71907421875
+      },
+      {
+        "dir": "/encore/runs/baseline_cpu_0924/results/pacmann192_rep2",
+        "online_server_cpu": {
+          "mean": 0.03206518283,
+          "median": 0.030398741,
+          "minimum": 0.020407413,
+          "maximum": 0.071743134,
+          "n": 400
+        },
+        "online_client_cpu": {
+          "mean": 0.050963942987500004,
+          "median": 0.0476677985,
+          "minimum": 0.023623937,
+          "maximum": 0.185123831,
+          "n": 400
+        },
+        "online_total_cpu": {
+          "mean": 0.0830291258175,
+          "median": 0.0782709915,
+          "minimum": 0.052471669,
+          "maximum": 0.250977802,
+          "n": 400
+        },
+        "online_wall": {
+          "mean": 0.080218460615,
+          "median": 0.0780004735,
+          "minimum": 0.052388721,
+          "maximum": 0.136778536,
+          "n": 400
+        },
+        "server_pir_calls": {
+          "mean": 1471.5425,
+          "median": 1483.5,
+          "minimum": 1061,
+          "maximum": 1782,
+          "n": 400
+        },
+        "epoch_client_hint_cpu_s": 5.732579232,
+        "epoch_client_hint_wall_s": 5.379743483,
+        "maintenance_events": [
+          {
+            "wall_s": 5.326669088,
+            "cpu_total_s": 5.3349972,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 5.38185121,
+            "cpu_total_s": 5.390677952,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 5.223922707,
+            "cpu_total_s": 5.588951718,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 5.759992137,
+            "cpu_total_s": 5.768912327,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 5.199818721,
+            "cpu_total_s": 5.208710288,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 5.178725626,
+            "cpu_total_s": 5.600590387,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 5.220844416,
+            "cpu_total_s": 5.595684024,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 4.968804286,
+            "cpu_total_s": 4.976643878,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 5.185023587,
+            "cpu_total_s": 5.193779651,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 5.418899691,
+            "cpu_total_s": 5.781251681,
+            "cpu_server_s": 0
+          }
+        ],
+        "searches_per_epoch": 41.03333333333333,
+        "support_batch_num": 2462,
+        "onetime_server_rawdb_build_cpu_s": 5.390532145,
+        "amortized_epoch_client_cpu_per_search_s": 0.13970542401299757,
+        "whole_process_cpu_s": 105.340913943,
+        "avg_online_wall_reported_s": 0.0802212525475,
+        "record_recovery": 0.7192838541666666
+      },
+      {
+        "dir": "/encore/runs/baseline_cpu_0924/results/pacmann192_rep3",
+        "online_server_cpu": {
+          "mean": 0.034286254985,
+          "median": 0.0306320455,
+          "minimum": 0.020428168,
+          "maximum": 0.134571547,
+          "n": 400
+        },
+        "online_client_cpu": {
+          "mean": 0.0525121960575,
+          "median": 0.049293021,
+          "minimum": 0.02183854,
+          "maximum": 0.167786031,
+          "n": 400
+        },
+        "online_total_cpu": {
+          "mean": 0.0867984510425,
+          "median": 0.0808897995,
+          "minimum": 0.052240928,
+          "maximum": 0.278328057,
+          "n": 400
+        },
+        "online_wall": {
+          "mean": 0.0838413230425,
+          "median": 0.08063795700000001,
+          "minimum": 0.052158169,
+          "maximum": 0.18044287,
+          "n": 400
+        },
+        "server_pir_calls": {
+          "mean": 1471.6225,
+          "median": 1484.5,
+          "minimum": 1056,
+          "maximum": 1780,
+          "n": 400
+        },
+        "epoch_client_hint_cpu_s": 5.597355458,
+        "epoch_client_hint_wall_s": 5.241882431,
+        "maintenance_events": [
+          {
+            "wall_s": 5.225777292,
+            "cpu_total_s": 5.233914626,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 5.330979014,
+            "cpu_total_s": 5.339409481,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 5.108233477,
+            "cpu_total_s": 5.480008902,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 5.460125568,
+            "cpu_total_s": 5.468800379,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 5.370170741,
+            "cpu_total_s": 5.380086947,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 5.242333143,
+            "cpu_total_s": 5.649389725,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 5.228425086,
+            "cpu_total_s": 5.615295584,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 5.539223454,
+            "cpu_total_s": 5.548037212,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 5.468136496,
+            "cpu_total_s": 5.476926643,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 5.263241944,
+            "cpu_total_s": 5.632057218,
+            "cpu_server_s": 0
+          }
+        ],
+        "searches_per_epoch": 41.03333333333333,
+        "support_batch_num": 2462,
+        "onetime_server_rawdb_build_cpu_s": 5.220094301,
+        "amortized_epoch_client_cpu_per_search_s": 0.13640996242079612,
+        "whole_process_cpu_s": 106.972036558,
+        "avg_online_wall_reported_s": 0.0838441593125,
+        "record_recovery": 0.7193541666666666
+      }
+    ],
+    "across_runs": {
+      "online_server_cpu_mean": {
+        "mean": 0.03328400928083333,
+        "median": 0.0335005900275,
+        "minimum": 0.03206518283,
+        "maximum": 0.034286254985,
+        "n": 3
+      },
+      "online_client_cpu_mean": {
+        "mean": 0.05198570019333334,
+        "median": 0.052480961535,
+        "minimum": 0.050963942987500004,
+        "maximum": 0.0525121960575,
+        "n": 3
+      },
+      "online_wall_mean": {
+        "mean": 0.0824046308475,
+        "median": 0.083154108885,
+        "minimum": 0.080218460615,
+        "maximum": 0.0838413230425,
+        "n": 3
+      },
+      "amortized_epoch_client_cpu_per_search": {
+        "mean": 0.1350628715759545,
+        "median": 0.13640996242079612,
+        "minimum": 0.12907322829406986,
+        "maximum": 0.13970542401299757,
+        "n": 3
+      }
+    }
+  },
+  "pacmann768": {
+    "runs": [
+      {
+        "dir": "/encore/runs/baseline_cpu_0924/results/pacmann768_rep1",
+        "online_server_cpu": {
+          "mean": 0.0889808160875,
+          "median": 0.0866742915,
+          "minimum": 0.065382933,
+          "maximum": 0.248853956,
+          "n": 400
+        },
+        "online_client_cpu": {
+          "mean": 0.0563624956675,
+          "median": 0.05554413,
+          "minimum": 0.032498831,
+          "maximum": 0.085722935,
+          "n": 400
+        },
+        "online_total_cpu": {
+          "mean": 0.145343311755,
+          "median": 0.14318865949999998,
+          "minimum": 0.09875578,
+          "maximum": 0.29882942,
+          "n": 400
+        },
+        "online_wall": {
+          "mean": 0.1451271728425,
+          "median": 0.1429902895,
+          "minimum": 0.098590173,
+          "maximum": 0.298343031,
+          "n": 400
+        },
+        "server_pir_calls": {
+          "mean": 1497.2125,
+          "median": 1509.5,
+          "minimum": 1132,
+          "maximum": 1769,
+          "n": 400
+        },
+        "epoch_client_hint_cpu_s": 18.255406433,
+        "epoch_client_hint_wall_s": 18.221492997,
+        "maintenance_events": [
+          {
+            "wall_s": 18.494572709,
+            "cpu_total_s": 19.123281259,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 17.810245384,
+            "cpu_total_s": 17.841765243,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 17.922238567,
+            "cpu_total_s": 17.953897999,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 18.939399783,
+            "cpu_total_s": 19.634009897,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 19.354477434,
+            "cpu_total_s": 19.388251976,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 20.854692692,
+            "cpu_total_s": 20.890632407,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 19.200426168,
+            "cpu_total_s": 19.947732794,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 19.065810725,
+            "cpu_total_s": 19.09914137,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 19.975913386,
+            "cpu_total_s": 20.011553349,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 19.030399875,
+            "cpu_total_s": 19.770731517,
+            "cpu_server_s": 0
+          }
+        ],
+        "searches_per_epoch": 41.03333333333333,
+        "support_batch_num": 2462,
+        "onetime_server_rawdb_build_cpu_s": 17.113738337,
+        "amortized_epoch_client_cpu_per_search_s": 0.4448921145329001,
+        "whole_process_cpu_s": 300.742338722,
+        "avg_online_wall_reported_s": 0.1451304429875,
+        "record_recovery": 0.67010546875
+      },
+      {
+        "dir": "/encore/runs/baseline_cpu_0924/results/pacmann768_rep2",
+        "online_server_cpu": {
+          "mean": 0.09506892564,
+          "median": 0.0881405455,
+          "minimum": 0.066331594,
+          "maximum": 0.282991645,
+          "n": 400
+        },
+        "online_client_cpu": {
+          "mean": 0.0587341337825,
+          "median": 0.057849778,
+          "minimum": 0.034241469,
+          "maximum": 0.084228123,
+          "n": 400
+        },
+        "online_total_cpu": {
+          "mean": 0.1538030594225,
+          "median": 0.147774047,
+          "minimum": 0.101895696,
+          "maximum": 0.364149394,
+          "n": 400
+        },
+        "online_wall": {
+          "mean": 0.153569702825,
+          "median": 0.14755882650000002,
+          "minimum": 0.10172559,
+          "maximum": 0.363551876,
+          "n": 400
+        },
+        "server_pir_calls": {
+          "mean": 1497.3525,
+          "median": 1509.5,
+          "minimum": 1134,
+          "maximum": 1769,
+          "n": 400
+        },
+        "epoch_client_hint_cpu_s": 19.183983492,
+        "epoch_client_hint_wall_s": 19.149557748,
+        "maintenance_events": [
+          {
+            "wall_s": 18.148490114,
+            "cpu_total_s": 18.777811342,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 18.777732499,
+            "cpu_total_s": 18.811251997,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 18.853097762,
+            "cpu_total_s": 18.886683529,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 19.636567117,
+            "cpu_total_s": 20.35047091,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 18.989125838,
+            "cpu_total_s": 19.02373753,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 19.054272795,
+            "cpu_total_s": 19.089742871,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 19.178463723,
+            "cpu_total_s": 19.928058308,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 19.306668227,
+            "cpu_total_s": 19.342173618,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 19.513264918,
+            "cpu_total_s": 19.547011317,
+            "cpu_server_s": 0
+          },
+          {
+            "wall_s": 19.2260389,
+            "cpu_total_s": 19.990900627,
+            "cpu_server_s": 0
+          }
+        ],
+        "searches_per_epoch": 41.03333333333333,
+        "support_batch_num": 2462,
+        "onetime_server_rawdb_build_cpu_s": 17.918107644,
+        "amortized_epoch_client_cpu_per_search_s": 0.46752193725426483,
+        "whole_process_cpu_s": 305.920551585,
+        "avg_online_wall_reported_s": 0.1535731443125,
+        "record_recovery": 0.6703619791666666
+      }
+    ],
+    "across_runs": {
+      "online_server_cpu_mean": {
+        "mean": 0.09202487086375,
+        "median": 0.09202487086375,
+        "minimum": 0.0889808160875,
+        "maximum": 0.09506892564,
+        "n": 2
+      },
+      "online_client_cpu_mean": {
+        "mean": 0.057548314725,
+        "median": 0.057548314725,
+        "minimum": 0.0563624956675,
+        "maximum": 0.0587341337825,
+        "n": 2
+      },
+      "online_wall_mean": {
+        "mean": 0.14934843783375001,
+        "median": 0.14934843783375001,
+        "minimum": 0.1451271728425,
+        "maximum": 0.153569702825,
+        "n": 2
+      },
+      "amortized_epoch_client_cpu_per_search": {
+        "mean": 0.4562070258935825,
+        "median": 0.4562070258935825,
+        "minimum": 0.4448921145329001,
+        "maximum": 0.46752193725426483,
+        "n": 2
+      }
+    }
+  },
+  "tiptoe192": {
+    "summary": {
+      "bits": 5,
+      "client_routing_map_serialized_mib": 0.009386062622070312,
+      "cpu_client_setup_s": 0.938694166,
+      "cpu_clock": "CLOCK_PROCESS_CPUTIME_ID, ns, all threads of this process",
+      "cpu_corpus_read_s": 0.752005169,
+      "cpu_server_gethint_s": 6.95e-07,
+      "cpu_server_preprocess_s": 817.797769941,
+      "cpu_whole_process_at_end_s": 9461.270163525,
+      "database_setup_seconds": 763.139243258,
+      "dims": 192,
+      "queries": 400,
+      "server_hint_serialized_mib": 1098.1378784179688,
+      "wall_client_setup_s": 0.12044429,
+      "wall_server_gethint_s": 1.315e-06
+    },
+    "token_client_cpu": {
+      "mean": 5.2986419816675,
+      "median": 5.3027146389999995,
+      "minimum": 4.742852702,
+      "maximum": 5.387552423,
+      "n": 400
+    },
+    "token_server_cpu": {
+      "mean": 15.1937045327875,
+      "median": 15.1884426825,
+      "minimum": 14.662729917,
+      "maximum": 16.778738147,
+      "n": 400
+    },
+    "token_wall": {
+      "mean": 3.4972234016875,
+      "median": 3.494992235,
+      "minimum": 3.376790208,
+      "maximum": 3.804670033,
+      "n": 400
+    },
+    "online_client_cpu": {
+      "mean": 0.022141647735,
+      "median": 0.022439979999999998,
+      "minimum": 0.014348926000000001,
+      "maximum": 0.031319972,
+      "n": 400
+    },
+    "online_server_cpu": {
+      "mean": 0.1388167872675,
+      "median": 0.12584728150000002,
+      "minimum": 0.119579628,
+      "maximum": 0.444644755,
+      "n": 400
+    },
+    "online_wall": {
+      "mean": 0.1445444493675,
+      "median": 0.13202916450000002,
+      "minimum": 0.126666205,
+      "maximum": 0.448872216,
+      "n": 400
+    },
+    "per_search_server_cpu": {
+      "mean": 15.332521320055,
+      "median": 15.324525124,
+      "minimum": 14.840094736,
+      "maximum": 16.909397691,
+      "n": 400
+    },
+    "per_search_client_cpu": {
+      "mean": 5.3207836294025,
+      "median": 5.325258413,
+      "minimum": 4.762049993000001,
+      "maximum": 5.405592701,
+      "n": 400
+    },
+    "per_search_wall": {
+      "mean": 3.641767851055,
+      "median": 3.6341733165,
+      "minimum": 3.5345178840000004,
+      "maximum": 3.9417895069999997,
+      "n": 400
+    },
+    "all_verified": true,
+    "queries": 400,
+    "traffic_mib": {
+      "online_up": {
+        "mean": 0.08578705072402953,
+        "median": 0.08578777313232422,
+        "minimum": 0.08576488494873047,
+        "maximum": 0.08580398559570312,
+        "n": 400
+      },
+      "online_down": {
+        "mean": 0.5363321352005005,
+        "median": 0.5363321304321289,
+        "minimum": 0.536285400390625,
+        "maximum": 0.5363740921020508,
+        "n": 400
+      },
+      "token_up": {
+        "mean": 32.384788513183594,
+        "median": 32.384788513183594,
+        "minimum": 32.384788513183594,
+        "maximum": 32.384788513183594,
+        "n": 400
+      },
+      "token_down": {
+        "mean": 7.777544021606445,
+        "median": 7.777544021606445,
+        "minimum": 7.777544021606445,
+        "maximum": 7.777544021606445,
+        "n": 400
+      }
+    }
+  },
+  "ours_saq2_p128_R32": {
+    "shapes": {
+      "cluster_128": {
+        "plan": {
+          "stage": "cluster",
+          "batch": 128,
+          "buckets": 192,
+          "bucket": 157,
+          "records": 88,
+          "width": 239612,
+          "dim0": 2048,
+          "manifest_sha256": "de3ca71c9277201f6def87ba42ae40e75f7c12f6f7f1baa1f86af9203748d5ef",
+          "source_store_sha256": "2bf13bfa0e32c9d93504c36b8b9d0759c5e0cea82c6228912f8f812cd29a2eeb",
+          "directory_sha256": "4d78e090e711277a54cd75bcd366aaa8f8d837faa762cbe42706b423fba0f663"
+        },
+        "server_cpu_per_request": {
+          "mean": 1.062585088301294,
+          "median": 1.0534965271603394,
+          "minimum": 1.0368901644978028,
+          "maximum": 1.1478984387314453,
+          "n": 30
+        },
+        "client_cpu_per_request": {
+          "mean": 0.138111564814587,
+          "median": 0.13808578457699727,
+          "minimum": 0.1361058521218605,
+          "maximum": 0.13981861125994588,
+          "n": 30
+        },
+        "request_interval_wall": {
+          "mean": 1.1989746888478596,
+          "median": 1.1910078525543213,
+          "minimum": 1.1740078926086426,
+          "maximum": 1.2850086688995361,
+          "n": 30
+        },
+        "actor_wall_bucket_round": {
+          "mean": 1.1869429706666668,
+          "median": 1.179073147,
+          "minimum": 1.161513606,
+          "maximum": 1.2726436300000001
+        },
+        "actor_server_evaluate_wall": {
+          "mean": 1.0328261461666668,
+          "median": 1.027552148,
+          "minimum": 1.011868709,
+          "maximum": 1.113878325
+        },
+        "server_setup_cpu_s": 903.046362543,
+        "server_setup_wall_s": 262.36035537719727,
+        "server_whole_process_cpu_s": 936.702031564,
+        "client_whole_process_cpu_s": 9.314585451,
+        "payload_bytes": {
+          "request_bytes": {
+            "mean": 311296,
+            "minimum": 311296,
+            "maximum": 311296
+          },
+          "key_bytes": {
+            "mean": 98304,
+            "minimum": 98304,
+            "maximum": 98304
+          },
+          "response_bytes": {
+            "mean": 774144,
+            "minimum": 774144,
+            "maximum": 774144
+          }
+        }
+      },
+      "text_32": {
+        "plan": {
+          "stage": "text",
+          "batch": 32,
+          "buckets": 48,
+          "bucket": 46,
+          "records": 164995,
+          "width": 2048,
+          "dim0": 16384,
+          "manifest_sha256": "de3ca71c9277201f6def87ba42ae40e75f7c12f6f7f1baa1f86af9203748d5ef",
+          "source_store_sha256": "062a44cb8beb58c566ea4b511d280bec187f68f1dc88652ee220252c2d49255e",
+          "directory_sha256": "f4f1c1a457e8126cefd4d44f135c72ecbfa450b51c01882e36dd35ce18c4b6b2"
+        },
+        "server_cpu_per_request": {
+          "mean": 0.44092591564909056,
+          "median": 0.4368237957392883,
+          "minimum": 0.43107563973336793,
+          "maximum": 0.4810970340620117,
+          "n": 30
+        },
+        "client_cpu_per_request": {
+          "mean": 0.11575873412673791,
+          "median": 0.11600604826045133,
+          "minimum": 0.1128437067953205,
+          "maximum": 0.11826167784953212,
+          "n": 30
+        },
+        "request_interval_wall": {
+          "mean": 0.5557037115097045,
+          "median": 0.5510036945343018,
+          "minimum": 0.5470035076141357,
+          "maximum": 0.5940039157867432,
+          "n": 30
+        },
+        "actor_wall_bucket_round": {
+          "mean": 0.5444070656,
+          "median": 0.5402711245,
+          "minimum": 0.535558137,
+          "maximum": 0.583094124
+        },
+        "actor_server_evaluate_wall": {
+          "mean": 0.41121608876666665,
+          "median": 0.41014898499999997,
+          "minimum": 0.406453065,
+          "maximum": 0.439737757
+        },
+        "server_setup_cpu_s": 265.552752143,
+        "server_setup_wall_s": 101.18144369125366,
+        "server_whole_process_cpu_s": 279.578886412,
+        "client_whole_process_cpu_s": 8.601463065,
+        "payload_bytes": {
+          "request_bytes": {
+            "mean": 425984,
+            "minimum": 425984,
+            "maximum": 425984
+          },
+          "key_bytes": {
+            "mean": 98304,
+            "minimum": 98304,
+            "maximum": 98304
+          },
+          "response_bytes": {
+            "mean": 12288,
+            "minimum": 12288,
+            "maximum": 12288
+          }
+        }
+      }
+    },
+    "per_search": {
+      "label": "ARITHMETIC over measured per-bucket parts",
+      "buckets": {
+        "cluster_128": 192,
+        "text_32": 48
+      },
+      "server_cpu_s": 225.1807809050048,
+      "client_cpu_s": 32.07383968248413,
+      "sequential_wall_s": 256.8769184112549,
+      "onetime_server_preprocessing_cpu_s": 186131.43371112,
+      "onetime_server_preprocessing_wall_s": 55229.89752960205,
+      "onetime_server_preprocessing_wall_h": 15.341638202667236
+    }
+  }
+}

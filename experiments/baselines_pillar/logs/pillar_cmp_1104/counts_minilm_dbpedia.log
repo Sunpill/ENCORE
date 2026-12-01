@@ -1,0 +1,3 @@
+{"dataset": "dbpedia", "encoder": "minilm", "tag": "s1", "s": 251, "leaf_pairs": {"s1_B64_r128": 65915406, "s1_B16_r128": 89152432, "s1_B16_r8": 89152432}}
+{"dataset": "dbpedia", "encoder": "minilm", "tag": "s2", "s": 517, "leaf_pairs": {"s2_B64_r128": 65934498, "s2_B16_r128": 89174881, "s2_B16_r8": 89174881}}
+{"dataset": "dbpedia", "encoder": "minilm", "tag": "s3", "s": 813, "leaf_pairs": {"s3_B64_r128": 65897575, "s3_B16_r128": 89128307, "s3_B16_r8": 89128307}}

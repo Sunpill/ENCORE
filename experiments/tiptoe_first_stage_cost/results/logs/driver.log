@@ -1,0 +1,17 @@
+[2026-11-19 03:13:43] launch pid 2265565
+[2026-11-19 03:19:43] PACMANN walks finished
+[2026-11-19 03:19:43] start msmarco prep
+[2026-11-19 03:46:21] start msmarco
+[2026-11-19 03:46:31] FAIL msmarco (stopped before READY)
+[2026-11-19 03:46:31] start miracl
+[2026-11-19 03:46:41] FAIL miracl (stopped before READY)
+[2026-11-19 03:46:41] ALL_DONE
+[2026-11-19 03:49:11] launch pid 2396172
+[2026-11-19 03:49:11] PACMANN walks finished
+[2026-11-19 03:49:11] start msmarco
+[2026-11-19 04:36:22] msmarco database ready
+[2026-11-19 04:41:13] ok msmarco
+[2026-11-19 04:41:13] start miracl
+[2026-11-19 07:45:16] miracl database ready
+[2026-11-19 07:51:33] ok miracl
+[2026-11-19 07:51:33] ALL_DONE

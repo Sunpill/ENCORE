@@ -1,0 +1,65 @@
+{
+  "dataset": "hotpotqa",
+  "tag": "leg_s3",
+  "gate": false,
+  "N": 5233329,
+  "full_N": 5233329,
+  "L": 4096,
+  "D": 768,
+  "NQ": 7405,
+  "p": 128,
+  "probe_stride": 512,
+  "policy": "strict_cap1.5",
+  "source_prepared": "/encore/runs/quality_seeds_0930/work/builds/hotpotqa/leg_s3/prepared",
+  "source_prepared_sha256": "caaee580c856620d2c4fd2f0c3779445b48445c8478e02318c52e87df1b68181",
+  "snapshot": "/encore/base/hf_cache/hub/models--lightonai--DenseOn/snapshots/cb9947ebccb33862d24e3c7ca2edb25e51acd887",
+  "checkpoint_sha256": "09485a8757d3e031d7ab9c9c0e77d2f958339b58ce510feafbe5b6d22164d7f2",
+  "query_scope": "complete evaluation split (queries with at least one positive judgement)",
+  "subsample_reproduced": true,
+  "max_abs_query_difference_on_shared_400": 1.4151446521282196e-06,
+  "script_sha256": "62b62d8ad21564cc2827ea3fa109b2ed5cab9be09c3de4da170068c0eda7f9cf",
+  "started": 1793228234.8117018,
+  "finished": 1793228343.4320843,
+  "artifacts": {
+    "exact_candidates.json": {
+      "bytes": 41209070,
+      "sha256": "2a76b322df0ac07f39bb2aa41903c797aa6bd7d57b56492f76d2bd78e6704e3b"
+    },
+    "exact_top10.json": {
+      "bytes": 1402856,
+      "sha256": "a33e3d570ac9bc57c757adf1d360cf8026dbaf6ac2b18a0464e6e454b17d96fb"
+    },
+    "pool_metrics.json": {
+      "bytes": 859007,
+      "sha256": "aef409fda6df4989070ab4f144ce77f898764ea32af46e98b372bf9656f170ac"
+    },
+    "probes.u32": {
+      "bytes": 15165440,
+      "sha256": "a5b76719d57a7669aa5b07b62415098c0b398b5b2055a7669ed08d412cf8381d"
+    },
+    "qcells.npy": {
+      "bytes": 15165568,
+      "sha256": "d809e8d22bbd4ddea55e9c16c7996949fc9472dfc3d3e78f0c678067ba77e5ca"
+    },
+    "qrels.json": {
+      "bytes": 562216,
+      "sha256": "406730b363665438ae00cec2ae00a9fc5d3ebe0084bfd595541503dcaa87ba44"
+    },
+    "queries.npy": {
+      "bytes": 22748288,
+      "sha256": "259e45635ac950665896cea5b3d16c0e91bdce38712a31aaf337461de15357cc"
+    },
+    "queries_pca.f32": {
+      "bytes": 22748160,
+      "sha256": "1596340cc054ee49943b159b65ba2fc67ff36668325af8d2407b2327b47c1979"
+    },
+    "query_ids.json": {
+      "bytes": 222152,
+      "sha256": "09f55631278fffc7bf30eeeb68f953d8b9061c5b1497693a3fd363efaf52f384"
+    },
+    "query_texts.json": {
+      "bytes": 936642,
+      "sha256": "55448b881c7d37e48f2f89de91b01214b8c9817083edad0dad320ad9774b2542"
+    }
+  }
+}

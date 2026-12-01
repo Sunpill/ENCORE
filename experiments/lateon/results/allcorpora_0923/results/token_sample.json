@@ -1,0 +1,80 @@
+{
+  "nq": {
+    "n_docs": 2681468,
+    "sampled": 4000,
+    "step": 670,
+    "dim": 128,
+    "mean_tokens": 99.2565,
+    "std": 64.26548613174882,
+    "p50": 88,
+    "p95": 236,
+    "max": 287,
+    "projected_total_tokens": 266153128.542,
+    "seconds": 9.1
+  },
+  "dbpedia": {
+    "n_docs": 4635922,
+    "sampled": 4000,
+    "step": 1158,
+    "dim": 128,
+    "mean_tokens": 70.4515,
+    "std": 29.75755614545657,
+    "p50": 70,
+    "p95": 116,
+    "max": 264,
+    "projected_total_tokens": 326607658.783,
+    "seconds": 7.5
+  },
+  "hotpotqa": {
+    "n_docs": 5233329,
+    "sampled": 4000,
+    "step": 1308,
+    "dim": 128,
+    "mean_tokens": 65.502,
+    "std": 40.56642695628985,
+    "p50": 56,
+    "p95": 145,
+    "max": 282,
+    "projected_total_tokens": 342793516.158,
+    "seconds": 7.2
+  },
+  "climate-fever": {
+    "n_docs": 5416593,
+    "sampled": 4000,
+    "step": 1354,
+    "dim": 128,
+    "mean_tokens": 112.93975,
+    "std": 80.58471393470042,
+    "p50": 86,
+    "p95": 295,
+    "max": 300,
+    "projected_total_tokens": 611748659.27175,
+    "seconds": 10.6
+  },
+  "fever": {
+    "n_docs": 5416568,
+    "sampled": 4000,
+    "step": 1354,
+    "dim": 128,
+    "mean_tokens": 110.094,
+    "std": 79.8746872544738,
+    "p50": 82,
+    "p95": 294,
+    "max": 300,
+    "projected_total_tokens": 596331637.392,
+    "seconds": 10.5
+  },
+  "msmarco": {
+    "n_docs": 8841823,
+    "sampled": 4000,
+    "step": 2210,
+    "dim": 128,
+    "mean_tokens": 70.6915,
+    "std": 27.736678383505115,
+    "p50": 63,
+    "p95": 127,
+    "max": 224,
+    "projected_total_tokens": 625041730.6045,
+    "seconds": 9.3
+  }
+}

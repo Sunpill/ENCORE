@@ -1,0 +1,60 @@
+{
+  "dataset": "msmarco",
+  "corpus_stats": {
+    "name": "msmarco",
+    "beir_name": "msmarco",
+    "split": "dev",
+    "n_docs": 8841823,
+    "n_queries": 6980,
+    "n_qrels": 7437,
+    "n_empty_docs": 0,
+    "corpus_sha256": "bb51d9f60a8c7e3fd2749040a217f316d5c0a9e2a72bc0b939234d628da67795",
+    "docs_ordered_bytes": 3399549633
+  },
+  "query_source": "/encore/runs/campaign_0915/quality/protocol_aligned/datasets/msmarco/prepared",
+  "query_sha256": {
+    "query_ids.json": "9fbf35ed7c011b0678bff4738290b4bc916dc87486273aa6f69e536e7bfb520c",
+    "query_texts.json": "7bc6ed44d2b7e21f757c32d6e3009484f7454adaf7724760be509f9a88fb7ff6",
+    "qrels.json": "0d9c25a845928dce6c832bde00c738bcaa1025a45b41c4452addfeca4f2791e5"
+  },
+  "model": {
+    "model": "colbert-ir/colbertv2.0",
+    "revision": "c1e84128e85ef755c096a95bdb06b47793b13acf",
+    "snapshot": "/encore/base/.cache/huggingface/hub/models--colbert-ir--colbertv2.0/snapshots/c1e84128e85ef755c096a95bdb06b47793b13acf",
+    "doc_maxlen": 180,
+    "query_maxlen": 32,
+    "attend_to_mask_tokens": false,
+    "mask_punctuation": true,
+    "dim": 128,
+    "amp": "float16",
+    "output": "doc_fp16_query_fp32",
+    "model_sha256": {
+      "artifact.metadata": "0ddc5a54234cff6d13bc9411250a5479d9d96f3ffbace76d8a1884144377e434",
+      "config.json": "cbdcc01dc7772fd0e5e1d85d5de695faf8c4935ae3c7ea3fdb6c24397b284f3c",
+      "model.safetensors": "3f58890b1dfdfec066ef12ba431fa9d56992da9e30a53489242c4156e37e9017",
+      "special_tokens_map.json": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+      "tokenizer.json": "5fd1c882abbd30517dced455a2c9768945ec726b96727927e4959348d9de550b",
+      "tokenizer_config.json": "a16a31c8d474339d7a46afe7eb8583b24f8b74806af6e25294506523f9d0acfb",
+      "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+    }
+  },
+  "sources": {
+    "build_native_index.py": "0b09531bf59482d5f1960fb9db384990da841c9bc84bc08a21a2f16fb12ee8a1",
+    "native_common.py": "4234875ea5188f5fb0bd62682274c4f335623fa264ac00bc230b45288d892831"
+  },
+  "documents": 8841823,
+  "sample_only": false,
+  "cli": {
+    "dataset": "msmarco",
+    "batch_size": 32,
+    "chunk_docs": 8192,
+    "sample_docs": 0,
+    "centroids": 0,
+    "kmeans_iters": 20,
+    "seed": 20260915,
+    "run": 1
+  },
+  "docs_ordered_sha256": "1bd284e61fb46959ad8952f4f38c07e34d17dab441a2316031e1f1fe8f22b9ad",
+  "checkpoint": "pinned official ColBERTv2; three-build job colbert_x3_0930",
+  "construction": "published recipe; corpus encoded once, compressed against this run codebook"
+}

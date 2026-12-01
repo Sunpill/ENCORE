@@ -1,0 +1,115 @@
+[2026-11-03 15:44:26] launch pid 3278207
+[2026-11-03 15:44:26] setup msmarco N=8841823 clusters=4224
+[2026-11-03 15:44:26] setup hotpotqa N=5233329 clusters=2560
+[2026-11-03 15:44:26] setup fever N=5416568 clusters=2624
+[2026-11-03 15:44:27] setup climate-fever N=5416593 clusters=2624
+[2026-11-03 15:44:27] setup dbpedia N=4635922 clusters=2240
+[2026-11-03 15:44:27] msmarco encode (7 shards)
+[2026-11-03 15:45:57] launch pid 3279639
+[2026-11-03 15:45:57] setup msmarco N=8841823 clusters=4224
+[2026-11-03 15:45:57] setup hotpotqa N=5233329 clusters=2560
+[2026-11-03 15:45:57] setup fever N=5416568 clusters=2624
+[2026-11-03 15:45:57] setup climate-fever N=5416593 clusters=2624
+[2026-11-03 15:45:57] setup dbpedia N=4635922 clusters=2240
+[2026-11-03 15:45:57] msmarco encode (7 shards)
+[2026-11-03 16:13:00] msmarco encoded
+[2026-11-03 16:13:00] hotpotqa encode (7 shards)
+[2026-11-03 16:13:57] msmarco s2 prepare (k-means seed 1235, cores 52-63)
+[2026-11-03 16:13:57] msmarco s3 prepare (k-means seed 1236, cores 64-75)
+[2026-11-03 16:13:57] msmarco s1 prepare (k-means seed 1234, cores 40-51)
+[2026-11-03 16:35:30] hotpotqa encoded
+[2026-11-03 16:35:30] fever encode (7 shards)
+[2026-11-03 16:44:25] msmarco s3 prepared
+[2026-11-03 16:44:25] hotpotqa s3 prepare (k-means seed 1236, cores 64-75)
+[2026-11-03 16:44:57] msmarco s3 tiptoe run (slot 2, cores 16-23, port offset 30200)
+[2026-11-03 16:47:46] msmarco s1 prepared
+[2026-11-03 16:47:46] hotpotqa s1 prepare (k-means seed 1234, cores 40-51)
+[2026-11-03 16:47:57] msmarco s1 tiptoe run (slot 3, cores 24-31, port offset 30300)
+[2026-11-03 16:47:57] msmarco pacmann graph
+[2026-11-03 16:57:41] hotpotqa s3 prepared
+[2026-11-03 17:02:53] msmarco s2 prepared
+[2026-11-03 17:02:53] waiting for 11 GB free (prepare hotpotqa s2)
+[2026-11-03 17:02:57] msmarco s2 tiptoe run (slot 0, cores 0-7, port offset 30000)
+[2026-11-03 17:03:15] hotpotqa s1 prepared
+[2026-11-03 17:03:57] hotpotqa s1 tiptoe run (slot 1, cores 8-15, port offset 30100)
+[2026-11-03 17:04:53] hotpotqa s2 prepare (k-means seed 1235, cores 52-63)
+[2026-11-03 17:06:03] msmarco graph done
+[2026-11-03 17:06:03] msmarco pacmann runs
+[2026-11-03 17:10:47] msmarco pacmann done
+[2026-11-03 17:10:47] hotpotqa pacmann graph
+[2026-11-03 17:20:08] hotpotqa graph done
+[2026-11-03 17:20:08] hotpotqa pacmann runs
+[2026-11-03 17:22:40] hotpotqa s2 prepared
+[2026-11-03 17:22:57] hotpotqa s2 tiptoe run (slot 4, cores 32-39, port offset 30400)
+[2026-11-03 17:23:18] hotpotqa pacmann done
+[2026-11-03 18:00:08] fever encoded
+[2026-11-03 18:00:08] climate-fever encode (7 shards)
+[2026-11-03 18:00:16] fever s1 prepare (k-means seed 1234, cores 40-51)
+[2026-11-03 18:00:40] fever s2 prepare (k-means seed 1235, cores 52-63)
+[2026-11-03 18:00:42] fever s3 prepare (k-means seed 1236, cores 64-75)
+[2026-11-03 18:07:10] hotpotqa s1 tiptoe done
+[2026-11-03 18:07:10] hotpotqa s3 tiptoe run (slot 1, cores 8-15, port offset 30100)
+[2026-11-03 18:13:18] fever s1 prepared
+[2026-11-03 18:14:18] fever pacmann graph
+[2026-11-03 18:14:45] msmarco s3 tiptoe done
+[2026-11-03 18:14:45] fever s1 tiptoe run (slot 2, cores 16-23, port offset 30200)
+[2026-11-03 18:15:07] msmarco s1 tiptoe done
+[2026-11-03 18:19:25] hotpotqa s2 tiptoe done
+[2026-11-03 18:19:51] fever s2 prepared
+[2026-11-03 18:20:07] fever s2 tiptoe run (slot 3, cores 24-31, port offset 30300)
+[2026-11-03 18:21:18] fever s3 prepared
+[2026-11-03 18:21:25] fever s3 tiptoe run (slot 4, cores 32-39, port offset 30400)
+[2026-11-03 18:23:37] fever graph done
+[2026-11-03 18:23:37] fever pacmann runs
+[2026-11-03 18:26:53] fever pacmann done
+[2026-11-03 18:36:13] msmarco s2 tiptoe done
+[2026-11-03 18:36:57] msmarco score
+[2026-11-03 18:39:13] msmarco score done
+[2026-11-03 18:50:08] climate-fever encoded
+[2026-11-03 18:50:08] dbpedia encode (7 shards)
+[2026-11-03 18:50:18] climate-fever s3 prepare (k-means seed 1236, cores 64-75)
+[2026-11-03 18:50:18] climate-fever s1 prepare (k-means seed 1234, cores 40-51)
+[2026-11-03 18:50:51] climate-fever s2 prepare (k-means seed 1235, cores 52-63)
+[2026-11-03 19:03:26] climate-fever s1 prepared
+[2026-11-03 19:03:53] climate-fever pacmann graph
+[2026-11-03 19:04:13] climate-fever s1 tiptoe run (slot 0, cores 0-7, port offset 30000)
+[2026-11-03 19:04:47] dbpedia encoded
+[2026-11-03 19:05:26] dbpedia s1 prepare (k-means seed 1234, cores 40-51)
+[2026-11-03 19:08:06] climate-fever s2 prepared
+[2026-11-03 19:08:06] dbpedia s2 prepare (k-means seed 1235, cores 52-63)
+[2026-11-03 19:10:00] climate-fever s3 prepared
+[2026-11-03 19:10:00] dbpedia s3 prepare (k-means seed 1236, cores 64-75)
+[2026-11-03 19:14:23] hotpotqa s3 tiptoe done
+[2026-11-03 19:14:23] climate-fever s2 tiptoe run (slot 1, cores 8-15, port offset 30100)
+[2026-11-03 19:14:57] hotpotqa score
+[2026-11-03 19:15:04] climate-fever graph done
+[2026-11-03 19:15:04] climate-fever pacmann runs
+[2026-11-03 19:16:59] hotpotqa score done
+[2026-11-03 19:16:59] dbpedia s1 prepared
+[2026-11-03 19:18:11] dbpedia s2 prepared
+[2026-11-03 19:18:58] climate-fever pacmann done
+[2026-11-03 19:18:59] dbpedia pacmann graph
+[2026-11-03 19:20:10] fever s3 tiptoe done
+[2026-11-03 19:20:10] climate-fever s3 tiptoe run (slot 4, cores 32-39, port offset 30400)
+[2026-11-03 19:20:56] fever s1 tiptoe done
+[2026-11-03 19:20:56] dbpedia s1 tiptoe run (slot 2, cores 16-23, port offset 30200)
+[2026-11-03 19:23:17] fever s2 tiptoe done
+[2026-11-03 19:23:17] dbpedia s2 tiptoe run (slot 3, cores 24-31, port offset 30300)
+[2026-11-03 19:23:58] fever score
+[2026-11-03 19:24:59] dbpedia s3 prepared
+[2026-11-03 19:25:53] fever score done
+[2026-11-03 19:27:07] dbpedia graph done
+[2026-11-03 19:27:07] dbpedia pacmann runs
+[2026-11-03 19:29:56] dbpedia pacmann done
+[2026-11-03 20:11:44] climate-fever s1 tiptoe done
+[2026-11-03 20:11:44] dbpedia s3 tiptoe run (slot 0, cores 0-7, port offset 30000)
+[2026-11-03 20:17:20] climate-fever s3 tiptoe done
+[2026-11-03 20:17:40] climate-fever s2 tiptoe done
+[2026-11-03 20:17:58] climate-fever score
+[2026-11-03 20:18:31] dbpedia s1 tiptoe done
+[2026-11-03 20:19:48] dbpedia s2 tiptoe done
+[2026-11-03 20:20:28] climate-fever score done
+[2026-11-03 21:04:24] dbpedia s3 tiptoe done
+[2026-11-03 21:04:58] dbpedia score
+[2026-11-03 21:06:45] dbpedia score done
+[2026-11-03 21:06:45] ALL DONE

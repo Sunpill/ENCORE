@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/encore/runs/msmarco_baselines_1103/src/collect_tiptoe.py", line 56, in <module>
+    main()
+  File "/encore/runs/msmarco_baselines_1103/src/collect_tiptoe.py", line 16, in main
+    items = [json.loads(line) for line in (root / 'tiptoe_results' / 'queries.jsonl').read_text().splitlines()]
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/encore/base/micromamba/envs/encbench/lib/python3.11/pathlib.py", line 1058, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/encore/base/micromamba/envs/encbench/lib/python3.11/pathlib.py", line 1044, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/encore/runs/msmarco_baselines_1103/tiptoe_results/tiptoe_results/queries.jsonl'

@@ -1,0 +1,26 @@
+{
+  "dataset": "hotpotqa",
+  "run": 1,
+  "seed": 20260915,
+  "documents": 5233329,
+  "tokens": 310687773,
+  "published_tokens": 310687773,
+  "chunks": 639,
+  "cells": 262144,
+  "max_cell_tokens": 21773,
+  "empty_cells": 0,
+  "codec_sha256": "13115b014ef5d0a0940ccb68b66c3a2f4ff88771566d6db56a06e89247d87cfc",
+  "codec_equals_published": true,
+  "token_counts_and_doclens_equal_published_every_chunk": true,
+  "chunks_with_packer_cross_check": 12,
+  "chunks_compared_with_published_bytes": 639,
+  "chunks_byte_identical_to_published": 639,
+  "chunks_not_identical": [],
+  "elapsed_s": 69.54974150657654,
+  "inverted_files_equal_published": {
+    "inverted_token_ids.u64": true,
+    "inverted_offsets.npy": true,
+    "document_offsets.npy": true,
+    "doc_ids.json": true
+  }
+}

@@ -1,0 +1,58 @@
+{
+ "dataset": "msmarco",
+ "N": 8841823,
+ "chunks": [
+  0,
+  353
+ ],
+ "batches": [
+  256,
+  128,
+  64
+ ],
+ "gpu": "GPU-83e09a0c-9f4d-4c2c-e224-c56893d4796e",
+ "attempts": [
+  {
+   "chunk": 0,
+   "rows": 25000,
+   "batch": 256,
+   "seconds": 39.6,
+   "sha256": "00cb4250a2b6a94aa43295cc9c888ed2edf118911b3ab21ebb97e18586f47988",
+   "published": "6857638afbfbbb527955adc55a52d346133e0a2fa3ffaace360df66f0ec39e9c",
+   "identical": false
+  },
+  {
+   "chunk": 0,
+   "rows": 25000,
+   "batch": 128,
+   "seconds": 36.9,
+   "sha256": "6857638afbfbbb527955adc55a52d346133e0a2fa3ffaace360df66f0ec39e9c",
+   "published": "6857638afbfbbb527955adc55a52d346133e0a2fa3ffaace360df66f0ec39e9c",
+   "identical": true
+  },
+  {
+   "chunk": 353,
+   "rows": 16823,
+   "batch": 256,
+   "seconds": 26.2,
+   "sha256": "02ed9e421d7e7996b33a67e02c34cd4effeff15b161f666b9e6cd81de5a811c4",
+   "published": "2d3607f670c7f72826d14abff6f8d06845972a0248feed0db25219ced84885d2",
+   "identical": false
+  },
+  {
+   "chunk": 353,
+   "rows": 16823,
+   "batch": 128,
+   "seconds": 24.1,
+   "sha256": "2d3607f670c7f72826d14abff6f8d06845972a0248feed0db25219ced84885d2",
+   "published": "2d3607f670c7f72826d14abff6f8d06845972a0248feed0db25219ced84885d2",
+   "identical": true
+  }
+ ],
+ "match": {
+  "0": 128,
+  "353": 128
+ },
+ "status": "PASS",
+ "batch": 128
+}

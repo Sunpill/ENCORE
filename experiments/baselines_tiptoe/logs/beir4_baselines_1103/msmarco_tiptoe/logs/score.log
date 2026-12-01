@@ -1,0 +1,8 @@
+tiptoe own {"ndcg_at10": 19.653010248431514, "mrr_at10": 15.873214285714301} crec 40.625
+texts 12703 in 21s
+device cuda:0 NVIDIA L40S
+Loading weights:   0%|          | 0/44 [00:00<?, ?it/s]Loading weights: 100%|██████████| 44/44 [00:00<00:00, 11823.27it/s]
+ce params 16797440 sentence_transformers 5.7.0
+tiptoe ce17m {"ndcg_at10": 23.71494595759693, "mrr_at10": 20.65585317460318}
+WROTE /encore/runs/beir4_baselines_1103/msmarco_tiptoe/quality/ARMS.json
+tiptoe       own 15.87/19.65  crec 40.62  +CE 20.66/23.71

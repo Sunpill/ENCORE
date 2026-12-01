@@ -1,0 +1,21 @@
+{
+ "note": "Written for the artifact release; it is not part of any measured pipeline. CITED values, not measured by us: the nDCG@10 that the ColBERTv2 paper reports for its own system on BEIR, as printed in the column 'Reported' of table_native_new.tex and in the supplement. The values and the table reference are those recorded in the project's evidence file (revision_facts.colbert_published_beir); they were not re-read from the PDF when this repository was assembled.",
+ "kind": "cited",
+ "source": {
+  "paper": "K. Santhanam, O. Khattab, J. Saad-Falcon, C. Potts, M. Zaharia. ColBERTv2: Effective and Efficient Retrieval via Lightweight Late Interaction. NAACL 2022, pages 3715-3734.",
+  "table": "Table 5(a)",
+  "url": "https://people.eecs.berkeley.edu/~matei/papers/2022/naacl_colbert_v2.pdf",
+  "citation_key_in_manuscript": "santhanam2022colbertv2"
+ },
+ "metric": "nDCG@10 x 100, all test queries of each BEIR task",
+ "values": {
+  "nq": 56.2,
+  "hotpotqa": 66.7,
+  "fever": 78.5,
+  "climate-fever": 17.6,
+  "dbpedia": 44.6
+ },
+ "not_reported": {
+  "msmarco": "the manuscript prints no published value for MS MARCO in this column"
+ }
+}

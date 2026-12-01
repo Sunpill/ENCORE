@@ -1,0 +1,23 @@
+tiptoe_s1 own {"ndcg_at10": 14.027181011796621, "mrr_at10": 34.21825396825396} crec 9.919741750743832
+pacmann_s1 own {"ndcg_at10": 24.318852946489393, "mrr_at10": 50.8560515873016} crec 21.993234405050945
+tiptoe_s2 own {"ndcg_at10": 14.044629996908759, "mrr_at10": 33.79384920634921} crec 10.592649537436445
+pacmann_s2 own {"ndcg_at10": 24.61430205550909, "mrr_at10": 51.80982142857143} crec 21.833984339076995
+tiptoe_s3 own {"ndcg_at10": 14.37194952790315, "mrr_at10": 34.118849206349196} crec 10.84887883049699
+pacmann_s3 own {"ndcg_at10": 24.77579286894023, "mrr_at10": 51.932043650793645} crec 22.62344804406043
+texts 35526 in 10s
+device cuda:0 NVIDIA L40S
+Loading weights:   0%|          | 0/44 [00:00<?, ?it/s]Loading weights: 100%|██████████| 44/44 [00:00<00:00, 9495.23it/s]
+ce params 16797440 sentence_transformers 5.7.0
+tiptoe_s1 ce17m {"ndcg_at10": 17.53441826215473, "mrr_at10": 41.377678571428575}
+pacmann_s1 ce17m {"ndcg_at10": 29.512625155308328, "mrr_at10": 58.257539682539694}
+tiptoe_s2 ce17m {"ndcg_at10": 17.61423813257197, "mrr_at10": 40.10992063492063}
+pacmann_s2 ce17m {"ndcg_at10": 29.72400337309979, "mrr_at10": 58.45644841269842}
+tiptoe_s3 ce17m {"ndcg_at10": 18.08636577090817, "mrr_at10": 41.17172619047619}
+pacmann_s3 ce17m {"ndcg_at10": 29.84810259340919, "mrr_at10": 59.14474206349207}
+WROTE /encore/runs/released_beir5_1103/dbpedia/quality/ARMS.json
+tiptoe_s1    own 34.22/14.03  crec 9.92  +CE 41.38/17.53
+pacmann_s1   own 50.86/24.32  crec 21.99  +CE 58.26/29.51
+tiptoe_s2    own 33.79/14.04  crec 10.59  +CE 40.11/17.61
+pacmann_s2   own 51.81/24.61  crec 21.83  +CE 58.46/29.72
+tiptoe_s3    own 34.12/14.37  crec 10.85  +CE 41.17/18.09
+pacmann_s3   own 51.93/24.78  crec 22.62  +CE 59.14/29.85

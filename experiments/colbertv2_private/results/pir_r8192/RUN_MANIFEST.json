@@ -1,0 +1,131 @@
+{
+  "status": "PREPARED_NOT_LAUNCHED",
+  "remote_root": "/encore/runs/followup_0917/client_cost_warm_v3",
+  "jobs": [
+    {
+      "id": "representative_warm_pir",
+      "command": [
+        "/encore/base/micromamba/envs/ce_eval/bin/python",
+        "/encore/runs/followup_0917/client_cost_warm_v3/run_actor_bench.py",
+        "--execute",
+        "--plan",
+        "/encore/runs/followup_0917/client_cost_warm_v3/PLAN.json",
+        "--out",
+        "/encore/runs/followup_0917/client_cost_warm_v3/results"
+      ],
+      "env": {
+        "CUDA_VISIBLE_DEVICES": "",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      },
+      "required_files": [
+        "/encore/runs/followup_0917/client_cost_warm_v3/run_actor_bench.py",
+        "/encore/runs/followup_0917/client_cost_warm_v3/memory_monitor.py",
+        "/encore/runs/followup_0917/client_cost_warm_v3/inspire_actor.rs",
+        "/encore/runs/followup_0917/client_cost_warm_v3/PLAN.json",
+        "/encore/runs/followup_0917/client_cost_v2/compile_preflight_v1/inspire_actor"
+      ],
+      "depends_on": [],
+      "completion": "/encore/runs/followup_0917/client_cost_warm_v3/results/COMPLETE.json",
+      "max_wall_seconds": 14400,
+      "source_hashes": {
+        "/encore/runs/followup_0917/client_cost_warm_v3/run_actor_bench.py": "c9e66aa1c105c0b3a4409c0c6b2b5235c735a4d362f5ac83090f70692da1819f",
+        "/encore/runs/followup_0917/client_cost_warm_v3/memory_monitor.py": "3f298b7fb5673f992a5f86bb0cce4a536d97e617b42d6cc9c065f700c8feb5bb",
+        "/encore/runs/followup_0917/client_cost_warm_v3/inspire_actor.rs": "0db623003e887318c860f114d05b0f0427baf377000fd3b8f58ffae84479dd96",
+        "/encore/runs/followup_0917/client_cost_warm_v3/PLAN.json": "5b7fc32b496b453559f4cd7834332c1ab427f216aca1e30913fa4e70ec47bc39",
+        "/encore/runs/followup_0917/client_cost_v2/compile_preflight_v1/inspire_actor": "6e6010abc7b8499e205a0e2f0084e86af2e110ea10a6f0d7b6cc149cda9c87c8"
+      },
+      "resources": {
+        "server_cpus": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59
+        ],
+        "client_cpus": [
+          60,
+          61,
+          62,
+          63
+        ],
+        "server_threads": 60,
+        "client_threads": 4,
+        "server_address_space_limit_gib": 48,
+        "estimated_manager_ram_gib": 4,
+        "gpu": null,
+        "disk_budget_gib": 4
+      },
+      "estimated_minutes": [
+        20,
+        90
+      ],
+      "scope": "8 representative resident buckets for10 labels. One DB preparation per unique bucket;90 measured fresh-key requests each. No full search, no repeated full DB cold workload."
+    }
+  ],
+  "preprocessing_count": {
+    "smoke": 1,
+    "actual_unique_bucket_inputs": 8
+  },
+  "numerical_crypto_gate": "PENDING: first job step is actual tiny smoke; no false PASS",
+  "checks": {
+    "python_syntax": "PASS",
+    "distinct_target_count": "PASS",
+    "selected_input_hashes": "READ_ONLY_VERIFIED",
+    "compiled_source_and_binary_sha": "READ_ONLY_VERIFIED"
+  }
+}

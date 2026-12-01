@@ -1,0 +1,26 @@
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]Loading weights: 100%|██████████| 134/134 [00:00<00:00, 2387.39it/s]
+{"phase": "searched", "shard": 0, "documents": 450000, "index_bytes": 3880467581}
+{"phase": "searched", "shard": 1, "documents": 450000, "index_bytes": 3831907100}
+{"phase": "searched", "shard": 2, "documents": 450000, "index_bytes": 3786795547}
+{"phase": "searched", "shard": 3, "documents": 450000, "index_bytes": 3787608917}
+{"phase": "searched", "shard": 4, "documents": 450000, "index_bytes": 3935942820}
+{"phase": "searched", "shard": 5, "documents": 431468, "index_bytes": 3761740698}
+{
+ "dataset": "nq",
+ "model": "lightonai/LateOn",
+ "snapshot": "/encore/base/hf_cache/hub/models--lightonai--LateOn/snapshots/62911e105059585d244384c7d17826e35f669c17",
+ "documents": 2681468,
+ "tokens": 266464562,
+ "mean_tokens_per_document": 99.37264289560792,
+ "nbits": 2,
+ "shards": 6,
+ "k_per_shard": 100,
+ "index_bytes": 22984462663,
+ "index_bytes_per_document": 8571.59685030737,
+ "queries": 400,
+ "ndcg_at10": 0.6172942752871158,
+ "mrr_at10": 0.569420634920635,
+ "scope": "sharded PLAID index; each shard built by its own create call; retrieval merges the per-shard top-k by MaxSim score; quality on the campaign 400 queries; no PIR layout or private cost is claimed here",
+ "started": 1790114278.8762178,
+ "finished": 1790114387.5218158
+}

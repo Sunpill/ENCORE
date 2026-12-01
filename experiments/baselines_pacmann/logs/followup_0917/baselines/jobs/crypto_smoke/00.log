@@ -1,0 +1,19 @@
+=== RUN   TestMatchedPrivateRecordGate
+DBEntryByteNum:  896
+DB Entry Number:  4096
+The raw DB has size (GB):  0.00341796875
+DB size:  458752
+-----------BatchPIR config --------
+DB size in MB = 3.5
+DBSize: 4096, DBEntryByteNum: 896, BatchSize: 32, PartitionNum: 16, PartitionSize: 256, ThreadNum: 1, FailureProbLog2: 8
+max query num = 44
+max query per chunk = 40
+total storage = 11.9453125 MB
+comm cost per batch = 29 KB
+amortized preprocessing comm cost = 81.45454545454545 KB
+total amortized comm cost = 110.45454545454545 KB
+-----------------------------
+2026/09/17 07:53:29 Preprocessing time = 27.280136ms
+    matched_pacmann_test.go:29: Verified 32 exact private records including vector bytes and graph neighbors
+--- PASS: TestMatchedPrivateRecordGate (0.08s)
+PASS

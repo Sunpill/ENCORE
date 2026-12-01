@@ -1,0 +1,2 @@
+hotpotqa_ours_cluster {'records': 88, 'mean_bucket': 63.697916666666664, 'bucket_rule': 'fullest bucket of the public directory', 'width': 467752, 'dim0': 2048}
+DONE hotpotqa_ours_cluster

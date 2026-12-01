@@ -1,0 +1,5 @@
+{"dataset": "climate-fever", "tag": "pub_s1", "configs": 4}
+
+real	3m29.744s
+user	9m59.651s
+sys	0m51.679s

@@ -1,0 +1,34 @@
+Working directory:  /encore/scratch/pacmann_exact/hotpotqa
+Data name:  pacmann_documents
+Dataset name:  pacmann_documents_5233329_192_32
+2026/11/19 02:59:41 Loading vectors from file: /encore/scratch/pacmann_exact/hotpotqa/pacmann_documents.fvecs
+2026/11/19 02:59:50 Loading graph from file /encore/scratch/pacmann_exact/hotpotqa/pacmann_documents_5233329_192_32_graph.npy
+2026/11/19 02:59:54 Loading queries from file: /encore/runs/beir4_baselines_1103/hotpotqa/inputs_pac192/pacmann_queries.fvecs
+DBEntryByteNum:  896
+DB Entry Number:  5233329
+The raw DB has size (GB):  4.367030024528503
+DB size:  586132848
+-----------BatchPIR config --------
+DB size in MB = 4471.8387451171875
+DBSize: 5233329, DBEntryByteNum: 896, BatchSize: 32, PartitionNum: 16, PartitionSize: 327084, ThreadNum: 1, FailureProbLog2: 8
+max query num = 3631
+max query per chunk = 136
+total storage = 799.8125 MB
+comm cost per batch = 48 KB
+amortized preprocessing comm cost = 1261.1299573120352 KB
+total amortized comm cost = 1309.1299573120352 KB
+-----------------------------
+2026/11/19 03:00:16 Preprocessing time = 12.779371693s
+2026/11/19 03:00:16 Preprocessing time:  22.610816996s
+2026/11/19 03:00:16 Processing query 0
+2026/11/19 03:00:17 Processing query 100
+2026/11/19 03:00:17 Processing query 200
+2026/11/19 03:00:17 Processing query 300
+2026/11/19 03:00:17 Total Online time:  1.110071825s
+2026/11/19 03:00:17 Average search time:  0.0027751795624999997  seconds per query
+2026/11/19 03:00:17 Average maintainence time:  0  seconds per query
+2026/11/19 03:00:17 Total query number:  768000
+2026/11/19 03:00:17 Successful query number:  0
+2026/11/19 03:00:17 Success rate:  0
+2026/11/19 03:00:17 Writing answers to the output file:  /encore/runs/pacmann_exact_1119/out/hotpotqa/s2/rankings.txt
+2026/11/19 03:00:17 Writing the report to the file: /encore/runs/pacmann_exact_1119/out/hotpotqa/s2/cost_report.txt

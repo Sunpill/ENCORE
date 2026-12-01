@@ -1,0 +1,48 @@
+{
+  "export": "/encore/runs/colbert_x3_0930/work/nq/pages_r2_b1/EXPORT_COMPLETE.json",
+  "dataset": "nq",
+  "run": 2,
+  "seed": 20260916,
+  "nbits": 1,
+  "page_bytes": 65536,
+  "page_capacity": 2730,
+  "page_count": 167158,
+  "cells": 131072,
+  "token_count": 248073752,
+  "store": "/encore/runs/colbert_x3_0930/work/nq/pages_r2_b1/cluster_pages.bin",
+  "store_sha256_recomputed": "6abc0283ab53f4bd269edb01e4b18c58b16360e6dc8faee86dae225a376c049e",
+  "store_sha256_matches_manifest": true,
+  "A_headers": {
+    "pages_checked": 167158,
+    "cell_field_equal": true,
+    "length_field_equal": true,
+    "valid_slot_total": 248073752,
+    "valid_slot_total_equals_tokens": true,
+    "length_never_exceeds_capacity": true,
+    "length_positive": true
+  },
+  "B_padding": {
+    "padding_bytes_per_page": 8,
+    "nonzero_padding_bytes": 0,
+    "partial_pages": 131044,
+    "nonzero_bytes_in_unused_slots": 0,
+    "all_zero": true
+  },
+  "C_full_field": {
+    "tokens_checked": 248073752,
+    "chunks": 328,
+    "docid_centroid_residual_all_equal": true,
+    "cell_cursor_equals_public_counts": true
+  },
+  "D_recovery": {
+    "cells_sampled": 259,
+    "tokens_recovered_through_layout": 577398,
+    "recovered_full_field_equal": true,
+    "pages_byte_compared": 361,
+    "pages_byte_equal": 361,
+    "max_count_cell_included": true,
+    "byte_parity_all_equal": true
+  },
+  "status": "PASS",
+  "elapsed_s": 74.10110831260681
+}

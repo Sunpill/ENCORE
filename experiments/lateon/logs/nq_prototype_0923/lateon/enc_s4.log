@@ -1,0 +1,23 @@
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]Loading weights: 100%|██████████| 134/134 [00:00<00:00, 11762.03it/s]
+{"shard": 4, "chunk": 4, "done": 25000, "docs_per_second": 221.1}
+{"shard": 4, "chunk": 9, "done": 50000, "docs_per_second": 211.5}
+{"shard": 4, "chunk": 14, "done": 75000, "docs_per_second": 260.7}
+{"shard": 4, "chunk": 19, "done": 100000, "docs_per_second": 295.1}
+{"shard": 4, "chunk": 24, "done": 125000, "docs_per_second": 321.6}
+{"shard": 4, "chunk": 29, "done": 150000, "docs_per_second": 340.8}
+{"shard": 4, "chunk": 34, "done": 175000, "docs_per_second": 357.9}
+{"shard": 4, "chunk": 39, "done": 200000, "docs_per_second": 371.5}
+{"shard": 4, "chunk": 44, "done": 225000, "docs_per_second": 383.5}
+{"shard": 4, "chunk": 49, "done": 250000, "docs_per_second": 393.3}
+{"shard": 4, "chunk": 54, "done": 275000, "docs_per_second": 401.8}
+{"shard": 4, "chunk": 59, "done": 300000, "docs_per_second": 406.9}
+{"shard": 4, "chunk": 64, "done": 325000, "docs_per_second": 413.4}
+{"shard": 4, "chunk": 69, "done": 350000, "docs_per_second": 418.0}
+{"shard": 4, "chunk": 74, "done": 375000, "docs_per_second": 422.8}
+{"shard": 4, "chunk": 79, "done": 400000, "docs_per_second": 426.7}
+{"shard": 4, "chunk": 84, "done": 425000, "docs_per_second": 429.9}
+{"shard": 4, "chunk": 89, "done": 450000, "docs_per_second": 431.6}
+{"shard": 4, "chunk": 94, "done": 475000, "docs_per_second": 434.9}
+{"shard": 4, "chunk": 99, "done": 500000, "docs_per_second": 437.3}
+{"shard": 4, "chunk": 104, "done": 525000, "docs_per_second": 439.9}
+{"shard": 4, "complete": true, "documents": 525000}

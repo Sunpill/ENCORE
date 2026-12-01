@@ -1,0 +1,10 @@
+{
+  "entry_bytes": 137488,
+  "original_record_bytes": 137484,
+  "files": {
+    "util/util.go": "ceb681c414223fa95c2e0887ab10bc37ce3a2b15b428f260fb1507c921f2be5f",
+    "server/server.go": "e2a5e7c9a6c124d2eac974d087317201bdd9e6c4cfebcb36d43c1b64a89db025",
+    "client_new/client_new.go": "2f527cd5d34c83263d54a9abb77f6e05c3ce0d3202baa3022b90013e13d372ae",
+    "config.txt": "341dc4ab4550d1961970de94228ad4f355c0469f82b4a43b2060bcd2d3d9d092"
+  }
+}

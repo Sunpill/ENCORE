@@ -1,0 +1,6 @@
+{
+  "search_ld_library_path": "/encore/runs/campaign_0915/codec_deps/usr/lib/x86_64-linux-gnu",
+  "libglog_realpath": "/encore/runs/campaign_0915/codec_deps/usr/lib/x86_64-linux-gnu/libglog.so.0.6.0",
+  "libglog_sha256": "cc080fc134a77c4a2e415e2143566aa925d01a858592a9e660eb5430c56bddf1",
+  "note": "search binary links libglog.so.1 but search.cpp does not use glog; loader path applied to search subprocesses only, not to the CE scorer"
+}

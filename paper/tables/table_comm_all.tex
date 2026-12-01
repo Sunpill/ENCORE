@@ -1,0 +1,26 @@
+\begin{table*}[!t]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{Communication on seven workloads (MiB/search): online, per-search precomputable and amortized epoch traffic, as in Table~\ref{tab:supp_baseline_traffic}, with the rows and parameters of Table~\ref{tab:eval_headline}.}
+\label{tab:supp_comm_all}
+\begin{tabular}{@{}l rrrrrrr@{}}
+\toprule
+System & NQ & HotpotQA & MS~MARCO & FEVER & Climate-FEVER & DBpedia & Wiki6M \\
+\midrule
+\multicolumn{8}{@{}l}{\emph{Released}} \\
+Tiptoe~\cite{henzinger2023private} & 48.93 & 49.01 & 52.87 & 52.77 & 52.77 & 48.99 & n/a \\
+PACMANN~\cite{zhou2025pacmann} & 66.83 & 84.85 & 107.78 & 89.74 & 89.74 & 81.08 & n/a \\
+\midrule
+\multicolumn{8}{@{}l}{\emph{Our adaptations (our embeddings)}} \\
+\cite{henzinger2023private} & 48.93 & 49.01 & 52.87 & 52.77 & 52.77 & 48.99 & 52.79 \\
+\cite{henzinger2023private} + CE & 60.85 & 66.93 & 67.04 & 66.93 & 66.93 & 66.91 & 66.95 \\
+\cite{zhou2025pacmann} PCA-192 & 109.45 & 127.04 & 162.27 & 132.81 & 132.81 & 121.51 & 138.93 \\
+\cite{zhou2025pacmann} PCA-192 + CE & 121.37 & 144.96 & 176.44 & 146.97 & 146.97 & 139.42 & 153.10 \\
+\cite{zhou2025pacmann} 768 & 320.54 & 384.55 & 466.98 & 393.10 & 393.10 & 369.62 & 408.94 \\
+\cite{zhou2025pacmann} 768 + CE & 332.46 & 402.47 & 481.15 & 407.27 & 407.27 & 387.53 & 423.11 \\
+\midrule
+Ours SAQ1 & 158.06 & 231.56 & 180.56 & 247.31 & 136.69 & 215.81 & 141.19 \\
+Ours SAQ2 & 218.81 & 357.56 & 286.31 & 368.81 & 197.44 & 319.31 & 208.69 \\
+\bottomrule
+\end{tabular}
+\end{table*}

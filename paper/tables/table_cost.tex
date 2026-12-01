@@ -1,0 +1,19 @@
+\begin{table}[!t]
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{NQ per-bucket means, four cores per party. \ours{} uses Clusters and Candidate documents; Final documents is the baselines' $K=10$ round. Client excludes server wait; Wall is the client-clock round; upload includes fresh keys.}
+\label{tab:eval_cost}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Per-bucket quantity & Clusters & Candidate documents & Final documents \\
+\midrule
+Buckets/search & 192 & 48 & 15 \\
+Client (s) & 0.138 & 0.103 & 0.110 \\
+Server evaluation (s) & 1.088 & 0.421 & 0.575 \\
+Wall (s) & 1.251 & 0.553 & 0.720 \\
+Server preprocessing (s) & 267.15 & 73.49 & 85.82 \\
+Upload (KiB) & 304 & 416 & 544 \\
+Download (KiB) & 756 & 12 & 12 \\
+\bottomrule
+\end{tabular}
+\end{table}

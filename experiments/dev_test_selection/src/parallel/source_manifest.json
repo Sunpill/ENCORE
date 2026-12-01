@@ -1,0 +1,15 @@
+{
+  "sha256": {
+    "common.py": "7be15519b3a7d5cf166d9dc8ab3e7d46f7540cf4017a7ea9f37935b95277800f",
+    "FROZEN_QUERY_SETS.json": "3d43ab9b04885128067cfd175c4a80178ab7f71a0300b41fc16960889a52c040",
+    "NEW_SELECTION_PLAN.json": "3b8cff1118a0501a2790298b6aba24c15a7c735edf2aff245f3b69d2a9a46386",
+    "PARALLEL_PLAN.json": "aab77794471bbe08a53dbd927bc3b4f180c86236176cac4ac89358d561796d91",
+    "parallel_queries.py": "6b802b6c8b1f19e42fec99ae0c7290c56f081013e623f0f13db386a2bf84026f",
+    "PLAN.json": "c11c7b3006955efb7c228bcd3df625d0514bb8e599e40513e585934298b62774",
+    "prepare_new_queries.py": "44fbdfe1046069d1ef91b84358bbec10b6eb2e7f6e62cbef12098099639d11de",
+    "run_new_queries.py": "b045aa18263afaf5e5921bf4ee1022b616fa2facfda863383e40b09a30254938",
+    "score.py": "09d4cdbdd775db5fdc1e9820f8791ad748a2d357299ad410a10a5291b81505c9",
+    "verify_results.py": "b1b630c8abb0bf569a195eadb2522212634f53dcbd0658576648c6be7f2e385e"
+  },
+  "change": "Dataset concurrency and explicit physical GPU UUIDs/CPU arguments only; NQ v2 adopted without restarting, model/selection/query protocol unchanged"
+}

@@ -1,0 +1,12 @@
+{
+  "stage": "text",
+  "batch": 32,
+  "buckets": 48,
+  "bucket": 46,
+  "records": 164995,
+  "width": 2048,
+  "dim0": 16384,
+  "manifest_sha256": "de3ca71c9277201f6def87ba42ae40e75f7c12f6f7f1baa1f86af9203748d5ef",
+  "source_store_sha256": "062a44cb8beb58c566ea4b511d280bec187f68f1dc88652ee220252c2d49255e",
+  "directory_sha256": "f4f1c1a457e8126cefd4d44f135c72ecbfa450b51c01882e36dd35ce18c4b6b2"
+}

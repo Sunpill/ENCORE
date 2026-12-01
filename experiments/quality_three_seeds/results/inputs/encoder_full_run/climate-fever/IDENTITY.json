@@ -1,0 +1,31 @@
+{
+  "dataset": "climate-fever",
+  "N": 5416593,
+  "full_N": 5416593,
+  "gate": false,
+  "snapshot": "/encore/base/hf_cache/hub/models--lightonai--DenseOn/snapshots/cb9947ebccb33862d24e3c7ca2edb25e51acd887",
+  "checkpoint_sha256": "09485a8757d3e031d7ab9c9c0e77d2f958339b58ce510feafbe5b6d22164d7f2",
+  "source_manifest_sha256": "6e8f8cd110702fe60f1c1f50dbf8d0a10af1323262ec8f2f0c556960ca7b5bce",
+  "source_corpus": "/encore/base/encbench/data/climate-fever/docs_ordered.jsonl",
+  "source_corpus_sha256": "34891c910b2b2d242be3340f6f74bb20c1b3f72f0457e14f01709ba0c221224c",
+  "output_dtype": "float32",
+  "model_dtype": "torch.float32",
+  "autocast": false,
+  "tf32": false,
+  "max_seq_length": 512,
+  "pooling": "CLS",
+  "normalize_embeddings": true,
+  "batch_size": 64,
+  "prompts": {
+    "query": "query: ",
+    "document": "document: "
+  },
+  "checkpoint_all_tensors_equal": true,
+  "versions": {
+    "torch": "2.11.0+cu126",
+    "transformers": "5.3.0",
+    "sentence-transformers": "5.3.0"
+  },
+  "script_sha256": "fcd9e54303d209053d66b2de9de271bdf7eddddf52c91a140460491396c6c419",
+  "started": 1789514738.1402078
+}

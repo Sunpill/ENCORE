@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "client_exit": 0,
+  "server_exits": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "verify": {
+    "0": {
+      "status": "PASS",
+      "error": null,
+      "n_measured": 95
+    },
+    "1": {
+      "status": "PASS",
+      "error": null,
+      "n_measured": 95
+    },
+    "2": {
+      "status": "PASS",
+      "error": null,
+      "n_measured": 95
+    },
+    "3": {
+      "status": "PASS",
+      "error": null,
+      "n_measured": 95
+    }
+  },
+  "t_servers_ready": 1790514122.6808758,
+  "t_client_done": 1790514190.5344784,
+  "stage": "text"
+}

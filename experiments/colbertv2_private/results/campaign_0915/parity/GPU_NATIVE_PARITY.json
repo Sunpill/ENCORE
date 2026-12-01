@@ -1,0 +1,201 @@
+{
+  "status": "PASS",
+  "started_unix": 1789478886.9247231,
+  "device": "cuda:0",
+  "threads": 2,
+  "official_reference": {
+    "repository": "https://github.com/stanford-futuredata/ColBERT",
+    "commit": "cc4f3dc91c0b45d2d08c251d9d95178285c65f1c",
+    "files": [
+      {
+        "path": "colbert/modeling/colbert.py",
+        "sha256": "29f54b1916a32b5682befc331f5391c5e757642cc7bc2a1842511b28bc7e378b",
+        "bytes": 7547,
+        "url": "https://raw.githubusercontent.com/stanford-futuredata/ColBERT/cc4f3dc91c0b45d2d08c251d9d95178285c65f1c/colbert/modeling/colbert.py"
+      },
+      {
+        "path": "colbert/modeling/tokenization/query_tokenization.py",
+        "sha256": "c765b93f0ad1386de0566edc0d349ec4cca0683f0f77a505b09c036fc025c285",
+        "bytes": 5057,
+        "url": "https://raw.githubusercontent.com/stanford-futuredata/ColBERT/cc4f3dc91c0b45d2d08c251d9d95178285c65f1c/colbert/modeling/tokenization/query_tokenization.py"
+      },
+      {
+        "path": "colbert/modeling/tokenization/doc_tokenization.py",
+        "sha256": "65df0d05ed77abe0667196d9aa4e1d4d13dbf865f23a87fa31ff367f3d6910be",
+        "bytes": 2441,
+        "url": "https://raw.githubusercontent.com/stanford-futuredata/ColBERT/cc4f3dc91c0b45d2d08c251d9d95178285c65f1c/colbert/modeling/tokenization/doc_tokenization.py"
+      },
+      {
+        "path": "colbert/modeling/tokenization/utils.py",
+        "sha256": "d2d48ce274335cc8f5fa95dcb3b117d9aa832d520a7d2ec2b3128866aba6d018",
+        "bytes": 2325,
+        "url": "https://raw.githubusercontent.com/stanford-futuredata/ColBERT/cc4f3dc91c0b45d2d08c251d9d95178285c65f1c/colbert/modeling/tokenization/utils.py"
+      },
+      {
+        "path": "colbert/indexing/codecs/residual.py",
+        "sha256": "64c1dce732fd8d5a9544bcf641cd350d8561d2329d0db461da09e35fc543d601",
+        "bytes": 10915,
+        "url": "https://raw.githubusercontent.com/stanford-futuredata/ColBERT/cc4f3dc91c0b45d2d08c251d9d95178285c65f1c/colbert/indexing/codecs/residual.py"
+      }
+    ]
+  },
+  "producer_source": {
+    "path": "/encore/runs/campaign_0915/native_colbertv2_20260915_221131/parity_1789478885/quality/native_common.py",
+    "sha256": "4234875ea5188f5fb0bd62682274c4f335623fa264ac00bc230b45288d892831"
+  },
+  "gate_source_sha256": "4b5576417c5690b3092b530783c3bb2dbf178c1f121ef4de12d61a29c3a92cdf",
+  "reference_core_sha256": "186d92e6e4955fb3a7fc5ab1678d963f6e287f2fd8608fa96743241ebbd6b9d7",
+  "scope": "Pinned official tokenizer/encoder methods with matched device and AMP versus producer; residual codec gate uses CPU-reference float32 semantics. Full-corpus candidate algorithm and official GPU residual kernels require separate gates.",
+  "declared_tolerances": {
+    "embedding_max_abs": 1e-06,
+    "decode_max_abs": 1e-06,
+    "direct_maxsim_abs": 1e-05,
+    "stored_fp16_norm_abs": 0.0008
+  },
+  "encoder_cells": [
+    {
+      "query_maxlen": 32,
+      "kind": "query",
+      "texts": 16,
+      "ids_exact": true,
+      "attention_exact": true,
+      "max_embedding_error": 0.0,
+      "max_nonzero_norm_error": 1.1920928955078125e-07,
+      "kept_lengths": [
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32
+      ],
+      "comparison_cast": "fp32",
+      "masked_attention_positions": 304
+    },
+    {
+      "query_maxlen": 32,
+      "kind": "doc",
+      "texts": 16,
+      "ids_exact": true,
+      "attention_exact": true,
+      "max_embedding_error": 0.0,
+      "max_nonzero_norm_error": 0.00011050701141357422,
+      "kept_lengths": [
+        3,
+        4,
+        6,
+        8,
+        11,
+        8,
+        300,
+        11,
+        3,
+        3,
+        9,
+        5,
+        15,
+        6,
+        32,
+        64
+      ],
+      "comparison_cast": "official_output_to_stored_fp16",
+      "masked_attention_positions": 4292
+    },
+    {
+      "query_maxlen": 64,
+      "kind": "query",
+      "texts": 16,
+      "ids_exact": true,
+      "attention_exact": true,
+      "max_embedding_error": 0.0,
+      "max_nonzero_norm_error": 1.1920928955078125e-07,
+      "kept_lengths": [
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "comparison_cast": "fp32",
+      "masked_attention_positions": 752
+    },
+    {
+      "query_maxlen": 64,
+      "kind": "doc",
+      "texts": 16,
+      "ids_exact": true,
+      "attention_exact": true,
+      "max_embedding_error": 0.0,
+      "max_nonzero_norm_error": 0.00011050701141357422,
+      "kept_lengths": [
+        3,
+        4,
+        6,
+        8,
+        11,
+        8,
+        300,
+        11,
+        3,
+        3,
+        9,
+        5,
+        15,
+        6,
+        32,
+        64
+      ],
+      "comparison_cast": "official_output_to_stored_fp16",
+      "masked_attention_positions": 4292
+    }
+  ],
+  "codec_cells": [
+    {
+      "nbits": 1,
+      "vectors": 64,
+      "packed_bytes_exact": true,
+      "cutoff_equal_exact": true,
+      "max_decode_error": 1.4901161193847656e-08,
+      "direct_maxsim_error": 1.6614875164577825e-07
+    },
+    {
+      "nbits": 2,
+      "vectors": 64,
+      "packed_bytes_exact": true,
+      "cutoff_equal_exact": true,
+      "max_decode_error": 2.9802322387695312e-08,
+      "direct_maxsim_error": 3.3388364339970167e-07
+    }
+  ],
+  "checkpoint": {
+    "revision": "c1e84128e85ef755c096a95bdb06b47793b13acf",
+    "weight_sha256": "3f58890b1dfdfec066ef12ba431fa9d56992da9e30a53489242c4156e37e9017",
+    "loaded_tensor_count": 200,
+    "omitted_keys": [
+      "bert.embeddings.position_ids"
+    ]
+  },
+  "finished_unix": 1789478891.4213922,
+  "elapsed_seconds": 4.496669292449951
+}

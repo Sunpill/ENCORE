@@ -1,0 +1,15 @@
+Transport limit of the released RAGtime-PIANO Piano backend raised from 12 MiB to 96 MiB (two lines, nothing else).
+Reconstructed for the artifact release as a zero-context unified diff of the two source copies of the run:
+the released tree (github.com/nd-dsp-lab/Piano-PIR-RAG-MODIFIED, commit 34a61a4bed5f6303146247ebbb51bdd4dcdc8a0f as recorded in the run notes)
+against the copy that was built for the n = 2,681,468 measurement. Apply from the repository root with: patch -p1 < transport_limit.diff
+
+--- a/client_new/client_new.go
++++ b/client_new/client_new.go
+@@ -1761 +1761 @@
+-	maxMsgSize := 12 * 1024 * 1024
++	maxMsgSize := 96 * 1024 * 1024
+--- a/server/server.go
++++ b/server/server.go
+@@ -289 +289 @@
+-	maxMsgSize := 12 * 1024 * 1024
++	maxMsgSize := 96 * 1024 * 1024

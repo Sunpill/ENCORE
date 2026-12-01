@@ -1,0 +1,17 @@
+{
+  "status": "compiled_binaries_present_crypto_gate_pending",
+  "binary_sha256": {
+    "/encore/runs/followup_0917/baselines/bin/tiptoe.test": "23299c5fab67dde200c872da6360dffec382b0b9f9f8fc2366dad6d490904787",
+    "/encore/runs/followup_0917/baselines/bin/pacmann": "58dc515afcf0867c00963b9b940190a8a17eea77b7fa3ba106baf316c979ac3b",
+    "/encore/runs/followup_0917/baselines/bin/pacmann_graph": "c6a0791df95bdd6cc09ec6f28fc6c4e2b1754a4723c37f39adfe75747828f924",
+    "/encore/runs/followup_0917/baselines/bin/pacmann_gate.test": "1945562b22a29acd55f060c49b8b12c5d6f03da41e53d7a88539e99471797162"
+  },
+  "build_completion_sha256": "52472d3fff5113e44be29f04c373e331ab27b05ad8ba8a9180c566b2bcd8865e",
+  "source_go_sha256": {
+    "matched_baseline_test.go": "2b586af5da0d31494da4f8cc3ba3b58c22419d0d8d2f6bdbd2d380ff1f1a48c3",
+    "matched_binary.go": "06826828ecd5c1a2313c981057526477e5912884430321fe16725f74b154fffc",
+    "matched_pacmann_test.go": "2987c15b2442813392b3e6012acd48307b9d69af4242fa9c4da2ada4afc0e24d",
+    "graph_build.go": "d4dfcb734ec26b0ff407796734d2cee5bce53fdaada58e2efb455953597b35cd"
+  },
+  "verified_at": 1789599208.5631664
+}

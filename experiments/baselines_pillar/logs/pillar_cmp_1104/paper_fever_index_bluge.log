@@ -1,0 +1,1 @@
+{"dataset": "fever", "analyzer": "bluge", "N": 5416568, "vocab": 2930117, "nnz": 195131823, "avgdl": 50.46653840586881, "workers": 12, "seconds": 65.95521569252014}

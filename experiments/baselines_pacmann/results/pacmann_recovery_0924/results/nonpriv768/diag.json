@@ -1,0 +1,21 @@
+{
+  "calls": 0,
+  "cap_per_partition": 0,
+  "distinct_idx": 0,
+  "dummy_issued": 0,
+  "err_chunk": 0,
+  "err_exceed_max": 0,
+  "err_no_hint": 0,
+  "err_none": 0,
+  "err_other": 0,
+  "err_range": 0,
+  "max_partition_load": 0,
+  "out_missing": 0,
+  "out_served": 0,
+  "overflow_slots": 0,
+  "partition_load_hist": {},
+  "real_issued": 0,
+  "requested_slots": 0,
+  "served_if_cap": {},
+  "total_idx": 0
+}

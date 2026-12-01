@@ -1,0 +1,39 @@
+{
+  "kmeans_seed": 1236,
+  "documents": 11019202,
+  "queries": 74,
+  "dimension": 192,
+  "slot_bits": 5,
+  "clusters": 5248,
+  "probes": 1,
+  "duplicate_percentile": 20,
+  "source": "/encore/scratch/atomic_run/corpus",
+  "qset": "/encore/scratch/atomic_run/qsets/test",
+  "s0": 354.0,
+  "t_native": 16.641865775177745,
+  "rms_target": 1.33,
+  "records_rms": 1.3300522269505273,
+  "records_clip_fraction": 0.0,
+  "variance_kept_by_192": 0.9202051837026397,
+  "cluster_rule": {
+    "rule": "64 * round(1280 * N / 2681468 / 64)",
+    "N": 11019202,
+    "records": 13223025,
+    "largest_cluster_records": 8480,
+    "smallest_cluster_records": 1
+  },
+  "encoder": "jina-clip-v2 Matryoshka-768 image tower (corpus) and text tower (queries), full orthogonal rotation",
+  "quality_plaintext": {
+    "pca192_5bit_native_rms": {
+      "t": 16.641865775177745,
+      "rms": 1.3300522269505273,
+      "ndcg10": 0.02212838682672089,
+      "mrr10": 0.08338695838695839,
+      "hit10": 0.16216216216216217,
+      "judged10": 0.11891891891891893,
+      "crecall32": 0.016471247708039802
+    }
+  },
+  "elapsed_s": 2678.541280031204,
+  "script_sha256": "16dd18bacdd8dc29f3d639f17715a551ce94a9cbf6521db4f734db23b0a44c96"
+}

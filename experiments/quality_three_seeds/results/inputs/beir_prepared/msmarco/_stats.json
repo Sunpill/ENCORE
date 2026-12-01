@@ -1,0 +1,11 @@
+{
+ "name": "msmarco",
+ "beir_name": "msmarco",
+ "split": "dev",
+ "n_docs": 8841823,
+ "n_queries": 6980,
+ "n_qrels": 7437,
+ "n_empty_docs": 0,
+ "corpus_sha256": "bb51d9f60a8c7e3fd2749040a217f316d5c0a9e2a72bc0b939234d628da67795",
+ "docs_ordered_bytes": 3399549633
+}

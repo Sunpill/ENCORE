@@ -1,0 +1,11 @@
+{
+  "documents": 5416593,
+  "tokens": 507785258,
+  "chunks": 662,
+  "bits": [
+    1,
+    2
+  ],
+  "manifest_sha256": "b77abc44e822f9073dbee6da60783ff063b42b501fd70e38f9042cc85753c094",
+  "finished": 1790738815.1095564
+}

@@ -1,0 +1,6 @@
+exact_s1 ndcg10 11.20 mrr10 9.35 hit10 17.00 crecall32 27.25 | +CE ndcg10 17.51 mrr10 15.07 hit10 25.00 crecall32 27.25
+priv_s1 ndcg10 11.52 mrr10 9.63 hit10 17.50 crecall32 27.50 | +CE ndcg10 17.64 mrr10 15.16 hit10 25.25 crecall32 27.50
+exact_s2 ndcg10 11.13 mrr10 9.20 hit10 17.25 crecall32 27.00 | +CE ndcg10 16.55 mrr10 13.89 hit10 24.75 crecall32 27.00
+priv_s2 ndcg10 11.13 mrr10 9.20 hit10 17.25 crecall32 27.00 | +CE ndcg10 16.55 mrr10 13.89 hit10 24.75 crecall32 27.00
+exact_s3 ndcg10 11.18 mrr10 9.34 hit10 17.00 crecall32 26.25 | +CE ndcg10 16.24 mrr10 13.80 hit10 23.75 crecall32 26.25
+priv_s3 ndcg10 11.18 mrr10 9.34 hit10 17.00 crecall32 26.25 | +CE ndcg10 16.24 mrr10 13.80 hit10 23.75 crecall32 26.25

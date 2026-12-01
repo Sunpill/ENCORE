@@ -1,0 +1,24 @@
+{
+  "documents": 11019202,
+  "queries": 74,
+  "dimension": 192,
+  "source": "/encore/scratch/atomic_run/builds/s1/prepared_test",
+  "variance_kept": 0.9209496597934559,
+  "transform": "PCA 768->192 fitted on the corpus and applied to documents and queries, as in PACMANN's own pipeline",
+  "files": {
+    "pacmann_documents.fvecs": {
+      "bytes": 8506823944
+    },
+    "pacmann_queries.fvecs": {
+      "bytes": 57128
+    },
+    "pca_components.npy": {
+      "bytes": 589952
+    },
+    "pca_mean.npy": {
+      "bytes": 3200
+    }
+  },
+  "script_sha256": "8cfa14b03402cb3d84dc81f4b6ac362682844ee22744692e461307d96ceacb60",
+  "elapsed_s": 165.3589129447937
+}

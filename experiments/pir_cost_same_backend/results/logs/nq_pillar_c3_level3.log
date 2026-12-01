@@ -1,0 +1,2 @@
+nq_pillar_c3_level3 {'records': 47250, 'mean_bucket': 46387.964375, 'bucket_rule': 'mean + 4 sd', 'width': 10, 'dim0': 2048}
+DONE nq_pillar_c3_level3

@@ -1,0 +1,79 @@
+Working directory:  /encore/runs/msmarco_baselines_1103/inputs_pac768
+Data name:  pacmann_documents
+Dataset name:  pacmann_documents_8841823_768_32
+2026/11/03 02:27:55 Loading vectors from file: /encore/runs/msmarco_baselines_1103/inputs_pac768/pacmann_documents.fvecs
+2026/11/03 02:29:02 Loading graph from file /encore/runs/msmarco_baselines_1103/inputs_pac768/pacmann_documents_8841823_768_32_graph.npy
+2026/11/03 02:29:07 Loading queries from file: /encore/runs/msmarco_baselines_1103/inputs_pac768/pacmann_queries.fvecs
+DBEntryByteNum:  3200
+DB Entry Number:  8841823
+The raw DB has size (GB):  26.350685954093933
+DB size:  3536729200
+-----------BatchPIR config --------
+DB size in MB = 26983.102416992188
+DBSize: 8841823, DBEntryByteNum: 3200, BatchSize: 32, PartitionNum: 16, PartitionSize: 552614, ThreadNum: 1, FailureProbLog2: 8
+max query num = 4914
+max query per chunk = 112
+total storage = 3685.9375 MB
+comm cost per batch = 134 KB
+amortized preprocessing comm cost = 5622.852436914937 KB
+total amortized comm cost = 5756.852436914937 KB
+-----------------------------
+2026/11/03 02:31:45 Preprocessing time = 1m35.851992304s
+2026/11/03 02:31:45 Preprocessing time:  2m37.807573588s
+2026/11/03 02:31:45 Processing query 0
+-----------BatchPIR config --------
+DB size in MB = 26983.102416992188
+DBSize: 8841823, DBEntryByteNum: 3200, BatchSize: 32, PartitionNum: 16, PartitionSize: 552614, ThreadNum: 1, FailureProbLog2: 8
+max query num = 4914
+max query per chunk = 112
+total storage = 3685.9375 MB
+comm cost per batch = 134 KB
+amortized preprocessing comm cost = 5622.852436914937 KB
+total amortized comm cost = 5756.852436914937 KB
+-----------------------------
+2026/11/03 02:38:52 Preprocessing time = 1m29.549003593s
+2026/11/03 02:40:07 Processing query 100
+-----------BatchPIR config --------
+DB size in MB = 26983.102416992188
+DBSize: 8841823, DBEntryByteNum: 3200, BatchSize: 32, PartitionNum: 16, PartitionSize: 552614, ThreadNum: 1, FailureProbLog2: 8
+max query num = 4914
+max query per chunk = 112
+total storage = 3685.9375 MB
+comm cost per batch = 134 KB
+amortized preprocessing comm cost = 5622.852436914937 KB
+total amortized comm cost = 5756.852436914937 KB
+-----------------------------
+2026/11/03 02:45:28 Preprocessing time = 1m28.05096851s
+2026/11/03 02:47:53 Processing query 200
+-----------BatchPIR config --------
+DB size in MB = 26983.102416992188
+DBSize: 8841823, DBEntryByteNum: 3200, BatchSize: 32, PartitionNum: 16, PartitionSize: 552614, ThreadNum: 1, FailureProbLog2: 8
+max query num = 4914
+max query per chunk = 112
+total storage = 3685.9375 MB
+comm cost per batch = 134 KB
+amortized preprocessing comm cost = 5622.852436914937 KB
+total amortized comm cost = 5756.852436914937 KB
+-----------------------------
+2026/11/03 02:52:08 Preprocessing time = 1m25.846475371s
+2026/11/03 02:55:49 Processing query 300
+-----------BatchPIR config --------
+DB size in MB = 26983.102416992188
+DBSize: 8841823, DBEntryByteNum: 3200, BatchSize: 32, PartitionNum: 16, PartitionSize: 552614, ThreadNum: 1, FailureProbLog2: 8
+max query num = 4914
+max query per chunk = 112
+total storage = 3685.9375 MB
+comm cost per batch = 134 KB
+amortized preprocessing comm cost = 5622.852436914937 KB
+total amortized comm cost = 5756.852436914937 KB
+-----------------------------
+2026/11/03 02:58:47 Preprocessing time = 1m25.11082714s
+2026/11/03 03:03:41 Total Online time:  26m7.964248188s
+2026/11/03 03:03:41 Average search time:  3.91991062047  seconds per query
+2026/11/03 03:03:41 Average maintainence time:  0.871394537065  seconds per query
+2026/11/03 03:03:41 Total query number:  768000
+2026/11/03 03:03:41 Successful query number:  767203
+2026/11/03 03:03:41 Success rate:  0.9989622
+2026/11/03 03:03:41 Writing answers to the output file:  /encore/runs/msmarco_baselines_1103/pacmann_runs/pac768_s1/rankings.txt
+2026/11/03 03:03:41 Writing the report to the file: /encore/runs/msmarco_baselines_1103/pacmann_runs/pac768_s1/cost_report.txt
+2026/11/03 03:03:41 Wrote CPU report to /encore/runs/msmarco_baselines_1103/pacmann_runs/pac768_s1/cpu_report.json

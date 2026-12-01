@@ -1,0 +1,87 @@
+[2026-11-03 09:29:13] launch pid 3027820
+[2026-11-03 09:29:13] setup nq clusters=1280
+[2026-11-03 09:29:13] setup msmarco clusters=4224
+[2026-11-03 09:29:13] setup hotpotqa clusters=2560
+[2026-11-03 09:29:13] setup fever clusters=2624
+[2026-11-03 09:29:13] setup climate-fever clusters=2624
+[2026-11-03 09:29:14] setup dbpedia clusters=2240
+[2026-11-03 09:29:14] setup imgquery clusters=2944
+[2026-11-03 09:29:14] imgquery pacmann waiting for 66 GB
+[2026-11-03 09:29:14] imgquery pacmann start (free 90 GB)
+[2026-11-03 09:29:14] msmarco s2 tiptoe prepare (k-means seed 1235, cores 64-79)
+[2026-11-03 09:29:14] imgquery s2 tiptoe prepare (k-means seed 1235, cores 32-47)
+[2026-11-03 09:29:14] fever s2 tiptoe prepare (k-means seed 1235, cores 48-63)
+[2026-11-03 09:39:16] imgquery pacmann192 graph done
+[2026-11-03 09:45:32] fever s2 prepared
+[2026-11-03 09:45:32] climate-fever s2 tiptoe prepare (k-means seed 1235, cores 48-63)
+[2026-11-03 09:46:14] fever s2 tiptoe run (slot 3, cores 24-31, port offset 10300)
+[2026-11-03 09:50:30] imgquery s2 prepared
+[2026-11-03 09:50:30] msmarco s3 tiptoe prepare (k-means seed 1236, cores 32-47)
+[2026-11-03 09:51:14] imgquery s2 tiptoe run (slot 2, cores 16-23, port offset 10200)
+[2026-11-03 09:53:59] imgquery pacmann768 graph done
+[2026-11-03 09:55:50] imgquery pacmann192 runs done
+[2026-11-03 09:56:20] msmarco s2 prepared
+[2026-11-03 09:56:20] imgquery s3 tiptoe prepare (k-means seed 1236, cores 64-79)
+[2026-11-03 09:57:14] msmarco s2 tiptoe run (slot 1, cores 8-15, port offset 10100)
+[2026-11-03 10:03:50] climate-fever s2 prepared
+[2026-11-03 10:03:50] fever s3 tiptoe prepare (k-means seed 1236, cores 48-63)
+[2026-11-03 10:04:14] climate-fever s2 tiptoe run (slot 0, cores 0-7, port offset 10000)
+[2026-11-03 10:16:06] imgquery s3 prepared
+[2026-11-03 10:16:06] climate-fever s3 tiptoe prepare (k-means seed 1236, cores 64-79)
+[2026-11-03 10:19:48] fever s3 prepared
+[2026-11-03 10:19:48] hotpotqa s2 tiptoe prepare (k-means seed 1235, cores 48-63)
+[2026-11-03 10:28:19] msmarco s3 prepared
+[2026-11-03 10:28:19] dbpedia s2 tiptoe prepare (k-means seed 1235, cores 32-47)
+[2026-11-03 10:28:43] imgquery pacmann768 runs done
+[2026-11-03 10:29:14] imgquery score pacmann: pac192_s1=/encore/runs/seeds_pacimg_1103/imgquery/pacmann_runs/pac192_s1/rankings.txt pac192_s2=/encore/runs/seeds_pacimg_1103/imgquery/pacmann_runs/pac192_s2/rankings.txt pac192_s3=/encore/runs/seeds_pacimg_1103/imgquery/pacmann_runs/pac192_s3/rankings.txt pac768_s1=/encore/runs/seeds_pacimg_1103/imgquery/pacmann_runs/pac768_s1/rankings.txt pac768_s2=/encore/runs/seeds_pacimg_1103/imgquery/pacmann_runs/pac768_s2/rankings.txt pac768_s3=/encore/runs/seeds_pacimg_1103/imgquery/pacmann_runs/pac768_s3/rankings.txt tiptoe_s1=/encore/runs/seeds_pacimg_1103/imgquery/tiptoe_s1/rankings.txt
+[2026-11-03 10:31:37] climate-fever s3 prepared
+[2026-11-03 10:31:37] hotpotqa s3 tiptoe prepare (k-means seed 1236, cores 64-79)
+[2026-11-03 10:32:23] hotpotqa s2 prepared
+[2026-11-03 10:32:23] dbpedia s3 tiptoe prepare (k-means seed 1236, cores 48-63)
+[2026-11-03 10:35:18] imgquery score pacmann done
+[2026-11-03 10:38:03] dbpedia s2 prepared
+[2026-11-03 10:38:03] nq s2 tiptoe prepare (k-means seed 1235, cores 32-47)
+[2026-11-03 10:40:47] dbpedia s3 prepared
+[2026-11-03 10:40:47] nq s3 tiptoe prepare (k-means seed 1236, cores 48-63)
+[2026-11-03 10:41:23] nq s2 prepared
+[2026-11-03 10:44:01] nq s3 prepared
+[2026-11-03 10:46:08] fever s2 tiptoe done
+[2026-11-03 10:46:08] msmarco s3 tiptoe run (slot 3, cores 24-31, port offset 10300)
+[2026-11-03 10:46:34] hotpotqa s3 prepared
+[2026-11-03 10:55:23] imgquery s2 tiptoe done
+[2026-11-03 10:55:23] imgquery s3 tiptoe run (slot 2, cores 16-23, port offset 10200)
+[2026-11-03 11:13:17] climate-fever s2 tiptoe done
+[2026-11-03 11:13:17] fever s3 tiptoe run (slot 0, cores 0-7, port offset 10000)
+[2026-11-03 11:29:13] msmarco s2 tiptoe done
+[2026-11-03 11:29:13] climate-fever s3 tiptoe run (slot 1, cores 8-15, port offset 10100)
+[2026-11-03 11:58:15] imgquery s3 tiptoe done
+[2026-11-03 11:58:15] hotpotqa s2 tiptoe run (slot 2, cores 16-23, port offset 10200)
+[2026-11-03 11:58:18] imgquery score all: pac192_s1=/encore/runs/seeds_pacimg_1103/imgquery/pacmann_runs/pac192_s1/rankings.txt pac192_s2=/encore/runs/seeds_pacimg_1103/imgquery/pacmann_runs/pac192_s2/rankings.txt pac192_s3=/encore/runs/seeds_pacimg_1103/imgquery/pacmann_runs/pac192_s3/rankings.txt pac768_s1=/encore/runs/seeds_pacimg_1103/imgquery/pacmann_runs/pac768_s1/rankings.txt pac768_s2=/encore/runs/seeds_pacimg_1103/imgquery/pacmann_runs/pac768_s2/rankings.txt pac768_s3=/encore/runs/seeds_pacimg_1103/imgquery/pacmann_runs/pac768_s3/rankings.txt tiptoe_s1=/encore/runs/seeds_pacimg_1103/imgquery/tiptoe_s1/rankings.txt tiptoe_s2=/encore/runs/seeds_pacimg_1103/imgquery/tiptoe_s2/rankings.txt tiptoe_s3=/encore/runs/seeds_pacimg_1103/imgquery/tiptoe_s3/rankings.txt
+[2026-11-03 12:02:17] imgquery score all done
+[2026-11-03 12:07:46] msmarco s3 tiptoe done
+[2026-11-03 12:07:46] dbpedia s2 tiptoe run (slot 3, cores 24-31, port offset 10300)
+[2026-11-03 12:08:14] msmarco score
+[2026-11-03 12:09:31] msmarco score done
+[2026-11-03 12:14:01] fever s3 tiptoe done
+[2026-11-03 12:14:01] hotpotqa s3 tiptoe run (slot 0, cores 0-7, port offset 10000)
+[2026-11-03 12:14:14] fever score
+[2026-11-03 12:15:31] fever score done
+[2026-11-03 12:27:36] climate-fever s3 tiptoe done
+[2026-11-03 12:27:36] dbpedia s3 tiptoe run (slot 1, cores 8-15, port offset 10100)
+[2026-11-03 12:28:14] climate-fever score
+[2026-11-03 12:29:29] climate-fever score done
+[2026-11-03 12:57:17] hotpotqa s2 tiptoe done
+[2026-11-03 12:57:17] nq s2 tiptoe run (slot 2, cores 16-23, port offset 10200)
+[2026-11-03 13:03:55] dbpedia s2 tiptoe done
+[2026-11-03 13:03:55] nq s3 tiptoe run (slot 3, cores 24-31, port offset 10300)
+[2026-11-03 13:13:09] hotpotqa s3 tiptoe done
+[2026-11-03 13:13:14] hotpotqa score
+[2026-11-03 13:14:22] hotpotqa score done
+[2026-11-03 13:22:40] dbpedia s3 tiptoe done
+[2026-11-03 13:23:14] dbpedia score
+[2026-11-03 13:24:21] dbpedia score done
+[2026-11-03 13:37:37] nq s2 tiptoe done
+[2026-11-03 13:44:08] nq s3 tiptoe done
+[2026-11-03 13:44:14] nq score
+[2026-11-03 13:45:17] nq score done
+[2026-11-03 13:45:18] ALL DONE

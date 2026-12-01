@@ -1,0 +1,134 @@
+{
+  "dataset": "fever",
+  "tag": "leg_s3",
+  "N": 5416568,
+  "full_N": 5416568,
+  "NQ": 400,
+  "D": 768,
+  "L": 4096,
+  "gate": false,
+  "perm_seed": 2,
+  "check_seed": 20260917,
+  "centroids_source": "/encore/runs/quality_seeds_0930/work/kmeans/fever__legacy__seed3/centroids.npy",
+  "centroids_sha256": "650f7f516c44d16ee207dbd2a8113cbd9a0d0d3950cdf76f4d085e32b50c7efb",
+  "capacity": 1984,
+  "assignment": {
+    "raw": {
+      "N": 5416568,
+      "L": 4096,
+      "max": 6382,
+      "min": 2,
+      "mean": 1322.404296875,
+      "cap": null,
+      "cells_at_cap": null,
+      "overflowing_cells": 634,
+      "spill_fraction": 0.0,
+      "fallback_count": 0,
+      "max_over_mean": 4.826058123889518
+    },
+    "strict_cap1.5": {
+      "N": 5416568,
+      "L": 4096,
+      "max": 1984,
+      "min": 2,
+      "mean": 1322.404296875,
+      "cap": 1984,
+      "cells_at_cap": 930,
+      "overflowing_cells": 0,
+      "spill_fraction": 0.07867250997310474,
+      "fallback_count": 0,
+      "max_over_mean": 1.500297605420997
+    },
+    "rotation_check": {
+      "check_seed": 20260917,
+      "cosine_error": 1.7508864402770996e-07,
+      "distance_error": 4.76837158203125e-07
+    }
+  },
+  "exhaustive_control": {
+    "identical_lists": 400,
+    "identical_sets": 400,
+    "queries": 400,
+    "published": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_fever/sweep_prepared/exact_top10.json",
+    "published_sha256": "677c8558fc76bd25bd59b4600abcb381c0856862d6edf1165b086b5cae200bdb"
+  },
+  "probe_stride": 512,
+  "grid": [
+    1,
+    4,
+    16,
+    32,
+    64,
+    100,
+    128,
+    256,
+    512
+  ],
+  "gpu_uuid": "GPU-4ed2b07d-8b87-040c-7d41-069f56a7e760",
+  "torch": "2.11.0+cu126",
+  "numpy": "2.4.6",
+  "script_sha256": "d070d5664ecfd5b7cf8da6e13f72943b21f3490c1c1230ca001c7bcd238a864c",
+  "reused_seed_independent": [
+    "vectors_pca.f32",
+    "variance.f32",
+    "queries_pca.f32",
+    "queries.npy",
+    "doc_ids.json",
+    "query_ids.json",
+    "query_texts.json",
+    "qrels.json",
+    "pca.npz",
+    "global_row_ids.npy"
+  ],
+  "finished": 1790839893.977511,
+  "artifacts": {
+    "assignment_raw.npy": {
+      "bytes": 21666400,
+      "sha256": "3467ba6628948182e200c6a2a008fd301b9bca785557433f0da56926f4c64ee2"
+    },
+    "assignment_raw.u32": {
+      "bytes": 21666272,
+      "sha256": "c898c466f51fc4750bc1b45ab769891008802da702fb54c6065afd511a0f6fe9"
+    },
+    "assignment_stats.json": {
+      "bytes": 569,
+      "sha256": "155e5cfedba349d9063ba6c6b46aefcd63899030a59c99d3469380b9703ef3a9"
+    },
+    "assignment_strict_cap1.5.npy": {
+      "bytes": 21666400,
+      "sha256": "d0266c45e7fa489a7bbad78ce4e7237cf63159622def822a5b106ff03afba886"
+    },
+    "assignment_strict_cap1.5.u32": {
+      "bytes": 21666272,
+      "sha256": "2d02f186c849070930f10da185cae557b8f2b3bb291074d31d58ab48c21b8a2f"
+    },
+    "centroids.npy": {
+      "bytes": 12583040,
+      "sha256": "6d491071d5da2cd584f439500662397a139fa02858889253eebf842df1a03450"
+    },
+    "centroids_pca.f32": {
+      "bytes": 12582912,
+      "sha256": "c40ecc65f7f91fc30c572f2ec2fcfec075337387720ce5e9343e0d0b17679f9e"
+    },
+    "exact_candidates.json": {
+      "bytes": 62049603,
+      "sha256": "8c5a417f52a67ad1e28bdf387f566ca92083abcb8b412c314d8deb171a31eaa7"
+    },
+    "exact_top10.json": {
+      "bytes": 119420,
+      "sha256": "677c8558fc76bd25bd59b4600abcb381c0856862d6edf1165b086b5cae200bdb"
+    },
+    "pool_metrics.json": {
+      "bytes": 553755,
+      "sha256": "53fd044e89854c686ce3b527e45b304e4ff08cb6c719fbcc111fb46c052d7ec0"
+    },
+    "probes.u32": {
+      "bytes": 819200,
+      "sha256": "34b84e3de6f4f91d752395ac2087e3541ac989801eaee28a061c46ec158406cd"
+    },
+    "qcells.npy": {
+      "bytes": 819328,
+      "sha256": "917632a2dcfceb6e44e4436c90a5cde78cebd8bcc53a226087a702864b49bc6b"
+    }
+  }
+}

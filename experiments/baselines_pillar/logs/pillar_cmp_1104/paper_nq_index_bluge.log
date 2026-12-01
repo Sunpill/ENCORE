@@ -1,0 +1,1 @@
+{"dataset": "nq", "analyzer": "bluge", "N": 2681468, "vocab": 821820, "nnz": 96680974, "avgdl": 46.22209662766813, "workers": 12, "seconds": 20.829036712646484}

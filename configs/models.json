@@ -1,0 +1,27 @@
+{
+  "_comment": "Model checkpoints used in the paper. revision = the hub commit of the snapshot our runs loaded. license = the license tag of the hub model card on 2026-11-19.",
+  "models": [
+    {"role": "text bi-encoder of ENCORE and of every adapted baseline (768-dimensional, FP32)",
+     "hub_id": "lightonai/DenseOn", "revision": "cb9947ebccb33862d24e3c7ca2edb25e51acd887", "license": "apache-2.0"},
+    {"role": "text cross-encoder (default reranker, 17M parameters)",
+     "hub_id": "cross-encoder/ettin-reranker-17m-v1", "revision": "9e4aa35321a6dd1a43ca313f500c4b4f7cfb5cc6", "license": "apache-2.0"},
+    {"role": "text cross-encoder, 150M parameters (reranker-size table only)",
+     "hub_id": "cross-encoder/ettin-reranker-150m-v1", "revision": "025501c4e0f9bbeb4c5b198318e0089ff061cc14", "license": "apache-2.0"},
+    {"role": "text cross-encoder, 400M parameters (reranker-size table only)",
+     "hub_id": "cross-encoder/ettin-reranker-400m-v1", "revision": "5dca36282a5d85f368d2544002513a29159b4c9e", "license": "apache-2.0"},
+    {"role": "image / text bi-encoder of the two cross-modal workloads (768-dimensional)",
+     "hub_id": "jinaai/jina-clip-v2", "revision": "e10d47f5691d0454a0fb5d13f46f2199b74cb436", "license": "cc-by-nc-4.0",
+     "remote_code": [{"hub_id": "jinaai/jina-clip-implementation", "revision": "39e6a55ae971b59bea6e44675d237c99762e7ee2"},
+                     {"hub_id": "jinaai/xlm-roberta-flash-implementation", "revision": "bd55a5ec8e6c0fb1d6c26efb4b6a4a74ce8a88d3"}]},
+    {"role": "multimodal reranker of the two cross-modal workloads",
+     "hub_id": "jinaai/jina-reranker-m0", "revision": "94bfe0aeb2d4dd7978362699cddd5893d4e0adc8", "license": "cc-by-nc-4.0"},
+    {"role": "late-interaction comparison (ColBERTv2)",
+     "hub_id": "colbert-ir/colbertv2.0", "revision": "c1e84128e85ef755c096a95bdb06b47793b13acf", "license": "mit"},
+    {"role": "late-interaction comparison (LateOn)",
+     "hub_id": "lightonai/LateOn", "revision": "62911e105059585d244384c7d17826e35f669c17", "license": "apache-2.0"},
+    {"role": "released encoder of the Tiptoe and PACMANN rows marked Released",
+     "hub_id": "sentence-transformers/msmarco-distilbert-base-tas-b", "revision": "b12d9352e776979147078a8975a4885042984fd1", "license": "apache-2.0"},
+    {"role": "encoder of the PILLAR row marked Released (our re-implementation)",
+     "hub_id": "sentence-transformers/msmarco-MiniLM-L-6-v3", "revision": "fea93b3df3924e5649a4e322c345f951239d2c13", "license": "apache-2.0"}
+  ]
+}

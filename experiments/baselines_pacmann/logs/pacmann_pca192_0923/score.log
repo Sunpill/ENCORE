@@ -1,0 +1,17 @@
+own: {"own": {"ndcg_at10": 41.9375386626139, "mrr_at10": 37.959325396825385}, "cand_recall_at32": 70.625}
+texts 12552 in 7s
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/44 [00:00<?, ?it/s]Loading weights: 100%|██████████| 44/44 [00:00<00:00, 9141.99it/s]
+DONE {
+ "own": {
+  "ndcg_at10": 41.9375386626139,
+  "mrr_at10": 37.959325396825385
+ },
+ "cand_recall_at32": 70.625,
+ "ce17m": {
+  "ndcg_at10": 52.29590986828644,
+  "mrr_at10": 49.257341269841284
+ },
+ "source_rankings": "/encore/runs/pacmann_pca192_0923/pacmann_results/rankings.txt",
+ "model": "cross-encoder/ettin-reranker-17m-v1"
+}

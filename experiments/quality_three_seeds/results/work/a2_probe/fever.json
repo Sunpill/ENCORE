@@ -1,0 +1,40 @@
+{
+ "dataset": "fever",
+ "N": 5416568,
+ "chunks": [
+  0,
+  216
+ ],
+ "batches": [
+  256,
+  128,
+  64
+ ],
+ "gpu": "GPU-2e66e161-cfbb-9bba-06d6-f272f37dbc68",
+ "attempts": [
+  {
+   "chunk": 0,
+   "rows": 25000,
+   "batch": 256,
+   "seconds": 37.8,
+   "sha256": "8a2c489b8e2a519d27e3d27661c9357b3dff79843bbfd8a1a702990ebbfbaf1a",
+   "published": "8a2c489b8e2a519d27e3d27661c9357b3dff79843bbfd8a1a702990ebbfbaf1a",
+   "identical": true
+  },
+  {
+   "chunk": 216,
+   "rows": 16568,
+   "batch": 256,
+   "seconds": 33.7,
+   "sha256": "8fd597b2538d37d2f448db18b25c7b1230d7a4ee53012cc8188eba40ce47164f",
+   "published": "8fd597b2538d37d2f448db18b25c7b1230d7a4ee53012cc8188eba40ce47164f",
+   "identical": true
+  }
+ ],
+ "match": {
+  "0": 256,
+  "216": 256
+ },
+ "status": "PASS",
+ "batch": 256
+}

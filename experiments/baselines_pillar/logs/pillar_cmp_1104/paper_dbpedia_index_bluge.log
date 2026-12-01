@@ -1,0 +1,1 @@
+{"dataset": "dbpedia", "analyzer": "bluge", "N": 4635922, "vocab": 2581522, "nnz": 108444127, "avgdl": 30.367463688992178, "workers": 12, "seconds": 33.69741129875183}

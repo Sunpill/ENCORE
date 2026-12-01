@@ -1,0 +1,783 @@
+--- a/research/InsPIRe/src/bin/inspire.rs
++++ b/inspire_actor.rs
+@@ -1,3 +1,5 @@
++// Public deterministic PackParams cache derivative; fresh keys and crypto kernels unchanged.
++// Derived from reviewed upstream src/bin/inspire.rs SHA256 be58237d578862d0dc4f97d93d258f94c457f774c7062f5bb51bfc73a293b6bd
+ use inspire::packing::ToStr;
+ 
+ use clap::Parser;
+@@ -361,7 +363,7 @@
+     packing_keys: &mut PackingKeys<'_>,
+     packed_query_row: AlignedMemory64,
+     ct_gsw_body: PolyMatrixNTT<'_>,
+-) -> Vec<u8> {
++) -> (Vec<u8>, usize) {
+     let mut all_u64 = Vec::new();
+     let db_rows = 1 << (params.db_dim_1 + params.poly_len_log2);
+     for i in 0..params.t_exp_left {
+@@ -370,6 +372,7 @@
+             all_u64.push(packing_keys.z_body_condensed.as_ref().unwrap().get_poly(0, i)[k]);
+         }
+     }
++    let actual_serialized_key_bytes = all_u64.len() * std::mem::size_of::<u64>();
+     for i in 0..db_rows {
+         all_u64.push(packed_query_row[i]);
+     }
+@@ -380,12 +383,13 @@
+             all_u64.push(poly[k]);
+         }
+     }
+-    all_u64.iter().flat_map(|&n| n.to_ne_bytes()).collect()
++    (all_u64.iter().flat_map(|&n| n.to_ne_bytes()).collect(), actual_serialized_key_bytes)
+ }
+ 
+ pub fn deserialize_everything<'a>(
+     params: &'a Params,
+     all_u8: Vec<u8>,
++    public_packing_params: &PackParams<'a>,
+ ) -> (PackingKeys<'a>, AlignedMemory64, PolyMatrixNTT<'a>) {
+ 
+     let all_u64: Vec<_> = all_u8.as_slice()
+@@ -396,7 +400,9 @@
+ 
+     let mut cnt = 0; 
+     let db_rows = 1 << (params.db_dim_1 + params.poly_len_log2);
+-    let packing_params = PackParams::new(&params, params.poly_len);
++    assert_eq!(public_packing_params.num_to_pack, params.poly_len);
++    assert!(std::ptr::eq(public_packing_params.params, params));
++    let packing_params = public_packing_params.clone();
+ 
+     let mut y_body_condensed = PolyMatrixNTT::zero(&params, 1, params.t_exp_left);
+     let mut z_body_condensed = PolyMatrixNTT::zero(&params, 1, params.t_exp_left);
+@@ -444,261 +450,69 @@
+ }
+ 
+ 
+-pub fn run_simple_ypir_rgsw_on_params(
+-    params: Params,
+-    interpolate_degree: usize,
+-    trials: usize,
+-    online_only: bool
+-) -> Measurement {
+-    let gamma = params.poly_len;
+-    let packing_type = PackingType::InspiRING;
+-
+-    let db_rows = 1 << (params.db_dim_1 + params.poly_len_log2);
+-    let db_cols = params.instances * params.poly_len;
+-
+-    let mut rng = thread_rng();
+-
+-    // RLWE reduced moduli
+-    let rlwe_q_prime_1 = params.get_q_prime_1();
+-    let rlwe_q_prime_2 = params.get_q_prime_2();
+-
+-    let db_cols_prime = db_cols / gamma;
+-    let c = db_cols_prime / interpolate_degree;
+-
+-    let now = Instant::now();
+-    type T = u16;
+-    // let usable_modulus = (2.0 as f64).powi((params.pt_modulus as f64).log2().floor() as i32) as u64;
+-    // let usable_modulus = 256;
+-    // println!("usable_modulus: {}", usable_modulus);
+-    let mut pt_iter = std::iter::repeat_with(|| (T::sample() as u64 % params.pt_modulus) as T);
+-    let mut actual_db = Vec::with_capacity(db_cols*db_rows);
+-    for _ in 0..db_cols*db_rows {
+-        actual_db.push(pt_iter.next().unwrap());
+-    }
+-    let start_encode_comp = Instant::now();
+-    let y_server = YServer::<T>::new_rgswpir(
+-        &params,
+-        &actual_db,
+-        interpolate_degree,
+-    );
+-    let encode_server_time_ms = start_encode_comp.elapsed().as_millis();
+-    println!("Done encode...");
+-
+-    println!("Created server in {} us", now.elapsed().as_micros());
+-    debug!(
+-        "Database of {} bytes",
+-        y_server.db().len() * (params.pt_modulus as f64).log2().ceil() as usize / 8
+-    );
+-    // assert_eq!(
+-    //     y_server.db().len() * std::mem::size_of::<T>(),
+-    //     db_rows_padded * db_cols * (params.pt_modulus as f64).log2().ceil() as
+-    // usize / 8 );
+-    assert_eq!(y_server.db().len(), db_rows * db_cols);
+-
+-    // ================================================================
+-    // OFFLINE PHASE
+-    // ================================================================
+-    let mut measurements = vec![Measurement::default(); trials + 1];
+-
+-    println!("Starting offline...");
+-    let start_offline_comp = Instant::now();
+-    let offline_values = y_server
+-        .perform_offline_precomputation_simplepir(gamma, Some(&mut measurements[0]), online_only);
+-    let offline_server_time_ms = start_offline_comp.elapsed().as_millis();
+-    println!("Done offline...");
+-
+-    for trial in 0..trials + 1 {
+-        debug!("trial: {}", trial);
+-        let mut measurement = &mut measurements[trial];
+-        measurement.offline.encode_time_ms = encode_server_time_ms as usize;
+-        measurement.offline.server_time_ms = offline_server_time_ms as usize;
+-
+-        // ================================================================
+-        // QUERY GENERATION PHASE
+-        // ================================================================
+-        // let mut queries = Vec::new();
+-
+-        let mut client = Client::init(&params);
+-
+-        let target_idx: usize = rng.gen::<usize>() % (db_rows * db_cols);
+-        let target_row = target_idx / db_cols;
+-        let target_col = target_idx % db_cols;
+-
+-        let target_sub_col = (target_col % (interpolate_degree * gamma)) / gamma;
+-        debug!("Target item: {} ({}, {} ({}))", target_idx, target_row, target_col, target_sub_col);
+-
+-        let start = Instant::now();
+-        client.generate_secret_keys();
+-        let sk_reg = client.get_sk_reg();
+-
+-        let packing_keys = match packing_type {
+-            PackingType::InspiRING => {
+-                if gamma <= params.poly_len / 2 {
+-                    PackingKeys::init(&y_server.packing_params_set[&gamma], sk_reg, W_SEED)
+-                } else {
+-                    PackingKeys::init_full(&y_server.packing_params_set[&gamma], sk_reg, W_SEED, V_SEED)
+-                }
+-            },
+-            PackingType::CDKS => {
+-                PackingKeys::init_cdks(&params, sk_reg, STATIC_SEED_2)
+-            },
+-            PackingType::NoPacking => {
+-                panic!("Shouldn't be here");
+-            }
+-        };
+-
+-        let y_client = YClient::new(&mut client, &params);
+-        let mut ct_gsw_body = PolyMatrixNTT::zero(&params, 1, 2 * params.t_gsw);
+-        debug!("t_gsw: {}", params.t_gsw);
+-
+-        let bits_per = get_bits_per(&params, params.t_gsw);
+-        for j in 0..params.t_gsw {
+-            let mut sigma = PolyMatrixRaw::zero(&params, 1, 1);
+-            let exponent = (2 * params.poly_len * target_sub_col / interpolate_degree) % (2 * params.poly_len);
+-            sigma.get_poly_mut(0, 0)[exponent % params.poly_len] = if exponent < params.poly_len {
+-                1u64 << (bits_per * j)
+-            } else {
+-                params.modulus - (1u64 << (bits_per * j))
+-            };
+-            let sigma_ntt = sigma.ntt();
+-            let ct = y_client.client().encrypt_matrix_reg(
+-                &sigma_ntt,
+-                &mut ChaCha20Rng::from_entropy(),
+-                &mut ChaCha20Rng::from_seed(RGSW_SEEDS[2*j+1]),
+-            );
+-            ct_gsw_body.copy_into(&ct.submatrix(1, 0, 1, 1), 0, 2 * j + 1);
+-            
+-            let prod = &y_client.client().get_sk_reg().ntt() * &sigma_ntt;
+-            let ct = &y_client.client().encrypt_matrix_reg(
+-                &prod,
+-                &mut ChaCha20Rng::from_entropy(),
+-                &mut ChaCha20Rng::from_seed(RGSW_SEEDS[2*j]),
+-            );
+-            ct_gsw_body.copy_into(&ct.submatrix(1, 0, 1, 1), 0, 2 * j);
+-        }        
+-
+-        let pub_params_size = packing_keys.get_size_bytes();
+-        debug!("RGSW Size: {} B", get_vec_pm_size_bytes(&[ct_gsw_body.clone()]));
+-        debug!("pub params size: {} bytes", pub_params_size);
+-
+-        let query_row = y_client.generate_query_over_prime(
+-            SEED_0,
+-            params.db_dim_1,
+-            packing_type,
+-            target_row,
+-        );
+-
+-        // assert_eq!(query_row.len(), (params.poly_len + 1) * db_rows);
+-        // let query_row_last_row: &[u64] = &query_row[params.poly_len * db_rows..];
+-        assert_eq!(query_row.len(), db_rows);
+-        let query_row_last_row = &query_row;
+-        
+-        assert_eq!(query_row_last_row.len(), db_rows);
+-        let packed_query_row = pack_query(&params, query_row_last_row);
+-
+-        let query_size =
+-            ((packed_query_row.len() as f64 * params.modulus_log2 as f64) / 8.0).ceil() as usize
+-            + get_vec_pm_size_bytes(&[ct_gsw_body.clone()]);
+-
+-        measurement.online.client_query_gen_time_ms = start.elapsed().as_millis() as usize;
+-        debug!("Generated query in {} us", start.elapsed().as_micros());
+-
+-        let online_upload_bytes = query_size + pub_params_size;
+-        debug!("Query size: {} bytes", online_upload_bytes);
+-
+-        let serialized = serialize_everything(&params, &mut packing_keys.clone(), packed_query_row.clone(), ct_gsw_body.clone());
+-        let (mut packing_keys, packed_query_row, ct_gsw_body) = deserialize_everything(&params, serialized);
+-
+-        // ================================================================
+-        // ONLINE PHASE
+-        // ================================================================
+-
+-        println!("Starting online...");
+-        let start_online_comp = Instant::now();
+-
+-        let sum_switched = y_server.perform_online_computation_simplepir_and_rgsw(
+-            interpolate_degree,
+-            packed_query_row.as_slice(),
+-            ct_gsw_body,
+-            &offline_values,
+-            &mut packing_keys,
+-            Some(&mut measurement),
+-        );
+-
+-        let online_server_time_ms = start_online_comp.elapsed().as_millis();
+-        let online_download_bytes = get_size_bytes(&vec![sum_switched.clone()]);
+-        println!("Done online...");
+-
+-        let (target_row, target_col) = (target_idx / db_cols, target_idx % db_cols);
+-        let target_sub_col = (target_col % (interpolate_degree * gamma)) / gamma;
+-        let mut correct_from_db = Vec::with_capacity(db_cols);
+-        for i in 0..db_cols {
+-            correct_from_db.push(actual_db[i * db_rows + target_row].to_u64());
+-        }
+-        let mut sub_corr_result = Vec::new();
+-        for which_poly in 0..c {
+-            let sub_index = which_poly * interpolate_degree * gamma + target_sub_col * gamma;
+-            for k in 0..gamma {
+-                sub_corr_result.push(correct_from_db[sub_index+k]);
+-            }
+-        }
+-        
+-        let start_decode = Instant::now();
+ 
+-        let mut results = Vec::new();
+-        for which_poly in 0..c {
+-            let sum = PolyMatrixRaw::recover_how_many(&params, rlwe_q_prime_1, rlwe_q_prime_2, gamma, sum_switched[which_poly].as_slice());
+-            results.push(sum);
++// COURIER isolated correctness harness: injective byte encoding, not a new scheme.
++struct RecordGate {
++    records: Vec<u8>,
++    record_bytes: usize,
++    targets: Vec<usize>,
++    input_path: String,
++    parity_path: String,
++    recovered_path: String,
++    warmup_trials: usize,
++}
++
++fn encode_record_15(bytes: &[u8]) -> Vec<u16> {
++    let mut limbs = Vec::with_capacity((bytes.len() * 8 + 14) / 15);
++    let mut accumulator = 0u32;
++    let mut bits = 0usize;
++    for &byte in bytes {
++        accumulator |= (byte as u32) << bits;
++        bits += 8;
++        if bits >= 15 {
++            limbs.push((accumulator & 0x7fff) as u16);
++            accumulator >>= 15;
++            bits -= 15;
++        }
++    }
++    if bits != 0 { limbs.push(accumulator as u16); }
++    assert_eq!(limbs.len(), (bytes.len() * 8 + 14) / 15);
++    limbs
++}
++
++fn decode_record_15(limbs: &[u64], byte_len: usize) -> Vec<u8> {
++    assert_eq!(limbs.len(), (byte_len * 8 + 14) / 15);
++    let mut bytes = Vec::with_capacity(limbs.len() * 15 / 8);
++    let mut accumulator = 0u32;
++    let mut bits = 0usize;
++    for &limb in limbs {
++        assert!(limb < (1 << 15), "Decoded limb outside injective 15-bit domain");
++        accumulator |= (limb as u32) << bits;
++        bits += 15;
++        while bits >= 8 {
++            bytes.push((accumulator & 0xff) as u8);
++            accumulator >>= 8;
++            bits -= 8;
++        }
++    }
++    assert!(bytes.len() >= byte_len);
++    assert!(bytes[byte_len..].iter().all(|&v| v == 0));
++    assert_eq!(accumulator, 0, "Noncanonical padding bits");
++    bytes.truncate(byte_len);
++    bytes
++}
++
++fn record_codec_selftest() {
++    // Exercises 0xffff, every byte value, and limb/byte boundary remainders.
++    for len in [0usize, 1, 2, 3, 14, 15, 16, 31, 256, 2048, 137484] {
++        for pattern in 0..3 {
++            let bytes: Vec<u8> = (0..len).map(|i| match pattern {
++                0 => 0xff, 1 => 0, _ => (i % 256) as u8,
++            }).collect();
++            let limbs: Vec<u64> = encode_record_15(&bytes).iter().map(|&v| v as u64).collect();
++            assert_eq!(decode_record_15(&limbs, len), bytes);
+         }
+-
+-        let rgsw_ans = results.iter().flat_map(|ct| {
+-            decrypt_ct_reg_measured(y_client.client(), &params, &ct.ntt(), params.poly_len).as_slice()[..gamma].to_vec()
+-        }).collect::<Vec<_>>();
+-        
+-        let final_result = rgsw_ans.as_slice();
+-        measurement.online.client_decode_time_ms = start_decode.elapsed().as_millis() as usize;
+-
+-        if online_only {
+-            println!("Warning!")
+-        } else {
+-            assert_eq!(final_result, sub_corr_result);
+-        }
+-
+-        measurement.online.upload_keys = pub_params_size;
+-        measurement.online.upload_query = query_size;
+-
+-        measurement.online.upload_bytes = online_upload_bytes;
+-        measurement.online.download_bytes = online_download_bytes;
+-        measurement.online.total_bytes = online_upload_bytes + online_download_bytes;
+-        measurement.online.server_time_ms = online_server_time_ms as usize;
+     }
+-
+-    // discard the first measurement (if there were multiple trials)
+-    // copy offline values from the first measurement to the second measurement
+-    if trials > 1 {
+-        measurements[1].offline = measurements[0].offline.clone();
+-        measurements.remove(0);
+-    }
+-
+-    let mut final_measurement = measurements[0].clone();
+-    final_measurement.online.server_time_ms =
+-        mean(&measurements.iter().map(|m| m.online.server_time_ms).collect::<Vec<_>>()).round()
+-            as usize;
+-    final_measurement.online.all_server_times_ms =
+-        measurements.iter().map(|m| m.online.server_time_ms).collect::<Vec<_>>();
+-    final_measurement.online.std_dev_server_time_ms =
+-        std_dev(&final_measurement.online.all_server_times_ms);
+-
+-    final_measurement.specs.protocol_type = ProtocolType::SimplePIR.to_str();
+-    final_measurement.specs.second_level_packing_mask = PackingType::NoPacking.to_str();
+-    final_measurement.specs.second_level_packing_body = PackingType::NoPacking.to_str();
+-    final_measurement.specs.poly_len = params.poly_len;
+-    final_measurement.specs.modulus_bits = params.modulus_log2 as usize;
+-    final_measurement.specs.pt_modulus = params.pt_modulus as usize;
+-
+-    final_measurement.specs.gamma_0 = gamma;
+-
+-    final_measurement
+ }
+ 
+ fn max_interpolate_degree(modulus: f64, d0: f64, p: f64, t_exp: f64, t_rgsw: f64, poly_len: f64) -> usize {
+@@ -893,129 +707,294 @@
+ 
+ 
+ 
+-/// Run the YPIR scheme with the given parameters
++
++use std::io::{Read, Write};
++use std::os::unix::net::{UnixListener, UnixStream};
++
+ #[derive(Parser, Debug)]
+-#[command(version, about, long_about = None)]
+ struct Args {
+-    /// Number of items in the database
+-    #[clap(long)]
+-    num_items: Option<usize>,
+-
+-    /// Interpolation degree
+-    #[clap(long)]
+-    dim0: Option<usize>,
+-
+-    /// Interpolation degree
+-    #[clap(long)]
+-    interpolate_degree: Option<usize>,
+-
+-    #[clap(long)]
+-    item_size_bits: Option<usize>,
+-
+-    /// Small params mode (optional)
+-    /// if set, small paramseters will be used
+-    #[clap(long, short, action)]
+-    small_params: bool,
+-
+-    #[clap(long)]
+-    trials: Option<usize>,
+-
+-    /// Output report file (optional)
+-    /// where results will be written in JSON.
+-    #[clap(long)]
+-    out_report_json: Option<String>,
+-
+-    /// Just a label
+-    #[clap(long)]
+-    label: Option<String>,
+-
+-    /// Verbose mode (optional)
+-    /// if set, the program will print debug logs to stderr.
+-    #[clap(long, short, action)]
+-    verbose: bool,
++    #[clap(long)] role: String,
++    #[clap(long)] socket: String,
++    #[clap(long)] record_file: Option<String>,
++    #[clap(long)] record_count: usize,
++    #[clap(long)] record_bytes: usize,
++    #[clap(long, value_delimiter = ',')] target_records: Vec<usize>,
++    #[clap(long, default_value_t = 0)] query_count: usize,
++    #[clap(long, default_value_t = 2048)] dim0: usize,
++    #[clap(long, default_value_t = 1)] warmup_trials: usize,
++    #[clap(long)] out: String,
++}
++
++fn write_frame(stream: &mut UnixStream, bytes: &[u8]) {
++    stream.write_all(&(bytes.len() as u64).to_le_bytes()).unwrap();
++    stream.write_all(bytes).unwrap();
++}
++
++fn read_frame(stream: &mut UnixStream) -> Vec<u8> {
++    let mut header = [0u8; 8];
++    stream.read_exact(&mut header).unwrap();
++    let size = u64::from_le_bytes(header) as usize;
++    assert!(size <= 1 << 30);
++    let mut bytes = vec![0u8; size];
++    stream.read_exact(&mut bytes).unwrap();
++    bytes
++}
++
++fn write_json(path: &str, value: &serde_json::Value) {
++    let mut file = std::fs::OpenOptions::new().create_new(true).write(true).open(path).unwrap();
++    file.write_all(&serde_json::to_vec_pretty(value).unwrap()).unwrap();
++}
++
++fn memory_snapshot() -> serde_json::Value {
++    let text = std::fs::read_to_string("/proc/self/smaps_rollup").unwrap();
++    let mut result = serde_json::Map::new();
++    for line in text.lines() {
++        let fields: Vec<_> = line.split_whitespace().collect();
++        if fields.len() == 3 && fields[2] == "kB" {
++            result.insert(fields[0].trim_end_matches(':').into(), fields[1].parse::<u64>().unwrap().into());
++        }
++    }
++    serde_json::Value::Object(result)
++}
++
++fn server(args: &Args, params: Params, degree: usize) {
++    let started = Instant::now();
++    let raw = std::fs::read(args.record_file.as_ref().unwrap()).unwrap();
++    assert_eq!(raw.len(), args.record_count * args.record_bytes);
++    let rows = 1 << (params.db_dim_1 + params.poly_len_log2);
++    let cols = params.instances * params.poly_len;
++    let gamma = params.poly_len;
++    let limbs = (args.record_bytes * 8 + 14) / 15;
++    let logical_slots = rows * degree;
++    let mut matrix = vec![0u16; rows * cols];
++    for (rid, record) in raw.chunks_exact(args.record_bytes).enumerate() {
++        let row = rid % rows;
++        let sub = (rid / rows) % degree;
++        let offset = (rid / logical_slots) * limbs;
++        for (j, limb) in encode_record_15(record).into_iter().enumerate() {
++            let position = offset + j;
++            let col = (position / gamma) * degree * gamma + sub * gamma + position % gamma;
++            matrix[col * rows + row] = limb;
++        }
++    }
++    let matrix_s = started.elapsed().as_secs_f64();
++    let context_started = Instant::now();
++    let backend = YServer::<u16>::new_rgswpir(&params, &matrix, degree);
++    let context_s = context_started.elapsed().as_secs_f64();
++    drop(matrix);
++    drop(raw);
++    let offline_started = Instant::now();
++    let offline = backend.perform_offline_precomputation_simplepir(gamma, None, false);
++    let offline_s = offline_started.elapsed().as_secs_f64();
++    let listener = UnixListener::bind(&args.socket).unwrap();
++    write_json(&format!("{}/READY.json", args.out), &serde_json::json!({
++        "pid": std::process::id(), "matrix_s": matrix_s, "server_context_s": context_s,
++        "database_dependent_offline_s": offline_s, "memory_kib": memory_snapshot(),
++        "scope": "This bucket only is resident. No database-dependent state is sent to the client."
++    }));
++    let (mut stream, _) = listener.accept().unwrap();
++    let mut reports = Vec::new();
++    for trial in 0..args.query_count + args.warmup_trials {
++        let request = read_frame(&mut stream);
++        let start = Instant::now();
++        let (mut keys, query, gsw) = deserialize_everything(&params, request, &backend.packing_params_set[&gamma]);
++        let request_deserialize_s = start.elapsed().as_secs_f64();
++        let start = Instant::now();
++        let response = backend.perform_online_computation_simplepir_and_rgsw(
++            degree, query.as_slice(), gsw, &offline, &mut keys, None);
++        let evaluate_and_response_encode_s = start.elapsed().as_secs_f64();
++        let start = Instant::now();
++        stream.write_all(&(response.len() as u64).to_le_bytes()).unwrap();
++        for blob in &response { write_frame(&mut stream, blob); }
++        let response_write_s = start.elapsed().as_secs_f64();
++        let report = serde_json::json!({"trial": trial,
++            "server_request_deserialize_s": request_deserialize_s,
++            "server_evaluate_and_response_encode_s": evaluate_and_response_encode_s,
++            "server_response_write_s": response_write_s,
++            "response_bytes": response.iter().map(|v| v.len()).sum::<usize>()});
++        write_frame(&mut stream, &serde_json::to_vec(&report).unwrap());
++        reports.push(report);
++    }
++    write_json(&format!("{}/SERVER.json", args.out), &serde_json::json!({
++        "status": "COMPLETED_PENDING_EXTERNAL_PARITY", "trials": reports,
++        "memory_kib": memory_snapshot(), "server_public_params_cached": true,
++        "scope": "Database-dependent preprocessing excluded from every online timer; local Unix socket transport, no WAN."
++    }));
++}
+ 
+-    #[clap(long, short, action)]
+-    online_only: bool,
++fn client(args: &Args, params: Params, degree: usize) {
++    assert!(args.record_file.is_none(), "Client must not receive the server database path");
++    let gamma = params.poly_len;
++    let db_rows = 1 << (params.db_dim_1 + params.poly_len_log2);
++    let db_cols = params.instances * params.poly_len;
++    let c = db_cols / gamma / degree;
++    let record_limbs = (args.record_bytes * 8 + 14) / 15;
++    let logical_slots = db_rows * degree;
++    let packing_type = PackingType::InspiRING;
++    let public_start = Instant::now();
++    let public_pack_params = PackParams::new(&params, gamma);
++    let public_context_s = public_start.elapsed().as_secs_f64();
++    let public_memory = memory_snapshot();
++    let mut stream = UnixStream::connect(&args.socket).unwrap();
++    let mut reports = Vec::new();
++    for trial in 0..args.target_records.len() + args.warmup_trials {
++        let warmup = trial < args.warmup_trials;
++        let target_record = args.target_records[if warmup { 0 } else { trial - args.warmup_trials }];
++        let target_row = target_record % db_rows;
++        let target_sub_col = (target_record / db_rows) % degree;
++        let record_limb_offset = (target_record / logical_slots) * record_limbs;
++        let online = Instant::now();
++        let start = Instant::now();
++        let mut client = Client::init(&params);
++        let client_init_s = start.elapsed().as_secs_f64();
++        let start = Instant::now();
++        client.generate_secret_keys();
++        let sk_reg = client.get_sk_reg();
+ 
+-}
++        let packing_keys = match packing_type {
++            PackingType::InspiRING => {
++                if gamma <= params.poly_len / 2 {
++                    PackingKeys::init(&public_pack_params, sk_reg, W_SEED)
++                } else {
++                    PackingKeys::init_full(&public_pack_params, sk_reg, W_SEED, V_SEED)
++                }
++            },
++            PackingType::CDKS => {
++                PackingKeys::init_cdks(&params, sk_reg, STATIC_SEED_2)
++            },
++            PackingType::NoPacking => {
++                panic!("Shouldn't be here");
++            }
++        };
+ 
+-fn main() {
+-    let args = Args::parse();
+-    let Args {
+-        num_items,
+-        dim0,
+-        interpolate_degree,
+-        item_size_bits,
+-        small_params,
+-        trials,
+-        out_report_json,
+-        label,
+-        verbose,
+-        online_only,
+-    } = args;
+-
+-    if verbose {
+-        println!("Running in verbose mode.");
+-        env_logger::Builder::new()
+-            .filter_level(log::LevelFilter::Debug)
+-            .write_style(env_logger::WriteStyle::Always)
+-            .init();
+-    } else {
+-        env_logger::init();
+-    }
++        let y_client = YClient::new(&mut client, &params);
++        let mut ct_gsw_body = PolyMatrixNTT::zero(&params, 1, 2 * params.t_gsw);
++        debug!("t_gsw: {}", params.t_gsw);
+ 
+-    let num_items = num_items.unwrap_or(4096);
+-    let dim0 = dim0.unwrap_or(2048);
+-    let interpolate_degree = interpolate_degree.unwrap_or(0);
+-    let item_size_bits = item_size_bits.unwrap_or(4096 * 16);// 262144);
+-    let small_params = small_params;
+-    let trials = trials.unwrap_or(1);
+-    let label = label.unwrap_or("".to_string());
+-
+-    println!(
+-        "Protocol=InsPIRe, DB={} KB, trials={}",
+-        (num_items * item_size_bits) / 8192,
+-        trials
+-    );
+-
+-    let given_d0 = interpolate_degree == 0;
+-    let (params, interpolate_degree, (resized_db_first_dim, resized_db_second_dim, resized_item_size_bits)) = if given_d0 {
+-        if small_params {
+-            params_rgswpir_given_input_size_and_dim0_small(num_items, item_size_bits, dim0)
+-        } else {
+-            params_rgswpir_given_input_size_and_dim0(num_items, item_size_bits, dim0)
+-        }
+-    } else {
+-        params_rgswpir_given_interpolate_degree(num_items, interpolate_degree, item_size_bits)
+-    };
++        let bits_per = get_bits_per(&params, params.t_gsw);
++        for j in 0..params.t_gsw {
++            let mut sigma = PolyMatrixRaw::zero(&params, 1, 1);
++            let exponent = (2 * params.poly_len * target_sub_col / degree) % (2 * params.poly_len);
++            sigma.get_poly_mut(0, 0)[exponent % params.poly_len] = if exponent < params.poly_len {
++                1u64 << (bits_per * j)
++            } else {
++                params.modulus - (1u64 << (bits_per * j))
++            };
++            let sigma_ntt = sigma.ntt();
++            let ct = y_client.client().encrypt_matrix_reg(
++                &sigma_ntt,
++                &mut ChaCha20Rng::from_entropy(),
++                &mut ChaCha20Rng::from_seed(RGSW_SEEDS[2*j+1]),
++            );
++            ct_gsw_body.copy_into(&ct.submatrix(1, 0, 1, 1), 0, 2 * j + 1);
++            
++            let prod = &y_client.client().get_sk_reg().ntt() * &sigma_ntt;
++            let ct = &y_client.client().encrypt_matrix_reg(
++                &prod,
++                &mut ChaCha20Rng::from_entropy(),
++                &mut ChaCha20Rng::from_seed(RGSW_SEEDS[2*j]),
++            );
++            ct_gsw_body.copy_into(&ct.submatrix(1, 0, 1, 1), 0, 2 * j);
++        }        
+ 
+-    println!("DB Size={} MB", (resized_db_first_dim * resized_db_second_dim * resized_item_size_bits) as f64 / (8. * 1024. * 1024.));
++        let pub_params_size = packing_keys.get_size_bytes();
++        debug!("RGSW Size: {} B", get_vec_pm_size_bytes(&[ct_gsw_body.clone()]));
++        debug!("pub params size: {} bytes", pub_params_size);
+ 
+-    let mut measurement = run_simple_ypir_rgsw_on_params(params, interpolate_degree, trials, online_only);
+-        
+-    measurement.specs.resized_db_first_dim = resized_db_first_dim;
+-    measurement.specs.resized_db_second_dim = resized_db_second_dim;
+-    measurement.specs.resized_item_size_bits = resized_item_size_bits;
+-    measurement.specs.resized_database_size_mb = (resized_db_first_dim * resized_db_second_dim * resized_item_size_bits) as f64 / (8. * 1024. * 1024.);
+-    measurement.specs.online_only = online_only;
+-
+-    measurement.specs.input_num_items = num_items;
+-    measurement.specs.input_item_size_bits = item_size_bits;
+-    measurement.specs.input_database_size_mb = (num_items * item_size_bits) as f64 / (8. * 1024. * 1024.);
+-    measurement.specs.interpolate_degree = interpolate_degree;
+-    measurement.specs.label = label;
+-
+-    if let Some(out_report_json) = out_report_json {
+-        println!("Writing report to {}", out_report_json);
+-        let mut file = std::fs::File::create(out_report_json).unwrap();
+-        serde_json::to_writer_pretty(&mut file, &measurement).unwrap();
+-        println!("Report written.");
+-    } else {
+-        println!(
+-            "Measurement completed. See the README for details on what the
+-            following fields mean."
++        let query_row = y_client.generate_query_over_prime(
++            SEED_0,
++            params.db_dim_1,
++            packing_type,
++            target_row,
+         );
+-        println!("Result:");
+-        println!("{}", serde_json::to_string_pretty(&measurement).unwrap());    
++
++        // assert_eq!(query_row.len(), (params.poly_len + 1) * db_rows);
++        // let query_row_last_row: &[u64] = &query_row[params.poly_len * db_rows..];
++        assert_eq!(query_row.len(), db_rows);
++        let query_row_last_row = &query_row;
++        
++        assert_eq!(query_row_last_row.len(), db_rows);
++        let packed_query_row = pack_query(&params, query_row_last_row);
++
++        let query_size =
++            ((packed_query_row.len() as f64 * params.modulus_log2 as f64) / 8.0).ceil() as usize
++            + get_vec_pm_size_bytes(&[ct_gsw_body.clone()]);
++
++
++        let query_generate_with_fresh_keys_s = start.elapsed().as_secs_f64();
++        let start = Instant::now();
++        let (request, key_bytes) = serialize_everything(&params, &mut packing_keys.clone(), packed_query_row, ct_gsw_body);
++        let request_serialize_s = start.elapsed().as_secs_f64();
++        let request_bytes = request.len();
++        let io = Instant::now();
++        write_frame(&mut stream, &request);
++        let mut count = [0u8; 8];
++        stream.read_exact(&mut count).unwrap();
++        let count = u64::from_le_bytes(count) as usize;
++        assert_eq!(count, c);
++        let responses: Vec<_> = (0..count).map(|_| read_frame(&mut stream)).collect();
++        let request_write_until_response_received_s = io.elapsed().as_secs_f64();
++        let start = Instant::now();
++        let results: Vec<_> = responses.iter().map(|blob| PolyMatrixRaw::recover_how_many(
++            &params, params.get_q_prime_1(), params.get_q_prime_2(), gamma, blob)).collect();
++        let response_recover_ciphertext_s = start.elapsed().as_secs_f64();
++        let start = Instant::now();
++        let fields = results.iter().flat_map(|ct| {
++            decrypt_ct_reg_measured(y_client.client(), &params, &ct.ntt(), gamma).as_slice()[..gamma].to_vec()
++        }).collect::<Vec<_>>();
++        let decrypt_s = start.elapsed().as_secs_f64();
++        let start = Instant::now();
++        let recovered = decode_record_15(&fields[record_limb_offset..record_limb_offset+record_limbs], args.record_bytes);
++        let bytes_decode_s = start.elapsed().as_secs_f64();
++        let warm_bucket_wall_s = online.elapsed().as_secs_f64();
++        // Server diagnostics and correctness output are outside the online interval.
++        let server_report: serde_json::Value = serde_json::from_slice(&read_frame(&mut stream)).unwrap();
++        let mut hasher = std::collections::hash_map::DefaultHasher::new();
++        std::hash::Hasher::write(&mut hasher, &request[..key_bytes]);
++        let fingerprint = std::hash::Hasher::finish(&hasher);
++        std::fs::write(format!("{}/trial_{}.fields.u64", args.out, trial),
++            fields.iter().flat_map(|x| x.to_le_bytes()).collect::<Vec<_>>()).unwrap();
++        std::fs::write(format!("{}/trial_{}.recovered.bin", args.out, trial), recovered).unwrap();
++        reports.push(serde_json::json!({"trial": trial, "warmup": warmup, "target": target_record,
++            "client_init_s": client_init_s, "client_query_generate_with_fresh_keys_s": query_generate_with_fresh_keys_s,
++            "client_request_serialize_s": request_serialize_s,
++            "client_request_write_until_response_received_s": request_write_until_response_received_s,
++            "client_response_recover_ciphertext_s": response_recover_ciphertext_s,
++            "client_decrypt_s": decrypt_s, "client_bytes_decode_s": bytes_decode_s,
++            "warm_single_bucket_wall_s": warm_bucket_wall_s, "server": server_report,
++            "request_bytes": request_bytes, "key_bytes": key_bytes,
++            "response_bytes": responses.iter().map(|v| v.len()).sum::<usize>(),
++            "public_key_fingerprint64": format!("{:016x}", fingerprint),
++            "after_response_memory_kib": memory_snapshot()}));
++    }
++    write_json(&format!("{}/CLIENT.json", args.out), &serde_json::json!({
++        "status": "COMPLETED_PENDING_EXTERNAL_PARITY", "pid": std::process::id(),
++        "client_public_context_s": public_context_s, "public_context_memory_kib": public_memory,
++        "record_count": args.record_count, "record_bytes": args.record_bytes,
++        "db_rows": db_rows, "degree": degree, "response_limbs": c * gamma,
++        "record_limbs": record_limbs, "trials": reports,
++        "scope": "Fresh keys per query. Isolated client process never reads server database. One resident server bucket, not a full PBC search. Unix socket, no WAN. Snapshot/file-output/validation excluded from online interval."
++    }));
++}
++
++fn main() {
++    let args = Args::parse();
++    env_logger::init();
++    record_codec_selftest();
++    assert!(args.record_count > 0 && args.record_bytes > 0);
++    assert!(args.target_records.iter().all(|&x| x < args.record_count));
++    assert!(args.warmup_trials <= 1 && args.dim0 >= 2048 && args.dim0.is_power_of_two());
++    let limbs = (args.record_bytes * 8 + 14) / 15;
++    let (params, degree, _) = params_rgswpir_given_input_size_and_dim0(args.record_count, limbs * 16, args.dim0);
++    match args.role.as_str() {
++        "server" => {
++            assert!(args.target_records.is_empty() && args.query_count > 0);
++            server(&args, params, degree)
++        },
++        "client" => {
++            assert!(!args.target_records.is_empty());
++            client(&args, params, degree)
++        },
++        _ => panic!("Role must be server or client"),
+     }
+ }

@@ -1,0 +1,65 @@
+{
+  "dataset": "climate-fever",
+  "tag": "pub_s1",
+  "gate": false,
+  "N": 5416593,
+  "full_N": 5416593,
+  "L": 4096,
+  "D": 768,
+  "NQ": 1535,
+  "p": 64,
+  "probe_stride": 512,
+  "policy": "strict_cap1.5",
+  "source_prepared": "/encore/runs/quality_seeds_0930/work/builds/climate-fever/pub_s1/prepared",
+  "source_prepared_sha256": "0f634a6710962bfa2b9cec37658602608f81190e8e1bc227ca49ca3c4fe0cc1b",
+  "snapshot": "/encore/base/hf_cache/hub/models--lightonai--DenseOn/snapshots/cb9947ebccb33862d24e3c7ca2edb25e51acd887",
+  "checkpoint_sha256": "09485a8757d3e031d7ab9c9c0e77d2f958339b58ce510feafbe5b6d22164d7f2",
+  "query_scope": "complete evaluation split (queries with at least one positive judgement)",
+  "subsample_reproduced": true,
+  "max_abs_query_difference_on_shared_400": 1.3103708624839783e-06,
+  "script_sha256": "62b62d8ad21564cc2827ea3fa109b2ed5cab9be09c3de4da170068c0eda7f9cf",
+  "started": 1793228090.363483,
+  "finished": 1793228105.7895653,
+  "artifacts": {
+    "exact_candidates.json": {
+      "bytes": 14164575,
+      "sha256": "cd5cdc813255bfa6cbab27818c52751bed04eebb31c6fc047b908be286e1f60a"
+    },
+    "exact_top10.json": {
+      "bytes": 498201,
+      "sha256": "8f288d906f8ea01d43736f2b2bc1990d9c76e1f020ac1d4a2a6c038044b2d93a"
+    },
+    "pool_metrics.json": {
+      "bytes": 145651,
+      "sha256": "d9547b86552389882493b3c6531ec2bcda0eb3566491af4a351261df31e1cf3f"
+    },
+    "probes.u32": {
+      "bytes": 3143680,
+      "sha256": "2618278dca1ba4f6807dba2b395ffa7c4f4de1b466da18969592877d60372f88"
+    },
+    "qcells.npy": {
+      "bytes": 3143808,
+      "sha256": "358251550045de5345ef60d20f12b56cc0dabf28394816146253b78a93494820"
+    },
+    "qrels.json": {
+      "bytes": 170139,
+      "sha256": "78a8985cefe0784fd337dd5135feb1ef75e022245f4fc87cb41785054a4c1548"
+    },
+    "queries.npy": {
+      "bytes": 4715648,
+      "sha256": "372a917f2532899b6996c32ed7f7e43ee5352cefbba0cb5c4cf434cc7fac9028"
+    },
+    "queries_pca.f32": {
+      "bytes": 4715520,
+      "sha256": "e0b607b92a514104a67ded8a6d0f4f09f69815d230730533448bee85e3398405"
+    },
+    "query_ids.json": {
+      "bytes": 14848,
+      "sha256": "6db3e3080f4253777220d47810cf43de615a50c93da53c555ba63faf49ae1eda"
+    },
+    "query_texts.json": {
+      "bytes": 211985,
+      "sha256": "34b5d8aec7ebc093f0264b8ae9037b7054cd6c772fd9f65b80767ef5b29796e1"
+    }
+  }
+}

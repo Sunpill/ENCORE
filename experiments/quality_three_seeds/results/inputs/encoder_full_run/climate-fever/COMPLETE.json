@@ -1,0 +1,1349 @@
+{
+  "dataset": "climate-fever",
+  "N": 5416593,
+  "full_N": 5416593,
+  "gate": false,
+  "snapshot": "/encore/base/hf_cache/hub/models--lightonai--DenseOn/snapshots/cb9947ebccb33862d24e3c7ca2edb25e51acd887",
+  "checkpoint_sha256": "09485a8757d3e031d7ab9c9c0e77d2f958339b58ce510feafbe5b6d22164d7f2",
+  "source_manifest_sha256": "6e8f8cd110702fe60f1c1f50dbf8d0a10af1323262ec8f2f0c556960ca7b5bce",
+  "source_corpus": "/encore/base/encbench/data/climate-fever/docs_ordered.jsonl",
+  "source_corpus_sha256": "34891c910b2b2d242be3340f6f74bb20c1b3f72f0457e14f01709ba0c221224c",
+  "output_dtype": "float32",
+  "model_dtype": "torch.float32",
+  "autocast": false,
+  "tf32": false,
+  "max_seq_length": 512,
+  "pooling": "CLS",
+  "normalize_embeddings": true,
+  "batch_size": 64,
+  "prompts": {
+    "query": "query: ",
+    "document": "document: "
+  },
+  "checkpoint_all_tensors_equal": true,
+  "versions": {
+    "torch": "2.11.0+cu126",
+    "transformers": "5.3.0",
+    "sentence-transformers": "5.3.0"
+  },
+  "script_sha256": "fcd9e54303d209053d66b2de9de271bdf7eddddf52c91a140460491396c6c419",
+  "started": 1789514738.1402078,
+  "chunks": [
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000000.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "47097e31ef66fe951eaa16f0573e8931603f383a8e1e28433295fa09009fa4d1"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000001.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "c6ef6e8242c5ea03e4cc56da306d0da6e894907cfd9636c9c13f5cbbb650c0d9"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000002.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "53baff1d7c27ab057266b9d62ac5c9781f67f401eda59b80e1de77566324840c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000003.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "1238f625ec07847a57f94684c7d9342df8ae338cf60bd02b916e699f2d7e259f"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000004.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3dac819e20d58bd7d4585e913d397902d4579fd7b03255b8a69317abab049943"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000005.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a7783c524648e65615d8c63851d8d28dc58a6eac58b4692e4bca0fc47095ae61"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000006.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "439ddcb20e974314545387d857f909008e3e9d2df4897b075085028b16d60a1b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000007.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "79d34145723ea5e97482ffc15d961296c24e0575432bc48b2cf4cb8721f7bcb6"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000008.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "92c584ff7d9f4b60ffc410625c0dfa2853dd9ebe6732b1f014990cb2990fb045"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000009.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "050129a6510a51b8e156929a1933d9815734f3dbc8f0c42ed9b7f68d5056536a"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000010.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "957f40fa52f000bc7173d0a8deaceb27e35fdf9289e83eda59b2a1afee0ed466"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000011.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "dd900d2c2158ef0ae2e54f7530e01114bf55d9f1ddda06a4d06444f3e8b4c93c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000012.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "f98a332bb6416e6896b085c00731ffffd7528b5856d6d2922d8a322524308107"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000013.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "d48102a7f4b1b288452aec06dd4d298eb05254c2a2c8ef2baf2795bc51a2e244"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000014.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "f0798bad47ac3aa40b0e9417177bd23dbb88b624e87b421f69897d93c18d86a4"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000015.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "6ce0a0b7b66e1be307d256fa2a9819010a5d380e302bae303efc55c9a2f2fb0b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000016.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "622e4dc3e6db097aae0606387e5597655a43f4fd59f8092c870330f2b1a25a91"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000017.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "c18108be7c5201c3b31bde2841cd2a9816cc22b7298f16cd85c2ef3ed3435e91"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000018.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3d429ddb1744b3b9176085856148d8b695eab8f2f03af6749850b28211f50bfd"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000019.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3c15d46510e2f9554f9378a3d7f749ebb670a4dc79a8f36d11d32f271faeff0e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000020.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a4286f1fa4dafbf26e9a231bdea5aac463976c41736f74591fe27dc04640b7cd"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000021.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7f27143b8a79c2f922f86ad4ba67527441da5d71957ab566d37cc9d6ab6fdb59"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000022.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "f58d848a066a5d8117a3bd775602ad06609906302e7f0ac4fc99760624f65d48"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000023.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "d387eab79d64433345b245d6ae9bbef3cbf9289a45686a36d14a107947d9a6a2"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000024.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "4ccdf88b69f75226847c51fbb359b33b19782fb0b2f42669e6272549a8565c44"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000025.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "d153f41809dc22821b5f7033372eb45423e3e74fb0ccb35df3c7d32b2273b607"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000026.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a716cbb0848ae58addc96a9ca1355b3a00b3dbd394be513b16941167048407ee"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000027.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3bb952537ea99c740a8363882e2f39fca087936da8447a7fede5677c354389cb"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000028.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "76e197ae5266203b9653520630fa230d1ee27ef2b4463ec04f7fb2b76e61471b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000029.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "4e389d98d1a27dadd1def61d29f131156178cbb2f3581d080468731a73d2a438"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000030.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "92a1b07da7a1e70193286358f707309b68688e32013e32bd138d8372bb6156df"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000031.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "94af526412464d889f51013e238cc767d6b6b761d79647b455ef827951af07c1"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000032.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "05129905a7c9dba36845a6c954c8a3fb75b009d5fdd7ef2f5773825a6c039ef3"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000033.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "8f90d1e9488f149d2842d83d5c6694fd15149ff0f3a5dc56cb68b45056cc7437"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000034.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "5c839d6faed89532f50023f7f085aa28f0009f2599762bf0ac682b776beaf441"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000035.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "527623602709f653f51f8d0477f9c41c4a32f5af959308730922ca8e4e9d9bad"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000036.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "6ab632fb06b38129eaf1a59859f2bb5d364b258e0fe8151a16885d6fc6eafa29"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000037.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "09ba285eb105ee422fe18da7417648e5f78e2617137ed111aca93b0ab993a85a"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000038.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "9b9aae148e233ff8b2d80848eea4695536d8ce116e52dcdd9a23b65adf3b3688"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000039.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "ad39958a483e19a27e82bb21be6747a0437d489b2afbd61df98aa962543fa456"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000040.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e4edcb420863b9053e9c1902c29627172472702dc7cd415da8dccf1ef4c4698e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000041.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "fc5736c3ae9aa9093745fbc33a8111c3d3a909922289f3ace0bee7c5d2e30a30"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000042.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "94d2916a8edeb70732ae80c5c1431acdf9eef46efcf6fe215ec5e255219309f3"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000043.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "f35ae1b4b138e03baa5e7a185e86b5475791578a83cd4bc9340c503ba06902a5"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000044.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "f0ab2770bceff49b35f95a12ce5c66170df203a52c623ed9017022e74e516804"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000045.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "28cf3c0a868776dd17edbe418cb687b9d00927b9674aff87dd6e0a954a84ea03"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000046.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7f003d4f09cc6cf28fa878769fc638b9f71381fe66ae605be542076562c883dc"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000047.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "fe106fb463b9b208c8ea4f04ddd2d868c58528d8ac4639a3458eac3f0c84bbd5"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000048.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3ccaf0d9eeea3dd066b311ee0f49efe1703cee446c118616348a4d80bc958b34"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000049.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "5620596a7dae6ef80d1f07fd834a2ed4467ba5c3cbfec53402eed6b5501eb4dd"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000050.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "af7fc133a49feecfd1263085805228fd1589d08e0894ef28a681a7bf88744960"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000051.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3b87ed8a26381407fbdece717ffd81b4e9bc2fb1d97adb10293575429641501c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000052.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "83cce7e2ce8fb8c62e1553f29fe8f821f73fe127f87293c3a7d7d885c7ff004e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000053.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "8dc176df3959f7c29f5e6bb0a839dd109962e32e8b546b085fefe1953382e420"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000054.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "9e7ab71d507bd692837fdf053227038a3aebccc6f92f13970e8165d2a8b3ec1a"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000055.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3325c5730452a6be9fdf8fce6562540dbe0cf4b9f976717e3aa3c9d35e175cfb"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000056.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "9bf99d7cb0a9fe0e189030d0f3e9f0b5137f91485961fd259935837805303a95"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000057.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "d618d29629d827e50ea881137807ac03f4b9492878331c9874af0dd9953b3523"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000058.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "683e7905f3fb37cc4d4036fb51e5a92d8c23309a35abf0986543482aed7e281e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000059.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "4d19c848a627a6f4f5df7ed1e46ae71e8a8915a1bc0f5417ca4a7e016118ab23"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000060.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "4874e80c831aac0f1972b2e0b8bef23460554eb972142e1b83942ab88c609a03"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000061.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "c47d5bbb78f4bc5f8d0c919496f9a77536a7c25b2878b28521eb8a26b2615d2e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000062.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "07358576f73a7d45a4cc5c8f8c5395f060b88f734058d61e7744fa007ee1dfa1"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000063.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "43202e08b0d439dc70302364fe30d1f99b9fe48edc424f290d66e5597d213e36"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000064.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a660a7a6e2c38f9201ff2d28a3a17c1037adb3215e44812c3bcc0471b3ee3d28"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000065.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "5045e2546571639cdb8a09423733a53af6478172a389454c13942fc95e587004"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000066.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "cbb6dbeb08980e527942c45de80443d84203e318646db882e1473ba5d11af110"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000067.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "06b2e3755a983ae778be0c2028e837304205d0ba424c1dbb3ccc86897b7aa971"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000068.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "ab218c5e65780c859f1fadcd01f3b4fe29cefd49eaa3ddd444d8e8793645e5f0"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000069.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "6165a8a2748d4cfba85e776b386eb9758cee77f3e8408ec8c08462c1ef0b494c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000070.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7f5bcfa861a7e509ae4ff5394e494b2bd05df75c20b297e7d839c9b645c50c2c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000071.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "eb0e30cc8ad423c0b06e1050e1ecbf0ca86dd739d49f73b169aaa6ae37001d25"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000072.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "cdfff5693f0df74a031f44e54ab8dc045de738efbdf232398100dff187a26177"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000073.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "1bde5736e9fcc9cdf653be1103b6c6e1ace744ef77d24868186fdc03f219b903"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000074.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "31ba0b633760c6b9bfd74b2108ae3006ee50a48af502afb4d7029b6226c7b28f"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000075.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "5649840a24747a6ba8ac2e3a4d4f8a687e9d6ceb51fd09d1b79fcd55c2f45aaa"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000076.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "d7bebb2ac0d7fcd2ff588699661450fcb41636ea04e67b16b1ed77edb6aefe92"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000077.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "efac7a034d6b001bf3033e08ad684ee206e8f15b93ab7a16c7d154b8bbd070c7"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000078.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "940fd16492cabf261f394763dd1e4b61b28b04e118603f314228743385714eb9"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000079.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "18bb8484b802bcd9999305688a498d5f049ba74d89c74594bc2f6894ee14eda2"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000080.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b0e87f67070c6e933ba6ae7135725a5ede901c2e6cb930f3b63427873f52f46c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000081.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "0b42634103bb5b051670e6a3c359af9728b5e2556f18b71ca0ae22581536d06c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000082.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3b492608c3bc464fd17299e0767ed50ef561cf356271d52422ca92b086e8a893"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000083.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "f082065822819d1bfe670509d70de9d6d7a42e97d9244267cb9ddc82d2799506"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000084.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e788125cbe1597e07e36b7e500999d0f6a6164b0405b889bbcf9b1a888b21771"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000085.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "ed6bf608bec873d7c75196acb4d8031d628113c4ce515128af430e418d50ee10"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000086.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b2d82531e8a8cd0fbfba6b3ea9a550784435fe1dafd58fcfb9ff095ac512b497"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000087.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7446fef07a3573ef84897f0f6f6d010a2f34927ff9dc7f8933c4a8726328291b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000088.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "98523b7a7901c458668ae44975e86691803d731e7bbaf4c5dc282db1e326e035"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000089.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7cc04ded4b4133c5a556bf5e396202911084ebe61f178f3f7baac70a51e44063"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000090.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "fbdf4b29dc816bdaa03696eff5072332e4dd32d8634004f5d07af3cd88fbb497"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000091.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "c756ad3a861f2e4803835083ddee15c7068c523cc08453b48de31a64a2ecf907"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000092.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "29756d16a71235cd6639cbfcb958b7c16a74a05b69b8645c6a617dd5a9a4804f"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000093.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b70e38590e064b2042c022f01ba2aabe6b328fd3cf30531d06a273cad5cf82f3"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000094.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "96fa9512362e82f0556a9ae6e82a4a529df6bd8a0c6421c73e1d4de2134cadd7"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000095.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "0af53140725ad87481e3ad3ee6907fdcfa11455deecfbd5836cc2604f287feb5"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000096.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7fca28a4d3d7e1d1d5f32079b2e6fe490a7d4b9e832aa1a8dd3b50a4a26f9935"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000097.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7651557e2659ed3675e926c717e76c46820d35e16dd4bd6dd93c84a6beef7810"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000098.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "dcb6a2637d84cdc4227d10f323d7b392bfe36affd8bd595c2396ef1e2208133d"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000099.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "02358c12848378619482032c20a54a0b77daedab6374fd57ce79013d1c08a01c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000100.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "5b4a96631b06a5afbcb3d355db8fd53fbdb689ab7f184481446dd239a7003903"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000101.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e3a8147082b9eb3b38d880d059f6c0a54f2ae1ffa134470f1837567235281267"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000102.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3a51a979cdc6c1983874ab54b3a77f17ee1ad8474bd84106bf959f4f1476dbfd"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000103.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "ec598396768d2a311d25d87803de6af913879abbc9e75a2da1b5586c01f2f792"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000104.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "df1dc3685f39b6885e44847640f3e93c264fdff3c45f3016f4615b514b97cc4f"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000105.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "1a2c946481a3ed14eec764c239c2aab9c196343007ddaeca4a70aa6048b341c5"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000106.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "f5cd8b51e8501b04336eeeeb003fa260ef9ef59267e0ab129c4f886e05caa271"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000107.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "1992d387dbc5c2efb0834a2a8078e2e1e5573dafef8954f66ef47ffff4348a82"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000108.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "98ca1981264a99e0d15effe16aed8cedd8ad1884e781ad1f792271be5f5365f0"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000109.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "cccbf49707184095166e5ae1c56ad504cd83bb3bde436d5e4d5c57462ddcb05d"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000110.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a65bfec0413649ead9667be71fbfd689af007022a30d194bb9c461a47b48963f"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000111.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "33c15e1ef9531f5a0760a372f88192c3b5d4262ee32a0975f56ce9189db0d825"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000112.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7b5d6acc4313406b6ff4801907bc7396db72e26f8eac470feb6b409e96087580"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000113.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "9b24d68b7a171481f10eba788067064caf84574352ab0c375ae55a46758f4411"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000114.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "d2352989f46fa0bc2df17d34db91a7b2c47f58e20ee4122dba8d3cb298bc67da"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000115.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "6e88cf41f0c7f67d5f5502230c19a3375ce1de440a440f2e35c936e994e988f4"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000116.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7bec978321116ef9c7c8953197e0c149c9c9bf774fd41551f052684eaa655336"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000117.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "5111b3361a4cf9f3151448faffd4d8f9b0b0f9b5dcff950e6765ef22c5ca6e97"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000118.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "ae0214833bf0b259e9ff070638d3ca4abce595f6aaf8edd6d6be33f469ed5188"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000119.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b8e18ab49cd385de469f4301c1c8d7287177d51ec1c4779166f4bc4e749a0774"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000120.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a0cdb1911fe043801fe789b095bffd13eae81d62e86d993cdc6bd09b1f6518ea"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000121.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7dbbe123afc8b5fa09872a2ce0927036cf81da7c4022db2093e3b8af01304ae0"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000122.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e107fa44caed6b8dfd7e2f36b12481fe088271b1c9080f74238103d18a804ace"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000123.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "4e7d65ab868c7545e091bd7c581f2ff33bbfa5d9b527ea0c047a48bc44523212"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000124.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "38deaf702557228179ea5a521665fa2eb1d7f6100671b787bf86cdf7bc8e1b4b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000125.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "5fc2569f47a05f71afac1d72feadf645090973c8677d282437cb29ab0dfb63ba"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000126.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "d958906b92133ccbe2a6f7df3c8c8d92de3cd93ca884b2ab3d0910585ac36e65"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000127.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "2fc355f243c42f3c98a3561b2854f3f22cc5fd7493ee990d2c6d9bb348dd9750"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000128.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "f7a9d2fc39694275f60250a40c8ba49f526321722a155c8ed2b324812c14f828"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000129.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3b80e8f4d565f5e8ea78c71f5897483600c9e2e8411125aaafc9dc45bcfbfe22"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000130.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "39002ca78980c43f098eb12aaef30244ef2ff85dad60f63ecda68f08803cbce1"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000131.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "c05cf9e9e17a74072c5f629d75ac11f9e4d71ecc173f036ed74ca85e946237a2"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000132.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "68dc70f682c4f66cc028076be820c883791e5baacadfc2401fb95fe02246c5a8"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000133.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "9bdfb2d3740dc2209c92f57d82f029062470f6f38808099a0b43ae116ee18caf"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000134.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "bff1ee9f1374a2896961f331824bd8d807b2563db27c722d4ddc8d020b0d789b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000135.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "28667e7065f36ca7a3f83c7c2277202a4af63dfea88c8c37e91b40823b5fc73d"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000136.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "681ed1e2e87b08cf3a9f809a81a7d1f351cc7903371adba158889a584a1c4bae"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000137.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "385786ee2542b3f9fd9d4c94f19c30a815ba8c7209830ed4293f9af604b223ca"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000138.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "14f74087c09fd452d5270c8d2da18c32b0605457649a78b4af14a939363714b7"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000139.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "f4e39149f63f747d5ff876b1705b206f3c32502d3b6802a2aef1bf627735254b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000140.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "11150843e45fa4c223378753750d23849805b85fdb9f0483d4781334d9f856c5"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000141.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "fa54c1885495b0f56930ce472dbd10145a52c07727d6469d630db9eac5439877"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000142.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "0f617ed9708cdefa485b43b657a463b5780e67859027e0950ca8404b245cac2f"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000143.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "c5f9e07658966f73b03760398329531d3ab585532c5c69ec42c5f379682bca46"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000144.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "6e3401c5dd90ca1b2a1612320639895f39e0abababa220ac59ae8e9cb7d9fbb1"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000145.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "6aad796e740b1e5da9937bc7b1862e73d05f4c14145a793329af0b5eddc6a2ae"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000146.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "435065b290881f075dee2f0f81b2be25123cdcb074d11b373a46d0dca8763eae"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000147.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "dacda56ffe403cbf51a24e3d2c30fb08ddbfdcc0ef711acb1e7b4c5e84593b01"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000148.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "cf02513c5771f2ef0a15ba6c5b735dc5064ff7d49cff09d28c091ecaffdb26ba"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000149.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "28fff9b49b3344ff40c694fdef2e4b4587cd625bfa221e263a228ed793339a80"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000150.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a9ac546e7fa46853f8bb8c291d9dbdf5a4d83b37c5fe9865942125d2cf733350"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000151.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "378b5f0ad3f0ff62002aa5c5d305b6bbb221ac40c6a430e3efd63b5d9374b4d3"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000152.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3f9437eb9e1bb52ed40766c7e608a5405084aa8dcab0b532aed8ba09fa8b03eb"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000153.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "5156a824b419315bae425d5f3580c2256e050242ed9356373453ca042e610917"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000154.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "ad14c2a1c24788525650732a8d1bba8293b6428a5d9a2dfde4841583acdc2f40"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000155.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "29c1720341e74ac201a840a063d1a456a7c7aaccb5e31c40f68c7cb8d1ac6580"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000156.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7326d3c4b30ffade40be8545471d7d2b913ccc322b7f6d02a6c77ea7c492580f"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000157.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "d474791902b761afb66e3f1a96832556d8ae114f5943550016f7dd483524ac1b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000158.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "aa4c26f888c0512645beb90f4c67640007522c84be73cb3413913b6e758d6c9a"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000159.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "bd345b7ebdf606224835f235f7e96831adabd4129658eb754dae07dd4a7bb6d2"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000160.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7bf16eb182814a92bec7d288b0a59b3e9d6fbf28fc2ed97740a6b198ebf878e7"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000161.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "48d200108145745a4fb26896e9f194afc8efdb93f1abb5bcb98901d202edb6a7"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000162.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "8417bbf9ef13ce248fccb882caef530f5d53976b973aa57bbfa6eec2c9a24989"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000163.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "8555a3bd514062e0640d673f66e6f568885fb02154e71407616583c35aef6f0d"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000164.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "32f2107e495b27f6b94e4e6c49093ca13f0039397fde06244a6f7ac7e45e878a"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000165.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "51e717a0fdd6ccc8b14d083623676a7d8e08dedfc9ec3fb09108d271cf0d992d"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000166.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "ebacefdfea389e9c54dcd0f73a37e8a30129d452282a0b155b2d430e0582e1b3"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000167.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3872c0732ee9fbd1224c0901792bcd42c5f9f5d0cec6c22a89e9e0f157a76c23"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000168.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "ce8f6a3c570805b31da0354e21450de8e80e034705543283c4bfb86434dbe389"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000169.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "5056ac7dd9adfe8f0e96875980d04f38e4f95fc54a3956819907606007633dcc"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000170.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3fc8a519da78986f383d294b8c97dba3e8c880fd63874f48616fc90fdbf067ed"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000171.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "5470be03d82a4707963f907ef677d1c82200443e449435ce0c57717c41f3e789"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000172.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b2f315e1c37fb488e3f6b1e99a5094617f69a78f8246d052cc1bfb6d857a6ed2"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000173.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "9d0d104da34657638e704eafa425ca2c017546f26ac705f45098ff39ab757c90"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000174.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "99a2ba538a64e7579833781e028ebdd5a719a49ebfe2cff0b83664726a08e399"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000175.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "c3dc6a4e7349139b894d33cf54654b151a0f9186a5ed86bdb890e337142b0e10"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000176.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "108b99ee7c206702b060cea6867772e82a935dc203bde8a05f532a465fbc0017"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000177.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b5ad1d4c6e752665f4aacbce1166cf3e0b44bf499fd2d0b8b6dc5a4565b4a1a0"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000178.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e741f82885db0a425f9265db09af23f188b9d41be355ba33c4b9cbe9f36961c5"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000179.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "65cabb61e735d4c974205ae7ba75cb2cefcf70b99bb8beafbecd689ccdb8032e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000180.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "cb734ed6bd63ea5b098e9f4af45c38b3e1108f4761d49705e69df18db163ec85"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000181.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "49c64f0935f817f81399eba469c9a19045b4344d5f30f396fa1c941401a30335"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000182.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "907ded7c06e84bd45b17578b2831bb4c494ffe4fff8db0a6872f8f7fdcb76b79"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000183.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "201219a38917bcd994e9f091d541a967f97ecfa62f19cc890380b9ec35a88e30"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000184.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "38e8fe9bd3af5394a5ce8044ee1189eac4aa9b43af2d20caf35c41ec4eb4a630"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000185.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "8bd54e2b552841848a9ce1f6c6a5b54a87f30e2ead9c2cf4dc33d1b84ff404ef"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000186.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "693238da6051bc5f538644f9880fbfffaddafee05e74fd205d2465cce1364d2e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000187.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "29957f2ac135ed800fd325c4cb77a111c3684e25a17d273553b96b1639e3a78c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000188.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "0174b934af1f6069cb6b3500e615325203d702fa99c059a61547591b8c0c82bd"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000189.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "2e95df7dbf0b01b989153fe5358a94375814cc7ff6b75ee0b2929e91b5e3880c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000190.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7e9bc4e25394225fe8e8b1d5c45ac670050cec9868b063a91fd4c31b480d1d3a"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000191.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "ee4f025f80d0be1d6446f232f043fbf9fd43f8762b0a0a095086e41282cbcdd2"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000192.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7a14b96006ac20cdd7721b94d46ddacbe329850f0c8278f58cdbe0f7ed9e9029"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000193.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "4c91eab0fc1c68b0cc8f81cbeba2f2d5d3858c387ac023ed80c99b17bdd911b4"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000194.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3b56f8333826779a3a65fff3b82c746176bf28e14dcc3d14e4ef688b30b9c1fe"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000195.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "f59dfa8bbabafe0d2b666b93205ea6202b23397961ea19ff849f05add8d4bf32"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000196.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "9ed614524ff064619c4d7e1c70dd26fd5470b8067fb27f2f12029ff31dfc7904"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000197.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "40060ace8426402ba3594d7a12184fa3f7cad5535a1958f851fecab420b3e569"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000198.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "74d5074aed6509080140ff573879bc7e6cb22df4088ab5b5c0d2dc9a900a06f9"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000199.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "53aa41f74eceac47bc9dab7e1b876e1b53fdb40269a38c7b5fd3d6a4a1ba59f9"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000200.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "c572e53e923f6e23c0d33df710a90dceec2feecb5c285a7024cf701b74f3c744"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000201.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "9b2e38f63ddf7ebc704b929b3d17d3855bf28fbd2bc47829dd686706925be4a6"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000202.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "d2ec8d99f4e8d4282d48eaeb83c32f135c5baa683e087df5b0ee38864104a387"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000203.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7e2efda0ce4c53c5b40a68650b6829bb3b3086e373188b5511106f32648cc800"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000204.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "de71a648754b782a5558917bebcd1d432b5191c60ff2a6eda143d976799a432e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000205.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "5af40a4fd706cf3b8091268a3c44d9059a84c844661c54d0c197587043040559"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000206.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "8c2a9770bd721f4d5740744d37f72cd6ce77331d97c04458a964fcc38b85bba6"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000207.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e3f9852daf1f48f72c7b451ded290db15e722e6cbdafc7ba51cc0a7c8835e84c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000208.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "ab74744df82a0365e942d2327e03864ac0225003833ab0d6a1e1331ebf248812"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000209.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3b9c7218ea46bbfd92a931bac4e09c1714de401cff54c7016f77aa424d58be68"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000210.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "46501894ecadded35230529c10080d6f7f53354dedc1fd6472ed5a992cfd0d20"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000211.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "ec14d4c3671f69cf2f283a47983ec0e88af011b207d438fc1ee21d9ade00e67c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000212.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3ed40cc9339e09b85ea095b1c31a6203051f37e74dbe3c37a36c1af2c711de89"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000213.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "0811a112875b45ebfd7e739dbe40aa0df9a438f5643b59f38276b0f2193e8c1e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000214.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "424dcbed0c3fdf25a1cbbb8b34adfd535171978763b886cb0cc1a37b35a15795"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000215.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "0b7e3be072a98d39768ea625e705a13687f01f226bdcc076fac6bf34f0fd4418"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/climate-fever/emb_000216.npy",
+      "rows": 16593,
+      "bytes": 50973824,
+      "sha256": "2962889eceede0eaa9ecdd35ab97ce8465a1ba59c3abe340b41eaf3dac11ae8f"
+    }
+  ],
+  "queries_sha256": "1b9df376578b7ee25b6d61c2141d0c8972440197b5d39bf427febdb4343cbbdc",
+  "query_max_abs_difference_from_old": 1.6130506992340088e-06,
+  "precision_control": {
+    "mean_cosine_with_old": 1.0,
+    "min_cosine_with_old": 0.9999998211860657,
+    "max_fp16_rounding_error": 0.00012201070785522461,
+    "components_changed_by_fp16": 19197617,
+    "sample_docs": 25000
+  },
+  "finished": 1789526392.8726535,
+  "encoded_rows": 5416593,
+  "input_bytes_sha256": "34891c910b2b2d242be3340f6f74bb20c1b3f72f0457e14f01709ba0c221224c",
+  "gpu_peak_allocated_bytes": 1868510208,
+  "status": "PASS"
+}

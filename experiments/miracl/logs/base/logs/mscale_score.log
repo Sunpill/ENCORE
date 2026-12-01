@@ -1,0 +1,8 @@
+{"t": 1793917572, "phase": "pairs", "pairs": 339540}
+Loading weights:   0%|          | 0/44 [00:00<?, ?it/s]Loading weights: 100%|██████████| 44/44 [00:00<00:00, 14051.27it/s]
+/encore/archive/miracl/src/mscale.py:249: DeprecationWarning: The `max_length` property was renamed and is now deprecated. Please use `max_seq_length` instead.
+  assert ce.max_length == meta["max_length"]
+{"t": 1793917652, "phase": "scored", "model": "17m"}
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]Loading weights: 100%|██████████| 134/134 [00:00<00:00, 11982.96it/s]
+{"t": 1793918357, "phase": "scored", "model": "150m"}
+{"t": 1793918365, "phase": "complete"}

@@ -1,0 +1,45 @@
+{
+  "status": "complete",
+  "N": 5416593,
+  "NQ": 1535,
+  "p": 64,
+  "chunk_size": 400,
+  "chunks": [
+    {
+      "begin": 0,
+      "end": 400,
+      "pool": 30655837,
+      "retained": 102400,
+      "search_sha256": "a43ac1db360a9dad07fe7452bec37c5d2f38d83e3ffb5b024696e9b63ea77595"
+    },
+    {
+      "begin": 400,
+      "end": 800,
+      "pool": 30898415,
+      "retained": 102400,
+      "search_sha256": "67aa46baea6f4616e37891e09c57268938778803682b4a8d9fd9fb348365c446"
+    },
+    {
+      "begin": 800,
+      "end": 1200,
+      "pool": 30344146,
+      "retained": 102400,
+      "search_sha256": "f4b524d1614e1aa3f52ac3d74b32a57b5e17052d287a61d0a119120e93f4957e"
+    },
+    {
+      "begin": 1200,
+      "end": 1535,
+      "pool": 25646045,
+      "retained": 85760,
+      "search_sha256": "b50ab467a615de3393ff4a125c1bbbfaf6f6d833e8b8cb9d0e02471ddc83111e"
+    }
+  ],
+  "candidate_rows": 392960,
+  "binary": "/encore/runs/eval_0916/quality_source_1789487068/search",
+  "binary_sha256": "ff4316475194d4f56687840d88d8191631230a99a0c978b13157a9fba6616f9b",
+  "codec_prefix": "/encore/runs/bits_full_1029/work/full/climate-fever/leg_s3/codec_b2",
+  "candidates_sha256": "94413728c5ed1965ea0887d65351b70f943925b9bd70ef9b090f4eaf5ac02453",
+  "scope": "unmodified campaign search binary, run per 400-query chunk",
+  "started": 1793228767.9896688,
+  "finished": 1793228778.835617
+}

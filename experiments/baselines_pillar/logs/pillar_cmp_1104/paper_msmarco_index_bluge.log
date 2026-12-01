@@ -1,0 +1,1 @@
+{"dataset": "msmarco", "analyzer": "bluge", "N": 8841823, "vocab": 1163871, "nnz": 215374647, "avgdl": 32.51980739718495, "workers": 12, "seconds": 53.13293385505676}

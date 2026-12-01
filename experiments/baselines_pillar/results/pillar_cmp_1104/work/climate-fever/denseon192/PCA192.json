@@ -1,0 +1,7 @@
+{
+ "dataset": "climate-fever",
+ "N": 5416593,
+ "dim": 192,
+ "variance_kept": 0.6461107117714217,
+ "seconds": 43.00540852546692
+}

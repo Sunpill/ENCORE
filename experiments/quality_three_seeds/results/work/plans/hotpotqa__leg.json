@@ -1,0 +1,27 @@
+{
+ "dataset": "hotpotqa",
+ "out": "/encore/runs/quality_seeds_0930/work/builds/hotpotqa",
+ "builds": [
+  {
+   "tag": "leg_s1",
+   "centroids": "/encore/runs/quality_seeds_0930/work/kmeans/hotpotqa__legacy__seed1/centroids.npy",
+   "perm_seed": 0,
+   "check_seed": 20260915,
+   "system_seed": 1
+  },
+  {
+   "tag": "leg_s2",
+   "centroids": "/encore/runs/quality_seeds_0930/work/kmeans/hotpotqa__legacy__seed2/centroids.npy",
+   "perm_seed": 1,
+   "check_seed": 20260916,
+   "system_seed": 2
+  },
+  {
+   "tag": "leg_s3",
+   "centroids": "/encore/runs/quality_seeds_0930/work/kmeans/hotpotqa__legacy__seed3/centroids.npy",
+   "perm_seed": 2,
+   "check_seed": 20260917,
+   "system_seed": 3
+  }
+ ]
+}

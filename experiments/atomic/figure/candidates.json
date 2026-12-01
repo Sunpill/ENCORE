@@ -1,0 +1,977 @@
+[
+ {
+  "qid": "projected-20903754-001",
+  "page_title": "Robotics",
+  "section_title": "Etymology",
+  "description": "The word robotics was derived from the word robot, which was introduced to the public by Czech writer Karel Čapek in his play R.U.R. (Rossum's Universal Robots), which was published in 1920. The word robot comes from the Slavic word robota, which means work/job. The play begins in a factory that makes artificial people called robots, creatures who can be mistaken for humans – very similar to the modern ideas of androids. Karel Čapek himself did not coin the word. He wrote a short letter in reference to an etymology in the Oxford English Dictionary in which he named his brother Josef Čapek as its actual originator.\n\nAccording to the Oxford English Dictionary, the word robotics was first used in print by Isaac Asimov, in his science fiction short story \"Liar!\", published in May 1941 in Astounding Science Fiction. Asimov was unaware that he was coining the term; since the science and technology of electrical devices is electronics, he assumed robotics already referred to the science and technology of robots. In some of Asimov's other works, he states that the first use of the word robotics was in his short story Runaround (Astounding Science Fiction, March 1942), where he introduced his concept of The Three Laws of Robotics. However, the original publication of \"Liar!\" predates that of \"Runaround\" by ten months, so the former is generally cited as the word's origin.",
+  "positives": 22,
+  "grade2": 10,
+  "top1": {
+   "courier": {
+    "run": 1,
+    "holds": 3,
+    "id": "70b0ccf8-277d-3adb-97c4-5714313d1371",
+    "grade": 2,
+    "ce": 0.93359375,
+    "own_id": "70b0ccf8-277d-3adb-97c4-5714313d1371",
+    "own_grade": 2,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Rosumovi_Univerz%C3%A1ln%C3%AD_Roboti_1920.jpg",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Rosumovi_Univerz%C3%A1ln%C3%AD_Roboti_1920.jpg"
+   },
+   "pillar_c3": {
+    "run": 1,
+    "holds": 3,
+    "id": "0c4d3dce-bed0-389a-89b7-e38da6839d7d",
+    "grade": 0,
+    "ce": 0.78515625,
+    "own_id": "cc6fb07b-1cbc-3d90-b69d-a3a42f3c6432",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Justin_and_Paolo_ESA383363.jpg",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/J._C._Drummond%2C_The_Nomenclature_of_the_So-called_Accessory_Food_Factors_%28Vitamins%29%2C_1920.png"
+   },
+   "pacmann192": {
+    "run": 1,
+    "holds": 3,
+    "id": "9b4ed775-abfe-311d-bab1-ea6d42046631",
+    "grade": null,
+    "ce": 0.74609375,
+    "own_id": "0cbe5de9-0375-3f44-9888-048cb889aaf7",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Illustrations_in_science_fiction_01.jpg",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Radenik.jpg"
+   },
+   "tiptoe": {
+    "run": 1,
+    "holds": 3,
+    "id": "2cae99a2-35c3-3645-9825-1de3575f4de5",
+    "grade": null,
+    "ce": 0.77734375,
+    "own_id": "cd4d2dd1-a180-3ce2-b5fc-2dcefd6972bd",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/uk/9/9b/%D0%92%D0%B0%D0%BB%D1%8C%D0%BA%D0%B5%D1%80_%D0%93%D0%BE%D1%82%D0%BB%D1%96%D0%B1_%D0%90%D0%BD%D0%B4%D1%80%D1%96%D0%B9%D0%BE%D0%B2%D0%B8%D1%87.jpg",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Otokar_Simek_1931.png"
+   }
+  },
+  "positives_in_top32": {
+   "courier": 1.3333333333333333,
+   "pillar_c3": 0.3333333333333333,
+   "pacmann192": 0.0,
+   "tiptoe": 0.0
+  },
+  "courier_p64_also": true,
+  "own_setting_also": false,
+  "theirs_judged_wrong": 1,
+  "consistency": 12,
+  "score": 10
+ },
+ {
+  "qid": "projected-00017727-001",
+  "page_title": "Library",
+  "section_title": "Etymology",
+  "description": "The term library is based on the Latin word  for 'book' or 'document', contained in Latin  'collection of books' and  'container for books'. Other modern languages use derivations from Ancient Greek  (), originally meaning 'book container', via Latin  (cf. French  or German ).",
+  "positives": 164,
+  "grade2": 91,
+  "top1": {
+   "courier": {
+    "run": 1,
+    "holds": 3,
+    "id": "8231fbcf-bc4e-36df-8e79-26a7808eb933",
+    "grade": 2,
+    "ce": 0.921875,
+    "own_id": "3f9320f4-36de-326e-9c3d-ea41e6a1b7c0",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Library_Ecole_des_chartes_2.JPG",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Biblioth%C3%A8que_de_l%27Institut_%C3%A0_Paris_Augustin-Fran%C3%A7ois_Lema%C3%AEtre_1797-1870.jpg"
+   },
+   "pillar_c3": {
+    "run": 1,
+    "holds": 3,
+    "id": "3f0a3086-d9a4-347c-80c4-7f506db188b2",
+    "grade": null,
+    "ce": 0.875,
+    "own_id": "3f7eafaf-d5d8-30ca-91ab-69b42dc88981",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Trier_Meisner_%281625%29.jpg",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/%D0%9F%D0%B5%D1%82%D1%80_%D0%93%D1%83%D0%B3%D0%BD%D0%B8%D0%B2%D1%8B%D0%B9.PNG"
+   },
+   "pacmann192": {
+    "run": 1,
+    "holds": 3,
+    "id": "3f9320f4-36de-326e-9c3d-ea41e6a1b7c0",
+    "grade": null,
+    "ce": 0.90234375,
+    "own_id": "d27a91b4-ac5e-35dc-b032-b0d91695a3e2",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Biblioth%C3%A8que_de_l%27Institut_%C3%A0_Paris_Augustin-Fran%C3%A7ois_Lema%C3%AEtre_1797-1870.jpg",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Bibliotheke_des_Apollodor.JPG"
+   },
+   "tiptoe": {
+    "run": 1,
+    "holds": 3,
+    "id": "11e4320a-c95b-32b2-9d86-bb7ca25187c6",
+    "grade": null,
+    "ce": 0.92578125,
+    "own_id": "3f9320f4-36de-326e-9c3d-ea41e6a1b7c0",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Abbaye_du_Bec-Hellouin_-_Biblioth%C3%A8que.jpg",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Biblioth%C3%A8que_de_l%27Institut_%C3%A0_Paris_Augustin-Fran%C3%A7ois_Lema%C3%AEtre_1797-1870.jpg"
+   }
+  },
+  "positives_in_top32": {
+   "courier": 5.666666666666667,
+   "pillar_c3": 0.0,
+   "pacmann192": 1.6666666666666667,
+   "tiptoe": 5.666666666666667
+  },
+  "courier_p64_also": true,
+  "own_setting_also": false,
+  "theirs_judged_wrong": 0,
+  "consistency": 12,
+  "score": 8
+ },
+ {
+  "qid": "projected-00028151-002",
+  "page_title": "State (polity)",
+  "section_title": "Definition",
+  "description": "There is no academic consensus on the definition of the state. The term \"state\" refers to a set of different, but interrelated and often overlapping, theories about a certain range of political phenomena. According to Walter Scheidel, mainstream definitions of the state have the following in common: \"centralized institutions that impose rules, and back them up by force, over a territorially circumscribed population; a distinction between the rulers and the ruled; and an element of autonomy, stability, and differentiation. These distinguish the state from less stable forms of organization, such as the exercise of chiefly power.\"\n\nThe most commonly used definition is by Max Weber who describes the state as a compulsory political organization with a centralized government that maintains a monopoly of the legitimate use of force within a certain territory. Weber writes that the state \"is a human community that (successfully) claims the monopoly of the legitimate use of physical force within a given territory.\" \n\nCharles Tilly defines states as \"coercion-wielding organisations that are distinct from households and kinship groups and exercise clear priority in some respects over all other organizations within substantial territories.\" Tilly includes city-states, theocracies and empires in his definition along with nation-states, but excludes tribes, lineages, firms and churches. According to Tilly, states began appearing around 990, but became particularly prominent after 1490. Tilly defines a state's \"essential minimal activities\" as:\n\n War making – \"eliminating or neutralizing their own rivals\"\n State making – \"eliminating or neutralizing their rivals inside their own territory\"\n Protection – \"eliminating or neutralizing the enemies of their clients\"\n Extraction – \"acquiring the means of carrying out the first three activities\"\n Adjudication – \"authoritative settlement of disputes among members of the population\"\n Distribution – \"intervention in the allocation of goods among the members of the population\"\n Production – \"control of the creation and transformation of goods and services produced by the population\"\n\nModern academic definitions of the state frequently include the criteria that a state has to be recognized as such by the international community.\n\nLiberal thought provides another possible teleology of the state. According to John Locke, the goal of the state or commonwealth is \"the preservation of property\" (Second Treatise on Government), with 'property' in Locke's work referring not only to personal possessions but also to one's life and liberty. On this account, the state provides the basis for social cohesion and productivity, creating incentives for wealth-creation by providing guarantees of protection for one's life, liberty and personal property. Provision of public goods is considered by some such as Adam Smith as a central function of the state, since these goods would otherwise be underprovided. Tilly has challenged narratives of the state as being the result of a societal contract or provision of services in a free market – he characterizes the state more akin as a protection racket in the vein of organized crime.\n\nWhile economic and political philosophers have contested the monopolistic tendency of states, Robert Nozick argues that the use of force naturally tends towards monopoly.\n\nAnother commonly accepted definition of the state is the one given at the Montevideo Convention on Rights and Duties of States in 1933. It provides that \"[t]he state as a person of international law should possess the following qualifications: (a) a permanent population; (b) a defined territory; (c) government; and (d) capacity to enter into relations with the other states.\" And that \"[t]he federal state shall constitute a sole person in the eyes of international law.\"\n\nConfounding the definition problem is that \"state\" and \"government\" are often used as synonyms in common conversation and even some academic discourse. According to this definition schema, the states are nonphysical persons of international law, governments are organizations of people. The relationship between a government and its state is one of representation and authorized agency.",
+  "positives": 28,
+  "grade2": 3,
+  "top1": {
+   "courier": {
+    "run": 1,
+    "holds": 3,
+    "id": "96224282-4da6-3865-8dd7-f3404922d12c",
+    "grade": 1,
+    "ce": 0.765625,
+    "own_id": "4858500e-6260-3c09-84bb-769d1f4fbd14",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/The_pathway_of_regional_integration_or_separation.png",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/%D0%94%D0%B0%D0%B3%D0%B5%D1%81%D1%82%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C_%D0%B8%D0%B7_%D0%91%D0%B5%D0%BD%D0%BA%D0%B5.jpg"
+   },
+   "pillar_c3": {
+    "run": 1,
+    "holds": 3,
+    "id": "fb82e60c-e91b-3171-9e71-ebd23f3204c5",
+    "grade": 0,
+    "ce": 0.7109375,
+    "own_id": "80726072-512c-326c-8ecb-b2a1d5c6000e",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Number_of_nations_1800-2003_scoring_8_or_higher_on_Polity_IV_scale.png",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/1_AD_to_2008_AD_trends_in_%25_GDP_contribution_by_major_economies_of_the_world.png"
+   },
+   "pacmann192": {
+    "run": 1,
+    "holds": 3,
+    "id": "32e31451-7a10-3e4f-86d3-eace47e8af89",
+    "grade": null,
+    "ce": 0.703125,
+    "own_id": "3cfee3bf-3cdf-3655-9996-b9bd020cadbc",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Chart_of_the_Government_of_the_United_States%2C_2011.jpg",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Merge-independence-and-separation-of-crimea.png"
+   },
+   "tiptoe": {
+    "run": 1,
+    "holds": 3,
+    "id": "26a41fbe-206b-3d7c-a109-490093e42313",
+    "grade": null,
+    "ce": 0.69140625,
+    "own_id": "e0d30d28-56c1-3667-94fd-3e673b7466e5",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/The_Georgian_Empire_of_Queen_Tamar%2C_ca._1200.JPG",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Vukasin_ugljesa_1371_sr.png"
+   }
+  },
+  "positives_in_top32": {
+   "courier": 4.666666666666667,
+   "pillar_c3": 0.0,
+   "pacmann192": 1.3333333333333333,
+   "tiptoe": 0.0
+  },
+  "courier_p64_also": false,
+  "own_setting_also": false,
+  "theirs_judged_wrong": 1,
+  "consistency": 12,
+  "score": 7
+ },
+ {
+  "qid": "projected-00142586-010",
+  "page_title": "Domestication",
+  "section_title": "History",
+  "description": "The earliest human attempts at plant domestication occurred in the Middle East. There is early evidence for conscious cultivation and trait selection of plants by pre-Neolithic groups in Syria: grains of rye with domestic traits dated 13,000 years ago have been recovered from Abu Hureyra in Syria, but this appears to be a localised phenomenon resulting from cultivation of stands of wild rye, rather than a definitive step towards domestication.\n\nThe bottle gourd (Lagenaria siceraria) plant, used as a container before the advent of ceramic technology, appears to have been domesticated 10,000 years ago. The domesticated bottle gourd reached the Americas from Asia by 8,000 years ago, most likely due to the migration of peoples from Asia to America.\n\nCereal crops were first domesticated around 11,000 years ago in the Fertile Crescent in the Middle East. The first domesticated crops were generally annuals with large seeds or fruits. These included pulses such as peas and grains such as wheat. The Middle East was especially suited to these species; the dry-summer climate was conducive to the evolution of large-seeded annual plants, and the variety of elevations led to a great variety of species. As domestication took place humans began to move from a hunter-gatherer society to a settled agricultural society. This change would eventually lead, some 4000 to 5000 years later, to the first city states and eventually the rise of civilization itself.\n\nContinued domestication was gradual, a process of intermittent trial and error, and often resulted in diverging traits and characteristics. Over time perennials and small trees including the apple and the olive were domesticated. Some plants, such as the macadamia nut and the pecan, were not domesticated until recently.\n\nIn other parts of the world very different species were domesticated. In the Americas squash, maize, beans, and perhaps manioc (also known as cassava) formed the core of the diet. In East Asia millet, rice, and soy were the most important crops. Some areas of the world such as Southern Africa, Australia, California and southern South America never saw local species domesticated.",
+  "positives": 38,
+  "grade2": 11,
+  "top1": {
+   "courier": {
+    "run": 2,
+    "holds": 1,
+    "id": "2c93d9fc-2509-3818-8d25-9057fcb4b86f",
+    "grade": 2,
+    "ce": 0.85546875,
+    "own_id": "5aa56d68-f5f6-35e8-92c0-ca2845d4f2bb",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Arboriculture_Mediaeval_Islam.jpg",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Tacuin_Courge11.jpg"
+   },
+   "pillar_c3": {
+    "run": 1,
+    "holds": 3,
+    "id": "c02d0330-0bda-3662-b5d4-fc81dad06696",
+    "grade": null,
+    "ce": 0.80859375,
+    "own_id": "f3392f45-be14-3891-856a-886342547966",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/De_Fructibus_Et_Seminibus_Plantarum_Tab._28.jpg",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Aguamiel00.jpg"
+   },
+   "pacmann192": {
+    "run": 1,
+    "holds": 3,
+    "id": "60ca85f4-ecc6-397c-95e7-b6af56e63b1d",
+    "grade": null,
+    "ce": 0.85546875,
+    "own_id": "5aa56d68-f5f6-35e8-92c0-ca2845d4f2bb",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Weinbau_-_Psalter_1180_September_2.jpg",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Tacuin_Courge11.jpg"
+   },
+   "tiptoe": {
+    "run": 1,
+    "holds": 3,
+    "id": "60ca85f4-ecc6-397c-95e7-b6af56e63b1d",
+    "grade": null,
+    "ce": 0.85546875,
+    "own_id": "5fbbce1a-5332-3c43-b1c3-35befe83e86c",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Weinbau_-_Psalter_1180_September_2.jpg",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Tacuin_Asperge38.jpg"
+   }
+  },
+  "positives_in_top32": {
+   "courier": 0.3333333333333333,
+   "pillar_c3": 0.0,
+   "pacmann192": 0.0,
+   "tiptoe": 0.0
+  },
+  "courier_p64_also": false,
+  "own_setting_also": false,
+  "theirs_judged_wrong": 0,
+  "consistency": 10,
+  "score": 7
+ },
+ {
+  "qid": "projected-19653842-002",
+  "page_title": "Organism",
+  "section_title": "Definitions",
+  "description": "An organism may be defined as an assembly of molecules functioning as a more or less stable whole that exhibits the properties of life. Dictionary definitions can be broad, using phrases such as \"any living structure, such as a plant, animal, fungus or bacterium, capable of growth and reproduction\". Many definitions exclude viruses and possible man-made non-organic life forms, as viruses are dependent on the biochemical machinery of a host cell for reproduction. A superorganism is an organism consisting of many individuals working together as a single functional or social unit.\n\nThere has been controversy about the best way to define the organism and indeed about whether or not such a definition is necessary. Several contributions are responses to the suggestion that the category of \"organism\" may well not be adequate in biology.",
+  "positives": 56,
+  "grade2": 17,
+  "top1": {
+   "courier": {
+    "run": 1,
+    "holds": 3,
+    "id": "36a3b761-3382-316f-804f-a97f744713d1",
+    "grade": 1,
+    "ce": 0.8828125,
+    "own_id": "09edf9d7-c2b1-34d9-90a6-a8d488efd734",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Biological_holarchy.png",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Einteilung_der_organischen_Substanz_im_Boden.png"
+   },
+   "pillar_c3": {
+    "run": 1,
+    "holds": 3,
+    "id": "5b515dfd-fd59-3719-b957-f27615d06125",
+    "grade": null,
+    "ce": 0.80078125,
+    "own_id": "216546c4-1db2-3ac8-86a4-a2782e88818c",
+    "own_grade": 0,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Homoplasmy.png",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Carrion_insect_trophic_relationships.png"
+   },
+   "pacmann192": {
+    "run": 1,
+    "holds": 3,
+    "id": "9571df3f-5d88-30bb-972a-f3483a15e1dd",
+    "grade": 0,
+    "ce": 0.828125,
+    "own_id": "9571df3f-5d88-30bb-972a-f3483a15e1dd",
+    "own_grade": 0,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Biodiversity_informatics_-_Journal.pbio.1001466.g001.png",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Biodiversity_informatics_-_Journal.pbio.1001466.g001.png"
+   },
+   "tiptoe": {
+    "run": 1,
+    "holds": 3,
+    "id": "041c1ab6-2c27-3a62-a7c7-387504669a32",
+    "grade": null,
+    "ce": 0.828125,
+    "own_id": "53081908-1b54-3eef-86f8-1de1c95c10fa",
+    "own_grade": 0,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Schema_evoluzione_Biologica.png",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Evolution-der-tiere.jpg"
+   }
+  },
+  "positives_in_top32": {
+   "courier": 3.0,
+   "pillar_c3": 0.0,
+   "pacmann192": 0.3333333333333333,
+   "tiptoe": 1.6666666666666667
+  },
+  "courier_p64_also": true,
+  "own_setting_also": false,
+  "theirs_judged_wrong": 1,
+  "consistency": 12,
+  "score": 7
+ },
+ {
+  "qid": "projected-00001178-001",
+  "page_title": "Afterlife",
+  "section_title": "Different metaphysical models",
+  "description": "Theists generally believe some afterlife awaits people when they die. Members of some generally non-theistic religions tend to believe in an afterlife but without reference to a deity. The Sadducees were an ancient Jewish sect that generally believed that there was a God but no existence after death.\n\nMany religions, whether they believe in the soul's existence in another world like Christianity, Islam, and many pagan belief systems, or reincarnation like many forms of Hinduism and Buddhism, believe that one's status in the afterlife is a consequence of one's conduct during life.",
+  "positives": 36,
+  "grade2": 16,
+  "top1": {
+   "courier": {
+    "run": 1,
+    "holds": 3,
+    "id": "3289e007-5498-37a7-9824-a5f310392922",
+    "grade": 2,
+    "ce": 0.78125,
+    "own_id": "bb630470-a762-3c77-bfa5-766abfce265b",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Ascended_Master_Teachings.jpg",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Abraham_and_the_Three_Angels.png"
+   },
+   "pillar_c3": {
+    "run": 1,
+    "holds": 3,
+    "id": "769e4e86-8fc0-3287-9c7d-1da90a89da05",
+    "grade": null,
+    "ce": 0.76953125,
+    "own_id": "09dbd881-5850-3d56-bdfa-5e2eb409e7c2",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/BD_Hunefer_cropped_1.jpg",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Egyptian_papyrus.jpg"
+   },
+   "pacmann192": {
+    "run": 1,
+    "holds": 2,
+    "id": "c659f8ce-946d-3c69-993f-630c2fb28540",
+    "grade": null,
+    "ce": 0.7421875,
+    "own_id": "03742119-374f-34c9-b8aa-8e7250a8420c",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Michelangelo%2C_lunetta%2C_Azor_-_Zadok.jpg",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Socrates_and_Plato_Socrates_y_Platon%2C_Escuela_de_Atenas%2C_Raffae.jpg"
+   },
+   "tiptoe": {
+    "run": 1,
+    "holds": 3,
+    "id": "3eedf1e4-9380-3cc6-951a-751cac0f668b",
+    "grade": null,
+    "ce": 0.423828125,
+    "own_id": "10b08092-0a81-3fec-a7aa-9273fc0e2c77",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Types_of_sign-systems_by_Solomonick.jpg",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Modeling_the_dynamics_of_life_005.jpg"
+   }
+  },
+  "positives_in_top32": {
+   "courier": 1.6666666666666667,
+   "pillar_c3": 1.0,
+   "pacmann192": 0.3333333333333333,
+   "tiptoe": 0.3333333333333333
+  },
+  "courier_p64_also": true,
+  "own_setting_also": false,
+  "theirs_judged_wrong": 0,
+  "consistency": 11,
+  "score": 6
+ },
+ {
+  "qid": "projected-00011185-022",
+  "page_title": "Feminism",
+  "section_title": "Demographics",
+  "description": "According to 2014 Ipsos poll covering 15 developed countries, 53 percent of respondents identified as feminists, and 87 percent agreed that \"women should be treated equally to men in all areas based on their competency, not their gender\". However, only 55 percent of women agreed that they have \"full equality with men and the freedom to reach their full dreams and aspirations\". Taken together, these studies reflect the importance differentiating between claiming a \"feminist identity\" and holding \"feminist attitudes or beliefs\".\n\nAccording to a 2015 poll, 18 percent of Americans use the label of \"feminist\" to describe themselves, while 85 percent are feminists in practice as they reported they believe in \"equality for women\". The poll found that 52 percent did not identify as feminist, 26 percent were unsure, and 4 percent provided no response.\n\nSociological research shows that, in the US, increased educational attainment is associated with greater support for feminist issues. In addition, politically liberal people are more likely to support feminist ideals compared to those who are conservative.\n\nAccording to numerous polls, 7 percent of Britons use the label of \"feminist\" to describe themselves.",
+  "positives": 136,
+  "grade2": 2,
+  "top1": {
+   "courier": {
+    "run": 1,
+    "holds": 3,
+    "id": "00e6d268-7a23-37d3-80eb-d822d40ae8dd",
+    "grade": 1,
+    "ce": 0.83203125,
+    "own_id": "e3f0e317-e37d-3dc8-a446-ec197349d4d1",
+    "own_grade": 1,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Woman-power-logo.png",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/US_Gender_pay_gap%2C_by_race_and_ethnicity.001.png"
+   },
+   "pillar_c3": {
+    "run": 1,
+    "holds": 3,
+    "id": "1996241d-4f10-3dfc-93ef-5e6e73d08d1e",
+    "grade": null,
+    "ce": 0.75,
+    "own_id": "e3f0e317-e37d-3dc8-a446-ec197349d4d1",
+    "own_grade": 1,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/2008_Democratic_Primaries%2C_Exit_Polls_by_Age.png",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/US_Gender_pay_gap%2C_by_race_and_ethnicity.001.png"
+   },
+   "pacmann192": {
+    "run": 1,
+    "holds": 3,
+    "id": "caf596dc-4119-3eb8-a918-8cc7a4e59390",
+    "grade": null,
+    "ce": 0.69140625,
+    "own_id": "e3f0e317-e37d-3dc8-a446-ec197349d4d1",
+    "own_grade": 1,
+    "url": "https://upload.wikimedia.org/wikipedia/en/8/85/Homeownership_by_household_type.jpg",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/US_Gender_pay_gap%2C_by_race_and_ethnicity.001.png"
+   },
+   "tiptoe": {
+    "run": 1,
+    "holds": 3,
+    "id": "ad56eef0-d846-3f52-9ccd-278781d9b917",
+    "grade": null,
+    "ce": 0.73046875,
+    "own_id": "ac13805d-b5d6-3383-8ecf-ad23673f11b5",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/%D0%9F%D0%BE%D0%BB%D0%BE%D0%B2%D0%BE%D0%B7%D1%80%D0%B0%D1%81%D1%82%D0%BD%D0%B0%D1%8F_%D0%BF%D0%B8%D1%80%D0%B0%D0%BC%D0%B8%D0%B4%D0%B0_%D0%9D%D0%B0%D1%83%D1%80%D1%83_2011.png",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Bluffdale%2C_UT_2017_Population_Pyramid.png"
+   }
+  },
+  "positives_in_top32": {
+   "courier": 10.333333333333334,
+   "pillar_c3": 1.3333333333333333,
+   "pacmann192": 4.666666666666667,
+   "tiptoe": 0.0
+  },
+  "courier_p64_also": false,
+  "own_setting_also": false,
+  "theirs_judged_wrong": 0,
+  "consistency": 12,
+  "score": 5
+ },
+ {
+  "qid": "projected-00021244-001",
+  "page_title": "Nile",
+  "section_title": "Etymology",
+  "description": "The standard English names \"White Nile\" and \"Blue Nile\" refer to the river's source, derived from Arabic names formerly applied to only the Sudanese stretches that meet at Khartoum.\n\nIn the ancient Egyptian language, the Nile is called Ḥ'pī (Hapy) or Iteru, meaning \"river\". In Coptic, the word ⲫⲓⲁⲣⲟ, pronounced piaro (Sahidic) or phiaro (Bohairic), means \"the river\" (lit. p(h).iar-o \"the.canal-great\"), and comes from the same ancient name. In Nobiin the river is called Áman Dawū, meaning \"the great water\". In Luganda the river is called Kiira or Kiyira. In Runyoro it is called Kihiira. In Egyptian Arabic, the Nile is called en-Nīl, while in Standard Arabic it is called an-Nīl. In Biblical Hebrew, it is , Ha-Ye'or or , Ha-Shiḥor.\n\nThe English name Nile and the Arabic names en-Nîl and an-Nîl both derive from the Latin  and the Ancient Greek . Beyond that, however, the etymology is disputed. Homer called the river , Aiguptos, but in subsequent periods, Greek authors referred to its lower course as Neilos; this term became generalised for the entire river system. Thus, the name may derive from Ancient Egyptian expression nꜣ rꜣw-ḥꜣw(t) (lit. 'the mouths of the front parts'), which referred specifically to the branches of the Nile transversing the Delta, and would have been pronounced ni-lo-he in the area around Memphis in the 8th century BCE. Hesiod at his Theogony refers to Nilus (Νεῖλος) as one of the Potamoi (river gods), son of Oceanus and Tethys.\n\nAnother derivation of Nile might be related to the term Nil (; ), which refers to Indigofera tinctoria, one of the original sources of indigo dye. Another may be Nymphaea caerulea, known as \"The Sacred Blue Lily of the Nile\", which was found scattered over Tutankhamun's corpse when it was excavated in 1922. Another possible etymology derives from the Semitic term Nahal, meaning \"river\". Old Libyan has the term lilu, meaning water (in modern Berber ilel ⵉⵍⴻⵍ means sea).",
+  "positives": 45,
+  "grade2": 1,
+  "top1": {
+   "courier": {
+    "run": 1,
+    "holds": 3,
+    "id": "5dd78f97-ec71-3914-8965-5c0678ec761e",
+    "grade": 1,
+    "ce": 0.90625,
+    "own_id": "1be520ca-a538-3a06-bc54-fbe92096bdcb",
+    "own_grade": 0,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Nile_basin_map.png",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Aswani_pais.png"
+   },
+   "pillar_c3": {
+    "run": 1,
+    "holds": 3,
+    "id": "e96e864d-83f8-3d48-a30e-d02da398f56e",
+    "grade": null,
+    "ce": 0.87109375,
+    "own_id": "c3141513-2923-3d71-96f1-b82c8601de4a",
+    "own_grade": 0,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Lower_Egypt_ancient_nomes_position_map.jpg",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Tigr-euph-no.png"
+   },
+   "pacmann192": {
+    "run": 1,
+    "holds": 1,
+    "id": "9fc6410a-3602-315a-b01f-5576cc04d99c",
+    "grade": null,
+    "ce": 0.84765625,
+    "own_id": "d8c00356-fd24-37c5-b5d7-575ab84577cb",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Bali_Ha.png",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Bali_Hu.png"
+   },
+   "tiptoe": {
+    "run": 1,
+    "holds": 3,
+    "id": "d08775bb-9bd0-34a4-bb86-c727d609e8e3",
+    "grade": null,
+    "ce": 0.828125,
+    "own_id": "b771b8df-e8bf-30dd-a90d-c6046fa08552",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Wadjesen.png",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Djoser_pedestal.jpg"
+   }
+  },
+  "positives_in_top32": {
+   "courier": 4.0,
+   "pillar_c3": 0.0,
+   "pacmann192": 1.3333333333333333,
+   "tiptoe": 0.0
+  },
+  "courier_p64_also": true,
+  "own_setting_also": false,
+  "theirs_judged_wrong": 0,
+  "consistency": 10,
+  "score": 5
+ },
+ {
+  "qid": "projected-00012448-002",
+  "page_title": "Ganges",
+  "section_title": "Geology",
+  "description": "The Indian subcontinent lies atop the Indian tectonic plate, a minor plate within the Indo-Australian Plate. Its defining geological processes commenced seventy-five million years ago, when, as a part of the southern supercontinent Gondwana, it began a northeastwards drift—lasting fifty million years—across the then unformed Indian Ocean. The subcontinent's subsequent collision with the Eurasian Plate and subduction under it, gave rise to the Himalayas, the planet's highest mountain ranges. In the former seabed immediately south of the emerging Himalayas, plate movement created a vast trough, which, having gradually been filled with sediment borne by the Indus and its tributaries and the Ganges and its tributaries, now forms the Indo-Gangetic Plain.\n\nThe Indo-Gangetic Plain is geologically known as a foredeep or foreland basin.",
+  "positives": 36,
+  "grade2": 3,
+  "top1": {
+   "courier": {
+    "run": 1,
+    "holds": 3,
+    "id": "2b900942-fa7c-3698-a57b-f000bb9ca753",
+    "grade": 1,
+    "ce": 0.87890625,
+    "own_id": "ffc7ee60-1cb3-39cc-85c2-164786a43582",
+    "own_grade": 2,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/River_Ganges_and_tributaries.png",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Indo-Gangetic_Plain.hu.png"
+   },
+   "pillar_c3": {
+    "run": 1,
+    "holds": 3,
+    "id": "6201b98d-8f5d-367b-9ce9-88d44dec7303",
+    "grade": 0,
+    "ce": 0.87890625,
+    "own_id": "6201b98d-8f5d-367b-9ce9-88d44dec7303",
+    "own_grade": 0,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Global_sea_levels_during_the_last_Ice_Age_%28South_Asia%29.jpg",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Global_sea_levels_during_the_last_Ice_Age_%28South_Asia%29.jpg"
+   },
+   "pacmann192": {
+    "run": 1,
+    "holds": 2,
+    "id": "73f9f915-0063-3308-a009-7882a919e9be",
+    "grade": null,
+    "ce": 0.765625,
+    "own_id": "a012cd64-3978-3d1c-82f9-b235cedd4d14",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Ridges_in_Aeolis.JPG",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Aeolis_Mensae_Yardangs.JPG"
+   },
+   "tiptoe": {
+    "run": 2,
+    "holds": 2,
+    "id": "26fe0d20-9ca3-3413-a6a2-0e28db1b5f6d",
+    "grade": null,
+    "ce": 0.79296875,
+    "own_id": "42cc94a8-982a-345f-9c72-562e5cddeeef",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Mgn_c115s095_1.jpg",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Cyane_Fossae.JPG"
+   }
+  },
+  "positives_in_top32": {
+   "courier": 8.666666666666666,
+   "pillar_c3": 5.0,
+   "pacmann192": 3.0,
+   "tiptoe": 2.3333333333333335
+  },
+  "courier_p64_also": true,
+  "own_setting_also": false,
+  "theirs_judged_wrong": 1,
+  "consistency": 10,
+  "score": 4
+ },
+ {
+  "qid": "projected-00027712-001",
+  "page_title": "Sugar",
+  "section_title": "Etymology",
+  "description": "The etymology reflects the spread of the commodity. From Sanskrit (śarkarā), meaning \"ground or candied sugar\", came Persian shakar, then to 12th century French sucre and the English sugar.\n\nThe English word jaggery, a coarse brown sugar made from date palm sap or sugarcane juice, has a similar etymological origin: Portuguese jágara from the Malayalam cakkarā, which is from the Sanskrit śarkarā.",
+  "positives": 21,
+  "grade2": 11,
+  "top1": {
+   "courier": {
+    "run": 3,
+    "holds": 1,
+    "id": "e21fe91c-2916-3601-8a88-94a11cde5969",
+    "grade": 1,
+    "ce": 0.87109375,
+    "own_id": "d5d0f73d-6c85-3c52-ad31-e996a26af207",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Demerara_sugar_crystals.jpg",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Saugor_station2.jpg"
+   },
+   "pillar_c3": {
+    "run": 1,
+    "holds": 3,
+    "id": "fa31bd07-b5b1-3ce1-a5d6-c03780a6c9a2",
+    "grade": 0,
+    "ce": 0.75,
+    "own_id": "b5928180-1b28-3915-b08c-5260085d4e0c",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Spread_sugarcane.JPG",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Tirukkural_manuscript.jpg"
+   },
+   "pacmann192": {
+    "run": 1,
+    "holds": 2,
+    "id": "943b5174-1926-3bbb-aa9d-35f85a3acd7d",
+    "grade": null,
+    "ce": 0.75390625,
+    "own_id": "d5879fd6-f8cf-313d-ae0a-7cdcfebd3118",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Soliloquies_OE_-_ga_%28British_Library_Cotton_MS_Vitellius_A_XV%2C_folio_5r%29.jpg",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Son_Bhandar_cave_inscription.jpg"
+   },
+   "tiptoe": {
+    "run": 1,
+    "holds": 3,
+    "id": "08e3dc15-3ce4-3376-a9e0-975be6d91081",
+    "grade": null,
+    "ce": 0.73828125,
+    "own_id": "0f4ac086-89cb-327d-8391-3f279f701152",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/%D0%9D%D0%B0%D0%BA%D0%B0%D1%80%D0%B0%D0%B2%D1%83.png",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Coin_legend_Yajna_Sri_Satakarni.jpg"
+   }
+  },
+  "positives_in_top32": {
+   "courier": 1.3333333333333333,
+   "pillar_c3": 0.0,
+   "pacmann192": 0.6666666666666666,
+   "tiptoe": 0.0
+  },
+  "courier_p64_also": false,
+  "own_setting_also": false,
+  "theirs_judged_wrong": 1,
+  "consistency": 9,
+  "score": 4
+ },
+ {
+  "qid": "projected-00000012-018",
+  "page_title": "Anarchism",
+  "section_title": "Criticism",
+  "description": "The most common critique of anarchism is that humans cannot self-govern and so a state is necessary for human survival. Philosopher Bertrand Russell supported this critique, stating that \"[p]eace and war, tariffs, regulations of sanitary conditions and the sale of noxious drugs, the preservation of a just system of distribution: these, among others, are functions which could hardly be performed in a community in which there was no central government.\" Another common criticism of anarchism is that it fits a world of isolation in which only the small enough entities can be self-governing; a response would be that major anarchist thinkers advocated anarchist federalism.\n\nPhilosophy lecturer Andrew G. Fiala composed a list of common arguments against anarchism which includes critiques such as that anarchism is innately related to violence and destruction, not only in the pragmatic world, such as at protests, but in the world of ethics as well. Secondly, anarchism is evaluated as unfeasible or utopian since the state cannot be defeated practically. This line of arguments most often calls for political action within the system to reform it. The third argument is that anarchism is self-contradictory as a ruling theory that has no ruling theory. Anarchism also calls for collective action whilst endorsing the autonomy of the individual, hence no collective action can be taken. Lastly, Fiala mentions a critique towards philosophical anarchism of being ineffective (all talk and thoughts) and in the meantime capitalism and bourgeois class remains strong.\n\nPhilosophical anarchism has met the criticism of members of academia following the release of pro-anarchist books such as A. John Simmons' Moral Principles and Political Obligations. Law professor William A. Edmundson authored an essay to argue against three major philosophical anarchist principles which he finds fallacious. Edmundson says that while the individual does not owe the state a duty of obedience, this does not imply that anarchism is the inevitable conclusion and the state is still morally legitimate. In The Problem of Political Authority, Michael Huemer defends philosophical anarchism, claiming that \"political authority is a moral illusion.\"\n\nOne of the earliest criticisms is that anarchism defies and fails to understand the biological inclination to authority. Joseph Raz states that the acceptance of authority implies the belief that following their instructions will afford more success. Raz believes that this argument is true in following both authorities' successful and mistaken instruction. Anarchists reject this criticism because challenging or disobeying authority does not entail the disappearance of its advantages by acknowledging authority such as doctors or lawyers as reliable, nor does it involve a complete surrender of independent judgment. Anarchist perception of human nature, rejection of the state, and commitment to social revolution has been criticised by academics as naive, overly simplistic, and unrealistic, respectively. Classical anarchism has been criticised for relying too heavily on the belief that the abolition of the state will lead to human cooperation prospering.\n\nFriedrich Engels, considered to be one of the principal founders of Marxism, criticised anarchism's anti-authoritarianism as inherently counter-revolutionary because in his view a revolution is by itself authoritarian. Academic John Molyneux writes in his book Anarchism: A Marxist Criticism that \"anarchism cannot win\", believing that it lacks the ability to properly implement its ideas. The Marxist criticism of anarchism is that it has a utopian character because all individuals should have anarchist views and values. According to the Marxist view, that a social idea would follow directly from this human ideal and out of the free will of every individual formed its essence. Marxists state that this contradiction was responsible for their inability to act. In the anarchist vision, the conflict between liberty and equality was resolved through coexistence and intertwining.",
+  "positives": 38,
+  "grade2": 6,
+  "top1": {
+   "courier": {
+    "run": 2,
+    "holds": 1,
+    "id": "f686e3bb-cc77-3411-857b-7ed8f0ec49f7",
+    "grade": 1,
+    "ce": 0.8203125,
+    "own_id": "d14a1a65-2b9d-37d9-b7de-9ab6dae3f64d",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Black_and_red_flags.png",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/GoldenRulesofSocialPhilosophytitlepage.jpg"
+   },
+   "pillar_c3": {
+    "run": 1,
+    "holds": 3,
+    "id": "ab36441a-e7a8-3eb6-9c05-e22c4931ad93",
+    "grade": null,
+    "ce": 0.6796875,
+    "own_id": "227bd175-f105-3d56-9431-7bcc21788fdd",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/KLiebknecht.jpg",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Ibishapopchange.png"
+   },
+   "pacmann192": {
+    "run": 1,
+    "holds": 2,
+    "id": "17eb4dac-fed3-3157-9132-170c0acc234e",
+    "grade": null,
+    "ce": 0.69921875,
+    "own_id": "d14a1a65-2b9d-37d9-b7de-9ab6dae3f64d",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Kapital_titel_bd1.png",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/GoldenRulesofSocialPhilosophytitlepage.jpg"
+   },
+   "tiptoe": {
+    "run": 1,
+    "holds": 3,
+    "id": "785ca17f-24d4-38cd-81bd-e543da11d851",
+    "grade": null,
+    "ce": 0.74609375,
+    "own_id": "77f9fb38-fb06-3ee6-8870-70fdbcda2515",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Mendeleev_Photographische_Gesellschaft_3.jpg",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/V._Mate._Portrait_of_Dmitry_Rovinsky.jpg"
+   }
+  },
+  "positives_in_top32": {
+   "courier": 2.0,
+   "pillar_c3": 0.0,
+   "pacmann192": 0.3333333333333333,
+   "tiptoe": 0.0
+  },
+  "courier_p64_also": false,
+  "own_setting_also": false,
+  "theirs_judged_wrong": 0,
+  "consistency": 9,
+  "score": 3
+ },
+ {
+  "qid": "projected-00080381-001",
+  "page_title": "Health",
+  "section_title": "History",
+  "description": "The meaning of health has evolved over time. In keeping with the biomedical perspective, early definitions of health focused on the theme of the body's ability to function; health was seen as a state of normal function that could be disrupted from time to time by disease. An example of such a definition of health is: \"a state characterized by anatomic, physiologic, and psychological integrity; ability to perform personally valued family, work, and community roles; ability to deal with physical, biological, psychological, and social stress\". Then, in 1948, in a radical departure from previous definitions, the World Health Organization (WHO) proposed a definition that aimed higher, linking health to well-being, in terms of \"physical, mental, and social well-being, and not merely the absence of disease and infirmity\". Although this definition was welcomed by some as being innovative, it was also criticized for being vague and excessively broad and was not construed as measurable. For a long time, it was set aside as an impractical ideal, with most discussions of health returning to the practicality of the biomedical model.\n\nJust as there was a shift from viewing disease as a state to thinking of it as a process, the same shift happened in definitions of health. Again, the WHO played a leading role when it fostered the development of the health promotion movement in the 1980s. This brought in a new conception of health, not as a state, but in dynamic terms of resiliency, in other words, as \"a resource for living\". In 1984, WHO revised the definition of health defined it as \"the extent to which an individual or group is able to realize aspirations and satisfy needs and to change or cope with the environment. Health is a resource for everyday life, not the objective of living; it is a positive concept, emphasizing social and personal resources, as well as physical capacities.\" Thus, health referred to the ability to maintain homeostasis and recover from adverse events. Mental, intellectual, emotional and social health referred to a person's ability to handle stress, to acquire skills, to maintain relationships, all of which form resources for resiliency and independent living. This opens up many possibilities for health to be taught, strengthened and learned.\n\nSince the late 1970s, the federal Healthy People Program has been a visible component of the United States’ approach to improving population health. In each decade, a new version of Healthy People is issued, featuring updated goals and identifying topic areas and quantifiable objectives for health improvement during the succeeding ten years, with assessment at that point of progress or lack thereof. Progress has been limited to many objectives, leading to concerns about the effectiveness of Healthy People in shaping outcomes in the context of a decentralized and uncoordinated US health system. Healthy People 2020 gives more prominence to health promotion and preventive approaches and adds a substantive focus on the importance of addressing social determinants of health. A new expanded digital interface facilitates use and dissemination rather than bulky printed books as produced in the past. The impact of these changes to Healthy People will be determined in the coming years.\n\nSystematic activities to prevent or cure health problems and promote good health in humans are undertaken by health care providers. Applications with regard to animal health are covered by the veterinary sciences. The term \"healthy\" is also widely used in the context of many types of non-living organizations and their impacts for the benefit of humans, such as in the sense of healthy communities, healthy cities or healthy environments. In addition to health care interventions and a person's surroundings, a number of other factors are known to influence the health status of individuals. These are referred to as the \"determinants of health\", which include the individual's background, lifestyle, economic status, social conditions and spirituality; Studies have shown that high levels of stress can affect human health.\n\nIn the first decade of the 21st century, the conceptualization of health as an ability opened the door for self-assessments to become the main indicators to judge the performance of efforts aimed at improving human health. It also created the opportunity for every person to feel healthy, even in the presence of multiple chronic diseases or a terminal condition, and for the re-examination of determinants of health (away from the traditional approach that focuses on the reduction of the prevalence of diseases).",
+  "positives": 63,
+  "grade2": 2,
+  "top1": {
+   "courier": {
+    "run": 3,
+    "holds": 1,
+    "id": "11c18739-998b-312e-8384-a24c82500ed1",
+    "grade": 1,
+    "ce": 0.8359375,
+    "own_id": "7eaba660-d4e1-3e7c-9631-05229e73be6a",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Who-logo.jpg",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Science_and_Health%2C_1875%2C_cover_page.jpg"
+   },
+   "pillar_c3": {
+    "run": 1,
+    "holds": 3,
+    "id": "cd92fb3b-009c-3a0d-b9d5-7f4eb87fb94d",
+    "grade": null,
+    "ce": 0.6640625,
+    "own_id": "aa3e33ca-50fe-3731-9f6c-1ed990729176",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/MenstrualCycle2_HE.png",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/1951_to_2013_Trend_Chart_of_Sector_Share_of_Total_GDP_for_each_year%2C_India.png"
+   },
+   "pacmann192": {
+    "run": 1,
+    "holds": 2,
+    "id": "79e498b8-2f32-3f77-a1cd-199c137050d5",
+    "grade": null,
+    "ce": 0.734375,
+    "own_id": "d88a1250-c7a3-3eea-afe5-4354592b0e00",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/%D7%90%D7%95%D7%93%D7%95%D7%AA_%D7%9C%D7%9C%D7%9E%D7%99%D7%93%D7%94_%D7%9E%D7%A9%D7%9E%D7%A2%D7%95%D7%AA%D7%99%D7%AA.jpg",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/CHO-cycles_ar.png"
+   },
+   "tiptoe": {
+    "run": 1,
+    "holds": 3,
+    "id": "9d04a0bc-721c-37b6-9baa-189577f880b9",
+    "grade": null,
+    "ce": 0.71484375,
+    "own_id": "4e66105c-0588-30b4-b638-bcd243caf4d0",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Gamliel.jpg",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/MCohenVetern.jpg"
+   }
+  },
+  "positives_in_top32": {
+   "courier": 3.3333333333333335,
+   "pillar_c3": 0.0,
+   "pacmann192": 1.0,
+   "tiptoe": 0.0
+  },
+  "courier_p64_also": false,
+  "own_setting_also": false,
+  "theirs_judged_wrong": 0,
+  "consistency": 9,
+  "score": 3
+ },
+ {
+  "qid": "projected-00080381-004",
+  "page_title": "Health",
+  "section_title": "Mental health",
+  "description": "The World Health Organization describes mental health as \"a state of well-being in which the individual realizes his or her own abilities, can cope with the normal stresses of life, can work productively and fruitfully, and is able to make a contribution to his or her community\". Mental health is not just the absence of mental illness.\n\nMental illness is described as 'the spectrum of cognitive, emotional, and behavioral conditions that interfere with social and emotional well-being and the lives and productivity of people. Having a mental illness can seriously impair, temporarily or permanently, the mental functioning of a person. Other terms include: 'mental health problem', 'illness', 'disorder', 'dysfunction'.\n\nApproximately twenty percent of all adults in the US are considered diagnosable with a mental illness. Mental illnesses are the leading cause of disability in the US and Canada. Examples of these illnesses include schizophrenia, ADHD, major depressive disorder, bipolar disorder, anxiety disorder, post-traumatic stress disorder and autism.\n\n Many factors contribute to mental health problems, including:\n Biological factors, such as genes or brain chemistry\n Life experiences, such as trauma or abuse\n Family history of mental health problems",
+  "positives": 47,
+  "grade2": 2,
+  "top1": {
+   "courier": {
+    "run": 1,
+    "holds": 1,
+    "id": "1db46d5c-8950-3073-b28d-3d799ad0d5f8",
+    "grade": 1,
+    "ce": 0.9140625,
+    "own_id": "7e13f739-0b71-3107-aae7-2a67b07f0e4a",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Mental_Health_Message.jpg",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Bridge_Graphic.png"
+   },
+   "pillar_c3": {
+    "run": 2,
+    "holds": 1,
+    "id": "11c18739-998b-312e-8384-a24c82500ed1",
+    "grade": 0,
+    "ce": 0.8515625,
+    "own_id": "7e13f739-0b71-3107-aae7-2a67b07f0e4a",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Who-logo.jpg",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Bridge_Graphic.png"
+   },
+   "pacmann192": {
+    "run": 1,
+    "holds": 3,
+    "id": "11c18739-998b-312e-8384-a24c82500ed1",
+    "grade": 0,
+    "ce": 0.8515625,
+    "own_id": "9ca378f5-c770-368b-b8f5-dcae92195b3b",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Who-logo.jpg",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/SDG_3_%28Ukrainian%29.png"
+   },
+   "tiptoe": {
+    "run": 1,
+    "holds": 3,
+    "id": "660b61b0-3264-3b66-92d2-9f583538c785",
+    "grade": null,
+    "ce": 0.78515625,
+    "own_id": "7e13f739-0b71-3107-aae7-2a67b07f0e4a",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Plutchik_emotion_wheel.png",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Bridge_Graphic.png"
+   }
+  },
+  "positives_in_top32": {
+   "courier": 0.3333333333333333,
+   "pillar_c3": 2.3333333333333335,
+   "pacmann192": 0.0,
+   "tiptoe": 0.3333333333333333
+  },
+  "courier_p64_also": false,
+  "own_setting_also": false,
+  "theirs_judged_wrong": 2,
+  "consistency": 8,
+  "score": 3
+ },
+ {
+  "qid": "projected-05042951-001",
+  "page_title": "Climate change",
+  "section_title": "Terminology",
+  "description": "Before the 1980s, when it was unclear whether the warming effect of increased greenhouse gases were stronger than the cooling effect of airborne particulates in air pollution, scientists used the term inadvertent climate modification to refer to human impacts on the climate.\n\nIn the 1980s, the terms global warming and climate change became more common. Though the two terms are sometimes used interchangeably, scientifically, global warming refers only to increased surface warming, and climate change describes the full effect of greenhouse gases on Earth's climate system. Global warming—used as early as 1975—became the more popular term after NASA climate scientist James Hansen used it in his 1988 testimony in the U.S. Senate. Since the 2000s, climate change has increased in usage. Climate change can also refer more broadly to both human-caused changes or natural changes throughout Earth's history.\n\nVarious scientists, politicians and media now use the terms climate crisis or climate emergency to talk about climate change, and global heating instead of global warming.",
+  "positives": 78,
+  "grade2": 8,
+  "top1": {
+   "courier": {
+    "run": 1,
+    "holds": 3,
+    "id": "558d99a6-1d50-3b87-addb-1b2d2c0800a4",
+    "grade": 1,
+    "ce": 0.8828125,
+    "own_id": "ed404da2-52f8-3651-99da-daeab6161e26",
+    "own_grade": 1,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/20200112_%22Climate_crisis%22_vs_%22Climate_emergency%22_-_Google_search_term_usage.png",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Global_warming_-_change_in_total_heat_content_of_earth.jpg"
+   },
+   "pillar_c3": {
+    "run": 3,
+    "holds": 1,
+    "id": "2d8312d5-e625-367b-bbdc-89f66e363fe3",
+    "grade": null,
+    "ce": 0.8125,
+    "own_id": "70c80eb3-56fa-31c3-b269-ff4e64736e45",
+    "own_grade": 0,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Global_Averages_%28land_and_sea%29_1850-2014.jpg",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Edccc.png"
+   },
+   "pacmann192": {
+    "run": 1,
+    "holds": 1,
+    "id": "ebccca94-ddeb-3f4d-95c0-92fa0792dca3",
+    "grade": null,
+    "ce": 0.75,
+    "own_id": "cf1d029e-b6d6-3739-8ceb-aeab2b53e9ff",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Carbon_dioxide_emissions_global_carbon_cycle.jpg",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Pcl_synthesis.png"
+   },
+   "tiptoe": {
+    "run": 1,
+    "holds": 3,
+    "id": "20d2bcf9-9bea-3c0a-8351-542ffa9b0173",
+    "grade": null,
+    "ce": 0.7421875,
+    "own_id": "a7dc8b64-dd5d-3a42-9884-99ba8f0eca9a",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/ITCZ_jun_25_2010.jpg",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Lekima_and_Krosa_2019-08-09_0535Z.jpg"
+   }
+  },
+  "positives_in_top32": {
+   "courier": 9.0,
+   "pillar_c3": 8.0,
+   "pacmann192": 6.333333333333333,
+   "tiptoe": 0.0
+  },
+  "courier_p64_also": false,
+  "own_setting_also": false,
+  "theirs_judged_wrong": 0,
+  "consistency": 8,
+  "score": 1
+ },
+ {
+  "qid": "projected-00012569-005",
+  "page_title": "Grammar",
+  "section_title": "Education",
+  "description": "Prescriptive grammar is taught in primary and secondary school. The term \"grammar school\" historically referred to a school (attached to a cathedral or monastery) that teaches Latin grammar to future priests and monks. It originally referred to a school that taught students how to read, scan, interpret, and declaim Greek and Latin poets (including Homer, Virgil, Euripides, and others). These should not be mistaken for the related, albeit distinct, modern British grammar schools.\n\nA standard language is a dialect that is promoted above other dialects in writing, education, and, broadly speaking, in the public sphere; it contrasts with vernacular dialects, which may be the objects of study in academic, descriptive linguistics but which are rarely taught prescriptively. The standardized \"first language\" taught in primary education may be subject to political controversy because it may sometimes establish a standard defining nationality or ethnicity.\n\nRecently, efforts have begun to update grammar instruction in primary and secondary education. The main focus has been to prevent the use of outdated prescriptive rules in favor of setting norms based on earlier descriptive research and to change perceptions about the relative \"correctness\" of prescribed standard forms in comparison to non-standard dialects. A series of metastudies have found that the explicit teaching of grammatical parts of speech and syntax has little or no effect on the improvement of student writing quality in elementary school, middle school of high school; other methods of writing instruction had far greater positive effect, including strategy instruction, collaborative writing, summary writing, process instruction, sentence combining and inquiry projects.\n\nThe preeminence of Parisian French has reigned largely unchallenged throughout the history of modern French literature. Standard Italian is based on the speech of Florence rather than the capital because of its influence on early literature. Likewise, standard Spanish is not based on the speech of Madrid but on that of educated speakers from more northern areas such as Castile and León (see Gramática de la lengua castellana). In Argentina and Uruguay the Spanish standard is based on the local dialects of Buenos Aires and Montevideo (Rioplatense Spanish). Portuguese has, for now, two official standards, respectively Brazilian Portuguese and European Portuguese.\n\nThe Serbian variant of Serbo-Croatian is likewise divided; Serbia and the Republika Srpska of Bosnia and Herzegovina use their own distinct normative subvarieties, with differences in yat reflexes. The existence and codification of a distinct Montenegrin standard is a matter of controversy, some treat Montenegrin as a separate standard lect, and some think that it should be considered another form of Serbian.\n\nNorwegian has two standards, Bokmål and Nynorsk, the choice between which is subject to controversy: Each Norwegian municipality can either declare one as its official language or it can remain \"language neutral\". Nynorsk is backed by 27 percent of municipalities. The main language used in primary schools, chosen by referendum within the local school district, normally follows the official language of its municipality. Standard German emerged from the standardized chancellery use of High German in the 16th and 17th centuries. Until about 1800, it was almost exclusively a written language, but now it is so widely spoken that most of the former German dialects are nearly extinct.\n\nStandard Chinese has official status as the standard spoken form of the Chinese language in the People's Republic of China (PRC), the Republic of China (ROC), and the Republic of Singapore. Pronunciation of Standard Chinese is based on the local accent of Mandarin Chinese from Luanping, Chengde in Hebei Province near Beijing, while grammar and syntax are based on modern vernacular written Chinese.\n\nModern Standard Arabic is directly based on Classical Arabic, the language of the Qur'an. The Hindustani language has two standards, Hindi and Urdu.\n\nIn the United States, the Society for the Promotion of Good Grammar designated 4 March as National Grammar Day in 2008.",
+  "positives": 39,
+  "grade2": 11,
+  "top1": {
+   "courier": {
+    "run": 1,
+    "holds": 1,
+    "id": "53b8bba3-7373-39f2-9836-aed28b5e0bb2",
+    "grade": 1,
+    "ce": 0.7578125,
+    "own_id": "5228b68b-2fc7-387c-9021-582cc310cd75",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Guernsey_Grammar_School.jpg",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Swedish_monophthongs_chart.png"
+   },
+   "pillar_c3": {
+    "run": 2,
+    "holds": 1,
+    "id": "824feda6-237f-3411-a186-619be7b5ded2",
+    "grade": null,
+    "ce": 0.6875,
+    "own_id": "5d5a84a6-2dfd-37f0-8d7d-6577de880637",
+    "own_grade": 2,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/St_Annes_College.jpg",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/PriestleyGrammar.png"
+   },
+   "pacmann192": {
+    "run": 2,
+    "holds": 2,
+    "id": "43f08272-be5e-3304-8b52-1a0094abafb7",
+    "grade": null,
+    "ce": 0.640625,
+    "own_id": "0a994f8d-2611-3cac-af0c-f84d0bc701a6",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Salleprospergoubaux.JPG",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Sala_doposcuola_primi_anni_20_Brefotrofio_Vicenza.jpg"
+   },
+   "tiptoe": {
+    "run": 1,
+    "holds": 3,
+    "id": "ca5f34e0-9f03-36c2-b276-18a4ec533f77",
+    "grade": null,
+    "ce": 0.68359375,
+    "own_id": "ca5f34e0-9f03-36c2-b276-18a4ec533f77",
+    "own_grade": null,
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Ligaturen_granjon.jpg",
+    "own_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Ligaturen_granjon.jpg"
+   }
+  },
+  "positives_in_top32": {
+   "courier": 1.6666666666666667,
+   "pillar_c3": 1.3333333333333333,
+   "pacmann192": 0.3333333333333333,
+   "tiptoe": 0.3333333333333333
+  },
+  "courier_p64_also": false,
+  "own_setting_also": false,
+  "theirs_judged_wrong": 0,
+  "consistency": 7,
+  "score": -1
+ }
+]

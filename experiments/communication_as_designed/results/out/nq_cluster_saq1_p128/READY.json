@@ -1,0 +1,31 @@
+{
+  "database_dependent_offline_s": 168.092123611,
+  "matrix_s": 0.219255977,
+  "memory_kib": {
+    "AnonHugePages": 0,
+    "Anonymous": 8918812,
+    "FilePmdMapped": 0,
+    "KSM": 0,
+    "LazyFree": 0,
+    "Locked": 0,
+    "Private_Clean": 0,
+    "Private_Dirty": 8918812,
+    "Private_Hugetlb": 0,
+    "Pss": 8919035,
+    "Pss_Anon": 8918812,
+    "Pss_Dirty": 8918812,
+    "Pss_File": 223,
+    "Pss_Shmem": 0,
+    "Referenced": 8922528,
+    "Rss": 8922528,
+    "Shared_Clean": 3716,
+    "Shared_Dirty": 0,
+    "Shared_Hugetlb": 0,
+    "ShmemPmdMapped": 0,
+    "Swap": 0,
+    "SwapPss": 0
+  },
+  "pid": 3516872,
+  "scope": "This bucket only is resident. No database-dependent state is sent to the client.",
+  "server_context_s": 14.294337339
+}

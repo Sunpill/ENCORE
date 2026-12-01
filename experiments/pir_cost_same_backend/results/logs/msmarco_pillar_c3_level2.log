@@ -1,0 +1,2 @@
+msmarco_pillar_c3_level2 {'records': 16441, 'mean_bucket': 15935.1571875, 'bucket_rule': 'mean + 4 sd', 'width': 136, 'dim0': 2048}
+DONE msmarco_pillar_c3_level2

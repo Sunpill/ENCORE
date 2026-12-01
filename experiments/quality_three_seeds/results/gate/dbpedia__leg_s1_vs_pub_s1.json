@@ -1,0 +1,14 @@
+{
+ "dataset": "dbpedia",
+ "cells": 11,
+ "worst_abs_per_query_difference": 0.0,
+ "centroids_sha256_equal": true,
+ "pub_centroids_sha256": "cd9a83782266bd624ba4a82df2c2a99601c9c0a70829154c7f92e94460ea4eb6",
+ "leg_centroids_sha256": "cd9a83782266bd624ba4a82df2c2a99601c9c0a70829154c7f92e94460ea4eb6",
+ "assignment_spill_equal": true,
+ "saq_srand_seed": [
+  20260915,
+  20260915
+ ],
+ "status": "PASS"
+}

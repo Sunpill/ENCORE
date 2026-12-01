@@ -1,0 +1,2068 @@
+{
+  "status": "PASS",
+  "configuration": "DenseOn768 encoder, Tiptoe native transform: PCA-192, five signed bits, 2944 clusters, one probe, 20% duplication",
+  "metrics": {
+    "mrr_at10": 0.06746031746031746,
+    "ndcg_at10": 0.08020163994735166
+  },
+  "costs_per_query": {
+    "online_seconds": 0.318625635655,
+    "token_seconds": 3.6109493223075,
+    "online_up_mib": 0.19285671472549437,
+    "online_down_mib": 0.5363325619697571,
+    "token_up_mib": 32.384788513183594,
+    "token_down_mib": 7.777544021606445
+  },
+  "online_total_mib": 0.7291892766952515,
+  "token_total_mib": 40.16233253479004,
+  "server_hint_serialized_mib": 1098.1380100250244,
+  "database_setup_seconds": 2073.466374748,
+  "transform": {
+    "s0": 354.0,
+    "t": 18.400214629772154,
+    "records_rms": 1.33006760632786,
+    "clip_fraction": 0.0,
+    "variance_kept_by_192": 0.9004572163931701
+  },
+  "quality_plaintext_variants": {
+    "pca192_5bit_native_rms": {
+      "t": 18.400214629772154,
+      "rms": 1.33006760632786,
+      "clip_fraction": 0.0,
+      "mrr_at10": 0.06746031746031746,
+      "ndcg_at10": 0.08020163994735167
+    },
+    "pca192_5bit_range_filling": {
+      "t": 9.533425174193571,
+      "rms": 2.533613626200129,
+      "clip_fraction": 8.013885905438379e-05,
+      "mrr_at10": 0.06595039682539683,
+      "ndcg_at10": 0.07934966926303033
+    },
+    "pca192_float": {
+      "mrr_at10": 0.0701001984126984,
+      "ndcg_at10": 0.0846298400539715
+    },
+    "full768_float_same_routing": {
+      "mrr_at10": 0.07061011904761905,
+      "ndcg_at10": 0.08334341763872401
+    }
+  },
+  "reference_768_4bit": {
+    "metrics": {
+      "mrr_at10": 0.2950535714285714,
+      "ndcg_at10": 0.3085714263479521
+    },
+    "costs": {
+      "online_seconds": 0.576282443675,
+      "token_seconds": 3.90567884213,
+      "online_up_mib": 0.3427547216415405,
+      "online_down_mib": 0.53633225440979,
+      "token_up_mib": 32.384788513183594,
+      "token_down_mib": 7.777544021606445
+    }
+  },
+  "per_query": [
+    {
+      "qid": "oven_05066580",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04978836",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 1.0
+    },
+    {
+      "qid": "oven_04949101",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 1.0
+    },
+    {
+      "qid": "oven_05049612",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05068391",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04971842",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05056522",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04974410",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05051974",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04994964",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05057295",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04948876",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04985609",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05049973",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05070048",
+      "mrr_at10": 0.125,
+      "ndcg_at10": 0.31546487678572877
+    },
+    {
+      "qid": "oven_05041749",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 1.0
+    },
+    {
+      "qid": "oven_04945453",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04978617",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04994986",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04992820",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04992837",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05028820",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05063728",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04992824",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04965796",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05004370",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04997131",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04978543",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05064059",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04978439",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04984358",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05070328",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05050076",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04945880",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04948397",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04946759",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05055626",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04990062",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05031135",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05062619",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05060344",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05049750",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04971026",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05056729",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05063357",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04948744",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05050863",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04972372",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05064532",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05035687",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05069509",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05055607",
+      "mrr_at10": 0.125,
+      "ndcg_at10": 0.31546487678572877
+    },
+    {
+      "qid": "oven_04961704",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 1.0
+    },
+    {
+      "qid": "oven_05069212",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04948418",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04987667",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04969330",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05007761",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05048875",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05048002",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05031673",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05029930",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04971339",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05040832",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05041996",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05004247",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04971331",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04974705",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05042529",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04945468",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04949804",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04947830",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05051620",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05048099",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04971978",
+      "mrr_at10": 0.3333333333333333,
+      "ndcg_at10": 0.5
+    },
+    {
+      "qid": "oven_04971861",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 1.0
+    },
+    {
+      "qid": "oven_05064266",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05067565",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05004377",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05065907",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05070444",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04975085",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04991767",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05064450",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05064271",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05044333",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05048971",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04946171",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04985637",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04978981",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04961281",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05066114",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04995930",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04973385",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04974786",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05062681",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04948749",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05037833",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05046897",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04972326",
+      "mrr_at10": 0.16666666666666666,
+      "ndcg_at10": 0.3562071871080222
+    },
+    {
+      "qid": "oven_04979842",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04959307",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04962044",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04945088",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05000578",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04967665",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05047434",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04945861",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04978978",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05048817",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05008762",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04949555",
+      "mrr_at10": 0.14285714285714285,
+      "ndcg_at10": 0.3333333333333333
+    },
+    {
+      "qid": "oven_05054292",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05004350",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04970641",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05050738",
+      "mrr_at10": 0.14285714285714285,
+      "ndcg_at10": 0.3333333333333333
+    },
+    {
+      "qid": "oven_05002504",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05047054",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05002520",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05070213",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04967453",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04998478",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04974702",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05041499",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04988814",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05031195",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04972265",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05049213",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05004985",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05038051",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04978788",
+      "mrr_at10": 0.3333333333333333,
+      "ndcg_at10": 0.5
+    },
+    {
+      "qid": "oven_05005406",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05034935",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05055628",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05070402",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05044386",
+      "mrr_at10": 0.3333333333333333,
+      "ndcg_at10": 0.5
+    },
+    {
+      "qid": "oven_04978084",
+      "mrr_at10": 0.1111111111111111,
+      "ndcg_at10": 0.3010299956639812
+    },
+    {
+      "qid": "oven_05054912",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05047405",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04945661",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05066771",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05044723",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05063397",
+      "mrr_at10": 0.14285714285714285,
+      "ndcg_at10": 0.3333333333333333
+    },
+    {
+      "qid": "oven_05062870",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05042595",
+      "mrr_at10": 0.2,
+      "ndcg_at10": 0.38685280723454163
+    },
+    {
+      "qid": "oven_04971676",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05001959",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05055634",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05042641",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05001079",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05048556",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05067637",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05064677",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05051044",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04963217",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05007248",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05060356",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04979157",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 1.0
+    },
+    {
+      "qid": "oven_05063097",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05031698",
+      "mrr_at10": 0.1111111111111111,
+      "ndcg_at10": 0.3010299956639812
+    },
+    {
+      "qid": "oven_04949131",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 1.0
+    },
+    {
+      "qid": "oven_04996870",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05061900",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04978832",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05068549",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05050762",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04966191",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05068998",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05048443",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05060307",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05068389",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04997097",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05052254",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05001961",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04949686",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04948424",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05070405",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05038293",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04968269",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04974720",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05027401",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04974417",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05029509",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04948438",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04948849",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05051001",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05051601",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05038073",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04974920",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05050800",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04971648",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04966344",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 1.0
+    },
+    {
+      "qid": "oven_04945859",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04981391",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04967371",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05048321",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04979804",
+      "mrr_at10": 0.1,
+      "ndcg_at10": 0.2890648263178879
+    },
+    {
+      "qid": "oven_04949850",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04974401",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04963060",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05055636",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05046752",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04980812",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05051370",
+      "mrr_at10": 0.5,
+      "ndcg_at10": 0.6309297535714575
+    },
+    {
+      "qid": "oven_05003166",
+      "mrr_at10": 0.3333333333333333,
+      "ndcg_at10": 0.5
+    },
+    {
+      "qid": "oven_04979350",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04982663",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05069182",
+      "mrr_at10": 0.25,
+      "ndcg_at10": 0.43067655807339306
+    },
+    {
+      "qid": "oven_05003168",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04970858",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04977634",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05063167",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04961394",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05001778",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04949587",
+      "mrr_at10": 0.5,
+      "ndcg_at10": 0.6309297535714575
+    },
+    {
+      "qid": "oven_04971061",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05057533",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05051045",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05064481",
+      "mrr_at10": 0.1111111111111111,
+      "ndcg_at10": 0.3010299956639812
+    },
+    {
+      "qid": "oven_04974701",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05068890",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 1.0
+    },
+    {
+      "qid": "oven_04950207",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04974719",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05047794",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04948885",
+      "mrr_at10": 0.1111111111111111,
+      "ndcg_at10": 0.3010299956639812
+    },
+    {
+      "qid": "oven_04972841",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05036075",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04945674",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04971846",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04944669",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05044362",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04948491",
+      "mrr_at10": 0.1,
+      "ndcg_at10": 0.2890648263178879
+    },
+    {
+      "qid": "oven_05061927",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05035882",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05060455",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04974714",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04947804",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04991759",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04995933",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04978434",
+      "mrr_at10": 0.1,
+      "ndcg_at10": 0.2890648263178879
+    },
+    {
+      "qid": "oven_05065947",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05063472",
+      "mrr_at10": 0.5,
+      "ndcg_at10": 0.6309297535714575
+    },
+    {
+      "qid": "oven_05064923",
+      "mrr_at10": 0.1111111111111111,
+      "ndcg_at10": 0.3010299956639812
+    },
+    {
+      "qid": "oven_05042647",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04973820",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05060312",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05068567",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04974753",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04990065",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04950310",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05067595",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04961681",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 1.0
+    },
+    {
+      "qid": "oven_04945015",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05042610",
+      "mrr_at10": 0.5,
+      "ndcg_at10": 0.6309297535714575
+    },
+    {
+      "qid": "oven_05061902",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04949238",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05043899",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05067634",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05053529",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05051102",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04992840",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05050756",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05033405",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04974413",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05050178",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05054935",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05063387",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05063391",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05038525",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04945195",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04948523",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04970654",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04976907",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04949124",
+      "mrr_at10": 0.5,
+      "ndcg_at10": 0.6309297535714575
+    },
+    {
+      "qid": "oven_05070326",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05027412",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04972361",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04974494",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 1.0
+    },
+    {
+      "qid": "oven_05056528",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05046850",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04976689",
+      "mrr_at10": 0.5,
+      "ndcg_at10": 0.6309297535714575
+    },
+    {
+      "qid": "oven_04974941",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05049146",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05044378",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 1.0
+    },
+    {
+      "qid": "oven_05051794",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05002277",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04950141",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04977817",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04946748",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05046772",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04992833",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04971652",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 1.0
+    },
+    {
+      "qid": "oven_05057072",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04979388",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 1.0
+    },
+    {
+      "qid": "oven_05038119",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05029953",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04976498",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04978379",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 1.0
+    },
+    {
+      "qid": "oven_04972389",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05050460",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04981827",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04979658",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04946142",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05041150",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05049464",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05038540",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05002530",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04969990",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05042640",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04948778",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04990593",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04978769",
+      "mrr_at10": 0.16666666666666666,
+      "ndcg_at10": 0.3562071871080222
+    },
+    {
+      "qid": "oven_05057096",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05046344",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 1.0
+    },
+    {
+      "qid": "oven_05059252",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04966247",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05054525",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05051784",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05054919",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04963258",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05038326",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05064164",
+      "mrr_at10": 0.5,
+      "ndcg_at10": 0.6309297535714575
+    },
+    {
+      "qid": "oven_04981823",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05050414",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05057287",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05057338",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05054904",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05050546",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05068979",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04966341",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 1.0
+    },
+    {
+      "qid": "oven_05068795",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05046592",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05002712",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05000516",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04967585",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05057347",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05062875",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04997127",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04971333",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04949662",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04965662",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05000570",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05055604",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05038136",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05000541",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04949103",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 1.0
+    },
+    {
+      "qid": "oven_04949682",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04971662",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05065624",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05059265",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05035903",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05060383",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04987683",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05048578",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05049226",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05057854",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05008748",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04971069",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05000573",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05054273",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04978664",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05051131",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04997125",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05070064",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05000585",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04985643",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05056704",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05056731",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05027492",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04991791",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04974492",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05037281",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04973874",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05040797",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05064260",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04962850",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05002293",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04945866",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04994989",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04971006",
+      "mrr_at10": 0.3333333333333333,
+      "ndcg_at10": 0.5
+    },
+    {
+      "qid": "oven_05050126",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04950215",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04974442",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05050482",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05033390",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04978063",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04998462",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05049722",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05049632",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04979127",
+      "mrr_at10": 0.5,
+      "ndcg_at10": 0.6309297535714575
+    },
+    {
+      "qid": "oven_05056715",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05064046",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04971823",
+      "mrr_at10": 1.0,
+      "ndcg_at10": 1.0
+    },
+    {
+      "qid": "oven_04949674",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04994966",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05044388",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05070110",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_04949200",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05062647",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    },
+    {
+      "qid": "oven_05064908",
+      "mrr_at10": 0,
+      "ndcg_at10": 0.0
+    }
+  ],
+  "scope": "Adapted public implementation on common DenseOn768 inputs with the native PCA-192/5-bit transform; in-process resident server; no CE or text fetch; CPU allocation 24-31."
+}

@@ -1,0 +1,842 @@
+{
+ "nq__estionly__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/nq/nq__pub_s1__core.json"
+ },
+ "nq__estionly__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/nq/nq__leg_s2__core.json"
+ },
+ "nq__estionly__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/nq/nq__leg_s3__core.json"
+ },
+ "nq__estionly__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "nq__fp32ce__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/nq/nq__pub_s1__core.json"
+ },
+ "nq__fp32ce__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/nq/nq__leg_s2__core.json"
+ },
+ "nq__fp32ce__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/nq/nq__leg_s3__core.json"
+ },
+ "nq__fp32ce__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "nq__saq1ce__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/nq/nq__pub_s1__core.json"
+ },
+ "nq__saq1ce__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/nq/nq__leg_s2__core.json"
+ },
+ "nq__saq1ce__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/nq/nq__leg_s3__core.json"
+ },
+ "nq__saq1ce__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "nq__saq2ce__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/nq/nq__pub_s1__core.json"
+ },
+ "nq__saq2ce__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/nq/nq__leg_s2__core.json"
+ },
+ "nq__saq2ce__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/nq/nq__leg_s3__core.json"
+ },
+ "nq__saq2ce__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "nq__saq2ce_unbounded__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/nq/nq__pub_s1__core.json"
+ },
+ "nq__saq2ce_unbounded__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/nq/nq__leg_s2__core.json"
+ },
+ "nq__saq2ce_unbounded__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/nq/nq__leg_s3__core.json"
+ },
+ "nq__saq2ce_unbounded__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "nq__fp32ce_unbounded__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/nq/nq__pub_s1__core.json"
+ },
+ "nq__fp32ce_unbounded__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/nq/nq__leg_s2__core.json"
+ },
+ "nq__fp32ce_unbounded__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/nq/nq__leg_s3__core.json"
+ },
+ "nq__fp32ce_unbounded__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "nq__exhaustive__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/nq/nq__pub_s1__core.json"
+ },
+ "nq__exhaustive__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/nq/nq__leg_s2__core.json"
+ },
+ "nq__exhaustive__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/nq/nq__leg_s3__core.json"
+ },
+ "nq__exhaustive__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "hotpotqa__estionly__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/hotpotqa/hotpotqa__pub_s1__core.json"
+ },
+ "hotpotqa__estionly__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/hotpotqa/hotpotqa__leg_s2__core.json"
+ },
+ "hotpotqa__estionly__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/hotpotqa/hotpotqa__leg_s3__core.json"
+ },
+ "hotpotqa__estionly__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "hotpotqa__fp32ce__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/hotpotqa/hotpotqa__pub_s1__core.json"
+ },
+ "hotpotqa__fp32ce__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/hotpotqa/hotpotqa__leg_s2__core.json"
+ },
+ "hotpotqa__fp32ce__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/hotpotqa/hotpotqa__leg_s3__core.json"
+ },
+ "hotpotqa__fp32ce__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "hotpotqa__saq1ce__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/hotpotqa/hotpotqa__pub_s1__core.json"
+ },
+ "hotpotqa__saq1ce__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/hotpotqa/hotpotqa__leg_s2__core.json"
+ },
+ "hotpotqa__saq1ce__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/hotpotqa/hotpotqa__leg_s3__core.json"
+ },
+ "hotpotqa__saq1ce__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "hotpotqa__saq2ce__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/hotpotqa/hotpotqa__pub_s1__core.json"
+ },
+ "hotpotqa__saq2ce__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/hotpotqa/hotpotqa__leg_s2__core.json"
+ },
+ "hotpotqa__saq2ce__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/hotpotqa/hotpotqa__leg_s3__core.json"
+ },
+ "hotpotqa__saq2ce__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "hotpotqa__saq2ce_unbounded__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/hotpotqa/hotpotqa__pub_s1__core.json"
+ },
+ "hotpotqa__saq2ce_unbounded__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/hotpotqa/hotpotqa__leg_s2__core.json"
+ },
+ "hotpotqa__saq2ce_unbounded__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/hotpotqa/hotpotqa__leg_s3__core.json"
+ },
+ "hotpotqa__saq2ce_unbounded__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "hotpotqa__fp32ce_unbounded__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/hotpotqa/hotpotqa__pub_s1__core.json"
+ },
+ "hotpotqa__fp32ce_unbounded__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/hotpotqa/hotpotqa__leg_s2__core.json"
+ },
+ "hotpotqa__fp32ce_unbounded__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/hotpotqa/hotpotqa__leg_s3__core.json"
+ },
+ "hotpotqa__fp32ce_unbounded__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "hotpotqa__exhaustive__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/hotpotqa/hotpotqa__pub_s1__core.json"
+ },
+ "hotpotqa__exhaustive__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/hotpotqa/hotpotqa__leg_s2__core.json"
+ },
+ "hotpotqa__exhaustive__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/hotpotqa/hotpotqa__leg_s3__core.json"
+ },
+ "hotpotqa__exhaustive__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "msmarco__estionly__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/msmarco/msmarco__pub_s1__core.json"
+ },
+ "msmarco__estionly__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/msmarco/msmarco__leg_s2__core.json"
+ },
+ "msmarco__estionly__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/msmarco/msmarco__leg_s3__core.json"
+ },
+ "msmarco__estionly__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "msmarco__fp32ce__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/msmarco/msmarco__pub_s1__core.json"
+ },
+ "msmarco__fp32ce__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/msmarco/msmarco__leg_s2__core.json"
+ },
+ "msmarco__fp32ce__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/msmarco/msmarco__leg_s3__core.json"
+ },
+ "msmarco__fp32ce__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "msmarco__saq1ce__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/msmarco/msmarco__pub_s1__core.json"
+ },
+ "msmarco__saq1ce__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/msmarco/msmarco__leg_s2__core.json"
+ },
+ "msmarco__saq1ce__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/msmarco/msmarco__leg_s3__core.json"
+ },
+ "msmarco__saq1ce__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "msmarco__saq2ce__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/msmarco/msmarco__pub_s1__core.json"
+ },
+ "msmarco__saq2ce__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/msmarco/msmarco__leg_s2__core.json"
+ },
+ "msmarco__saq2ce__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/msmarco/msmarco__leg_s3__core.json"
+ },
+ "msmarco__saq2ce__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "msmarco__saq2ce_unbounded__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/msmarco/msmarco__pub_s1__core.json"
+ },
+ "msmarco__saq2ce_unbounded__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/msmarco/msmarco__leg_s2__core.json"
+ },
+ "msmarco__saq2ce_unbounded__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/msmarco/msmarco__leg_s3__core.json"
+ },
+ "msmarco__saq2ce_unbounded__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "msmarco__fp32ce_unbounded__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/msmarco/msmarco__pub_s1__core.json"
+ },
+ "msmarco__fp32ce_unbounded__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/msmarco/msmarco__leg_s2__core.json"
+ },
+ "msmarco__fp32ce_unbounded__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/msmarco/msmarco__leg_s3__core.json"
+ },
+ "msmarco__fp32ce_unbounded__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "msmarco__exhaustive__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/msmarco/msmarco__pub_s1__core.json"
+ },
+ "msmarco__exhaustive__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/msmarco/msmarco__leg_s2__core.json"
+ },
+ "msmarco__exhaustive__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/msmarco/msmarco__leg_s3__core.json"
+ },
+ "msmarco__exhaustive__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "fever__estionly__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/fever/fever__pub_s1__core.json"
+ },
+ "fever__estionly__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/fever/fever__leg_s2__core.json"
+ },
+ "fever__estionly__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/fever/fever__leg_s3__core.json"
+ },
+ "fever__estionly__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "fever__fp32ce__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/fever/fever__pub_s1__core.json"
+ },
+ "fever__fp32ce__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/fever/fever__leg_s2__core.json"
+ },
+ "fever__fp32ce__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/fever/fever__leg_s3__core.json"
+ },
+ "fever__fp32ce__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "fever__saq1ce__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/fever/fever__pub_s1__core.json"
+ },
+ "fever__saq1ce__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/fever/fever__leg_s2__core.json"
+ },
+ "fever__saq1ce__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/fever/fever__leg_s3__core.json"
+ },
+ "fever__saq1ce__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "fever__saq2ce__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/fever/fever__pub_s1__core.json"
+ },
+ "fever__saq2ce__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/fever/fever__leg_s2__core.json"
+ },
+ "fever__saq2ce__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/fever/fever__leg_s3__core.json"
+ },
+ "fever__saq2ce__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "fever__saq2ce_unbounded__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/fever/fever__pub_s1__core.json"
+ },
+ "fever__saq2ce_unbounded__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/fever/fever__leg_s2__core.json"
+ },
+ "fever__saq2ce_unbounded__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/fever/fever__leg_s3__core.json"
+ },
+ "fever__saq2ce_unbounded__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "fever__fp32ce_unbounded__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/fever/fever__pub_s1__core.json"
+ },
+ "fever__fp32ce_unbounded__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/fever/fever__leg_s2__core.json"
+ },
+ "fever__fp32ce_unbounded__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/fever/fever__leg_s3__core.json"
+ },
+ "fever__fp32ce_unbounded__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "fever__exhaustive__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/fever/fever__pub_s1__core.json"
+ },
+ "fever__exhaustive__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/fever/fever__leg_s2__core.json"
+ },
+ "fever__exhaustive__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/fever/fever__leg_s3__core.json"
+ },
+ "fever__exhaustive__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "climate-fever__estionly__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/climate-fever/climate-fever__pub_s1__core.json"
+ },
+ "climate-fever__estionly__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/climate-fever/climate-fever__leg_s2__core.json"
+ },
+ "climate-fever__estionly__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/climate-fever/climate-fever__leg_s3__core.json"
+ },
+ "climate-fever__estionly__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "climate-fever__fp32ce__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/climate-fever/climate-fever__pub_s1__core.json"
+ },
+ "climate-fever__fp32ce__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/climate-fever/climate-fever__leg_s2__core.json"
+ },
+ "climate-fever__fp32ce__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/climate-fever/climate-fever__leg_s3__core.json"
+ },
+ "climate-fever__fp32ce__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "climate-fever__saq1ce__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/climate-fever/climate-fever__pub_s1__core.json"
+ },
+ "climate-fever__saq1ce__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/climate-fever/climate-fever__leg_s2__core.json"
+ },
+ "climate-fever__saq1ce__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/climate-fever/climate-fever__leg_s3__core.json"
+ },
+ "climate-fever__saq1ce__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "climate-fever__saq2ce__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/climate-fever/climate-fever__pub_s1__core.json"
+ },
+ "climate-fever__saq2ce__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/climate-fever/climate-fever__leg_s2__core.json"
+ },
+ "climate-fever__saq2ce__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/climate-fever/climate-fever__leg_s3__core.json"
+ },
+ "climate-fever__saq2ce__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "climate-fever__saq2ce_unbounded__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/climate-fever/climate-fever__pub_s1__core.json"
+ },
+ "climate-fever__saq2ce_unbounded__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/climate-fever/climate-fever__leg_s2__core.json"
+ },
+ "climate-fever__saq2ce_unbounded__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/climate-fever/climate-fever__leg_s3__core.json"
+ },
+ "climate-fever__saq2ce_unbounded__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "climate-fever__fp32ce_unbounded__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/climate-fever/climate-fever__pub_s1__core.json"
+ },
+ "climate-fever__fp32ce_unbounded__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/climate-fever/climate-fever__leg_s2__core.json"
+ },
+ "climate-fever__fp32ce_unbounded__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/climate-fever/climate-fever__leg_s3__core.json"
+ },
+ "climate-fever__fp32ce_unbounded__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "climate-fever__exhaustive__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/climate-fever/climate-fever__pub_s1__core.json"
+ },
+ "climate-fever__exhaustive__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/climate-fever/climate-fever__leg_s2__core.json"
+ },
+ "climate-fever__exhaustive__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/climate-fever/climate-fever__leg_s3__core.json"
+ },
+ "climate-fever__exhaustive__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "dbpedia__estionly__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/dbpedia/dbpedia__pub_s1__core.json"
+ },
+ "dbpedia__estionly__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/dbpedia/dbpedia__leg_s2__core.json"
+ },
+ "dbpedia__estionly__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/dbpedia/dbpedia__leg_s3__core.json"
+ },
+ "dbpedia__estionly__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "dbpedia__fp32ce__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/dbpedia/dbpedia__pub_s1__core.json"
+ },
+ "dbpedia__fp32ce__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/dbpedia/dbpedia__leg_s2__core.json"
+ },
+ "dbpedia__fp32ce__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/dbpedia/dbpedia__leg_s3__core.json"
+ },
+ "dbpedia__fp32ce__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "dbpedia__saq1ce__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/dbpedia/dbpedia__pub_s1__core.json"
+ },
+ "dbpedia__saq1ce__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/dbpedia/dbpedia__leg_s2__core.json"
+ },
+ "dbpedia__saq1ce__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/dbpedia/dbpedia__leg_s3__core.json"
+ },
+ "dbpedia__saq1ce__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "dbpedia__saq2ce__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/dbpedia/dbpedia__pub_s1__core.json"
+ },
+ "dbpedia__saq2ce__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/dbpedia/dbpedia__leg_s2__core.json"
+ },
+ "dbpedia__saq2ce__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/dbpedia/dbpedia__leg_s3__core.json"
+ },
+ "dbpedia__saq2ce__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "dbpedia__saq2ce_unbounded__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/dbpedia/dbpedia__pub_s1__core.json"
+ },
+ "dbpedia__saq2ce_unbounded__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/dbpedia/dbpedia__leg_s2__core.json"
+ },
+ "dbpedia__saq2ce_unbounded__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/dbpedia/dbpedia__leg_s3__core.json"
+ },
+ "dbpedia__saq2ce_unbounded__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "dbpedia__fp32ce_unbounded__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/dbpedia/dbpedia__pub_s1__core.json"
+ },
+ "dbpedia__fp32ce_unbounded__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/dbpedia/dbpedia__leg_s2__core.json"
+ },
+ "dbpedia__fp32ce_unbounded__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/dbpedia/dbpedia__leg_s3__core.json"
+ },
+ "dbpedia__fp32ce_unbounded__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ },
+ "dbpedia__exhaustive__seed1.json": {
+  "build": "pub_s1",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/dbpedia/dbpedia__pub_s1__core.json"
+ },
+ "dbpedia__exhaustive__seed2.json": {
+  "build": "leg_s2",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/dbpedia/dbpedia__leg_s2__core.json"
+ },
+ "dbpedia__exhaustive__seed3.json": {
+  "build": "leg_s3",
+  "cells": "/encore/runs/quality_seeds_0930/results/cells/dbpedia/dbpedia__leg_s3__core.json"
+ },
+ "dbpedia__exhaustive__mean3.json": {
+  "build": [
+   "pub_s1",
+   "leg_s2",
+   "leg_s3"
+  ],
+  "note": "per-query mean over the three seeds"
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "dataset": "climate-fever",
+ "tag": "pub_s1",
+ "status": "PASS",
+ "failures": [],
+ "checks": {
+  "centroids_bit_identical": {
+   "ok": true,
+   "rows_identical": 4096,
+   "max_abs_diff": 0.0
+  },
+  "file_centroids_pca.f32": {
+   "ok": true,
+   "sha256": "72b25eb4be2d7430573520d1cd8fff187b16eb4db8a9223f19d346772afd5305"
+  },
+  "file_assignment_raw.u32": {
+   "ok": true,
+   "sha256": "b40728c2ab15dee1bcc40debd51f3a917d3f0247f9b204e06dd8b862b540dd65"
+  },
+  "file_assignment_strict_cap1.5.u32": {
+   "ok": true,
+   "sha256": "51ddc2d3f3baa072192aed5b7af0433a25f3c9991e4e8406d8192d43e07d40f5"
+  },
+  "probes_512": {
+   "ok": true,
+   "sha256": "da376373402321214cb9120dc3a8ce4947cbe06cc85765dd55017cb807c9163c"
+  },
+  "spill_fraction": {
+   "ok": true,
+   "mine": 0.0816902802185802,
+   "published": 0.0816902802185802,
+   "fallback": 0,
+   "published_fallback": 0
+  },
+  "content_exact_top10.json": {
+   "ok": true
+  },
+  "content_pool_metrics.json": {
+   "ok": true
+  },
+  "content_exact_candidates.json": {
+   "ok": true
+  },
+  "codec_b1_packed": {
+   "ok": true,
+   "sha256": "63c374891384f17f9c2b4efd26fd6f0293cac4f6d60cad96d793b9ec7d517328"
+  },
+  "codec_b1_parameters": {
+   "ok": true,
+   "sha256": "33340145cb3b0413105b2a137604e4591e2b285eb1e45281c80984b882b488dc"
+  },
+  "codec_b2_packed": {
+   "ok": true,
+   "sha256": "80b14d93588bc30cdd826b84caa1d61449c01458b6f5c37df44f5a8ed1272576"
+  },
+  "codec_b2_parameters": {
+   "ok": true,
+   "sha256": "b38201b1709ba67e6b65e737a157bf0cfc2a7c259f4e17ad102ba505978780d4"
+  },
+  "saq_candidate_lists": {
+   "ok": true,
+   "compared": 11
+  },
+  "per_query_metrics_equal_published": {
+   "ok": true,
+   "cells": 4,
+   "worst_abs_difference": 0.0
+  }
+ },
+ "table2": {
+  "Exhaustive": {
+   "measured": 36.77767532762465,
+   "measured_2dp": "36.78",
+   "published": "36.78",
+   "ok": true
+  },
+  "Esti-only": {
+   "measured": 36.287702308914504,
+   "measured_2dp": "36.29",
+   "published": "36.29",
+   "ok": true
+  },
+  "FP32 CE": {
+   "measured": 40.79614800084326,
+   "measured_2dp": "40.80",
+   "published": "40.80",
+   "ok": true
+  },
+  "SAQ1 CE": {
+   "measured": 40.192339659740476,
+   "measured_2dp": "40.19",
+   "published": "40.19",
+   "ok": true
+  },
+  "SAQ2 CE": {
+   "measured": 40.33460292159934,
+   "measured_2dp": "40.33",
+   "published": "40.33",
+   "ok": true
+  },
+  "FP32 CE MRR": {
+   "measured": 53.95664682539682,
+   "measured_2dp": "53.96",
+   "published": "53.96",
+   "ok": true
+  },
+  "SAQ1 CE MRR": {
+   "measured": 53.764583333333334,
+   "measured_2dp": "53.76",
+   "published": "53.76",
+   "ok": true
+  },
+  "SAQ2 CE MRR": {
+   "measured": 53.337896825396825,
+   "measured_2dp": "53.34",
+   "published": "53.34",
+   "ok": true
+  }
+ },
+ "cell_checks": [
+  {
+   "config": "strict_cap1.5__exact_fp32__p64",
+   "R": 32,
+   "max_abs_per_query_difference": 0.0,
+   "ndcg": 40.79614800084326,
+   "published_ndcg": 40.79614800084326,
+   "mrr": 53.95664682539682,
+   "published_mrr": 53.95664682539682,
+   "source": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_climate-fever/A1/results.json"
+  },
+  {
+   "config": "strict_cap1.5__saq_b1__p64",
+   "R": 32,
+   "max_abs_per_query_difference": 0.0,
+   "ndcg": 40.192339659740476,
+   "published_ndcg": 40.192339659740476,
+   "mrr": 53.764583333333334,
+   "published_mrr": 53.764583333333334,
+   "source": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_climate-fever/A2/results.json"
+  },
+  {
+   "config": "strict_cap1.5__saq_b2__p64",
+   "R": 32,
+   "max_abs_per_query_difference": 0.0,
+   "ndcg": 40.33460292159934,
+   "published_ndcg": 40.33460292159934,
+   "mrr": 53.337896825396825,
+   "published_mrr": 53.337896825396825,
+   "source": "/encore/runs/r32_sweep_0922/bitsweep/climate-fever/R32/results.json"
+  },
+  {
+   "config": "raw__exact_fp32__p64",
+   "R": 32,
+   "max_abs_per_query_difference": 0.0,
+   "ndcg": 40.93327116868688,
+   "published_ndcg": 40.93327116868688,
+   "mrr": 54.085119047619045,
+   "published_mrr": 54.085119047619045,
+   "source": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_climate-fever/A1/results.json"
+  }
+ ],
+ "extra": {
+  "candidate_recall_at32": 52.70833333333332,
+  "ann_recall_at10": 92.775,
+  "ann_top10_agreement": 81.95,
+  "fp32_bounded_minus_unbounded_ndcg_pp": -0.13712316784362244,
+  "saq2_bounded_minus_unbounded_ndcg_pp": -0.17579046318342284
+ },
+ "pair_counts": {
+  "new": 0,
+  "own": 0,
+  "published": 17698
+ }
+}

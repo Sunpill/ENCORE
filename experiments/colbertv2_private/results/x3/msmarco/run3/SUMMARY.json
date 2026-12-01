@@ -1,0 +1,47 @@
+{
+  "index": "/encore/runs/colbert_x3_0930/work/msmarco/r3/index",
+  "dataset": "msmarco",
+  "elapsed_s": 272.23940324783325,
+  "means": {
+    "b1_p2_r256": {
+      "ndcg_at10": 43.41899582384627,
+      "mrr_at10": 37.48581349206349,
+      "candidate_recall": 86.125
+    },
+    "b1_p2_r1024": {
+      "ndcg_at10": 44.363063272370354,
+      "mrr_at10": 38.101884920634916,
+      "candidate_recall": 92.125
+    },
+    "b1_p2_r8192": {
+      "ndcg_at10": 44.72484579085055,
+      "mrr_at10": 38.22886904761904,
+      "candidate_recall": 97.5
+    },
+    "b1_p2_r32768": {
+      "ndcg_at10": 44.88638888405205,
+      "mrr_at10": 38.29345238095238,
+      "candidate_recall": 98.75
+    },
+    "b2_p2_r256": {
+      "ndcg_at10": 44.021867054197145,
+      "mrr_at10": 37.97886904761905,
+      "candidate_recall": 87.75
+    },
+    "b2_p2_r1024": {
+      "ndcg_at10": 44.82141140791286,
+      "mrr_at10": 38.48392857142858,
+      "candidate_recall": 94.0
+    },
+    "b2_p2_r8192": {
+      "ndcg_at10": 45.176903019698926,
+      "mrr_at10": 38.590873015873015,
+      "candidate_recall": 98.0
+    },
+    "b2_p2_r32768": {
+      "ndcg_at10": 45.249280415322545,
+      "mrr_at10": 38.614087301587304,
+      "candidate_recall": 98.75
+    }
+  }
+}

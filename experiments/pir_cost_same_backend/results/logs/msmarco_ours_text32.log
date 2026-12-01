@@ -1,0 +1,2 @@
+msmarco_ours_text32 {'records': 542549, 'mean_bucket': 541181.4166666666, 'bucket_rule': 'fullest bucket of the public directory', 'width': 2048, 'dim0': 32768}
+DONE msmarco_ours_text32

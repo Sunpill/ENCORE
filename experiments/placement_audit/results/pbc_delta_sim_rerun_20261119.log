@@ -1,0 +1,3 @@
+B=  10 buckets=  15 trials=1000000 failures=3595 delta=3.60e-03 (95% upper ~3.7e-03) [41s]
+B=  32 buckets=  48 trials=1000000 failures=64 delta=6.40e-05 (95% upper ~8.3e-05) [145s]
+B= 128 buckets= 192 trials=1000000 failures=0 delta=0.00e+00 (95% upper ~3.0e-06) [565s]

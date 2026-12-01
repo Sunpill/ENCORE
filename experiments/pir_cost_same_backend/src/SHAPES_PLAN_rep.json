@@ -1,0 +1,233 @@
+[
+ {
+  "name": "rep1_nq_pacmann192_step",
+  "system": "PACMANN PCA-192",
+  "corpus": "nq",
+  "db": "graph records, one of 20 steps",
+  "rows": 2681468,
+  "width": 896,
+  "lookups": 96,
+  "buckets": 144,
+  "queries_per_search": 2880
+ },
+ {
+  "name": "rep1_msmarco_pacmann192_step",
+  "system": "PACMANN PCA-192",
+  "corpus": "msmarco",
+  "db": "graph records, one of 20 steps",
+  "rows": 8841823,
+  "width": 896,
+  "lookups": 96,
+  "buckets": 144,
+  "queries_per_search": 2880
+ },
+ {
+  "name": "rep1_miracl_pacmann192_step",
+  "system": "PACMANN PCA-192",
+  "corpus": "miracl",
+  "db": "graph records, one of 20 steps",
+  "rows": 32893221,
+  "width": 896,
+  "lookups": 96,
+  "buckets": 144,
+  "queries_per_search": 2880
+ },
+ {
+  "name": "rep1_dbpedia_pacmann192_step",
+  "system": "PACMANN PCA-192",
+  "corpus": "dbpedia",
+  "db": "graph records, one of 20 steps",
+  "rows": 4635922,
+  "width": 896,
+  "lookups": 96,
+  "buckets": 144,
+  "queries_per_search": 2880
+ },
+ {
+  "name": "rep1_hotpotqa_pacmann192_step",
+  "system": "PACMANN PCA-192",
+  "corpus": "hotpotqa",
+  "db": "graph records, one of 20 steps",
+  "rows": 5233329,
+  "width": 896,
+  "lookups": 96,
+  "buckets": 144,
+  "queries_per_search": 2880
+ },
+ {
+  "name": "rep1_fever_pacmann192_step",
+  "system": "PACMANN PCA-192",
+  "corpus": "fever",
+  "db": "graph records, one of 20 steps",
+  "rows": 5416568,
+  "width": 896,
+  "lookups": 96,
+  "buckets": 144,
+  "queries_per_search": 2880
+ },
+ {
+  "name": "rep1_climate-fever_pacmann192_step",
+  "system": "PACMANN PCA-192",
+  "corpus": "climate-fever",
+  "db": "graph records, one of 20 steps",
+  "rows": 5416593,
+  "width": 896,
+  "lookups": 96,
+  "buckets": 144,
+  "queries_per_search": 2880
+ },
+ {
+  "name": "rep2_nq_pacmann192_step",
+  "system": "PACMANN PCA-192",
+  "corpus": "nq",
+  "db": "graph records, one of 20 steps",
+  "rows": 2681468,
+  "width": 896,
+  "lookups": 96,
+  "buckets": 144,
+  "queries_per_search": 2880
+ },
+ {
+  "name": "rep2_msmarco_pacmann192_step",
+  "system": "PACMANN PCA-192",
+  "corpus": "msmarco",
+  "db": "graph records, one of 20 steps",
+  "rows": 8841823,
+  "width": 896,
+  "lookups": 96,
+  "buckets": 144,
+  "queries_per_search": 2880
+ },
+ {
+  "name": "rep2_miracl_pacmann192_step",
+  "system": "PACMANN PCA-192",
+  "corpus": "miracl",
+  "db": "graph records, one of 20 steps",
+  "rows": 32893221,
+  "width": 896,
+  "lookups": 96,
+  "buckets": 144,
+  "queries_per_search": 2880
+ },
+ {
+  "name": "rep2_dbpedia_pacmann192_step",
+  "system": "PACMANN PCA-192",
+  "corpus": "dbpedia",
+  "db": "graph records, one of 20 steps",
+  "rows": 4635922,
+  "width": 896,
+  "lookups": 96,
+  "buckets": 144,
+  "queries_per_search": 2880
+ },
+ {
+  "name": "rep2_hotpotqa_pacmann192_step",
+  "system": "PACMANN PCA-192",
+  "corpus": "hotpotqa",
+  "db": "graph records, one of 20 steps",
+  "rows": 5233329,
+  "width": 896,
+  "lookups": 96,
+  "buckets": 144,
+  "queries_per_search": 2880
+ },
+ {
+  "name": "rep2_fever_pacmann192_step",
+  "system": "PACMANN PCA-192",
+  "corpus": "fever",
+  "db": "graph records, one of 20 steps",
+  "rows": 5416568,
+  "width": 896,
+  "lookups": 96,
+  "buckets": 144,
+  "queries_per_search": 2880
+ },
+ {
+  "name": "rep2_climate-fever_pacmann192_step",
+  "system": "PACMANN PCA-192",
+  "corpus": "climate-fever",
+  "db": "graph records, one of 20 steps",
+  "rows": 5416593,
+  "width": 896,
+  "lookups": 96,
+  "buckets": 144,
+  "queries_per_search": 2880
+ },
+ {
+  "name": "rep3_nq_pacmann192_step",
+  "system": "PACMANN PCA-192",
+  "corpus": "nq",
+  "db": "graph records, one of 20 steps",
+  "rows": 2681468,
+  "width": 896,
+  "lookups": 96,
+  "buckets": 144,
+  "queries_per_search": 2880
+ },
+ {
+  "name": "rep3_msmarco_pacmann192_step",
+  "system": "PACMANN PCA-192",
+  "corpus": "msmarco",
+  "db": "graph records, one of 20 steps",
+  "rows": 8841823,
+  "width": 896,
+  "lookups": 96,
+  "buckets": 144,
+  "queries_per_search": 2880
+ },
+ {
+  "name": "rep3_miracl_pacmann192_step",
+  "system": "PACMANN PCA-192",
+  "corpus": "miracl",
+  "db": "graph records, one of 20 steps",
+  "rows": 32893221,
+  "width": 896,
+  "lookups": 96,
+  "buckets": 144,
+  "queries_per_search": 2880
+ },
+ {
+  "name": "rep3_dbpedia_pacmann192_step",
+  "system": "PACMANN PCA-192",
+  "corpus": "dbpedia",
+  "db": "graph records, one of 20 steps",
+  "rows": 4635922,
+  "width": 896,
+  "lookups": 96,
+  "buckets": 144,
+  "queries_per_search": 2880
+ },
+ {
+  "name": "rep3_hotpotqa_pacmann192_step",
+  "system": "PACMANN PCA-192",
+  "corpus": "hotpotqa",
+  "db": "graph records, one of 20 steps",
+  "rows": 5233329,
+  "width": 896,
+  "lookups": 96,
+  "buckets": 144,
+  "queries_per_search": 2880
+ },
+ {
+  "name": "rep3_fever_pacmann192_step",
+  "system": "PACMANN PCA-192",
+  "corpus": "fever",
+  "db": "graph records, one of 20 steps",
+  "rows": 5416568,
+  "width": 896,
+  "lookups": 96,
+  "buckets": 144,
+  "queries_per_search": 2880
+ },
+ {
+  "name": "rep3_climate-fever_pacmann192_step",
+  "system": "PACMANN PCA-192",
+  "corpus": "climate-fever",
+  "db": "graph records, one of 20 steps",
+  "rows": 5416593,
+  "width": 896,
+  "lookups": 96,
+  "buckets": 144,
+  "queries_per_search": 2880
+ }
+]

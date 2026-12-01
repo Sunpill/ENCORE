@@ -1,0 +1,11 @@
+{
+ "name": "climate-fever",
+ "beir_name": "climate-fever",
+ "split": "test",
+ "n_docs": 5416593,
+ "n_queries": 1535,
+ "n_qrels": 4681,
+ "n_empty_docs": 0,
+ "corpus_sha256": "628d610ce1175f69f9d6759b482aa000f87e88b9d81178d0c1799d5c004c91d1",
+ "docs_ordered_bytes": 3250106250
+}

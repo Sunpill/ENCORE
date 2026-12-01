@@ -1,0 +1,8 @@
+NGT index file name:  /encore/runs/seeds_pacimg_1103/imgquery/inputs_pac192/pacmann_documents_6084491_192_32.ngt
+NGT index created, time = 4m54.764218641s
+Hit rate for NGT: 0.866
+Number of threads: 16
+First pass done
+Min inbound: 2, Max inbound: 79
+Graph built, time =  8m27.321667653s
+Hit rate: 0.99 Average steps: 3.7777777777777777

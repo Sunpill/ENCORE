@@ -1,0 +1,66 @@
+{
+  "status": "PASS",
+  "configuration": "DenseOn768 encoder, Tiptoe native transform: PCA-192, five signed bits, 2560 clusters, one probe, 20% duplication",
+  "metrics": {
+    "mrr_at10": 0.29039880952380953,
+    "ndcg_at10": 0.2167381418017763
+  },
+  "costs_per_query": {
+    "online_seconds": 0.269548575175,
+    "token_seconds": 3.8192038351,
+    "online_up_mib": 0.16650134801864624,
+    "online_down_mib": 0.5363307046890259,
+    "token_up_mib": 32.384788513183594,
+    "token_down_mib": 7.777544021606445
+  },
+  "online_total_mib": 0.7028320527076721,
+  "token_total_mib": 40.16233253479004,
+  "server_hint_serialized_mib": 1098.1373043060303,
+  "database_setup_seconds": 1786.722686069,
+  "transform": {
+    "s0": 354.0,
+    "t": 15.962950996372157,
+    "records_rms": 1.3322606521230032,
+    "clip_fraction": 0.0,
+    "variance_kept_by_192": 0.6473765130116119
+  },
+  "quality_plaintext_variants": {
+    "pca192_5bit_native_rms": {
+      "t": 15.962950996372157,
+      "rms": 1.3322606521230032,
+      "clip_fraction": 0.0,
+      "mrr_at10": 0.29039880952380953,
+      "ndcg_at10": 0.2167381418017763
+    },
+    "pca192_5bit_range_filling": {
+      "t": 10.133307967684782,
+      "rms": 2.0378357429965526,
+      "clip_fraction": 0.00014120234621850324,
+      "mrr_at10": 0.29842559523809525,
+      "ndcg_at10": 0.22158056070907656
+    },
+    "pca192_float": {
+      "mrr_at10": 0.3098154761904762,
+      "ndcg_at10": 0.22876724494027548
+    },
+    "full768_float_same_routing": {
+      "mrr_at10": 0.3552638888888889,
+      "ndcg_at10": 0.2621396797668739
+    }
+  },
+  "reference_768_4bit": {
+    "metrics": {
+      "mrr_at10": 0.2950535714285714,
+      "ndcg_at10": 0.3085714263479521
+    },
+    "costs": {
+      "online_seconds": 0.576282443675,
+      "token_seconds": 3.90567884213,
+      "online_up_mib": 0.3427547216415405,
+      "online_down_mib": 0.53633225440979,
+      "token_up_mib": 32.384788513183594,
+      "token_down_mib": 7.777544021606445
+    }
+  },
+  "scope": "Adapted public implementation on common DenseOn768 inputs with the native PCA-192/5-bit transform; in-process resident server; no CE or text fetch; CPU allocation 24-31."
+}

@@ -1,0 +1,36 @@
+{
+ "workload": "fever",
+ "regenerated_inputs": "identical",
+ "seeds": [
+  {
+   "seed": 1,
+   "queries": 400,
+   "top10_list_differs": 11,
+   "top32_set_differs": 26,
+   "top32_list_differs": 26,
+   "top100_list_differs": 62,
+   "private_short_lists": 0,
+   "exact_short_lists": 0
+  },
+  {
+   "seed": 2,
+   "queries": 400,
+   "top10_list_differs": 18,
+   "top32_set_differs": 31,
+   "top32_list_differs": 31,
+   "top100_list_differs": 58,
+   "private_short_lists": 0,
+   "exact_short_lists": 0
+  },
+  {
+   "seed": 3,
+   "queries": 400,
+   "top10_list_differs": 10,
+   "top32_set_differs": 24,
+   "top32_list_differs": 24,
+   "top100_list_differs": 59,
+   "private_short_lists": 0,
+   "exact_short_lists": 0
+  }
+ ]
+}

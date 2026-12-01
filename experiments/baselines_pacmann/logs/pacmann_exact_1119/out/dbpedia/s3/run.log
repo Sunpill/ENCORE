@@ -1,0 +1,34 @@
+Working directory:  /encore/scratch/pacmann_exact/dbpedia
+Data name:  pacmann_documents
+Dataset name:  pacmann_documents_4635922_192_32
+2026/11/19 03:05:09 Loading vectors from file: /encore/scratch/pacmann_exact/dbpedia/pacmann_documents.fvecs
+2026/11/19 03:05:17 Loading graph from file /encore/scratch/pacmann_exact/dbpedia/pacmann_documents_4635922_192_32_graph.npy
+2026/11/19 03:05:20 Loading queries from file: /encore/runs/beir4_baselines_1103/dbpedia/inputs_pac192/pacmann_queries.fvecs
+DBEntryByteNum:  896
+DB Entry Number:  4635922
+The raw DB has size (GB):  3.8685147762298584
+DB size:  519223264
+-----------BatchPIR config --------
+DB size in MB = 3961.359130859375
+DBSize: 4635922, DBEntryByteNum: 896, BatchSize: 32, PartitionNum: 16, PartitionSize: 289746, ThreadNum: 1, FailureProbLog2: 8
+max query num = 3384
+max query per chunk = 144
+total storage = 771.5625 MB
+comm cost per batch = 46 KB
+amortized preprocessing comm cost = 1198.7091459810874 KB
+total amortized comm cost = 1244.7091459810874 KB
+-----------------------------
+2026/11/19 03:05:41 Preprocessing time = 11.921493432s
+2026/11/19 03:05:41 Preprocessing time:  20.41140704s
+2026/11/19 03:05:41 Processing query 0
+2026/11/19 03:05:41 Processing query 100
+2026/11/19 03:05:41 Processing query 200
+2026/11/19 03:05:42 Processing query 300
+2026/11/19 03:05:42 Total Online time:  1.27451732s
+2026/11/19 03:05:42 Average search time:  0.0031862933  seconds per query
+2026/11/19 03:05:42 Average maintainence time:  0  seconds per query
+2026/11/19 03:05:42 Total query number:  768000
+2026/11/19 03:05:42 Successful query number:  0
+2026/11/19 03:05:42 Success rate:  0
+2026/11/19 03:05:42 Writing answers to the output file:  /encore/runs/pacmann_exact_1119/out/dbpedia/s3/rankings.txt
+2026/11/19 03:05:42 Writing the report to the file: /encore/runs/pacmann_exact_1119/out/dbpedia/s3/cost_report.txt

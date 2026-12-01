@@ -1,0 +1,259 @@
+{
+  "labels": {
+    "measured": "wall clock read from the actor READY.json of a real preprocessing run",
+    "arithmetic": "derived only from measured parts, by multiplication/division",
+    "UNMEASURED": "not measured in this job"
+  },
+  "measured_per_bucket_s": {
+    "cluster_offline": 260.5890103358889,
+    "cluster_total_setup": 278.73298119988885,
+    "text_offline": 72.64458128722221,
+    "text_total_setup": 106.4731640888889,
+    "published_cluster_offline": 267.154525718,
+    "published_text_offline": 73.492402795,
+    "label": "measured"
+  },
+  "one_in_place_update": {
+    "cluster_buckets": 3,
+    "text_buckets": 3,
+    "total_buckets": 6,
+    "of_240_buckets": "6/240",
+    "sequential_offline_s": 999.7007748693334,
+    "sequential_total_setup_s": 1155.6184358663331,
+    "core_seconds_offline": 3998.8030994773335,
+    "core_seconds_total_setup": 4622.4737434653325,
+    "whole_machine_seconds_if_perfectly_parallel": 72.22615224164582,
+    "label": "arithmetic over measured per-bucket wall times"
+  },
+  "full_rebuild": {
+    "cluster_buckets": 192,
+    "text_buckets": 48,
+    "sequential_offline_s": 53520.029886277334,
+    "sequential_offline_h": 14.86667496841037,
+    "sequential_total_setup_s": 58627.444266645325,
+    "sequential_total_setup_h": 16.285401185179257,
+    "core_seconds_total_setup": 234509.7770665813,
+    "updates_that_cost_one_full_rebuild": 50.732527664024374,
+    "updates_that_cost_one_full_rebuild_offline_only": 53.536049217599846,
+    "label": "arithmetic over measured per-bucket wall times"
+  },
+  "saturation": {
+    "updates_per_second_one_server": 0.013845400439640158,
+    "updates_per_day_one_server": 1196.2425979849097,
+    "cited_updates_per_day": 100000000.0,
+    "cited_updates_per_second": 1157.4074074074074,
+    "shortfall_factor": 83595.08361301599,
+    "servers_needed_for_cited_rate": 83595.08361301599,
+    "years_for_one_server_to_absorb_one_day_of_churn": 228.87086547026968,
+    "arithmetic": "one update costs 72.2262 s of 64-core machine time (= 6 dirtied buckets x measured per-bucket setup x 4 cores / 64 cores); 1/72.2262 = 0.013845 updates/s = 1196.2 updates/day; the cited rate is 100,000,000/day = 1157.41/s; 1157.41 / 0.013845 = 83595x.",
+    "label": "arithmetic",
+    "caveats": "Assumes perfect linear scaling of 16 concurrent 4-core bucket preprocessings to 64 cores, which is generous: each cluster-bucket preprocessing holds about 14.2 GiB resident, so 16 concurrent ones need about 227 GiB of the 503 GiB on this machine, and memory bandwidth contention is UNMEASURED. It also compares a 2.68M-document NQ index against a web-scale index; a larger corpus means more clusters, more buckets and wider records, so the real per-update cost would be higher, not lower."
+  },
+  "insertions_are_worse": {
+    "text_cap_rise_fraction": 0.07421875,
+    "cluster_cap_rise_fraction": 0.0234375,
+    "text_full_stage_offline_s": 3486.9399017866663,
+    "cluster_full_stage_offline_s": 50033.08998449067,
+    "expected_extra_offline_s_per_insertion": 1431.446867347229,
+    "label": "arithmetic over measured per-bucket times and measured PBC geometry",
+    "note": "An insertion adds a new record id, so the public per-bucket capacity cap = max bucket occupancy can rise. When it does, every bucket of that stage changes padded size and the whole stage must be re-preprocessed. Measured over 256 consecutive appended ids: 7.42% of text insertions and 2.34% of cluster insertions raise cap. Declaring cap with fixed headroom instead of tracking the exact maximum removes this term entirely and is the one clearly cheap fix this design admits."
+  },
+  "capacity_padding": {
+    "capacity_c": 982,
+    "cells": 4096,
+    "documents": 2681468,
+    "cells_already_at_c": 735,
+    "fraction_of_arrivals_whose_nearest_cell_is_already_full": 0.30389696986874354,
+    "total_free_slots": 1340804,
+    "insertions_before_overflow": {
+      "nprobe_1": {
+        "n_seeds": 10,
+        "min": 0,
+        "max": 4,
+        "median": 1.0,
+        "mean": 1.1,
+        "as_fraction_of_N": 4.102230569225514e-07,
+        "as_fraction_of_total_free_slots": 8.204032804198079e-07,
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2,
+          4
+        ]
+      },
+      "nprobe_8": {
+        "n_seeds": 10,
+        "min": 4,
+        "max": 174,
+        "median": 111.0,
+        "mean": 88.9,
+        "as_fraction_of_N": 3.315348160037711e-05,
+        "as_fraction_of_total_free_slots": 6.630350148120084e-05,
+        "values": [
+          4,
+          18,
+          27,
+          61,
+          109,
+          113,
+          116,
+          128,
+          139,
+          174
+        ]
+      },
+      "nprobe_16": {
+        "n_seeds": 10,
+        "min": 153,
+        "max": 6248,
+        "median": 929.5,
+        "mean": 1854.6,
+        "as_fraction_of_N": 0.0006916360739714216,
+        "as_fraction_of_total_free_slots": 0.001383199930787796,
+        "values": [
+          153,
+          253,
+          282,
+          527,
+          921,
+          938,
+          1551,
+          2841,
+          4832,
+          6248
+        ]
+      },
+      "nprobe_32": {
+        "n_seeds": 10,
+        "min": 50567,
+        "max": 103029,
+        "median": 72385.0,
+        "mean": 75210.9,
+        "as_fraction_of_N": 0.02804840482899665,
+        "as_fraction_of_total_free_slots": 0.05609388098484193,
+        "values": [
+          50567,
+          58421,
+          63454,
+          68311,
+          68609,
+          76161,
+          81980,
+          87205,
+          94372,
+          103029
+        ]
+      },
+      "nprobe_64": {
+        "n_seeds": 10,
+        "min": 317065,
+        "max": 427468,
+        "median": 352421.5,
+        "mean": 366091.3,
+        "as_fraction_of_N": 0.13652644745340983,
+        "as_fraction_of_total_free_slots": 0.27303863950286544,
+        "values": [
+          317065,
+          337247,
+          343081,
+          346144,
+          348434,
+          356409,
+          387768,
+          389375,
+          407922,
+          427468
+        ]
+      }
+    },
+    "label": "measured simulation over the deployed occupancy and recomputed cosine routing"
+  },
+  "single_record_footprint": {
+    "cluster": {
+      "rows": 2048,
+      "degree": 1,
+      "record_limbs": 127794,
+      "db_cols": 129024,
+      "db_cols_prime_packing_groups": 63,
+      "packing_groups_touched_by_one_record": 63,
+      "rows_touched_by_one_record": 1,
+      "hint_work_redundancy_factor": 2048,
+      "packing_work_redundancy_factor": 1.0
+    },
+    "text": {
+      "rows": 16384,
+      "degree": 16,
+      "record_limbs": 1093,
+      "db_cols": 32768,
+      "db_cols_prime_packing_groups": 16,
+      "packing_groups_touched_by_one_record": 1,
+      "rows_touched_by_one_record": 1,
+      "hint_work_redundancy_factor": 16384,
+      "packing_work_redundancy_factor": 16.0
+    },
+    "label": "arithmetic over the deployed matrix layout in inspire_actor.rs",
+    "measured_evidence_cost_is_record_count_independent": "Published cluster buckets with 147 records (batch 64) and 88 records (batch 128) cost 264.88 s and 267.15 s of offline: the same, because both are one 2048-row x 129,024-col matrix. Per-bucket cost is set by the record WIDTH, not by how many records the bucket holds, so there is no smaller re-preprocessing unit than a whole bucket today.",
+    "note": "Cluster buckets use 88 of 2048 matrix rows (4.3%); the rest is zero padding forced by rows >= poly_len = 2048. The SimplePIR hint is a linear map of the matrix, so in principle a one-row change needs 1/2048 of the hint work; the InspiRING packing precomputation, however, is dirtied in all 63 of 63 column groups by one cluster record, so it cannot be narrowed at all. For text buckets one record touches 1 of 16 groups, so both parts could in principle be narrowed about 16x. The measured hint fraction of the offline cost is in split/COMPLETE.json."
+  },
+  "hint_vs_packing_measured": {
+    "cluster": {
+      "database_dependent_offline_s": {
+        "min": 263.436747599,
+        "mean": 264.1871760535,
+        "max": 264.937604508,
+        "n": 2
+      },
+      "simplepir_hint_s": {
+        "min": 10.918,
+        "mean": 10.924,
+        "max": 10.93,
+        "n": 2
+      },
+      "rest_of_offline_s": {
+        "min": 252.518747599,
+        "mean": 253.2631760535,
+        "max": 254.007604508,
+        "n": 2
+      },
+      "hint_fraction": {
+        "min": 0.04125499670119483,
+        "mean": 0.041349740216070255,
+        "max": 0.04144448373094568,
+        "n": 2
+      }
+    },
+    "text": {
+      "database_dependent_offline_s": {
+        "min": 73.475052363,
+        "mean": 73.5050634575,
+        "max": 73.535074552,
+        "n": 2
+      },
+      "simplepir_hint_s": {
+        "min": 9.448,
+        "mean": 9.5225,
+        "max": 9.597,
+        "n": 2
+      },
+      "rest_of_offline_s": {
+        "min": 63.878052363,
+        "mean": 63.98256345749999,
+        "max": 64.08707455199999,
+        "n": 2
+      },
+      "hint_fraction": {
+        "min": 0.1284829050294753,
+        "mean": 0.12954933383877182,
+        "max": 0.13061576264806832,
+        "n": 2
+      }
+    },
+    "label": "measured"
+  }
+}

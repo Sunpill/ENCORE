@@ -1,0 +1,8 @@
+{"name": "cluster_online_k1_rep0", "status": "PASS", "failure": null, "contaminated": true} setup [262.7]
+{"name": "cluster_online_k1_rep0_retry1", "status": "PASS", "failure": null, "contaminated": false} setup [266.4]
+{"name": "cluster_online_k8_rep0", "status": "PASS", "failure": null, "contaminated": false} setup [385.6, 399.1, 385.1, 404.9, 381.4, 401.8, 378.1, 396.8]
+{"name": "cluster_online_k16_rep0", "status": "PASS", "failure": null, "contaminated": false} setup [712.3, 754.5, 715.6, 756.3, 707.8, 713.0, 715.0, 742.7, 715.4, 753.5, 715.7, 755.5, 715.9, 755.9, 713.9, 753.4]
+{"name": "text_online_k1_rep0", "status": "PASS", "failure": null, "contaminated": false} setup [100.8]
+{"name": "text_online_k8_rep0", "status": "PASS", "failure": null, "contaminated": false} setup [134.4, 133.6, 135.0, 133.9, 130.6, 132.2, 133.9, 131.9]
+{"name": "text_online_k16_rep0", "status": "PASS", "failure": null, "contaminated": false} setup [202.6, 199.6, 203.2, 197.2, 202.1, 199.3, 200.8, 195.2, 201.2, 198.6, 202.3, 197.1, 204.8, 200.0, 202.9, 197.7]
+COMPLETE

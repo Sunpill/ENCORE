@@ -1,0 +1,16 @@
+{"elapsed": 30.4, "phase": "near", "seed": 1}
+{"elapsed": 46.3, "phase": "assignment", "seed": 1, "spill": 0.05693984920020426, "fallbacks": 0}
+{"elapsed": 50.6, "phase": "near", "seed": 2}
+{"elapsed": 66.1, "phase": "assignment", "seed": 2, "spill": 0.05704454160586317, "fallbacks": 0}
+{"elapsed": 70.3, "phase": "near", "seed": 3}
+{"elapsed": 86.1, "phase": "assignment", "seed": 3, "spill": 0.05559709103029325, "fallbacks": 0}
+{"elapsed": 95.8, "phase": "sweep", "qset": "dev", "done": 1}
+{"elapsed": 99.7, "phase": "sweep", "qset": "dev", "done": 101}
+{"elapsed": 103.7, "phase": "sweep", "qset": "dev", "done": 201}
+{"elapsed": 107.8, "phase": "sweep", "qset": "dev", "done": 301}
+{"elapsed": 112.7, "phase": "qset_done", "qset": "dev"}
+{"elapsed": 114.6, "phase": "sweep", "qset": "test", "done": 1}
+{"elapsed": 118.5, "phase": "sweep", "qset": "test", "done": 101}
+{"elapsed": 122.4, "phase": "sweep", "qset": "test", "done": 201}
+{"elapsed": 126.4, "phase": "sweep", "qset": "test", "done": 301}
+{"elapsed": 131.4, "phase": "qset_done", "qset": "test"}

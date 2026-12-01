@@ -1,0 +1,49 @@
+{
+ "dataset": "climate-fever",
+ "N": 5416593,
+ "chunks": [
+  0,
+  216
+ ],
+ "batches": [
+  256,
+  128,
+  64
+ ],
+ "gpu": "GPU-5f7b28a5-501a-06c6-f0c2-8deef48d2abe",
+ "attempts": [
+  {
+   "chunk": 0,
+   "rows": 25000,
+   "batch": 256,
+   "seconds": 37.8,
+   "sha256": "8a2c489b8e2a519d27e3d27661c9357b3dff79843bbfd8a1a702990ebbfbaf1a",
+   "published": "5dec7bbad60795d371f6ae6f73d1e482e4bc1b7c3faa9fb49c5ac68e8e313a9d",
+   "identical": false
+  },
+  {
+   "chunk": 0,
+   "rows": 25000,
+   "batch": 128,
+   "seconds": 36.3,
+   "sha256": "5dec7bbad60795d371f6ae6f73d1e482e4bc1b7c3faa9fb49c5ac68e8e313a9d",
+   "published": "5dec7bbad60795d371f6ae6f73d1e482e4bc1b7c3faa9fb49c5ac68e8e313a9d",
+   "identical": true
+  },
+  {
+   "chunk": 216,
+   "rows": 16593,
+   "batch": 256,
+   "seconds": 34.2,
+   "sha256": "20b8dcf559327e9340a7519a35cb7aa04d3e8245020883fd49bdb056590b5251",
+   "published": "20b8dcf559327e9340a7519a35cb7aa04d3e8245020883fd49bdb056590b5251",
+   "identical": true
+  }
+ ],
+ "match": {
+  "0": 128,
+  "216": 256
+ },
+ "status": "FAIL",
+ "batch": null
+}

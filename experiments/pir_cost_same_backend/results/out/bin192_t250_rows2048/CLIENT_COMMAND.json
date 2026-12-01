@@ -1,0 +1,19 @@
+[
+  "/encore/runs/followup_0917/client_cost_v2/compile_preflight_v1/inspire_actor",
+  "--socket",
+  "/tmp/bcpu_2164680_bin192_t250_rows2048.sock",
+  "--record-count",
+  "2048",
+  "--record-bytes",
+  "193000",
+  "--dim0",
+  "2048",
+  "--warmup-trials",
+  "1",
+  "--out",
+  "/encore/runs/inspire_swap_1119/out/bin192_t250_rows2048",
+  "--role",
+  "client",
+  "--target-records",
+  "0,227,455,682,910,1137,1365,1592,1820,2047"
+]

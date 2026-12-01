@@ -1,0 +1,34 @@
+\begin{table}[!htbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{2pt}
+\caption{Warm InsPIRe measurements per representative NQ bucket, not search latency. \emph{Records}, \emph{B/record}: the padded public shape; times in seconds; \emph{Upload/Download} in KiB, the upload including a 96\,KiB fresh key. First group: the $R=32$ setting and the $K=10$ document round, four server and four client cores; second group: the full-budget control and the ColBERTv2 stages, 60 server cores.}
+\label{tab:eval_warm_pir}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Stage & Records & B/record & \shortstack[r]{Server\\preprocessing} & \shortstack[r]{Server\\evaluation} & Wall & \shortstack[r]{Upload/\\Download} \\
+\midrule
+\multicolumn{7}{l}{\ours{} SAQ2, $R=32$, four server cores} \\
+Clusters $p=64$ & 147 & 239{,}612 & 264.88 & 1.078 & 1.238 & 304/756 \\
+Clusters $p=128$ & 88 & 239{,}612 & 267.15 & 1.088 & 1.251 & 304/756 \\
+\shortstack[l]{Candidate\\documents $R=32$} & 164{,}995 & 2{,}048 & 73.49 & 0.421 & 0.553 & 416/12 \\
+\shortstack[l]{Final\\documents $K=10$} & 502{,}243 & 2{,}048 & 85.82 & 0.575 & 0.720 & 544/12 \\
+\addlinespace
+\multicolumn{7}{l}{SAQ1, $p=R=256$, 60 server cores} \\
+Cluster & 47 & 137{,}484 & 61.63 & 0.687 & 0.831 & 304/432 \\
+Text & 21{,}277 & 2{,}048 & 18.63 & 0.132 & 0.273 & 352/12 \\
+\addlinespace
+\multicolumn{7}{l}{SAQ2, $p=R=256$, 60 server cores} \\
+Cluster & 47 & 239{,}612 & 104.78 & 1.083 & 1.237 & 304/756 \\
+\addlinespace
+\multicolumn{7}{l}{ColBERTv2 1-bit, 60 server cores} \\
+Cluster & 842 & 65{,}536 & 32.56 & 0.370 & 0.519 & 304/216 \\
+Tokens & 746 & 6{,}004 & 15.31 & 0.147 & 0.287 & 304/24 \\
+Text & 502{,}243 & 2{,}048 & 46.11 & 0.569 & 0.714 & 544/12 \\
+\addlinespace
+\multicolumn{7}{l}{ColBERTv2 2-bit, 60 server cores} \\
+Cluster & 695 & 65{,}536 & 29.31 & 0.358 & 0.507 & 304/216 \\
+Tokens & 746 & 10{,}804 & 19.20 & 0.137 & 0.280 & 304/36 \\
+\bottomrule
+\end{tabular}}
+\end{table}

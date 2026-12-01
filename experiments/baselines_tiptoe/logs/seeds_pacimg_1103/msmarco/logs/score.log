@@ -1,0 +1,14 @@
+tiptoe_s1 own {"ndcg_at10": 19.653010248431514, "mrr_at10": 15.873214285714301} crec 40.625
+tiptoe_s2 own {"ndcg_at10": 21.10603385743619, "mrr_at10": 17.362202380952386} crec 40.5
+tiptoe_s3 own {"ndcg_at10": 19.890213670093615, "mrr_at10": 16.62708333333334} crec 39.125
+texts 21966 in 19s
+device cuda:0 NVIDIA L40S
+Loading weights:   0%|          | 0/44 [00:00<?, ?it/s]Loading weights: 100%|██████████| 44/44 [00:00<00:00, 3170.57it/s]
+ce params 16797440 sentence_transformers 5.7.0
+tiptoe_s1 ce17m {"ndcg_at10": 23.71494595759693, "mrr_at10": 20.65585317460318}
+tiptoe_s2 ce17m {"ndcg_at10": 24.048787901076565, "mrr_at10": 20.918154761904773}
+tiptoe_s3 ce17m {"ndcg_at10": 22.908632014633127, "mrr_at10": 19.79097222222223}
+WROTE /encore/runs/seeds_pacimg_1103/msmarco/quality/ARMS.json
+tiptoe_s1    own 15.87/19.65  crec 40.62  +CE 20.66/23.71
+tiptoe_s2    own 17.36/21.11  crec 40.50  +CE 20.92/24.05
+tiptoe_s3    own 16.63/19.89  crec 39.12  +CE 19.79/22.91

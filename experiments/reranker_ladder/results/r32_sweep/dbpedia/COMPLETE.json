@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "dataset": "dbpedia",
+  "cells": 10,
+  "finished": 1790054631.5522277,
+  "results_sha256": "3306b07b1152ffda338c19cc38c5b4c9b357cad9a349f3256d2679a923d0e0be",
+  "verified_sha256": "5aad32764300ce4bfe3108beafcc1b14c2fbea40d9f94194e7c8ca28fe784477"
+}

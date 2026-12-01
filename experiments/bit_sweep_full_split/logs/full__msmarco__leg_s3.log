@@ -1,0 +1,14 @@
+[2026-10-29T07:57:10+09:00] start msmarco leg_s3 s=3 p=64 gpu=GPU-83e09a0c-9f4d-4c2c-e224-c56893d4796e
+{"phase": "cluster_major_scan", "done": 3584}
+{"phase": "cluster_major_scan", "done": 3840}
+{"phase": "complete", "NQ": 6980, "p": 64}
+[2026-10-29T07:59:34+09:00] encode SAQ2 seed 3
+[2026-10-29T08:01:52+09:00] chunked search
+{"done": true, "rows": 1786880, "chunks": 18}
+{"queries": 6980, "saq_lists": 6980, "min_candidates": 32}
+[2026-10-29T08:03:57+09:00] score
+Loading weights:   0%|          | 0/44 [00:00<?, ?it/s]Loading weights: 100%|██████████| 44/44 [00:00<00:00, 8618.16it/s]
+/encore/runs/misc_0923/fullsplit/source/score_full.py:112: DeprecationWarning: The `max_length` property was renamed and is now deprecated. Please use `max_seq_length` instead.
+  assert ce.max_length == identity['max_length'] == PLAN_SCORER['max_length']
+{"phase": "complete", "cells": 4}
+[2026-10-29T08:05:04+09:00] done msmarco leg_s3

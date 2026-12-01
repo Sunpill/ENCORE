@@ -1,0 +1,9 @@
+pac192_s1 ndcg10 11.52 mrr10 9.63 hit10 17.50 crecall32 27.50 | +CE ndcg10 17.64 mrr10 15.16 hit10 25.25 crecall32 27.50
+pac192_s2 ndcg10 11.13 mrr10 9.20 hit10 17.25 crecall32 27.00 | +CE ndcg10 16.55 mrr10 13.89 hit10 24.75 crecall32 27.00
+pac192_s3 ndcg10 11.18 mrr10 9.34 hit10 17.00 crecall32 26.25 | +CE ndcg10 16.24 mrr10 13.80 hit10 23.75 crecall32 26.25
+pac768_s1 ndcg10 14.70 mrr10 12.31 hit10 22.50 crecall32 33.50 | +CE ndcg10 20.91 mrr10 17.85 hit10 30.50 crecall32 33.50
+pac768_s2 ndcg10 15.02 mrr10 12.65 hit10 22.75 crecall32 34.00 | +CE ndcg10 21.33 mrr10 18.25 hit10 31.00 crecall32 34.00
+pac768_s3 ndcg10 13.50 mrr10 11.35 hit10 20.50 crecall32 31.00 | +CE ndcg10 19.13 mrr10 16.32 hit10 28.00 crecall32 31.00
+tiptoe_s1 ndcg10 7.16 mrr10 5.84 hit10 11.50 crecall32 16.00 | +CE ndcg10 10.15 mrr10 8.62 hit10 15.00 crecall32 16.00
+tiptoe_s2 ndcg10 6.74 mrr10 5.41 hit10 11.00 crecall32 17.25 | +CE ndcg10 11.03 mrr10 9.67 hit10 15.25 crecall32 17.25
+tiptoe_s3 ndcg10 8.02 mrr10 6.75 hit10 12.25 crecall32 17.00 | +CE ndcg10 11.41 mrr10 9.99 hit10 15.75 crecall32 17.00

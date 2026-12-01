@@ -1,0 +1,40 @@
+{
+ "dataset": "hotpotqa",
+ "N": 5233329,
+ "chunks": [
+  0,
+  209
+ ],
+ "batches": [
+  256,
+  128,
+  64
+ ],
+ "gpu": "GPU-044b7ef2-7bca-5f9f-f195-1fe391e7c57b",
+ "attempts": [
+  {
+   "chunk": 0,
+   "rows": 25000,
+   "batch": 256,
+   "seconds": 36.6,
+   "sha256": "ab783dd80d6b119bc9a78be7a45ccb331bdc7a47fa86c4bfbb9021ac5195de51",
+   "published": "ab783dd80d6b119bc9a78be7a45ccb331bdc7a47fa86c4bfbb9021ac5195de51",
+   "identical": true
+  },
+  {
+   "chunk": 209,
+   "rows": 8329,
+   "batch": 256,
+   "seconds": 12.4,
+   "sha256": "4f56b640e8e83bc5f30cdbbbe85d17f7bb8f1b6a0595d907032d6b557f10165b",
+   "published": "4f56b640e8e83bc5f30cdbbbe85d17f7bb8f1b6a0595d907032d6b557f10165b",
+   "identical": true
+  }
+ ],
+ "match": {
+  "0": 256,
+  "209": 256
+ },
+ "status": "PASS",
+ "batch": 256
+}

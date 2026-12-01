@@ -1,0 +1,7 @@
+{
+  "client_routing_map_serialized_mib": 0.016637802124023438,
+  "database_setup_seconds": 1774.259730628,
+  "queries": 400,
+  "scope": "Actual official Tiptoe ranking and underhood token generation; in-process resident server, no WAN, no query encoding/routing, no URL/text retrieval; server hint is not client persistent storage",
+  "server_hint_serialized_mib": 1098.1373949050903
+}

@@ -1,0 +1,19 @@
+[
+  "/encore/runs/followup_0917/client_cost_v2/compile_preflight_v1/inspire_actor",
+  "--socket",
+  "/tmp/bcpu_2465626_fever_pillar_c3_level0.sock",
+  "--record-count",
+  "614340",
+  "--record-bytes",
+  "136",
+  "--dim0",
+  "8192",
+  "--warmup-trials",
+  "1",
+  "--out",
+  "/encore/runs/inspire_swap_1119/out/fever_pillar_c3_level0",
+  "--role",
+  "client",
+  "--target-records",
+  "0,68260,136520,204780,273040,341299,409559,477819,546079,614339"
+]

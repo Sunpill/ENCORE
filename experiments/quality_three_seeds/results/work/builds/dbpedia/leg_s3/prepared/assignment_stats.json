@@ -1,0 +1,28 @@
+{
+  "raw": {
+    "N": 4635922,
+    "L": 4096,
+    "max": 6984,
+    "min": 4,
+    "mean": 1131.81689453125,
+    "cap": null,
+    "cells_at_cap": null,
+    "overflowing_cells": 638,
+    "spill_fraction": 0.0,
+    "fallback_count": 0,
+    "max_over_mean": 6.170609427854912
+  },
+  "strict_cap1.5": {
+    "N": 4635922,
+    "L": 4096,
+    "max": 1698,
+    "min": 8,
+    "mean": 1131.81689453125,
+    "cap": 1698,
+    "cells_at_cap": 936,
+    "overflowing_cells": 0,
+    "spill_fraction": 0.08205789484810141,
+    "fallback_count": 0,
+    "max_over_mean": 1.5002426701743472
+  }
+}

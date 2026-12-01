@@ -1,0 +1,2 @@
+{"phase": "loaded", "shard": 5, "chunks": [90, 108], "documents": 431468, "tokens": 43619760, "seconds": 26.0}
+{"shard": 5, "chunk_lo": 90, "chunk_hi": 108, "documents": 431468, "tokens": 43619760, "index_bytes": 3761740698, "nbits": 2, "seconds": 75.09644794464111}

@@ -1,0 +1,20 @@
+{
+  "pid": 3583028,
+  "start_ticks": 70671806,
+  "boot_id": "40e8261b-0eeb-4cfd-893a-da87730a5293",
+  "command": [
+    "nice",
+    "-n",
+    "10",
+    "taskset",
+    "-c",
+    "67",
+    "/encore/base/micromamba/envs/ce_eval/bin/python",
+    "-u",
+    "/encore/runs/followup_0917/quality_parallel_source/parallel_queries.py"
+  ],
+  "source": "/encore/runs/followup_0917/quality_parallel_source",
+  "output": "/encore/runs/followup_0917/quality_parallel_queries",
+  "started": 1789598948.2969866,
+  "owner_registry": "/encore/runs/followup_0917/quality_parallel_queries/OWNERS.json"
+}

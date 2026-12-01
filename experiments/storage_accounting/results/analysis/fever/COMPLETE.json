@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "dataset": "fever",
+  "precision": "fresh_fp32",
+  "rows": 15,
+  "source_complete_sha256": "d9c7e9ae205a984ac9a4d0eadd47984f2041a30cf6904c334b1c90f20e7da621",
+  "contrasts": 45,
+  "byte_scope": "Actual serialized embedding DB includes cell length, IDs, SAQ factors, and fixed cell padding. Separate text DB uses 2048-byte records. Fetched plaintext bytes exclude PIR expansion and are not measured communication or latency.",
+  "metric_note": "ann_top10_agreement is ANN Recall@10 against exhaustive top10. ann_recall_at10 is legacy field name for coverage of exhaustive top10 within R=256, not ANN top10 agreement.",
+  "finished": 1789517221.6916976
+}

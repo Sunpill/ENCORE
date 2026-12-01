@@ -1,0 +1,544 @@
+{
+  "source_lateon_exports": [
+    "/encore/runs/lateon_pir_b_0924/work/pages_nq_b1/EXPORT_COMPLETE.json"
+  ],
+  "source_colbert_geometry": "results/colbertv2_geometry.json",
+  "per_nbits": {
+    "1": {
+      "lateon": {
+        "cells": 131072,
+        "query_maxlen": 32,
+        "page_bytes": 65536,
+        "page_capacity": 2730,
+        "page_count": 173458,
+        "page_padding_bytes": 4971206336,
+        "shapes": [
+          {
+            "nprobe": 1,
+            "max_selected_unique_cells": 32,
+            "fixed_page_batch": 306,
+            "stage1_buckets": 459,
+            "measured_bucket_index": 302,
+            "bucket_records": 1222,
+            "dim0": 2048,
+            "directory_sha256": "dc367a2e719b9106cc94cb42c969a367f94723fe133852401ca347b40c027a05",
+            "recorded_fixed_page_batch": 306,
+            "reproduces_recorded": true
+          },
+          {
+            "nprobe": 2,
+            "max_selected_unique_cells": 64,
+            "fixed_page_batch": 488,
+            "stage1_buckets": 732,
+            "measured_bucket_index": 253,
+            "bucket_records": 794,
+            "dim0": 2048,
+            "directory_sha256": "525d57264a6fadb31c398a70cebe503ac027510c657f0249bbf2e53cff91b06c",
+            "recorded_fixed_page_batch": 488,
+            "reproduces_recorded": true
+          },
+          {
+            "nprobe": 4,
+            "max_selected_unique_cells": 128,
+            "fixed_page_batch": 808,
+            "stage1_buckets": 1212,
+            "measured_bucket_index": 617,
+            "bucket_records": 498,
+            "dim0": 2048,
+            "directory_sha256": "578e2e56e99ccd1741ec2a9c9bfe4885a4694531934de2a84fdd3ef2c705762e",
+            "recorded_fixed_page_batch": 808,
+            "reproduces_recorded": true
+          },
+          {
+            "nprobe": 8,
+            "max_selected_unique_cells": 256,
+            "fixed_page_batch": 1383,
+            "stage1_buckets": 2075,
+            "measured_bucket_index": 397,
+            "bucket_records": 308,
+            "dim0": 2048,
+            "directory_sha256": "d3488a194f9db814765da3668c3f980aa0a263a3b33468edb9740297c0be18b1",
+            "recorded_fixed_page_batch": 1383,
+            "reproduces_recorded": true
+          }
+        ],
+        "token_count": 266464562,
+        "cell_capacity": 56675,
+        "max_pages_per_cell": 21,
+        "empty_cells": 13,
+        "export_manifest_sha256": "49bc5545b2c749cbacf6206703bb1635cc6cda5df858d055ca89a1e3af21a43d",
+        "page_directory": "/encore/runs/lateon_pir_b_0924/work/pages_nq_b1/page_directory.npz",
+        "page_directory_sha256": "e094281e4c641c528fb405b19184e33278dc20c1ba660b17686fee452af3b09c"
+      },
+      "colbertv2_shapes": [
+        {
+          "nprobe": 1,
+          "max_selected_unique_cells": 32,
+          "fixed_page_batch": 254,
+          "recorded_fixed_page_batch": 254,
+          "reproduces_recorded": true,
+          "stage1_buckets": 381,
+          "measured_bucket_index": 362,
+          "bucket_records": 1457,
+          "directory_sha256": "2b97733eecdcde620a4ad8955978fd309c5cab7c8b08a3478cccabe3c49b3e02",
+          "dim0": 2048,
+          "dim0_equals_measured_case": true,
+          "stage1_bytes": 202874880,
+          "stage1_MiB": 193.48
+        },
+        {
+          "nprobe": 2,
+          "max_selected_unique_cells": 64,
+          "fixed_page_batch": 446,
+          "recorded_fixed_page_batch": 446,
+          "reproduces_recorded": true,
+          "stage1_buckets": 669,
+          "measured_bucket_index": 401,
+          "bucket_records": 842,
+          "directory_sha256": "3284d3d7e0efb0b838002f64aa51af2db032cf4c7fdb4e5d89e3d5486d980992",
+          "dim0": 2048,
+          "dim0_equals_measured_case": true,
+          "stage1_bytes": 356229120,
+          "stage1_MiB": 339.73
+        },
+        {
+          "nprobe": 4,
+          "max_selected_unique_cells": 128,
+          "fixed_page_batch": 784,
+          "recorded_fixed_page_batch": 784,
+          "reproduces_recorded": true,
+          "stage1_buckets": 1176,
+          "measured_bucket_index": 965,
+          "bucket_records": 503,
+          "directory_sha256": "ff37750ff02c1510e61ddc501c67a29f5f16e5f35c12fe51a55d8632527f27c4",
+          "dim0": 2048,
+          "dim0_equals_measured_case": true,
+          "stage1_bytes": 626196480,
+          "stage1_MiB": 597.19
+        },
+        {
+          "nprobe": 8,
+          "max_selected_unique_cells": 256,
+          "fixed_page_batch": 1415,
+          "recorded_fixed_page_batch": null,
+          "reproduces_recorded": null,
+          "stage1_buckets": 2123,
+          "measured_bucket_index": 1149,
+          "bucket_records": 286,
+          "directory_sha256": "6e4391ce9bf5e7006808be57e8fe43b4a532fbec990694262a908a62301cbde8",
+          "dim0": 2048,
+          "dim0_equals_measured_case": true,
+          "stage1_bytes": 1130455040,
+          "stage1_MiB": 1078.09
+        }
+      ],
+      "comparison": [
+        {
+          "nprobe": 1,
+          "lateon_fixed_page_batch": 306,
+          "colbertv2_fixed_page_batch": 254,
+          "batch_ratio": 1.2047,
+          "lateon_stage1_buckets": 459,
+          "colbertv2_stage1_buckets": 381,
+          "lateon_bucket_records": 1222,
+          "colbertv2_bucket_records": 1457,
+          "lateon_dim0": 2048,
+          "colbertv2_dim0": 2048
+        },
+        {
+          "nprobe": 2,
+          "lateon_fixed_page_batch": 488,
+          "colbertv2_fixed_page_batch": 446,
+          "batch_ratio": 1.0942,
+          "lateon_stage1_buckets": 732,
+          "colbertv2_stage1_buckets": 669,
+          "lateon_bucket_records": 794,
+          "colbertv2_bucket_records": 842,
+          "lateon_dim0": 2048,
+          "colbertv2_dim0": 2048
+        },
+        {
+          "nprobe": 4,
+          "lateon_fixed_page_batch": 808,
+          "colbertv2_fixed_page_batch": 784,
+          "batch_ratio": 1.0306,
+          "lateon_stage1_buckets": 1212,
+          "colbertv2_stage1_buckets": 1176,
+          "lateon_bucket_records": 498,
+          "colbertv2_bucket_records": 503,
+          "lateon_dim0": 2048,
+          "colbertv2_dim0": 2048
+        },
+        {
+          "nprobe": 8,
+          "lateon_fixed_page_batch": 1383,
+          "colbertv2_fixed_page_batch": 1415,
+          "batch_ratio": 0.9774,
+          "lateon_stage1_buckets": 2075,
+          "colbertv2_stage1_buckets": 2123,
+          "lateon_bucket_records": 308,
+          "colbertv2_bucket_records": 286,
+          "lateon_dim0": 2048,
+          "colbertv2_dim0": 2048
+        }
+      ],
+      "volumes": {
+        "lateon": {
+          "cluster": {
+            "records": 173458,
+            "record_bytes": 65536,
+            "bytes": 11367743488
+          },
+          "text": {
+            "records": 2681468,
+            "record_bytes": 2048,
+            "bytes": 5491646464
+          },
+          "document": {
+            "records": 2681468,
+            "record_bytes": 6004,
+            "bytes": 16099533872
+          }
+        },
+        "colbertv2": {
+          "cluster": {
+            "records": 167142,
+            "record_bytes": 65536,
+            "bytes": 10953818112
+          },
+          "document": {
+            "records": 2681468,
+            "record_bytes": 6004,
+            "bytes": 16099533872
+          },
+          "text": {
+            "records": 2681468,
+            "record_bytes": 2048,
+            "bytes": 5491646464
+          }
+        },
+        "token_count": {
+          "lateon": 266464562,
+          "colbertv2": 248073752,
+          "ratio": 1.0741
+        },
+        "page_count": {
+          "lateon": 173458,
+          "colbertv2": 167142,
+          "ratio": 1.0378
+        },
+        "document_store_identical": true,
+        "text_store_identical": true
+      },
+      "colbertv2_per_search_totals": {
+        "p1_R8192": {
+          "nprobe": 1,
+          "candidates": 8192,
+          "bytes": 4338610176,
+          "MiB": 4137.62,
+          "stage1_MiB": 193.48,
+          "stage2_MiB": 3936.0,
+          "stage3_MiB": 8.14,
+          "published_MiB": null,
+          "reproduces_published": null
+        },
+        "p2_R8192": {
+          "nprobe": 2,
+          "candidates": 8192,
+          "bytes": 4491964416,
+          "MiB": 4283.87,
+          "stage1_MiB": 339.73,
+          "stage2_MiB": 3936.0,
+          "stage3_MiB": 8.14,
+          "published_MiB": 4283.87,
+          "reproduces_published": true
+        },
+        "p4_R8192": {
+          "nprobe": 4,
+          "candidates": 8192,
+          "bytes": 4761931776,
+          "MiB": 4541.33,
+          "stage1_MiB": 597.19,
+          "stage2_MiB": 3936.0,
+          "stage3_MiB": 8.14,
+          "published_MiB": null,
+          "reproduces_published": null
+        },
+        "p8_R8192": {
+          "nprobe": 8,
+          "candidates": 8192,
+          "bytes": 5266190336,
+          "MiB": 5022.23,
+          "stage1_MiB": 1078.09,
+          "stage2_MiB": 3936.0,
+          "stage3_MiB": 8.14,
+          "published_MiB": null,
+          "reproduces_published": null
+        },
+        "p1_R256": {
+          "nprobe": 1,
+          "candidates": 256,
+          "bytes": 384430080,
+          "MiB": 366.62,
+          "stage1_MiB": 193.48,
+          "stage2_MiB": 165.0,
+          "stage3_MiB": 8.14,
+          "published_MiB": null,
+          "reproduces_published": null
+        },
+        "p2_R256": {
+          "nprobe": 2,
+          "candidates": 256,
+          "bytes": 537784320,
+          "MiB": 512.87,
+          "stage1_MiB": 339.73,
+          "stage2_MiB": 165.0,
+          "stage3_MiB": 8.14,
+          "published_MiB": 512.87,
+          "reproduces_published": true
+        },
+        "p4_R256": {
+          "nprobe": 4,
+          "candidates": 256,
+          "bytes": 807751680,
+          "MiB": 770.33,
+          "stage1_MiB": 597.19,
+          "stage2_MiB": 165.0,
+          "stage3_MiB": 8.14,
+          "published_MiB": null,
+          "reproduces_published": null
+        },
+        "p8_R256": {
+          "nprobe": 8,
+          "candidates": 256,
+          "bytes": 1312010240,
+          "MiB": 1251.23,
+          "stage1_MiB": 1078.09,
+          "stage2_MiB": 165.0,
+          "stage3_MiB": 8.14,
+          "published_MiB": null,
+          "reproduces_published": null
+        }
+      }
+    }
+  },
+  "lateon_measured_per_bucket": {
+    "lateon_b1_p1_cluster": {
+      "status": "PASS",
+      "buckets": 459,
+      "bucket": 302,
+      "records": 1222,
+      "record_bytes": 65536,
+      "dim0": 2048,
+      "request": {
+        "mean": 311296,
+        "minimum": 311296,
+        "maximum": 311296
+      },
+      "key": {
+        "mean": 98304,
+        "minimum": 98304,
+        "maximum": 98304
+      },
+      "response": {
+        "mean": 221184,
+        "minimum": 221184,
+        "maximum": 221184
+      },
+      "deterministic": true,
+      "stage_total_bytes": 244408320,
+      "source": "/encore/runs/lateon_pir_b_0924/results/bench_b1/COMPLETE.json"
+    },
+    "lateon_b1_p2_cluster": {
+      "status": "PASS",
+      "buckets": 732,
+      "bucket": 253,
+      "records": 794,
+      "record_bytes": 65536,
+      "dim0": 2048,
+      "request": {
+        "mean": 311296,
+        "minimum": 311296,
+        "maximum": 311296
+      },
+      "key": {
+        "mean": 98304,
+        "minimum": 98304,
+        "maximum": 98304
+      },
+      "response": {
+        "mean": 221184,
+        "minimum": 221184,
+        "maximum": 221184
+      },
+      "deterministic": true,
+      "stage_total_bytes": 389775360,
+      "source": "/encore/runs/lateon_pir_b_0924/results/bench_b1/COMPLETE.json"
+    },
+    "lateon_b1_p4_cluster": {
+      "status": "PASS",
+      "buckets": 1212,
+      "bucket": 617,
+      "records": 498,
+      "record_bytes": 65536,
+      "dim0": 2048,
+      "request": {
+        "mean": 311296,
+        "minimum": 311296,
+        "maximum": 311296
+      },
+      "key": {
+        "mean": 98304,
+        "minimum": 98304,
+        "maximum": 98304
+      },
+      "response": {
+        "mean": 221184,
+        "minimum": 221184,
+        "maximum": 221184
+      },
+      "deterministic": true,
+      "stage_total_bytes": 645365760,
+      "source": "/encore/runs/lateon_pir_b_0924/results/bench_b1/COMPLETE.json"
+    },
+    "lateon_b1_p8_cluster": {
+      "status": "PASS",
+      "buckets": 2075,
+      "bucket": 397,
+      "records": 308,
+      "record_bytes": 65536,
+      "dim0": 2048,
+      "request": {
+        "mean": 311296,
+        "minimum": 311296,
+        "maximum": 311296
+      },
+      "key": {
+        "mean": 98304,
+        "minimum": 98304,
+        "maximum": 98304
+      },
+      "response": {
+        "mean": 221184,
+        "minimum": 221184,
+        "maximum": 221184
+      },
+      "deterministic": true,
+      "stage_total_bytes": 1104896000,
+      "source": "/encore/runs/lateon_pir_b_0924/results/bench_b1/COMPLETE.json"
+    },
+    "lateon_b1_R8192_document": {
+      "status": "PASS",
+      "buckets": 12288,
+      "bucket": 8378,
+      "records": 746,
+      "record_bytes": 6004,
+      "dim0": 2048,
+      "request": {
+        "mean": 311296,
+        "minimum": 311296,
+        "maximum": 311296
+      },
+      "key": {
+        "mean": 98304,
+        "minimum": 98304,
+        "maximum": 98304
+      },
+      "response": {
+        "mean": 24576,
+        "minimum": 24576,
+        "maximum": 24576
+      },
+      "deterministic": true,
+      "stage_total_bytes": 4127195136,
+      "source": "/encore/runs/lateon_pir_b_0924/results/bench_b1/COMPLETE.json"
+    },
+    "lateon_b1_R256_document": {
+      "status": "PASS",
+      "buckets": 384,
+      "bucket": 382,
+      "records": 21277,
+      "record_bytes": 6004,
+      "dim0": 16384,
+      "request": {
+        "mean": 425984,
+        "minimum": 425984,
+        "maximum": 425984
+      },
+      "key": {
+        "mean": 98304,
+        "minimum": 98304,
+        "maximum": 98304
+      },
+      "response": {
+        "mean": 24576,
+        "minimum": 24576,
+        "maximum": 24576
+      },
+      "deterministic": true,
+      "stage_total_bytes": 173015040,
+      "source": "/encore/runs/lateon_pir_b_0924/results/bench_b1/COMPLETE.json"
+    },
+    "lateon_b1_R32_document": {
+      "status": "PASS",
+      "buckets": 48,
+      "bucket": 46,
+      "records": 164995,
+      "record_bytes": 6004,
+      "dim0": 32768,
+      "request": {
+        "mean": 557056,
+        "minimum": 557056,
+        "maximum": 557056
+      },
+      "key": {
+        "mean": 98304,
+        "minimum": 98304,
+        "maximum": 98304
+      },
+      "response": {
+        "mean": 24576,
+        "minimum": 24576,
+        "maximum": 24576
+      },
+      "deterministic": true,
+      "stage_total_bytes": 27918336,
+      "source": "/encore/runs/lateon_pir_b_0924/results/bench_b1/COMPLETE.json"
+    },
+    "lateon_K10_text": {
+      "status": "PASS",
+      "buckets": 15,
+      "bucket": 11,
+      "records": 502243,
+      "record_bytes": 2048,
+      "dim0": 32768,
+      "request": {
+        "mean": 557056,
+        "minimum": 557056,
+        "maximum": 557056
+      },
+      "key": {
+        "mean": 98304,
+        "minimum": 98304,
+        "maximum": 98304
+      },
+      "response": {
+        "mean": 12288,
+        "minimum": 12288,
+        "maximum": 12288
+      },
+      "deterministic": true,
+      "stage_total_bytes": 8540160,
+      "source": "/encore/runs/lateon_pir_b_0924/results/bench_text/COMPLETE.json"
+    }
+  },
+  "labels": {
+    "MEASURED": "the other session's per-bucket request/key/response byte lengths, quoted with their source file, when present.",
+    "ARITHMETIC_OVER_MEASURED": "every fixed_page_batch, bucket count, bucket record count, dim0 and MiB total here.",
+    "UNMEASURED": "nothing in this file was executed by this session. The LateOn export and the LateOn PIR measurement belong to lateon_pir_b_0924."
+  },
+  "courier_reference": {
+    "full_search_MiB": 218.81,
+    "stage1_MiB": 198.75
+  }
+}

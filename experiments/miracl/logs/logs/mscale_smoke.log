@@ -1,0 +1,6 @@
+{"t": 1793900236, "phase": "loaded", "N": 32893221, "relevant": 2296, "seed": 1}
+/encore/archive/miracl/src/mscale.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  block = torch.from_numpy(np.ascontiguousarray(x_sub[lo:lo + (1 << 18)])).cuda()
+{"t": 1793900287, "phase": "built", "N": 300000, "L": 2048, "s": 1, "spill": 0.0427, "fallbacks": 0, "encode_s": 3.7, "search_s": 8.7}
+{"t": 1793900303, "phase": "built", "N": 300000, "L": 512, "s": 1, "spill": 0.0508, "fallbacks": 0, "encode_s": 4.0, "search_s": 7.9}
+{"t": 1793900303, "phase": "size_done", "size": "n01", "s": 1, "N": 300000}

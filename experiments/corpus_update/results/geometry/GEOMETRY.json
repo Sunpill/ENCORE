@@ -1,0 +1,306 @@
+{
+  "manifest": "/encore/runs/pir_completion_0916/inputs/saq_b2/EXPORT_COMPLETE.json",
+  "manifest_sha256": "de3ca71c9277201f6def87ba42ae40e75f7c12f6f7f1baa1f86af9203748d5ef",
+  "stores": {
+    "cluster": {
+      "records": 4096,
+      "record_bytes": 239612,
+      "bytes": 981450752,
+      "sha256": "2bf13bfa0e32c9d93504c36b8b9d0759c5e0cea82c6228912f8f812cd29a2eeb",
+      "path": "/encore/runs/pir_completion_0916/inputs/saq_b2/cluster.bin"
+    },
+    "text": {
+      "records": 2681468,
+      "record_bytes": 2048,
+      "bytes": 5491646464,
+      "sha256": "062a44cb8beb58c566ea4b511d280bec187f68f1dc88652ee220252c2d49255e",
+      "path": "/encore/runs/campaign_0915/native_colbertv2_20260915_221131/courier_fresh_run_1789483235/nq_b1_export/text.bin"
+    }
+  },
+  "layout": {
+    "layout": "official_saq_fixed_clusters_v1",
+    "documents": 2681468,
+    "cells": 4096,
+    "capacity": 982,
+    "packed_record_bytes": 244,
+    "policy": "strict_cap1.5"
+  },
+  "pbc_geometry": {
+    "cluster_p128": {
+      "stage": "cluster",
+      "batch": 128,
+      "buckets": 192,
+      "records": 4096,
+      "record_bytes": 239612,
+      "cap": 88,
+      "max_bucket": 157,
+      "min_bucket_records": 43,
+      "mean_bucket_records": 63.697916666666664,
+      "total_copies": 12230,
+      "padding_slots": 4666,
+      "padded_store_bytes": 4048484352,
+      "per_record_degree_histogram": {
+        "1": 1,
+        "2": 56,
+        "3": 4039
+      }
+    },
+    "text_R32": {
+      "stage": "text",
+      "batch": 32,
+      "buckets": 48,
+      "records": 2681468,
+      "record_bytes": 2048,
+      "cap": 164995,
+      "max_bucket": 46,
+      "min_bucket_records": 163194,
+      "mean_bucket_records": 164122.0,
+      "total_copies": 7877856,
+      "padding_slots": 41904,
+      "padded_store_bytes": 16219668480,
+      "per_record_degree_histogram": {
+        "1": 1173,
+        "2": 164202,
+        "3": 2516093
+      }
+    },
+    "cluster_p256": {
+      "stage": "cluster",
+      "batch": 256,
+      "buckets": 384,
+      "records": 4096,
+      "record_bytes": 239612,
+      "cap": 47,
+      "max_bucket": 203,
+      "min_bucket_records": 19,
+      "mean_bucket_records": 31.921875,
+      "total_copies": 12258,
+      "padding_slots": 5790,
+      "padded_store_bytes": 4324517376,
+      "per_record_degree_histogram": {
+        "2": 30,
+        "3": 4066
+      }
+    },
+    "text_R256": {
+      "stage": "text",
+      "batch": 256,
+      "buckets": 384,
+      "records": 2681468,
+      "record_bytes": 2048,
+      "cap": 21277,
+      "max_bucket": 382,
+      "min_bucket_records": 20414,
+      "mean_bucket_records": 20894.0625,
+      "total_copies": 8023320,
+      "padding_slots": 147048,
+      "padded_store_bytes": 16732913664,
+      "per_record_degree_histogram": {
+        "1": 21,
+        "2": 21042,
+        "3": 2660405
+      }
+    }
+  },
+  "cluster_occupancy": {
+    "L": 4096,
+    "N": 2681468,
+    "capacity": 982,
+    "min": 5,
+    "max": 982,
+    "mean": 654.6552734375,
+    "total_free_slots": 1340804,
+    "cells_completely_full": 735,
+    "cells_with_free_lt_10": 760,
+    "free_percentiles": {
+      "0": 0.0,
+      "1": 0.0,
+      "5": 0.0,
+      "10": 0.0,
+      "25": 92.0,
+      "50": 315.0,
+      "75": 513.0,
+      "90": 680.5,
+      "95": 782.0,
+      "99": 924.0,
+      "100": 977.0
+    },
+    "free_histogram_edges": [
+      0,
+      1,
+      2,
+      5,
+      10,
+      20,
+      50,
+      100,
+      200,
+      500,
+      982
+    ],
+    "free_histogram": [
+      735,
+      5,
+      8,
+      12,
+      23,
+      89,
+      183,
+      425,
+      1522,
+      1094
+    ],
+    "size_percentiles": {
+      "0": 5.0,
+      "1": 58.0,
+      "5": 200.0,
+      "25": 469.0,
+      "50": 667.0,
+      "75": 890.0,
+      "95": 982.0,
+      "99": 982.0,
+      "100": 982.0
+    },
+    "assignment_stats_json": {
+      "raw": {
+        "N": 2681468,
+        "L": 4096,
+        "max": 2645,
+        "min": 5,
+        "cap": null,
+        "overflowing_cells": null,
+        "spill_fraction": 0.0,
+        "fallback_count": 0
+      },
+      "strict_cap1.5": {
+        "N": 2681468,
+        "L": 4096,
+        "max": 982,
+        "min": 5,
+        "cap": 982,
+        "overflowing_cells": 0,
+        "spill_fraction": 0.050824026242341884,
+        "fallback_count": 0
+      }
+    }
+  },
+  "update_targets": {
+    "doc_in_median_cell": {
+      "cell": 2527,
+      "cell_size": 667,
+      "example_doc_index": 2844,
+      "n_members": 667,
+      "cluster_record_id": 2527,
+      "cluster_buckets_p128": [
+        86,
+        120,
+        136
+      ],
+      "cluster_buckets_p256": [
+        86,
+        120,
+        328
+      ],
+      "text_record_id": 2844,
+      "text_buckets_R32": [
+        11,
+        39,
+        44
+      ],
+      "text_buckets_R256": [
+        140,
+        251,
+        327
+      ],
+      "blast_radius_p128_R32_buckets": 6
+    },
+    "doc_in_fullest_cell": {
+      "cell": 4095,
+      "cell_size": 982,
+      "example_doc_index": 4586,
+      "n_members": 982,
+      "cluster_record_id": 4095,
+      "cluster_buckets_p128": [
+        16,
+        122,
+        125
+      ],
+      "cluster_buckets_p256": [
+        16,
+        122,
+        125
+      ],
+      "text_record_id": 4586,
+      "text_buckets_R32": [
+        22,
+        28,
+        34
+      ],
+      "text_buckets_R256": [
+        82,
+        118,
+        268
+      ],
+      "blast_radius_p128_R32_buckets": 6
+    },
+    "doc_in_emptiest_cell": {
+      "cell": 2552,
+      "cell_size": 5,
+      "example_doc_index": 708151,
+      "n_members": 5,
+      "cluster_record_id": 2552,
+      "cluster_buckets_p128": [
+        110,
+        124,
+        155
+      ],
+      "cluster_buckets_p256": [
+        302,
+        316,
+        347
+      ],
+      "text_record_id": 708151,
+      "text_buckets_R32": [
+        26,
+        44,
+        47
+      ],
+      "text_buckets_R256": [
+        74,
+        92,
+        191
+      ],
+      "blast_radius_p128_R32_buckets": 6
+    },
+    "doc_0": {
+      "cell": 579,
+      "cell_size": 982,
+      "example_doc_index": 0,
+      "cluster_record_id": 579,
+      "cluster_buckets_p128": [
+        52,
+        73,
+        114
+      ],
+      "cluster_buckets_p256": [
+        114,
+        244,
+        265
+      ],
+      "text_record_id": 0,
+      "text_buckets_R32": [
+        28,
+        36,
+        41
+      ],
+      "text_buckets_R256": [
+        28,
+        281,
+        372
+      ],
+      "blast_radius_p128_R32_buckets": 6
+    }
+  },
+  "elapsed_s": 1.5444016456604004,
+  "scope": "Public PBC geometry and NQ cluster occupancy only. No PIR, no crypto, no model inference, no re-encoding. Derived from the deployed pbc_layout_audit.h3 and run_inspire_nq_batch.build_directory."
+}

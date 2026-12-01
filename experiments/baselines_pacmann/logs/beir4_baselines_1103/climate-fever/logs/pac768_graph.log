@@ -1,0 +1,8 @@
+NGT index file name:  /encore/runs/beir4_baselines_1103/climate-fever/inputs_pac768/pacmann_documents_5416593_768_32.ngt
+NGT index created, time = 46m20.932498965s
+Hit rate for NGT: 0.793
+Number of threads: 16
+First pass done
+Min inbound: 2, Max inbound: 71
+Graph built, time =  52m3.274047792s
+Hit rate: 0.92 Average steps: 6.445652173913044

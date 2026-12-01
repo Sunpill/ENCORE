@@ -1,0 +1,1163 @@
+{
+  "dataset": "dbpedia",
+  "N": 4635922,
+  "full_N": 4635922,
+  "gate": false,
+  "snapshot": "/encore/base/hf_cache/hub/models--lightonai--DenseOn/snapshots/cb9947ebccb33862d24e3c7ca2edb25e51acd887",
+  "checkpoint_sha256": "09485a8757d3e031d7ab9c9c0e77d2f958339b58ce510feafbe5b6d22164d7f2",
+  "source_manifest_sha256": "64df563edd2648789383c4d8a3067cd396f54fe3ef44d4d535fd7540fc18cfc9",
+  "source_corpus": "/encore/base/encbench/data/dbpedia/docs_ordered.jsonl",
+  "source_corpus_sha256": "329647fd653b70d92e571147d89ef38684b0be4fb6074abf4dcab51794ab96e8",
+  "output_dtype": "float32",
+  "model_dtype": "torch.float32",
+  "autocast": false,
+  "tf32": false,
+  "max_seq_length": 512,
+  "pooling": "CLS",
+  "normalize_embeddings": true,
+  "batch_size": 64,
+  "prompts": {
+    "query": "query: ",
+    "document": "document: "
+  },
+  "checkpoint_all_tensors_equal": true,
+  "versions": {
+    "torch": "2.11.0+cu126",
+    "transformers": "5.3.0",
+    "sentence-transformers": "5.3.0"
+  },
+  "script_sha256": "fcd9e54303d209053d66b2de9de271bdf7eddddf52c91a140460491396c6c419",
+  "started": 1789513791.4305832,
+  "chunks": [
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000000.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "09624c5a3ccdcb5cdd38e81677325529c21eebf05280f3c3dcc3455fef25ea48"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000001.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "82f42f898849c9750aec61341eda4e85219ba5f902ce69cc40679fff51af69d7"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000002.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a3544cd1e80eb7a83b110f0c351e272277348f1178959783669f29b7727279f6"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000003.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "1cfdd75dbf7d5beb5c27be0f65126d386e0949f8bd2008f33633e1d9f190f70c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000004.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "09b74c2ac7bc1f9baa8dfece5d964b675d63bef33c15422ad00e1c85c4b510e3"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000005.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "cdf7995bdc87652445214ee83b97964acce25799c45a5094b1f679d44bfa43ff"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000006.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "8759eec44e99923623d84c5ef3783f2295be46907f2d0ecad31144af43809e4e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000007.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "8c9e06d50bca7373244390e0efbb78bfe1540e9aa9f2577b260602599df169e5"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000008.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e4a6dc84dd6497c69aa96ccb55b8bb592dbc47ee3af10630e3ebbac1bbbbf29b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000009.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "947c9ec56109f77b92040f60956872ad40fe673a5ca65e06b7b48e384a1b2c20"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000010.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "f49f95e0270a34c36b55a64a7919bcdc3d5471da99b46741954bb4a1f3d8bda6"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000011.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "910b353563101bd8ce3ce1007c57749c0f23d437def3ecd9c7756ed7e0635bf7"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000012.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "4838c2fb806228b0f3d58f885c499398469c877d50a7dfa3d060e6fb13683ddd"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000013.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "95ddd42e1c9cb9dc669aba486d998bd40bff9934426ba7ad90666d92cd45156c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000014.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a040327e6629d78118b8d071c6c3cb9d1acacd0f95eb8c9368781534c5f781d9"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000015.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "8e0746ef95ba19df4ce1c3ee11819af097275efc29f9918647a4e273fd742e99"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000016.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7c1c7906ae9aeaaae481622444914e211a166f7971b9d8d9e01f5980a4c63fc4"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000017.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7317f1607785e0e7041e879329f994fc964e16fab7559be4aefa868e97db6298"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000018.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "382b37115ed971b756758c6e4bc78e582604304f97f526e1747014a4a4fc740a"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000019.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b2869ef863fca3d8c420427cd82ee84061ee805510c3fd852ea8335fd3fb9c5f"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000020.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "0171b6b02b30bfbecffdb12ec35bc1c18a1392cc592b54d782536881507df4f5"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000021.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "085b917bc4fdcb8472698d76b7c06d2ca48041065104e9e5d665e82a0fd95afc"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000022.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "827c9d8201287fe4b42396b0eb46f467e1af676a208a3f0a54e3fbee21107528"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000023.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "50b0d1dcb10bddf50f68f3a5651fd1f33e47d8c55a16207815e9d6a2d81e55cf"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000024.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "d9d0948ca1275e9a2d415f3cc5d4d31ee9d8fe8ccc7252e6a2339b26395fc4c8"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000025.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "f90a356bd01d5722ffb8209d6b77260c4a29c735cafbdace75376bcaf476ea5a"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000026.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3fd35c914cb9087131e0ecb17e5f2da2ae4069bc6e78cf28fe789c36015ba570"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000027.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "d5daf367a69578235fdd4ddfb2aea14d10ba5daa64b1705ef0d90cc20d94b9dc"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000028.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b208bd1775120b3a514caf5c6247056b90ec3eaf334a5854fd0c65e8a5bf2b3d"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000029.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "d971c0f014daaa51b385711dec75e50076a3c7c44b8b2e069f92f241879ef035"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000030.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "d4194c3d556f7aa46a6041a0455aac16866f6e60e99f98034c6dc62c96c0c9fc"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000031.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "6194aaecbdca5c5bc61f791a8f974f76d6413f22fe5781cd48707bf1cfe91549"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000032.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "6e1f9a54e8994d005ef9dee3b7926b28af7a93a6f30770530c65ce0b61670ea5"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000033.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "5ec93d5d60f914129b814196507e27f96e38cbeb09144c07826fa0f9768f9417"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000034.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "f783721857478dd043fcd65f65545dfed9545ecbeb78cd356de36ff3c4a5a577"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000035.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e078977c8053c7100773a118e5cb301b4ce45d5b648e4f9f0e527ed799314786"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000036.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "66415861578d481ac0e347cb48a2796ac21663cd5483b985581f78b042ecd249"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000037.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "0ddf3ba2b6204a1f264fd3cb0a5b1b5d6b4bac3985043f2dda8fb0c1328f52c2"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000038.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "2f6665c64f52c80d3a9011ddc45b05a6aed71d92a2a340900970e15a4f05beee"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000039.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a1f9a51632843220663f03f584db26ae7e91a388005793d09d3344e0e6219254"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000040.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "907f8e8bf1fb3692952708924fe7895c04dce9f5d5d1178ddbfe3a5fe4e682e1"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000041.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b4255b1c376643fd8b4236ca965c0746775eb20e7d6e66647add346275f3f042"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000042.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "5ce8fd3ba5d799d8aee4d8c91683db89171ca269595b0314b87dd8f3673c84e7"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000043.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "348329fb550fb62aaa905d9d293e318ef8e17a018549c7f5e0c1e624c4accd1a"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000044.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "9df95d42d9c78af2cf1928b0367e2ee8a813e94fb532af06cd08feb17491215e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000045.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "d56f9b18d535b017cbb177f2f1888e97a3e8177fff9ce5e6db021caa9d06ac15"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000046.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3a959272e982413bc34c4527057c8e95ebcea16e786b393f49444d67f76bceaf"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000047.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "232c662981d75d5c269640eb5c920d16d18bf18e2105d73b568f3f54f642f512"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000048.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "576ebf99cb10041955616858ca0ca9d22acc18f193c65df048beb4ebba945557"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000049.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "8b79ea56f826b34733abe800abf9df1c358b756486fd704c51f2911778c1ef9b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000050.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7e7406a93311384df66c9685ebf0a79d7f2558917832b9c49e4d624f395ce2db"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000051.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "9d3660548c01258b6c01da02f42ea64aa378cdc40a974b6c030d55373975e52d"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000052.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3f913114c7b9aa028964d43c5c1580dbacc701b1047ff79be2da9c721446cf4a"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000053.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b652ff351f7957acbaf2bd51b6124f8f0d82048b5dd2f6680d1b4025fc1d9a8d"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000054.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "c0b914228072124ff76067fa84a839046548386dfb83ddfe5174036ff8d27d65"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000055.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "2b5e7c1bdb77a99348bc1280abfbe10769f034888d93a8eb247e669da3830c7c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000056.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7221030bb3fb9acc50a22207f04c4f5387765631f623499570e2e11ce5c315d2"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000057.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "767bd5292e077ef4840807865afa9a25434be3eb5230df75c8657b0fd45ebd24"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000058.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "da329314f20308021cc685ae8166aa1421d7140aacaed30043b5755cc7539422"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000059.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "763e528ed31c0f5969a6aa578c5b753f387e92056c656bee6f952342de8b73a3"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000060.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "6ef44bb77603d0fd690a88dcc95db5485c9b06dc2a56c1437bf60426f089ec28"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000061.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "912fda21b62695fb61cfaa52fae3c1631d0d7009fa46d37290377efb0d7488e2"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000062.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "8cfb41338f674f2295bafc5777d40ac857f503f9985b4d3710481ce0601ff770"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000063.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b053a230a5feaa0524c558ae7a062d866a19acc948045f590eb0c0d49ece0cac"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000064.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3f34835dd0dd1d21616ef70f0cc82da569e8844a99552eebe5cafd236b8f62a0"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000065.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "66195ebb6f148328dbe3ab454a3de0c97e561ffeab89f51ea378addcf658074f"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000066.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "d9985cdd73e777959276b8835f594efd37c40ab525762a220e5251b632eaba02"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000067.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "23aefcf84f5869f158ee10878161771f34e3e291f838589325e72023bbcc3d67"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000068.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "cf150fb45fd653140fba831efd5db37fe9e7bfe4faf4fb0f35d8a335aede77fe"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000069.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "ed8d9f5277691d0f43e15825429511bc794b47e261c9aa71f58d9c3def027b6d"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000070.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "75e373ba5f2881656fd753f4a53903dcda68c6fa44a7d788d013b1e30a1f4b5c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000071.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "47db08126167f57d525948439fed99ab23e23085a443df1a78cd07c60c7ea1e3"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000072.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "f81615ae4f4ea49e1d51f22c6b1b21574b3da7aea72168c4e0a0d76725103c20"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000073.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "89f688f3e1d66ee1ec7178fea42c641ae9faad95a652c14358e6f6cc54c65b9d"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000074.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3d4f94263c4d34712e97339062edd95718e17864b299184cb3604780f3deb127"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000075.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e952e6638dccf3610b642eb49a51c8566067088adc9f70a77156263a1314f577"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000076.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "ff66b2d9e8a60c75059b23b90a07deadcca05f0c19ec13c918bba95d1e6728fc"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000077.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "c6f73a5439c6960ebc34bce542e6e675a0ff571decd8a61e9ad3558adad2fbe9"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000078.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "0b710b119c0446863aec32d9ef88e7246ddae09509dc7845c9fc3f634e323b39"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000079.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "36d5fba87d09481b5f82a2a850ccb33e8e99678e781b7dcfd0dd39b719d38044"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000080.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "02901a945e8a5df85467cc1b3c29300bfd56d5c9ac39fb5362cc55b331126950"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000081.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "97116c74f26753d52a76637f683f842c1e3f71a8bc2c4a413d8a1fb1dcd05132"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000082.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "07e1eb036ad6fc8556ef80c5b1132ad94fd8509abce334e032db3bcd1ff4a6a0"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000083.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "9693f8fb695e58a74ea21660f5374989e44ba834a9add8c01c352706dfc9e487"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000084.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3e7c73820ddd898e68e4f7ed5cdc0e6567e4b5478e20716ab877e97f2cc66d79"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000085.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "9652c40b0b86fa9008ef615b8e3e8a7d6704ed530957bd830550b7e815bd4625"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000086.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "df4dd3258a17d93b7b50017af6ea68dbf9502a39386c751c1f5466c51794d22e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000087.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b92eece7afd7a75ce3c0693a1e5d5889e87572a67b4f1d2773fc787776f51633"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000088.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e938083a1d3591dfc6e5380b61739e403e47b85b2a3189431781fb5f75f79a9f"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000089.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a2f0bdec1ef7fc2907c22855bbf065bd53fe126290cc51c36aefb9124aa19f49"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000090.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "bdc0d2231edcabef5801cf9fec008db7bafb3d7f0b45a519ca7484012821cf13"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000091.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "50ec578747a773c4f97cd27891201cbc33bc5c787d93291fbf0b3213292b193c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000092.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "259315de3837e7c5b2b65c826b7f5778b73a8d595d73258f996e1d47981c4a2f"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000093.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "f8483376cec05975a91fe20e7196d53dadad63f56f4ee8e89cafc84214a820c1"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000094.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "ece3bf3ff46d15f0044005cb1535391c41d80ff96dac4f7176244176daf2198f"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000095.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "81d40642bb2fbf7e54ad3cfd959c21c4e824772717152015e9e8560b314fcd6b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000096.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "004e214d35b41cc0a5d29bf5b9f3ad128f8ef3b3c80232623f44802c6d70ae8e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000097.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "1d9366489d411560596e5fd9c7d7e64605cbe5a8e5bd8f0039aa2f044c0f87bc"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000098.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "806de1274a8f3a18139dc5041299337639c13f179ae8d76e43a1b8e514957d63"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000099.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "f253bd8ae36cbaca71d57d21bdf5ff227a7a61328178f4ee5a6b3704d3b06d08"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000100.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "bd3e090be3d011e5201123bae950125919693fdae5793c45646a1150cc120237"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000101.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "06a15cd2400ebb39ce402f1a8f1e3a7974774a0d58fb857d90b66862c9c4bb64"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000102.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "5d341e97d5f70af99c5bcee3d26b30aba9d1754986155bd68daa4dc9864ed3f2"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000103.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7315c014561b4bacf14299041eec4ff09bc84ddfa0b717ba126da54c581e1696"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000104.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "0ddf30ceeb4b3d20e6f0224447967ba03e43bf26005a9b93435ed4c80ca5e8c5"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000105.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "eccd3468717f7bc2ddc60c32df7e1b3b157ae0ada0087a2b22eae9c7a59f358b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000106.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "209c8ea1af5daf11118fa7696994cf5bef0477fda34df4e2991a79eb1c7e51aa"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000107.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "4215aa3d60cc7cebeeba1a864cdb1b1e8348c8cbdd8e338fa89f1c5c1b097064"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000108.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "02cdcb3a833ed45e04ba09929c384af732027c9413f30dc4b66842115b4752e4"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000109.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "3f00935afd6d5faa1e347fb336ea3d290cbda125af627751cce4e2bdab2a1a79"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000110.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "83acca4b9994de378f2ce6ebd5435829c98e95716ce59c227dff7df8828cca7f"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000111.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "2126ba7172310db6aec9d3b383eccca71876c235cbafb7b8a05152069ec86dac"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000112.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "8659cdde4dde7ecc69c3fffcb24ac60105f1779c6f4ab4fd97014f4f5b8eed41"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000113.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "adc05a54be8a3f9eb4a38f7f34dbeb058eaf19cb0c01686c8efa80fa69f59933"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000114.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "dda4d934ebd3be0f51946c2b616da0ea07a46e03675d788c7d161f30045200bf"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000115.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a2d86c719ffe3f04ccc914e5851b82c14c10c401f91c7605987ddb174b658687"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000116.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "f6f3388c55aa9f5e8943be15c68896f11951865276f728d373451b562736469f"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000117.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "1be729b7f74350e049587d5d4942785f5e79dc6a3bbdf68f3e12811a75eb0248"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000118.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "d40c9dccf0bee4c0e6e7a2596051bef3e09ea6774573e100a8877cd6dc9e3881"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000119.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a00383540919f152a274a368db1ce75952d35cd8e431605ca4f4f5c1ca7a2468"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000120.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "d9919012f85ccb5d34346c9b424fb393dc1155a79f85808a273456d9ca93a7dc"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000121.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "d4fe91e1c6cbaa0069de89861679f698c8a9c6bfb7ed3f3ba9db15d4139c2ad9"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000122.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e05679dac9784cc387618e233b5d22268a2d935b26e1c7f0ddbf00b16e026cc8"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000123.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "52c34a2c07ec559eaff09fcab58393aead2f0994a815f42b5c5889f8e504ac05"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000124.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "4e419b83acbd676205bcbcdd5e6ce11b194343cf25fcc6ee8a6fd5923c6cdaaf"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000125.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a9374ae11ed32ad5487b4ca44e30dc13e8f5eabf039b45997abc977679859395"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000126.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "875fb98ecd220abab45506be27908e18eec5a9a0ac2707e86ea70febdb88583b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000127.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e276bb606857f48d715bcd1db1a089500f6a7a80ea848d7982997505d3ca8f5f"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000128.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "0607e5a37de754d899058d5a6b22c89ea76c4a223aeb5e9f5d1c84a66bee5d16"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000129.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "efaf34a6d03dac9a3dc4e050151fb17447a25c28e5977466a9577d142c0c397a"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000130.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "22312e72b7649736641b4bf2f2dd0d0df4a47d61dd70dbe4800e784a625e51cc"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000131.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "47a383733fcca1219612d4bd10bff9ed18632270faf6541974112521585d5f7e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000132.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "240d13e523c7059c6ece4665cdcce8a20d8f4050f271e56c415bff1f8c0cf74e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000133.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "16fccc2ed8f7155d09f73b24ab0f66f950a04f1ed56514d88c03e8e65fd941f5"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000134.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "40e6c223d2807a1d200849574018d3a242cfac03d7879f95bca382eba8465210"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000135.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "720b334978c358d819403e00edaac4c2661454979bb346ff3307d5e8018505aa"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000136.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e5904956de3223d34664018caef32448a75bf138efcd8ddfc0a6ba81fb201088"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000137.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "74f1faba0d84bacb8e3d281c2170d6ace20f154ff13d7eaf0bd5a00f4984c4bd"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000138.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "8f19186659dbb5deaf6de19843fe2227110142c3f972e16e04bd9d5b716a6476"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000139.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "697aad119ab958b01093c68071351b81f1f2d1744b43d605b6588be2a882f11d"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000140.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "db9762d8b0e63749f988e7793e32a4a0bdb931efad2f4d52b480e664859f7e0b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000141.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "2ea379e36262d6b92fb6f37851d28b81ec779679106d38b7281e787fb2d8ab49"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000142.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "02f581612c6c12334e7612e2d02e3f8cfde3dfb8545deb80a092e3f59f7ba81b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000143.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "42b6be0705260861e47aa11ec034354acbe2a823dd92c28ff2f95d1e3084b75c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000144.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b108477cf9458d7704af7ffa7b618c941e8d78b1ae3416e27b75d74fc4de6b87"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000145.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "8ea974143b661bc02f08f80ecce3921703c63167e5aa4298fdd42e560b6ef68e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000146.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "801520dd29d5a58a09ceba42245bc712bc545652b49360911554e78fc25df58b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000147.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "f33d9d8dccdd454f367cfc13fc6c0ce3a1dcbeab0c19a7f8fb385eb0156eac03"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000148.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "f30d9808cbf0a6106da2eefa80cf640f2c45df7f6c580fa0e81407689fbaf128"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000149.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "e713701e408b104985c6e9e2def42a4cf383f8d5c596b9403c51482d1df3541e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000150.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "9bffc2c1d517d9fa27546391f401e0c92d887871b913ac0fa0b0f70b0bbfd457"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000151.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7eba5d02751ef83703fb9680267689b4bb6dfd71ee5626543365d05fa3711524"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000152.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "5678d5d0227dac902b2f112e32ef2b9e27f43461516b0fa7eda9f4da1b036c7e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000153.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a0d9467cef8133b1b8075712372d3fe7284ade375380f509dab65c1fc199fada"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000154.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "d36e4397e24b9899026489b40667d3aede73eddccb84c5085babc35c2b8620f8"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000155.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "f814cfb2bb47913964083d2cbe5762d5a5a548f104db7ee00d5cea1e72344616"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000156.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "0447cf2061b988c264e790ac86ca0860709938ee2c7aea0803dbd05c59f1182d"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000157.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "cecfc0ad0c4f6b795cf8a260f3f3736e914d9444b8581f5b5026c2d51baa09f0"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000158.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "14e99c5d1b7d5fec3656b48812a50451808bc9e328ad32af30f424c0434cbc3d"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000159.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "d613475cd4c65485a4b4f6b3e88d9df4dd7c96d0f6bbe9edc0006114e87c1465"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000160.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "92afdfe1b3d491e085fa93b6795ea011b0ca5eaae99bab25a336ba7c1142f0d8"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000161.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "9cab059d7f4d3aee123b5ab2ea5bbe70c2e74ecd33b9748dd02d42c2e8c286c5"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000162.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "1941ae9c40d9767213fe52a02063e5c3d7d3dfe139e250bea756860a428b59cd"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000163.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b4aa2c49238d21212e716223037000d1516011d061c6990395dd462922101404"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000164.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "14b6c7da5d1b39ab2f2b146aa5153829dae27d36437c6a4aa702bdb8600a11a9"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000165.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "fc626af6ff825011e663d26e042eb6aad75d2af5527d642fc9af21ff9dba904e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000166.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "88fae0c968b84dbf54449308cc16cfa67f66287ba2bd63bc76220dd59659f028"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000167.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "a80dd006a8b3ee92bc0c6b9e888fc36b4090ce50cd245625a720e85117bab178"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000168.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "52f46b71774e1b7d681f70071b8a8abe823d756e29dcb15bc20b7ac3fcc5aa6b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000169.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "ddf11f6bef99510497524129324c68391b3f5eb2ddf704ddae39568615c09b5b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000170.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b58372625f79ae37aa93a1486e4abe091a6332a671435399dbf30034eb8f31b7"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000171.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b6d2a8ee09bb91d86e67dd7405729a479f42b7aeb885ba44f8899647ca22573d"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000172.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "f4cee5de4374f769c422269aa3e76d5ac052e720ab43664bcff2dcce0c767bbd"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000173.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "8ee142232095db2005917f2230703d30f7d1b8dd6dfaff3460a0e095ac8b5ebd"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000174.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "4ad2da030832f951886a1160af0de5bec85c04a9376ff46ef0898ef713f54e25"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000175.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "8f8227347ca6e8e5a1de699fe16edb21d02fef407125ccdb2028cb5e7cb3311c"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000176.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "7ddbaca00ae42888cdd4d309a5e059a7ae2d66f7e593b1e2cce976157fd4c51e"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000177.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "6c927b0546d161267d136b96d28b99eddf77a5aab050ed3945cd2f1f923769f5"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000178.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "b92e993909ec08d832dd486b65ba4e9a0a6c9701ef847fcb36c416ed5e771b1a"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000179.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "1ea545840ae76badd5d6e868f6767a1e6b5db524e507589741bfc76891075b69"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000180.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "d22c0f3136e6efcc144eeadff46e804ed674150c0d2609d5efbc68501adf83c8"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000181.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "0e6348174f679c8e7bb8d9b15c31b2c5929ed0cb212f4132cf51397940cf22d2"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000182.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "78292912f7d10ba76f598912a0eb48141e0d0d13b14b0f34bc667e86e54e812b"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000183.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "6a91294d456ba2a4e3a9a7ad30f2a9bdfa4a3274f03f9f2e40705512bd1c7898"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000184.npy",
+      "rows": 25000,
+      "bytes": 76800128,
+      "sha256": "2e97569240c39d1747eaef824dab267a85a23b092b03e1d07c3a55bf8b7695e3"
+    },
+    {
+      "path": "/encore/runs/eval_0916/encoder_full_run_1789486361/dbpedia/emb_000185.npy",
+      "rows": 10922,
+      "bytes": 33552512,
+      "sha256": "5cf57ecfd409d53eefd9df2f12295c66610f2ff012ed7fb18791f1081de962b3"
+    }
+  ],
+  "queries_sha256": "c8d257f51d96879e647ffbc8179e7b14c009c17419b0d497c074d07ed3936290",
+  "query_max_abs_difference_from_old": 2.2687017917633057e-06,
+  "precision_control": {
+    "mean_cosine_with_old": 1.0,
+    "min_cosine_with_old": 0.9999997615814209,
+    "max_fp16_rounding_error": 0.00012150406837463379,
+    "components_changed_by_fp16": 19197640,
+    "sample_docs": 25000
+  },
+  "finished": 1789520404.0704784,
+  "encoded_rows": 4635922,
+  "input_bytes_sha256": "329647fd653b70d92e571147d89ef38684b0be4fb6074abf4dcab51794ab96e8",
+  "gpu_peak_allocated_bytes": 1868510208,
+  "status": "PASS"
+}

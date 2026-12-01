@@ -1,0 +1,29 @@
+{
+  "documents": 2681468,
+  "queries": 400,
+  "dimension": 192,
+  "source": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_nq/sweep_prepared",
+  "transform": "PCA 768->192 fitted on the corpus and applied to documents and queries, as in Pacmann's own embedding pipeline; no quantization",
+  "variance_kept": 0.6606724568473141,
+  "doc_norm_mean": 0.7976621389389038,
+  "query_norm_mean": 0.828352153301239,
+  "files": {
+    "pacmann_documents.fvecs": {
+      "bytes": 2070093296,
+      "sha256": "493624b5b3c4133dc6dfeef1d20cd0e6fedfd8ee06e5b872e0e4b3cfa2791dad"
+    },
+    "pacmann_queries.fvecs": {
+      "bytes": 308800,
+      "sha256": "4bcd619f8ca7ee982230ea8db8ca22273be0734f66a14e92088059dde77bd475"
+    },
+    "pca_components.npy": {
+      "bytes": 589952,
+      "sha256": "a7425ee58ab9444ebd20f71ef42141c4e1712f0d0cebb739d9f03b0f6d215722"
+    },
+    "pca_mean.npy": {
+      "bytes": 3200,
+      "sha256": "5ccfb6edf9a213e8853692536424c7e4d496fbe0e3946fdc4fb45a2c4e90d9ba"
+    }
+  },
+  "elapsed_s": 22.48266291618347
+}

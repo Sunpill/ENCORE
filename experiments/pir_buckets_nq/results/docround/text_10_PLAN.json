@@ -1,0 +1,30 @@
+{
+  "stage": "text",
+  "batch": 10,
+  "buckets": 15,
+  "bucket": 11,
+  "records": 502243,
+  "bucket_sizes": [
+    501707,
+    501932,
+    500356,
+    502038,
+    501657,
+    501096,
+    500773,
+    500627,
+    501839,
+    500981,
+    501356,
+    502243,
+    501063,
+    501674,
+    501875
+  ],
+  "width": 2048,
+  "dim0": 32768,
+  "manifest_sha256": "de3ca71c9277201f6def87ba42ae40e75f7c12f6f7f1baa1f86af9203748d5ef",
+  "source_store_sha256": "062a44cb8beb58c566ea4b511d280bec187f68f1dc88652ee220252c2d49255e",
+  "directory_sha256": "66a8290677934815cfbb45c782b4acee263334b81afa410d460934a1f0efdb41",
+  "purpose": "K=10 final-document round charged to Tiptoe and Pacmann: NQ text store, ceil(1.5K) buckets, fullest bucket"
+}

@@ -1,0 +1,36 @@
+{
+ "name": "A2 primary: s=1 published centroids (pub_s1), s=2,3 regenerated PUBLISHED legacy FP16 input (leg_s2, leg_s3)",
+ "scope": "core",
+ "builds": {
+  "nq": {
+   "1": "pub_s1",
+   "2": "leg_s2",
+   "3": "leg_s3"
+  },
+  "hotpotqa": {
+   "1": "pub_s1",
+   "2": "leg_s2",
+   "3": "leg_s3"
+  },
+  "msmarco": {
+   "1": "pub_s1",
+   "2": "leg_s2",
+   "3": "leg_s3"
+  },
+  "fever": {
+   "1": "pub_s1",
+   "2": "leg_s2",
+   "3": "leg_s3"
+  },
+  "climate-fever": {
+   "1": "pub_s1",
+   "2": "leg_s2",
+   "3": "leg_s3"
+  },
+  "dbpedia": {
+   "1": "pub_s1",
+   "2": "leg_s2",
+   "3": "leg_s3"
+  }
+ }
+}

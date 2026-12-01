@@ -1,0 +1,164 @@
+{
+  "checks": [
+    {
+      "check": "colbertv2_cluster_regression",
+      "nbits": 2,
+      "recomputed": {
+        "buckets": 1083,
+        "bucket": 86,
+        "records": 695,
+        "dim0": 2048,
+        "directory_sha256": "3834f0c388f09245098b81337856a1932bb76849363a58b25b6832d4a5b16672"
+      },
+      "recorded": {
+        "buckets": 1083,
+        "bucket": 86,
+        "records": 695,
+        "dim0": 2048,
+        "directory_sha256": "3834f0c388f09245098b81337856a1932bb76849363a58b25b6832d4a5b16672"
+      },
+      "reproduced": true
+    },
+    {
+      "check": "colbertv2_text_regression",
+      "recomputed": {
+        "buckets": 15,
+        "bucket": 11,
+        "records": 502243,
+        "dim0": 32768,
+        "directory_sha256": "66a8290677934815cfbb45c782b4acee263334b81afa410d460934a1f0efdb41"
+      },
+      "recorded": {
+        "buckets": 15,
+        "bucket": 11,
+        "records": 502243,
+        "dim0": 32768,
+        "directory_sha256": "66a8290677934815cfbb45c782b4acee263334b81afa410d460934a1f0efdb41"
+      },
+      "reproduced": true
+    },
+    {
+      "check": "colbertv2_document_regression",
+      "R": 8192,
+      "nbits": 2,
+      "recomputed": {
+        "buckets": 12288,
+        "bucket": 8378,
+        "records": 746,
+        "dim0": 2048,
+        "directory_sha256": "acf1c45d2b9b74ac88cbe00fa63c349043f9af611e16b7ef9441f74ec49a1e1a"
+      },
+      "recorded": {
+        "buckets": 12288,
+        "bucket": 8378,
+        "records": 746,
+        "dim0": 2048
+      },
+      "reproduced": true
+    },
+    {
+      "check": "colbertv2_document_regression",
+      "R": 256,
+      "nbits": 2,
+      "recomputed": {
+        "buckets": 384,
+        "bucket": 382,
+        "records": 21277,
+        "dim0": 16384,
+        "directory_sha256": "736ede5bcd358090e25e154911450c6701452e0d247f39f00e1981467b003183"
+      },
+      "recorded": {
+        "buckets": 384,
+        "bucket": 382,
+        "records": 21277,
+        "dim0": 16384,
+        "directory_sha256": "736ede5bcd358090e25e154911450c6701452e0d247f39f00e1981467b003183"
+      },
+      "reproduced": true,
+      "directory_sha256_equal": true
+    },
+    {
+      "check": "lateon_document_identical_to_colbertv2",
+      "R": 8192,
+      "nbits": 2,
+      "lateon": {
+        "buckets": 12288,
+        "bucket": 8378,
+        "records": 746,
+        "dim0": 2048
+      },
+      "colbertv2": {
+        "buckets": 12288,
+        "bucket": 8378,
+        "records": 746,
+        "dim0": 2048
+      },
+      "identical": true,
+      "reason": "same corpus document count and same record width"
+    },
+    {
+      "check": "lateon_document_identical_to_colbertv2",
+      "R": 256,
+      "nbits": 2,
+      "lateon": {
+        "buckets": 384,
+        "bucket": 382,
+        "records": 21277,
+        "dim0": 16384
+      },
+      "colbertv2": {
+        "buckets": 384,
+        "bucket": 382,
+        "records": 21277,
+        "dim0": 16384
+      },
+      "identical": true,
+      "reason": "same corpus document count and same record width"
+    }
+  ],
+  "nbits": 2,
+  "pbc_rule": "buckets = ceil(1.5*batch)",
+  "dim0_rule": "parallel_pir.public_dim0 (imported)",
+  "query_maxlen": 32,
+  "topK": 10,
+  "public_page_shapes": [
+    {
+      "nprobe": 1,
+      "max_selected_unique_cells": 32,
+      "fixed_page_batch": 499,
+      "loose_max_pages_times_cells_bound": 1120
+    },
+    {
+      "nprobe": 2,
+      "max_selected_unique_cells": 64,
+      "fixed_page_batch": 800,
+      "loose_max_pages_times_cells_bound": 2240
+    },
+    {
+      "nprobe": 4,
+      "max_selected_unique_cells": 128,
+      "fixed_page_batch": 1312,
+      "loose_max_pages_times_cells_bound": 4480
+    },
+    {
+      "nprobe": 8,
+      "max_selected_unique_cells": 256,
+      "fixed_page_batch": 2224,
+      "loose_max_pages_times_cells_bound": 8960
+    }
+  ],
+  "page_geometry": {
+    "page_bytes": 65536,
+    "page_header_bytes": 8,
+    "page_capacity": 1638,
+    "page_count": 234734,
+    "cells": 131072,
+    "cell_capacity": 56675,
+    "max_pages_per_cell": 35,
+    "min_pages_per_cell": 0,
+    "nonempty_cells": 131059,
+    "token_count": 266464562,
+    "documents": 2681468,
+    "page_padding_bytes": 4723067072
+  }
+}

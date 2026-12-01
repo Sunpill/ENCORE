@@ -1,0 +1,34 @@
+{
+  "dataset": "nq",
+  "model": "sentence-transformers/msmarco-distilbert-base-tas-b",
+  "model_revision": "b12d9352e776979147078a8975a4885042984fd1",
+  "row_start": 0,
+  "row_end": 1340734,
+  "full_documents": 2681468,
+  "sampled": false,
+  "document_max_tokens": 512,
+  "document_word_prefix": 512,
+  "query_max_tokens": 512,
+  "normalize": false,
+  "dtype": "float32",
+  "autocast": false,
+  "scope": "Official Tiptoe encoder applied to shared BEIR document text and fixed 400 query cohort; new-corpus adaptation",
+  "elapsed_s": 2940.8030319213867,
+  "sources": {
+    "prepared.done.json": "d906b6d9751c99cc905eb5977fe884f4881499170737e54663df5e0302db8484",
+    "query_ids.json": "6337d6a2d23771afadc7a26d16eefc7405407dd2bbe61bb6e551197982321443",
+    "qrels.json": "d08672f8d1293bdbb9affb5c41455f3807fbeef3e4fc212457121821bba53933",
+    "query_texts.json": "9b1062ea4a4f7768f91008585cd02b36d351e811d283fdd40bd3bc34fdb56062"
+  },
+  "files": {
+    "documents.npy": {
+      "bytes": 4118734976,
+      "sha256": "72d38551063f492b381d1fbd09b13301f02030716917bab50f10733cc5000730"
+    },
+    "queries.npy": {
+      "bytes": 1228928,
+      "sha256": "300ca79e81b3b7c299d0d19c79d185f16ba40127ccb6ba765f6fa945b0ef88b2"
+    }
+  },
+  "script_sha256": "b3ccfd58c8eddfcb5b44649fc2f7fcb30b694f34becfe2522a51a073cad89722"
+}

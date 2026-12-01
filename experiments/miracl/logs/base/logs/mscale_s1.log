@@ -1,0 +1,9 @@
+{"t": 1793908184, "phase": "loaded", "N": 32893221, "relevant": 2296, "seed": 1}
+/encore/archive/miracl/src/mscale.py:110: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  near[lo:lo + 8192] = torch.topk(torch.from_numpy(np.asarray(x_sub[lo:lo + 8192])).cuda() @ cu.T, 64, dim=1).indices.cpu().numpy()
+{"t": 1793910117, "phase": "built", "N": 17683646, "L": 32768, "s": 1, "spill": 0.0727, "fallbacks": 4097, "encode_s": 224.4, "search_s": 226.8}
+{"t": 1793910550, "phase": "built", "N": 17683646, "L": 8192, "s": 1, "spill": 0.0599, "fallbacks": 324, "encode_s": 162.3, "search_s": 151.7}
+{"t": 1793910556, "phase": "size_done", "size": "n16", "s": 1, "N": 17683646}
+{"t": 1793914916, "phase": "built", "N": 32893221, "L": 60952, "s": 1, "spill": 0.0823, "fallbacks": 27306, "encode_s": 303.8, "search_s": 679.0}
+{"t": 1793917451, "phase": "built", "N": 32893221, "L": 15238, "s": 1, "spill": 0.0664, "fallbacks": 2992, "encode_s": 320.6, "search_s": 348.6}
+{"t": 1793917453, "phase": "size_done", "size": "n32", "s": 1, "N": 32893221}

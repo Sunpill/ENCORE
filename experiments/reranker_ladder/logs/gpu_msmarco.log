@@ -1,0 +1,7 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/44 [00:00<?, ?it/s]Loading weights: 100%|██████████| 44/44 [00:00<00:00, 8604.50it/s]
+{"dataset": "msmarco", "model": "17m", "gpu_s_per_query": 0.0107}
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]Loading weights: 100%|██████████| 134/134 [00:00<00:00, 10645.04it/s]
+{"dataset": "msmarco", "model": "150m", "gpu_s_per_query": 0.0618}
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 11126.17it/s]
+{"dataset": "msmarco", "model": "400m", "gpu_s_per_query": 0.1513}

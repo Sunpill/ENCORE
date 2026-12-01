@@ -1,0 +1,11 @@
+{
+ "name": "hotpotqa",
+ "beir_name": "hotpotqa",
+ "split": "test",
+ "n_docs": 5233329,
+ "n_queries": 7405,
+ "n_qrels": 14810,
+ "n_empty_docs": 0,
+ "corpus_sha256": "3e776d2343352f83341878202b8c49cc1ebe6e2ad4c2a77a21c116cafa229334",
+ "docs_ordered_bytes": 1778427724
+}

@@ -1,0 +1,8 @@
+NGT index file name:  /encore/runs/beir4_baselines_1103/hotpotqa/inputs_pac192/pacmann_documents_5233329_192_32.ngt
+NGT index created, time = 6m45.170466582s
+Hit rate for NGT: 0.809
+Number of threads: 16
+First pass done
+Min inbound: 1, Max inbound: 73
+Graph built, time =  10m15.256174339s
+Hit rate: 0.96 Average steps: 4.666666666666667

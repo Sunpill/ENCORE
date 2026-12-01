@@ -1,0 +1,18 @@
+[2026-10-29T07:54:46+09:00] start climate-fever pub_s1 s=1 p=64 gpu=GPU-c31444b5-df45-f5d6-341c-a3a2ba21c625
+{"phase": "cluster_major_scan", "done": 3584}
+{"phase": "cluster_major_scan", "done": 3840}
+{"phase": "complete", "NQ": 1535, "p": 64}
+[2026-10-29T07:55:06+09:00] encode SAQ2 seed 1
+[2026-10-29T07:55:56+09:00] chunked search
+{"done": true, "rows": 392960, "chunks": 4}
+{"queries": 1535, "saq_lists": 1535, "min_candidates": 32}
+[2026-10-29T07:56:11+09:00] score
+Loading weights:   0%|          | 0/44 [00:00<?, ?it/s]Loading weights: 100%|██████████| 44/44 [00:00<00:00, 11739.78it/s]
+/encore/runs/misc_0923/fullsplit/source/score_full.py:112: DeprecationWarning: The `max_length` property was renamed and is now deprecated. Please use `max_seq_length` instead.
+  assert ce.max_length == identity['max_length'] == PLAN_SCORER['max_length']
+{"phase": "complete", "cells": 4}
+[2026-10-29T07:56:35+09:00] done climate-fever pub_s1
+
+real	1m49.469s
+user	3m30.004s
+sys	0m29.067s

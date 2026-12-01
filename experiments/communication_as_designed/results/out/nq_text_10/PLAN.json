@@ -1,0 +1,69 @@
+{
+  "server_command": [
+    "taskset",
+    "-c",
+    "24-27",
+    "/encore/runs/followup_0917/client_cost_v2/compile_preflight_v1/inspire_actor",
+    "--socket",
+    "/encore/runs/comm_allcorpora_1103/out/nq_text_10/actor.sock",
+    "--record-count",
+    "502243",
+    "--record-bytes",
+    "2048",
+    "--dim0",
+    "32768",
+    "--warmup-trials",
+    "1",
+    "--out",
+    "/encore/runs/comm_allcorpora_1103/out/nq_text_10",
+    "--role",
+    "server",
+    "--record-file",
+    "/encore/runs/comm_allcorpora_1103/out/nq_text_10/records.bin",
+    "--query-count",
+    "3"
+  ],
+  "client_command": [
+    "taskset",
+    "-c",
+    "28-31",
+    "/encore/runs/followup_0917/client_cost_v2/compile_preflight_v1/inspire_actor",
+    "--socket",
+    "/encore/runs/comm_allcorpora_1103/out/nq_text_10/actor.sock",
+    "--record-count",
+    "502243",
+    "--record-bytes",
+    "2048",
+    "--dim0",
+    "32768",
+    "--warmup-trials",
+    "1",
+    "--out",
+    "/encore/runs/comm_allcorpora_1103/out/nq_text_10",
+    "--role",
+    "client",
+    "--target-records",
+    "0,251121,502242"
+  ],
+  "input_sha256": "cf98222351fd9801dbf31cc12d9365950fa1f0643ea4928e54ca9db4e8e43f6c",
+  "targets": [
+    0,
+    251121,
+    502242
+  ],
+  "server_threads": 4,
+  "client_threads": 4,
+  "server_cpus": [
+    24,
+    25,
+    26,
+    27
+  ],
+  "client_cpus": [
+    28,
+    29,
+    30,
+    31
+  ],
+  "source_scope": "Actual public-hash maximum occupancy bucket; padded store bytes."
+}

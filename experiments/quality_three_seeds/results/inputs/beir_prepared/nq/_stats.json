@@ -1,0 +1,11 @@
+{
+ "name": "nq",
+ "beir_name": "nq",
+ "split": "test",
+ "n_docs": 2681468,
+ "n_queries": 3452,
+ "n_qrels": 4201,
+ "n_empty_docs": 0,
+ "corpus_sha256": "f7e3588dd416772c9830baf67e827d49678f8d5a6ccf6e101b9ce990cc7b208c",
+ "docs_ordered_bytes": 1454385287
+}

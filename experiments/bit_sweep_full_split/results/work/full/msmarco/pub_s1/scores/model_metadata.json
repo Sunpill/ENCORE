@@ -1,0 +1,63 @@
+{
+  "model_identity": {
+    "model": "cross-encoder/ettin-reranker-17m-v1",
+    "revision": "9e4aa35321a6dd1a43ca313f500c4b4f7cfb5cc6",
+    "cached_revision": "9e4aa35321a6dd1a43ca313f500c4b4f7cfb5cc6",
+    "snapshot": "/encore/base/hf_cache/hub/models--cross-encoder--ettin-reranker-17m-v1/snapshots/9e4aa35321a6dd1a43ca313f500c4b4f7cfb5cc6",
+    "model_files_sha256": {
+      "1_Pooling/config.json": "343d502263e29ac81758d9d8f250e52d9420ecc3dfc771303e7d91f56bad5ef2",
+      "2_Dense/config.json": "acea183be3358e74570d01645bf1688fea67bd54cb3043b46c4a898950f43462",
+      "2_Dense/model.safetensors": "85e9596d9250a871deb159fb5db6979e910b4cf181d05c806733c49bc43d47c8",
+      "3_LayerNorm/config.json": "d0db57df3d6d4cce730fd010f7dadbd6b3ad36277c9e66cb2077ebcbe68f8b75",
+      "3_LayerNorm/model.safetensors": "de99fa351fb4badb74b56e85fa70b5bbd3fcf4d0e74de79eb749dba1e9e28b4a",
+      "4_Dense/config.json": "b6e9ce4b52d9801d2d2dcc9da7bbcfbb75aae11aefe616af75d1f58f8cc2482b",
+      "4_Dense/model.safetensors": "654827171b89c76d19d663162243f38d63d1ba812ac1ec9c1b36512f1a8e9ce8",
+      "README.md": "49ba569c156baeafdbe0ca6c902f0eee796bf8f597e607c4c16c1405f99d1a65",
+      "config.json": "f83c222e8684701525bfa5e0aaa2371724974dc7fb728174cca02e280feda1ad",
+      "config_sentence_transformers.json": "58704a86e4fe20f511de172ce623498c68991abfa7b330740d642d8e049affb7",
+      "model.safetensors": "f970cbb7ae7f14082852ca6fb91a3171b346bdd9c78e871e1e8a0fdbde98ceb3",
+      "modules.json": "d8394ab6c24cb0fb80229dafb886fac022ff489e757e3e6ed7d69603d5ae5942",
+      "sentence_bert_config.json": "3084164002c0bca01b0259c5327123803fce32e660a57feb93184ffead186fc8",
+      "tokenizer.json": "28c5e078e4c52aa37cf0e6de1a212878f3dbd58dd1c70466298efe0b6b86db35",
+      "tokenizer_config.json": "2b85302525d8c528a9e1fbaea2733472bd00d4755eae881441c8c52b90e2d600"
+    },
+    "dtype": "torch.float32",
+    "max_length": 7999,
+    "tokenizer_max_length": 7999,
+    "query_sha256": "42759bd8ee1960e4cac1bfc3f1121929cd8526aa40e908a3efb7a14ccfdf23e2",
+    "prefix_mode": "title+space+body UTF-8 prefix",
+    "special_tokens": "tokenizer native; model-native truncation after text prefix"
+  },
+  "source_model_metadata_sha256": "52e93368f7e65524c2aaeb739f3cc65902765e7981243b1b8ad83c5135715188",
+  "query_file_sha256": "33629cf358e10d1d3015ada2663e6db7bf754666440c2c038dc7f355f8d3f4f6",
+  "campaign_400_query_sha256": "42759bd8ee1960e4cac1bfc3f1121929cd8526aa40e908a3efb7a14ccfdf23e2",
+  "query_binding": "full split; the campaign 400-query hash is recorded, not asserted",
+  "shared_query_texts_identical": true,
+  "text_hashes_sha256": "c8382dce2cda3b0d7dc7eec2ee65e60075cd13d05796d11c9258b2ac5aaf8c00",
+  "candidates_sha256": "23448d1a46c5f4f06369191a3f596dc582e1598a46c22e19119a140c57ab2cf3",
+  "source_caches": [
+    {
+      "path": "/encore/runs/campaign_0915/quality/msmarco/ettin-reranker-17m-v1/scores.sqlite",
+      "sha256": "16bc73b8dae5f94c6519f9b9eee01639ea973a06205f0b5078f95dd10b00998d"
+    },
+    {
+      "path": "/encore/runs/quality_seeds_0930/results/cells/msmarco/scores.sqlite",
+      "sha256": "e6af05b223339022a2195187cd60695f514acb7919dc37438c9f0d90c571c4eb"
+    },
+    {
+      "path": "/encore/runs/misc_0923/fullsplit/msmarco/scores/scores.sqlite",
+      "sha256": "1c0fd63673c593b7af910bdc702ab44b9899bf3c0b52797bedb864c369a3acaf"
+    },
+    {
+      "path": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_msmarco/A1/scores.sqlite",
+      "sha256": "92f7519c5f4d44f5c864bbf95de2a7000e5ab98296bc6ec09eec7e7fd4a10030"
+    },
+    {
+      "path": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_msmarco/A2/scores.sqlite",
+      "sha256": "7815e47a84bc5ddc1b04893ffc774d3f9ac48e8a0846d322e86caa0c237394f2"
+    }
+  ],
+  "batch_size": 64,
+  "script_sha256": "4bb7a1bacc75a9aece226625de9c253636b9ced270331c0ad5749a415210daec",
+  "scope": "full evaluation split; R=32 only; 2 KiB UTF-8-safe text prefixes"
+}

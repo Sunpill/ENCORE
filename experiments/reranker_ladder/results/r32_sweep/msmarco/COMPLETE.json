@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "dataset": "msmarco",
+  "cells": 10,
+  "finished": 1790054672.3554957,
+  "results_sha256": "75fa49dcf1e22c31505fe341545f987a866e606a6734d71e2e5d22219c68604e",
+  "verified_sha256": "c462dc46db1b022bc94682f47b20d21cd55e7b738e4cdb8681bc5fcab122de95"
+}

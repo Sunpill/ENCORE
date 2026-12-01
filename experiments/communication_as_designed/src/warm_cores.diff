@@ -1,0 +1,16 @@
+131c131
+<     command = ['taskset', '-c', '24-27']+common+['--role', 'server', '--record-file', str(input_file), '--query-count', str(len(targets))]
+---
+>     command = ['taskset', '-c', os.environ.get('SERVER_CPUS', '24-27')]+common+['--role', 'server', '--record-file', str(input_file), '--query-count', str(len(targets))]
+133c133
+<     client_command = ['taskset', '-c', '28-31']+raw_client_command
+---
+>     client_command = ['taskset', '-c', os.environ.get('CLIENT_CPUS', '28-31')]+raw_client_command
+139c139
+<         server_cpus=list(range(24,28)), client_cpus=list(range(28,32)),
+---
+>         server_cpus=os.environ.get('SERVER_CPUS', '24-27'), client_cpus=os.environ.get('CLIENT_CPUS', '28-31'),
+147c147
+<                 deadline = time.monotonic()+1800
+---
+>                 deadline = time.monotonic()+int(os.environ.get("START_TIMEOUT_S", "1800"))

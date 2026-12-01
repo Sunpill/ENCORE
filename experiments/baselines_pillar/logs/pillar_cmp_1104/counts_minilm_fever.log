@@ -1,0 +1,3 @@
+{"dataset": "fever", "encoder": "minilm", "tag": "s1", "s": 375, "leaf_pairs": {"s1_B64_r128": 111672567, "s1_B16_r128": 157641543, "s1_B16_r8": 157641543}}
+{"dataset": "fever", "encoder": "minilm", "tag": "s2", "s": 746, "leaf_pairs": {"s2_B64_r128": 111765272, "s2_B16_r128": 157740131, "s2_B16_r8": 157740131}}
+{"dataset": "fever", "encoder": "minilm", "tag": "s3", "s": 1127, "leaf_pairs": {"s3_B64_r128": 111672738, "s3_B16_r128": 157651431, "s3_B16_r8": 157651431}}

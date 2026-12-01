@@ -1,0 +1,226 @@
+{
+ "summary": {
+  "saq1_est": {
+   "ndcg10": 0.16172928784702065,
+   "mrr10": 0.13543816137566136,
+   "hit10": 0.24749999999999997,
+   "crecall32": 0.3408333333333333,
+   "ann_top10_agreement": 0.50175
+  },
+  "saq1_ce": {
+   "ndcg10": 0.2161957861323466,
+   "mrr10": 0.1853042328042328,
+   "hit10": 0.3116666666666667,
+   "crecall32": 0.3408333333333333
+  },
+  "saq2_ce_recheck": {
+   "ndcg10": 0.22105781999993604,
+   "mrr10": 0.19059391534391534,
+   "hit10": 0.31583333333333335,
+   "crecall32": 0.3441666666666667
+  },
+  "saq2_recheck_minus_reported": {
+   "ndcg10": 0.0,
+   "mrr10": 0.0,
+   "hit10": 0.0,
+   "crecall32": 0.0
+  }
+ },
+ "per_seed": {
+  "s1_saq1_est": {
+   "ndcg10": 0.15701805163856256,
+   "mrr10": 0.1291845238095238,
+   "hit10": 0.2475,
+   "crecall32": 0.335,
+   "ann_top10_agreement": 0.50025
+  },
+  "s1_saq1_ce": {
+   "ndcg10": 0.21024527765983353,
+   "mrr10": 0.17958234126984124,
+   "hit10": 0.305,
+   "crecall32": 0.335
+  },
+  "s1_saq2_ce_recheck": {
+   "ndcg10": 0.21686834749825554,
+   "mrr10": 0.18688392857142858,
+   "hit10": 0.31,
+   "crecall32": 0.3425
+  },
+  "s2_saq1_est": {
+   "ndcg10": 0.168022985498893,
+   "mrr10": 0.1414732142857143,
+   "hit10": 0.255,
+   "crecall32": 0.355,
+   "ann_top10_agreement": 0.5067499999999999
+  },
+  "s2_saq1_ce": {
+   "ndcg10": 0.22931182846173803,
+   "mrr10": 0.19765575396825397,
+   "hit10": 0.3275,
+   "crecall32": 0.355
+  },
+  "s2_saq2_ce_recheck": {
+   "ndcg10": 0.22691171207660382,
+   "mrr10": 0.19535515873015874,
+   "hit10": 0.325,
+   "crecall32": 0.35
+  },
+  "s3_saq1_est": {
+   "ndcg10": 0.1601468264036064,
+   "mrr10": 0.13565674603174604,
+   "hit10": 0.24,
+   "crecall32": 0.3325,
+   "ann_top10_agreement": 0.49825
+  },
+  "s3_saq1_ce": {
+   "ndcg10": 0.20903025227546826,
+   "mrr10": 0.17867460317460318,
+   "hit10": 0.3025,
+   "crecall32": 0.3325
+  },
+  "s3_saq2_ce_recheck": {
+   "ndcg10": 0.21939340042494884,
+   "mrr10": 0.18954265873015871,
+   "hit10": 0.3125,
+   "crecall32": 0.34
+  }
+ },
+ "codec": {
+  "1": {
+   "official_saq_commit": "2163ebcedd0ad9c9f4de326e6ca7a860f9eafe52",
+   "implementation": "official_source_plus_onebit_code_transfer_fix",
+   "N": 6084491,
+   "D": 768,
+   "L": 4096,
+   "average_bits_requested": 1,
+   "native_record_bytes": 216,
+   "packed_record_bytes_with_ID": 132,
+   "document_ID_bytes": 4,
+   "packed_roundtrip_mismatches": 0,
+   "serialized_all_bytes_equal": true,
+   "reloaded_estimator_samples": 32,
+   "reloaded_estimator_max_error": 0,
+   "nonfinite_long_factor_fields": 0,
+   "pruning_used": false,
+   "plan": [
+    [
+     192,
+     4
+    ],
+    [
+     576,
+     0
+    ]
+   ],
+   "sections": [
+    {
+     "offset": 0,
+     "bytes": 16
+    },
+    {
+     "offset": 64,
+     "bytes": 24
+    },
+    {
+     "offset": 128,
+     "bytes": 72
+    },
+    {
+     "offset": 200,
+     "bytes": 16
+    }
+   ]
+  },
+  "2": {
+   "official_saq_commit": "2163ebcedd0ad9c9f4de326e6ca7a860f9eafe52",
+   "implementation": "official_source_plus_onebit_code_transfer_fix",
+   "N": 6084491,
+   "D": 768,
+   "L": 4096,
+   "average_bits_requested": 1,
+   "native_record_bytes": 216,
+   "packed_record_bytes_with_ID": 132,
+   "document_ID_bytes": 4,
+   "packed_roundtrip_mismatches": 0,
+   "serialized_all_bytes_equal": true,
+   "reloaded_estimator_samples": 32,
+   "reloaded_estimator_max_error": 0,
+   "nonfinite_long_factor_fields": 0,
+   "pruning_used": false,
+   "plan": [
+    [
+     192,
+     4
+    ],
+    [
+     576,
+     0
+    ]
+   ],
+   "sections": [
+    {
+     "offset": 0,
+     "bytes": 16
+    },
+    {
+     "offset": 64,
+     "bytes": 24
+    },
+    {
+     "offset": 128,
+     "bytes": 72
+    },
+    {
+     "offset": 200,
+     "bytes": 16
+    }
+   ]
+  },
+  "3": {
+   "official_saq_commit": "2163ebcedd0ad9c9f4de326e6ca7a860f9eafe52",
+   "implementation": "official_source_plus_onebit_code_transfer_fix",
+   "N": 6084491,
+   "D": 768,
+   "L": 4096,
+   "average_bits_requested": 1,
+   "native_record_bytes": 216,
+   "packed_record_bytes_with_ID": 132,
+   "document_ID_bytes": 4,
+   "packed_roundtrip_mismatches": 0,
+   "serialized_all_bytes_equal": true,
+   "reloaded_estimator_samples": 32,
+   "reloaded_estimator_max_error": 0,
+   "nonfinite_long_factor_fields": 0,
+   "pruning_used": false,
+   "plan": [
+    [
+     192,
+     4
+    ],
+    [
+     576,
+     0
+    ]
+   ],
+   "sections": [
+    {
+     "offset": 0,
+     "bytes": 16
+    },
+    {
+     "offset": 64,
+     "bytes": 24
+    },
+    {
+     "offset": 128,
+     "bytes": 72
+    },
+    {
+     "offset": 200,
+     "bytes": 16
+    }
+   ]
+  }
+ },
+ "finished": 1793683525.4764738
+}

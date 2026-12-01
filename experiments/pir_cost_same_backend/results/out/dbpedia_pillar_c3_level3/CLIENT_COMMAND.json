@@ -1,0 +1,19 @@
+[
+  "/encore/runs/followup_0917/client_cost_v2/compile_preflight_v1/inspire_actor",
+  "--socket",
+  "/tmp/bcpu_2428328_dbpedia_pillar_c3_level3.sock",
+  "--record-count",
+  "47675",
+  "--record-bytes",
+  "10",
+  "--dim0",
+  "2048",
+  "--warmup-trials",
+  "1",
+  "--out",
+  "/encore/runs/inspire_swap_1119/out/dbpedia_pillar_c3_level3",
+  "--role",
+  "client",
+  "--target-records",
+  "0,5297,10594,15891,21188,26486,31783,37080,42377,47674"
+]

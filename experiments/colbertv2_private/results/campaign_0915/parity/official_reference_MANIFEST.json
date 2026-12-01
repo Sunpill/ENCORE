@@ -1,0 +1,36 @@
+{
+  "repository": "https://github.com/stanford-futuredata/ColBERT",
+  "commit": "cc4f3dc91c0b45d2d08c251d9d95178285c65f1c",
+  "files": [
+    {
+      "path": "colbert/modeling/colbert.py",
+      "sha256": "29f54b1916a32b5682befc331f5391c5e757642cc7bc2a1842511b28bc7e378b",
+      "bytes": 7547,
+      "url": "https://raw.githubusercontent.com/stanford-futuredata/ColBERT/cc4f3dc91c0b45d2d08c251d9d95178285c65f1c/colbert/modeling/colbert.py"
+    },
+    {
+      "path": "colbert/modeling/tokenization/query_tokenization.py",
+      "sha256": "c765b93f0ad1386de0566edc0d349ec4cca0683f0f77a505b09c036fc025c285",
+      "bytes": 5057,
+      "url": "https://raw.githubusercontent.com/stanford-futuredata/ColBERT/cc4f3dc91c0b45d2d08c251d9d95178285c65f1c/colbert/modeling/tokenization/query_tokenization.py"
+    },
+    {
+      "path": "colbert/modeling/tokenization/doc_tokenization.py",
+      "sha256": "65df0d05ed77abe0667196d9aa4e1d4d13dbf865f23a87fa31ff367f3d6910be",
+      "bytes": 2441,
+      "url": "https://raw.githubusercontent.com/stanford-futuredata/ColBERT/cc4f3dc91c0b45d2d08c251d9d95178285c65f1c/colbert/modeling/tokenization/doc_tokenization.py"
+    },
+    {
+      "path": "colbert/modeling/tokenization/utils.py",
+      "sha256": "d2d48ce274335cc8f5fa95dcb3b117d9aa832d520a7d2ec2b3128866aba6d018",
+      "bytes": 2325,
+      "url": "https://raw.githubusercontent.com/stanford-futuredata/ColBERT/cc4f3dc91c0b45d2d08c251d9d95178285c65f1c/colbert/modeling/tokenization/utils.py"
+    },
+    {
+      "path": "colbert/indexing/codecs/residual.py",
+      "sha256": "64c1dce732fd8d5a9544bcf641cd350d8561d2329d0db461da09e35fc543d601",
+      "bytes": 10915,
+      "url": "https://raw.githubusercontent.com/stanford-futuredata/ColBERT/cc4f3dc91c0b45d2d08c251d9d95178285c65f1c/colbert/indexing/codecs/residual.py"
+    }
+  ]
+}

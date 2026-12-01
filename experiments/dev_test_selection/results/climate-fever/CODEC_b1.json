@@ -1,0 +1,14 @@
+{
+  ".parameters.bin": {
+    "sha256": "33340145cb3b0413105b2a137604e4591e2b285eb1e45281c80984b882b488dc",
+    "bytes": 887975
+  },
+  ".packed.bin": {
+    "sha256": "63c374891384f17f9c2b4efd26fd6f0293cac4f6d60cad96d793b9ec7d517328",
+    "bytes": 758323020
+  },
+  ".codec.json": {
+    "sha256": "0ec43daf959add855897cc0ef186488151c02e0535233c023978e648776ba749",
+    "bytes": 602
+  }
+}

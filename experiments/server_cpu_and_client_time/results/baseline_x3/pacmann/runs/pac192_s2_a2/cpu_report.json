@@ -1,0 +1,3285 @@
+{
+  "avg_online_wall_s_as_reported": 0.74802305574,
+  "cpu_clock": "CLOCK_PROCESS_CPUTIME_ID, ns, all threads of this process",
+  "cpu_prep_client_hint_s": 5.245957804,
+  "cpu_prep_pir_alloc_s": 0.000593911,
+  "cpu_prep_rawdb_build_s": 4.95059265,
+  "cpu_server_total_s": 233.326242075,
+  "cpu_whole_process_at_end_s": 374.109205847,
+  "dimension": 192,
+  "maintenance_events": [
+    {
+      "after_query": 39,
+      "cpu_server_s": 0,
+      "cpu_total_s": 5.701927176,
+      "wall_s": 5.302170937
+    },
+    {
+      "after_query": 79,
+      "cpu_server_s": 0,
+      "cpu_total_s": 5.333242159,
+      "wall_s": 5.324189935
+    },
+    {
+      "after_query": 119,
+      "cpu_server_s": 0,
+      "cpu_total_s": 5.775825457,
+      "wall_s": 5.766242951
+    },
+    {
+      "after_query": 159,
+      "cpu_server_s": 0,
+      "cpu_total_s": 5.760542193,
+      "wall_s": 5.347123239
+    },
+    {
+      "after_query": 199,
+      "cpu_server_s": 0,
+      "cpu_total_s": 4.864341479,
+      "wall_s": 4.855803059
+    },
+    {
+      "after_query": 239,
+      "cpu_server_s": 0,
+      "cpu_total_s": 5.090515236,
+      "wall_s": 5.0826755
+    },
+    {
+      "after_query": 279,
+      "cpu_server_s": 0,
+      "cpu_total_s": 5.651756539,
+      "wall_s": 5.642851887
+    },
+    {
+      "after_query": 319,
+      "cpu_server_s": 0,
+      "cpu_total_s": 5.702146227,
+      "wall_s": 5.277388066
+    },
+    {
+      "after_query": 359,
+      "cpu_server_s": 0,
+      "cpu_total_s": 5.416797148,
+      "wall_s": 5.40751808
+    },
+    {
+      "after_query": 399,
+      "cpu_server_s": 0,
+      "cpu_total_s": 4.914196467,
+      "wall_s": 4.906509563
+    }
+  ],
+  "parallel": 3,
+  "per_query": [
+    {
+      "cpu_client_s": 0.190969499,
+      "cpu_server_s": 0.585178778,
+      "cpu_total_s": 0.776148277,
+      "query_index": 0,
+      "server_pir_calls": 29961,
+      "wall_s": 0.774770156
+    },
+    {
+      "cpu_client_s": 0.17931232,
+      "cpu_server_s": 0.569386472,
+      "cpu_total_s": 0.748698792,
+      "query_index": 1,
+      "server_pir_calls": 29784,
+      "wall_s": 0.747379929
+    },
+    {
+      "cpu_client_s": 0.17916116,
+      "cpu_server_s": 0.569882637,
+      "cpu_total_s": 0.749043797,
+      "query_index": 2,
+      "server_pir_calls": 29778,
+      "wall_s": 0.747766515
+    },
+    {
+      "cpu_client_s": 0.179547221,
+      "cpu_server_s": 0.571967777,
+      "cpu_total_s": 0.751514998,
+      "query_index": 3,
+      "server_pir_calls": 29799,
+      "wall_s": 0.750349186
+    },
+    {
+      "cpu_client_s": 0.221996677,
+      "cpu_server_s": 0.625282064,
+      "cpu_total_s": 0.847278741,
+      "query_index": 4,
+      "server_pir_calls": 30481,
+      "wall_s": 0.845978083
+    },
+    {
+      "cpu_client_s": 0.170028311,
+      "cpu_server_s": 0.576815119,
+      "cpu_total_s": 0.74684343,
+      "query_index": 5,
+      "server_pir_calls": 30063,
+      "wall_s": 0.745554465
+    },
+    {
+      "cpu_client_s": 0.15626853,
+      "cpu_server_s": 0.613663166,
+      "cpu_total_s": 0.769931696,
+      "query_index": 6,
+      "server_pir_calls": 29695,
+      "wall_s": 0.768658697
+    },
+    {
+      "cpu_client_s": 0.162935833,
+      "cpu_server_s": 0.624141635,
+      "cpu_total_s": 0.787077468,
+      "query_index": 7,
+      "server_pir_calls": 29842,
+      "wall_s": 0.78578234
+    },
+    {
+      "cpu_client_s": 0.168264528,
+      "cpu_server_s": 0.603546427,
+      "cpu_total_s": 0.771810955,
+      "query_index": 8,
+      "server_pir_calls": 29997,
+      "wall_s": 0.770582904
+    },
+    {
+      "cpu_client_s": 0.17606723,
+      "cpu_server_s": 0.589655541,
+      "cpu_total_s": 0.765722771,
+      "query_index": 9,
+      "server_pir_calls": 30101,
+      "wall_s": 0.764632787
+    },
+    {
+      "cpu_client_s": 0.155907179,
+      "cpu_server_s": 0.612843692,
+      "cpu_total_s": 0.768750871,
+      "query_index": 10,
+      "server_pir_calls": 29681,
+      "wall_s": 0.767502107
+    },
+    {
+      "cpu_client_s": 0.164084372,
+      "cpu_server_s": 0.617508899,
+      "cpu_total_s": 0.781593271,
+      "query_index": 11,
+      "server_pir_calls": 29863,
+      "wall_s": 0.78035901
+    },
+    {
+      "cpu_client_s": 0.14815633,
+      "cpu_server_s": 0.562117634,
+      "cpu_total_s": 0.710273964,
+      "query_index": 12,
+      "server_pir_calls": 29594,
+      "wall_s": 0.70909405
+    },
+    {
+      "cpu_client_s": 0.173052785,
+      "cpu_server_s": 0.621335132,
+      "cpu_total_s": 0.794387917,
+      "query_index": 13,
+      "server_pir_calls": 30076,
+      "wall_s": 0.793069307
+    },
+    {
+      "cpu_client_s": 0.171937985,
+      "cpu_server_s": 0.62142715,
+      "cpu_total_s": 0.793365135,
+      "query_index": 14,
+      "server_pir_calls": 30044,
+      "wall_s": 0.791657978
+    },
+    {
+      "cpu_client_s": 0.163632124,
+      "cpu_server_s": 0.611089255,
+      "cpu_total_s": 0.774721379,
+      "query_index": 15,
+      "server_pir_calls": 29826,
+      "wall_s": 0.773503292
+    },
+    {
+      "cpu_client_s": 0.134818327,
+      "cpu_server_s": 0.558264583,
+      "cpu_total_s": 0.69308291,
+      "query_index": 16,
+      "server_pir_calls": 29315,
+      "wall_s": 0.691886407
+    },
+    {
+      "cpu_client_s": 0.187160309,
+      "cpu_server_s": 0.579337651,
+      "cpu_total_s": 0.76649796,
+      "query_index": 17,
+      "server_pir_calls": 30308,
+      "wall_s": 0.765238276
+    },
+    {
+      "cpu_client_s": 0.162823169,
+      "cpu_server_s": 0.566551911,
+      "cpu_total_s": 0.72937508,
+      "query_index": 18,
+      "server_pir_calls": 29815,
+      "wall_s": 0.728167911
+    },
+    {
+      "cpu_client_s": 0.169412966,
+      "cpu_server_s": 0.56999356,
+      "cpu_total_s": 0.739406526,
+      "query_index": 19,
+      "server_pir_calls": 29995,
+      "wall_s": 0.738183073
+    },
+    {
+      "cpu_client_s": 0.144554442,
+      "cpu_server_s": 0.559364809,
+      "cpu_total_s": 0.703919251,
+      "query_index": 20,
+      "server_pir_calls": 29520,
+      "wall_s": 0.702977543
+    },
+    {
+      "cpu_client_s": 0.155750168,
+      "cpu_server_s": 0.568438187,
+      "cpu_total_s": 0.724188355,
+      "query_index": 21,
+      "server_pir_calls": 29684,
+      "wall_s": 0.722854264
+    },
+    {
+      "cpu_client_s": 0.153458923,
+      "cpu_server_s": 0.564250961,
+      "cpu_total_s": 0.717709884,
+      "query_index": 22,
+      "server_pir_calls": 29686,
+      "wall_s": 0.716600175
+    },
+    {
+      "cpu_client_s": 0.144783055,
+      "cpu_server_s": 0.559401815,
+      "cpu_total_s": 0.70418487,
+      "query_index": 23,
+      "server_pir_calls": 29533,
+      "wall_s": 0.702912687
+    },
+    {
+      "cpu_client_s": 0.149365259,
+      "cpu_server_s": 0.560266882,
+      "cpu_total_s": 0.709632141,
+      "query_index": 24,
+      "server_pir_calls": 29617,
+      "wall_s": 0.708496195
+    },
+    {
+      "cpu_client_s": 0.15752715,
+      "cpu_server_s": 0.56660529,
+      "cpu_total_s": 0.72413244,
+      "query_index": 25,
+      "server_pir_calls": 29766,
+      "wall_s": 0.723018413
+    },
+    {
+      "cpu_client_s": 0.150118742,
+      "cpu_server_s": 0.560491938,
+      "cpu_total_s": 0.71061068,
+      "query_index": 26,
+      "server_pir_calls": 29620,
+      "wall_s": 0.709471927
+    },
+    {
+      "cpu_client_s": 0.168155966,
+      "cpu_server_s": 0.569263906,
+      "cpu_total_s": 0.737419872,
+      "query_index": 27,
+      "server_pir_calls": 29969,
+      "wall_s": 0.73618112
+    },
+    {
+      "cpu_client_s": 0.151323382,
+      "cpu_server_s": 0.563702611,
+      "cpu_total_s": 0.715025993,
+      "query_index": 28,
+      "server_pir_calls": 29644,
+      "wall_s": 0.713794685
+    },
+    {
+      "cpu_client_s": 0.147645765,
+      "cpu_server_s": 0.560219859,
+      "cpu_total_s": 0.707865624,
+      "query_index": 29,
+      "server_pir_calls": 29568,
+      "wall_s": 0.706686387
+    },
+    {
+      "cpu_client_s": 0.165757415,
+      "cpu_server_s": 0.569060469,
+      "cpu_total_s": 0.734817884,
+      "query_index": 30,
+      "server_pir_calls": 29954,
+      "wall_s": 0.733670254
+    },
+    {
+      "cpu_client_s": 0.175700343,
+      "cpu_server_s": 0.573638487,
+      "cpu_total_s": 0.74933883,
+      "query_index": 31,
+      "server_pir_calls": 30123,
+      "wall_s": 0.748262828
+    },
+    {
+      "cpu_client_s": 0.160683502,
+      "cpu_server_s": 0.565322548,
+      "cpu_total_s": 0.72600605,
+      "query_index": 32,
+      "server_pir_calls": 29817,
+      "wall_s": 0.724820283
+    },
+    {
+      "cpu_client_s": 0.155760101,
+      "cpu_server_s": 0.562089676,
+      "cpu_total_s": 0.717849777,
+      "query_index": 33,
+      "server_pir_calls": 29738,
+      "wall_s": 0.716707567
+    },
+    {
+      "cpu_client_s": 0.150933085,
+      "cpu_server_s": 0.563023129,
+      "cpu_total_s": 0.713956214,
+      "query_index": 34,
+      "server_pir_calls": 29611,
+      "wall_s": 0.712823182
+    },
+    {
+      "cpu_client_s": 0.160333245,
+      "cpu_server_s": 0.566598643,
+      "cpu_total_s": 0.726931888,
+      "query_index": 35,
+      "server_pir_calls": 29856,
+      "wall_s": 0.725781312
+    },
+    {
+      "cpu_client_s": 0.174784619,
+      "cpu_server_s": 0.570190861,
+      "cpu_total_s": 0.74497548,
+      "query_index": 36,
+      "server_pir_calls": 30106,
+      "wall_s": 0.743456937
+    },
+    {
+      "cpu_client_s": 0.176932825,
+      "cpu_server_s": 0.574408978,
+      "cpu_total_s": 0.751341803,
+      "query_index": 37,
+      "server_pir_calls": 29838,
+      "wall_s": 0.750232768
+    },
+    {
+      "cpu_client_s": 0.173180035,
+      "cpu_server_s": 0.570120183,
+      "cpu_total_s": 0.743300218,
+      "query_index": 38,
+      "server_pir_calls": 29657,
+      "wall_s": 0.741942562
+    },
+    {
+      "cpu_client_s": 0.191002762,
+      "cpu_server_s": 0.575439253,
+      "cpu_total_s": 0.766442015,
+      "query_index": 39,
+      "server_pir_calls": 29874,
+      "wall_s": 0.765170045
+    },
+    {
+      "cpu_client_s": 0.221382137,
+      "cpu_server_s": 0.598369749,
+      "cpu_total_s": 0.819751886,
+      "query_index": 40,
+      "server_pir_calls": 30328,
+      "wall_s": 0.818564833
+    },
+    {
+      "cpu_client_s": 0.18356797,
+      "cpu_server_s": 0.573690359,
+      "cpu_total_s": 0.757258329,
+      "query_index": 41,
+      "server_pir_calls": 29808,
+      "wall_s": 0.755815436
+    },
+    {
+      "cpu_client_s": 0.189863914,
+      "cpu_server_s": 0.571679665,
+      "cpu_total_s": 0.761543579,
+      "query_index": 42,
+      "server_pir_calls": 29869,
+      "wall_s": 0.760341651
+    },
+    {
+      "cpu_client_s": 0.177136287,
+      "cpu_server_s": 0.568569397,
+      "cpu_total_s": 0.745705684,
+      "query_index": 43,
+      "server_pir_calls": 29709,
+      "wall_s": 0.744524248
+    },
+    {
+      "cpu_client_s": 0.195991302,
+      "cpu_server_s": 0.584810519,
+      "cpu_total_s": 0.780801821,
+      "query_index": 44,
+      "server_pir_calls": 30039,
+      "wall_s": 0.779405575
+    },
+    {
+      "cpu_client_s": 0.210457077,
+      "cpu_server_s": 0.58085025,
+      "cpu_total_s": 0.791307327,
+      "query_index": 45,
+      "server_pir_calls": 30324,
+      "wall_s": 0.790053634
+    },
+    {
+      "cpu_client_s": 0.193751251,
+      "cpu_server_s": 0.579061438,
+      "cpu_total_s": 0.772812689,
+      "query_index": 46,
+      "server_pir_calls": 30031,
+      "wall_s": 0.771130832
+    },
+    {
+      "cpu_client_s": 0.1916587,
+      "cpu_server_s": 0.574378042,
+      "cpu_total_s": 0.766036742,
+      "query_index": 47,
+      "server_pir_calls": 29988,
+      "wall_s": 0.764710313
+    },
+    {
+      "cpu_client_s": 0.18146602,
+      "cpu_server_s": 0.573802957,
+      "cpu_total_s": 0.755268977,
+      "query_index": 48,
+      "server_pir_calls": 29783,
+      "wall_s": 0.753957325
+    },
+    {
+      "cpu_client_s": 0.199961353,
+      "cpu_server_s": 0.578006074,
+      "cpu_total_s": 0.777967427,
+      "query_index": 49,
+      "server_pir_calls": 30181,
+      "wall_s": 0.776686334
+    },
+    {
+      "cpu_client_s": 0.160559444,
+      "cpu_server_s": 0.567245409,
+      "cpu_total_s": 0.727804853,
+      "query_index": 50,
+      "server_pir_calls": 29506,
+      "wall_s": 0.726606168
+    },
+    {
+      "cpu_client_s": 0.163032715,
+      "cpu_server_s": 0.565251659,
+      "cpu_total_s": 0.728284374,
+      "query_index": 51,
+      "server_pir_calls": 29515,
+      "wall_s": 0.727161838
+    },
+    {
+      "cpu_client_s": 0.191303421,
+      "cpu_server_s": 0.574140431,
+      "cpu_total_s": 0.765443852,
+      "query_index": 52,
+      "server_pir_calls": 29974,
+      "wall_s": 0.76412429
+    },
+    {
+      "cpu_client_s": 0.186252839,
+      "cpu_server_s": 0.57319932,
+      "cpu_total_s": 0.759452159,
+      "query_index": 53,
+      "server_pir_calls": 29886,
+      "wall_s": 0.758266346
+    },
+    {
+      "cpu_client_s": 0.17499942,
+      "cpu_server_s": 0.569370601,
+      "cpu_total_s": 0.744370021,
+      "query_index": 54,
+      "server_pir_calls": 29718,
+      "wall_s": 0.74315005
+    },
+    {
+      "cpu_client_s": 0.184940461,
+      "cpu_server_s": 0.571151558,
+      "cpu_total_s": 0.756092019,
+      "query_index": 55,
+      "server_pir_calls": 29880,
+      "wall_s": 0.754833008
+    },
+    {
+      "cpu_client_s": 0.186624801,
+      "cpu_server_s": 0.573131285,
+      "cpu_total_s": 0.759756086,
+      "query_index": 56,
+      "server_pir_calls": 29928,
+      "wall_s": 0.758307848
+    },
+    {
+      "cpu_client_s": 0.185912564,
+      "cpu_server_s": 0.574527411,
+      "cpu_total_s": 0.760439975,
+      "query_index": 57,
+      "server_pir_calls": 29942,
+      "wall_s": 0.758711485
+    },
+    {
+      "cpu_client_s": 0.198135177,
+      "cpu_server_s": 0.582695217,
+      "cpu_total_s": 0.780830394,
+      "query_index": 58,
+      "server_pir_calls": 30056,
+      "wall_s": 0.779640453
+    },
+    {
+      "cpu_client_s": 0.173584222,
+      "cpu_server_s": 0.568174186,
+      "cpu_total_s": 0.741758408,
+      "query_index": 59,
+      "server_pir_calls": 29699,
+      "wall_s": 0.740534813
+    },
+    {
+      "cpu_client_s": 0.165876511,
+      "cpu_server_s": 0.565153162,
+      "cpu_total_s": 0.731029673,
+      "query_index": 60,
+      "server_pir_calls": 29539,
+      "wall_s": 0.729848489
+    },
+    {
+      "cpu_client_s": 0.177649425,
+      "cpu_server_s": 0.569816471,
+      "cpu_total_s": 0.747465896,
+      "query_index": 61,
+      "server_pir_calls": 29792,
+      "wall_s": 0.746239833
+    },
+    {
+      "cpu_client_s": 0.187712322,
+      "cpu_server_s": 0.574766022,
+      "cpu_total_s": 0.762478344,
+      "query_index": 62,
+      "server_pir_calls": 29927,
+      "wall_s": 0.761292033
+    },
+    {
+      "cpu_client_s": 0.173127083,
+      "cpu_server_s": 0.567133958,
+      "cpu_total_s": 0.740261041,
+      "query_index": 63,
+      "server_pir_calls": 29685,
+      "wall_s": 0.739107707
+    },
+    {
+      "cpu_client_s": 0.209494565,
+      "cpu_server_s": 0.579541005,
+      "cpu_total_s": 0.78903557,
+      "query_index": 64,
+      "server_pir_calls": 30236,
+      "wall_s": 0.787725441
+    },
+    {
+      "cpu_client_s": 0.200211043,
+      "cpu_server_s": 0.578515444,
+      "cpu_total_s": 0.778726487,
+      "query_index": 65,
+      "server_pir_calls": 30131,
+      "wall_s": 0.777516619
+    },
+    {
+      "cpu_client_s": 0.174983833,
+      "cpu_server_s": 0.567979808,
+      "cpu_total_s": 0.742963641,
+      "query_index": 66,
+      "server_pir_calls": 29694,
+      "wall_s": 0.741769631
+    },
+    {
+      "cpu_client_s": 0.173908377,
+      "cpu_server_s": 0.609377826,
+      "cpu_total_s": 0.783286203,
+      "query_index": 67,
+      "server_pir_calls": 29679,
+      "wall_s": 0.782168016
+    },
+    {
+      "cpu_client_s": 0.181403344,
+      "cpu_server_s": 0.5752996,
+      "cpu_total_s": 0.756702944,
+      "query_index": 68,
+      "server_pir_calls": 29806,
+      "wall_s": 0.754936606
+    },
+    {
+      "cpu_client_s": 0.163712094,
+      "cpu_server_s": 0.623155662,
+      "cpu_total_s": 0.786867756,
+      "query_index": 69,
+      "server_pir_calls": 29531,
+      "wall_s": 0.785682774
+    },
+    {
+      "cpu_client_s": 0.183019639,
+      "cpu_server_s": 0.572503591,
+      "cpu_total_s": 0.75552323,
+      "query_index": 70,
+      "server_pir_calls": 29848,
+      "wall_s": 0.753914416
+    },
+    {
+      "cpu_client_s": 0.174595515,
+      "cpu_server_s": 0.621331672,
+      "cpu_total_s": 0.795927187,
+      "query_index": 71,
+      "server_pir_calls": 29606,
+      "wall_s": 0.794537526
+    },
+    {
+      "cpu_client_s": 0.31714328,
+      "cpu_server_s": 0.935666799,
+      "cpu_total_s": 1.252810079,
+      "query_index": 72,
+      "server_pir_calls": 30083,
+      "wall_s": 0.785599017
+    },
+    {
+      "cpu_client_s": 0.171585494,
+      "cpu_server_s": 0.568049861,
+      "cpu_total_s": 0.739635355,
+      "query_index": 73,
+      "server_pir_calls": 29714,
+      "wall_s": 0.738271985
+    },
+    {
+      "cpu_client_s": 0.184135843,
+      "cpu_server_s": 0.6238186,
+      "cpu_total_s": 0.807954443,
+      "query_index": 74,
+      "server_pir_calls": 29879,
+      "wall_s": 0.806553485
+    },
+    {
+      "cpu_client_s": 0.212182378,
+      "cpu_server_s": 0.583165828,
+      "cpu_total_s": 0.795348206,
+      "query_index": 75,
+      "server_pir_calls": 30325,
+      "wall_s": 0.793953565
+    },
+    {
+      "cpu_client_s": 0.209666167,
+      "cpu_server_s": 0.634412603,
+      "cpu_total_s": 0.84407877,
+      "query_index": 76,
+      "server_pir_calls": 30275,
+      "wall_s": 0.842664008
+    },
+    {
+      "cpu_client_s": 0.175035411,
+      "cpu_server_s": 0.616877873,
+      "cpu_total_s": 0.791913284,
+      "query_index": 77,
+      "server_pir_calls": 29883,
+      "wall_s": 0.790645304
+    },
+    {
+      "cpu_client_s": 0.152672963,
+      "cpu_server_s": 0.569200658,
+      "cpu_total_s": 0.721873621,
+      "query_index": 78,
+      "server_pir_calls": 29674,
+      "wall_s": 0.720566982
+    },
+    {
+      "cpu_client_s": 0.151104043,
+      "cpu_server_s": 0.613856292,
+      "cpu_total_s": 0.764960335,
+      "query_index": 79,
+      "server_pir_calls": 29637,
+      "wall_s": 0.763807797
+    },
+    {
+      "cpu_client_s": 0.191695185,
+      "cpu_server_s": 0.604799568,
+      "cpu_total_s": 0.796494753,
+      "query_index": 80,
+      "server_pir_calls": 30387,
+      "wall_s": 0.795183565
+    },
+    {
+      "cpu_client_s": 0.167098131,
+      "cpu_server_s": 0.581045846,
+      "cpu_total_s": 0.748143977,
+      "query_index": 81,
+      "server_pir_calls": 29806,
+      "wall_s": 0.7468701
+    },
+    {
+      "cpu_client_s": 0.15876874,
+      "cpu_server_s": 0.580126201,
+      "cpu_total_s": 0.738894941,
+      "query_index": 82,
+      "server_pir_calls": 29741,
+      "wall_s": 0.737729025
+    },
+    {
+      "cpu_client_s": 0.148263759,
+      "cpu_server_s": 0.577123318,
+      "cpu_total_s": 0.725387077,
+      "query_index": 83,
+      "server_pir_calls": 29505,
+      "wall_s": 0.72410582
+    },
+    {
+      "cpu_client_s": 0.163771881,
+      "cpu_server_s": 0.579367777,
+      "cpu_total_s": 0.743139658,
+      "query_index": 84,
+      "server_pir_calls": 29760,
+      "wall_s": 0.741939232
+    },
+    {
+      "cpu_client_s": 0.157277187,
+      "cpu_server_s": 0.577844773,
+      "cpu_total_s": 0.73512196,
+      "query_index": 85,
+      "server_pir_calls": 29629,
+      "wall_s": 0.733569859
+    },
+    {
+      "cpu_client_s": 0.183341157,
+      "cpu_server_s": 0.589796287,
+      "cpu_total_s": 0.773137444,
+      "query_index": 86,
+      "server_pir_calls": 30137,
+      "wall_s": 0.771909541
+    },
+    {
+      "cpu_client_s": 0.161530398,
+      "cpu_server_s": 0.57896365,
+      "cpu_total_s": 0.740494048,
+      "query_index": 87,
+      "server_pir_calls": 29672,
+      "wall_s": 0.739115654
+    },
+    {
+      "cpu_client_s": 0.161439566,
+      "cpu_server_s": 0.582025567,
+      "cpu_total_s": 0.743465133,
+      "query_index": 88,
+      "server_pir_calls": 29737,
+      "wall_s": 0.742313078
+    },
+    {
+      "cpu_client_s": 0.179956875,
+      "cpu_server_s": 0.588498658,
+      "cpu_total_s": 0.768455533,
+      "query_index": 89,
+      "server_pir_calls": 30199,
+      "wall_s": 0.767099619
+    },
+    {
+      "cpu_client_s": 0.13530641,
+      "cpu_server_s": 0.572148276,
+      "cpu_total_s": 0.707454686,
+      "query_index": 90,
+      "server_pir_calls": 29290,
+      "wall_s": 0.706332857
+    },
+    {
+      "cpu_client_s": 0.169002434,
+      "cpu_server_s": 0.583397444,
+      "cpu_total_s": 0.752399878,
+      "query_index": 91,
+      "server_pir_calls": 29945,
+      "wall_s": 0.750790449
+    },
+    {
+      "cpu_client_s": 0.150093823,
+      "cpu_server_s": 0.575472594,
+      "cpu_total_s": 0.725566417,
+      "query_index": 92,
+      "server_pir_calls": 29551,
+      "wall_s": 0.723827205
+    },
+    {
+      "cpu_client_s": 0.16790048,
+      "cpu_server_s": 0.584986056,
+      "cpu_total_s": 0.752886536,
+      "query_index": 93,
+      "server_pir_calls": 29942,
+      "wall_s": 0.751706303
+    },
+    {
+      "cpu_client_s": 0.173109801,
+      "cpu_server_s": 0.584782894,
+      "cpu_total_s": 0.757892695,
+      "query_index": 94,
+      "server_pir_calls": 30049,
+      "wall_s": 0.756536213
+    },
+    {
+      "cpu_client_s": 0.155388165,
+      "cpu_server_s": 0.578779028,
+      "cpu_total_s": 0.734167193,
+      "query_index": 95,
+      "server_pir_calls": 29650,
+      "wall_s": 0.733002606
+    },
+    {
+      "cpu_client_s": 0.151601076,
+      "cpu_server_s": 0.576063084,
+      "cpu_total_s": 0.72766416,
+      "query_index": 96,
+      "server_pir_calls": 29624,
+      "wall_s": 0.726588117
+    },
+    {
+      "cpu_client_s": 0.161790082,
+      "cpu_server_s": 0.583344008,
+      "cpu_total_s": 0.74513409,
+      "query_index": 97,
+      "server_pir_calls": 29864,
+      "wall_s": 0.743939744
+    },
+    {
+      "cpu_client_s": 0.281532618,
+      "cpu_server_s": 0.847979832,
+      "cpu_total_s": 1.12951245,
+      "query_index": 98,
+      "server_pir_calls": 30302,
+      "wall_s": 0.795433083
+    },
+    {
+      "cpu_client_s": 0.175554001,
+      "cpu_server_s": 0.597710709,
+      "cpu_total_s": 0.77326471,
+      "query_index": 99,
+      "server_pir_calls": 29556,
+      "wall_s": 0.715285752
+    },
+    {
+      "cpu_client_s": 0.160358696,
+      "cpu_server_s": 0.564190329,
+      "cpu_total_s": 0.724549025,
+      "query_index": 100,
+      "server_pir_calls": 29755,
+      "wall_s": 0.723318189
+    },
+    {
+      "cpu_client_s": 0.180407026,
+      "cpu_server_s": 0.574351381,
+      "cpu_total_s": 0.754758407,
+      "query_index": 101,
+      "server_pir_calls": 30157,
+      "wall_s": 0.753444561
+    },
+    {
+      "cpu_client_s": 0.154970599,
+      "cpu_server_s": 0.562158313,
+      "cpu_total_s": 0.717128912,
+      "query_index": 102,
+      "server_pir_calls": 29660,
+      "wall_s": 0.715920395
+    },
+    {
+      "cpu_client_s": 0.158517873,
+      "cpu_server_s": 0.564988071,
+      "cpu_total_s": 0.723505944,
+      "query_index": 103,
+      "server_pir_calls": 29707,
+      "wall_s": 0.722315539
+    },
+    {
+      "cpu_client_s": 0.170777435,
+      "cpu_server_s": 0.569626535,
+      "cpu_total_s": 0.74040397,
+      "query_index": 104,
+      "server_pir_calls": 29994,
+      "wall_s": 0.739257328
+    },
+    {
+      "cpu_client_s": 0.172824852,
+      "cpu_server_s": 0.568161969,
+      "cpu_total_s": 0.740986821,
+      "query_index": 105,
+      "server_pir_calls": 29719,
+      "wall_s": 0.739661046
+    },
+    {
+      "cpu_client_s": 0.186746204,
+      "cpu_server_s": 0.573740344,
+      "cpu_total_s": 0.760486548,
+      "query_index": 106,
+      "server_pir_calls": 29917,
+      "wall_s": 0.759277052
+    },
+    {
+      "cpu_client_s": 0.1649307,
+      "cpu_server_s": 0.564662166,
+      "cpu_total_s": 0.729592866,
+      "query_index": 107,
+      "server_pir_calls": 29558,
+      "wall_s": 0.728417278
+    },
+    {
+      "cpu_client_s": 0.198627661,
+      "cpu_server_s": 0.574495226,
+      "cpu_total_s": 0.773122887,
+      "query_index": 108,
+      "server_pir_calls": 30089,
+      "wall_s": 0.77197103
+    },
+    {
+      "cpu_client_s": 0.183680324,
+      "cpu_server_s": 0.571226903,
+      "cpu_total_s": 0.754907227,
+      "query_index": 109,
+      "server_pir_calls": 29860,
+      "wall_s": 0.753712826
+    },
+    {
+      "cpu_client_s": 0.189221783,
+      "cpu_server_s": 0.579877664,
+      "cpu_total_s": 0.769099447,
+      "query_index": 110,
+      "server_pir_calls": 29915,
+      "wall_s": 0.76789331
+    },
+    {
+      "cpu_client_s": 0.193009589,
+      "cpu_server_s": 0.573969258,
+      "cpu_total_s": 0.766978847,
+      "query_index": 111,
+      "server_pir_calls": 30021,
+      "wall_s": 0.76576788
+    },
+    {
+      "cpu_client_s": 0.15864802,
+      "cpu_server_s": 0.564490265,
+      "cpu_total_s": 0.723138285,
+      "query_index": 112,
+      "server_pir_calls": 29459,
+      "wall_s": 0.721577961
+    },
+    {
+      "cpu_client_s": 0.171192067,
+      "cpu_server_s": 0.565798294,
+      "cpu_total_s": 0.736990361,
+      "query_index": 113,
+      "server_pir_calls": 29644,
+      "wall_s": 0.73584661
+    },
+    {
+      "cpu_client_s": 0.185647153,
+      "cpu_server_s": 0.571266757,
+      "cpu_total_s": 0.75691391,
+      "query_index": 114,
+      "server_pir_calls": 29843,
+      "wall_s": 0.755641343
+    },
+    {
+      "cpu_client_s": 0.194082215,
+      "cpu_server_s": 0.573115656,
+      "cpu_total_s": 0.767197871,
+      "query_index": 115,
+      "server_pir_calls": 29942,
+      "wall_s": 0.766340542
+    },
+    {
+      "cpu_client_s": 0.171853401,
+      "cpu_server_s": 0.564938477,
+      "cpu_total_s": 0.736791878,
+      "query_index": 116,
+      "server_pir_calls": 29587,
+      "wall_s": 0.735559033
+    },
+    {
+      "cpu_client_s": 0.173077089,
+      "cpu_server_s": 0.565866167,
+      "cpu_total_s": 0.738943256,
+      "query_index": 117,
+      "server_pir_calls": 29595,
+      "wall_s": 0.737755917
+    },
+    {
+      "cpu_client_s": 0.171146462,
+      "cpu_server_s": 0.566426151,
+      "cpu_total_s": 0.737572613,
+      "query_index": 118,
+      "server_pir_calls": 29592,
+      "wall_s": 0.736508029
+    },
+    {
+      "cpu_client_s": 0.185589504,
+      "cpu_server_s": 0.572350122,
+      "cpu_total_s": 0.757939626,
+      "query_index": 119,
+      "server_pir_calls": 29867,
+      "wall_s": 0.756281242
+    },
+    {
+      "cpu_client_s": 0.171860532,
+      "cpu_server_s": 0.593238209,
+      "cpu_total_s": 0.765098741,
+      "query_index": 120,
+      "server_pir_calls": 29656,
+      "wall_s": 0.763887845
+    },
+    {
+      "cpu_client_s": 0.17610476,
+      "cpu_server_s": 0.58430836,
+      "cpu_total_s": 0.76041312,
+      "query_index": 121,
+      "server_pir_calls": 29742,
+      "wall_s": 0.759322178
+    },
+    {
+      "cpu_client_s": 0.17273513,
+      "cpu_server_s": 0.58298666,
+      "cpu_total_s": 0.75572179,
+      "query_index": 122,
+      "server_pir_calls": 29697,
+      "wall_s": 0.754464081
+    },
+    {
+      "cpu_client_s": 0.185385158,
+      "cpu_server_s": 0.586708251,
+      "cpu_total_s": 0.772093409,
+      "query_index": 123,
+      "server_pir_calls": 29870,
+      "wall_s": 0.77099238
+    },
+    {
+      "cpu_client_s": 0.189891368,
+      "cpu_server_s": 0.587504936,
+      "cpu_total_s": 0.777396304,
+      "query_index": 124,
+      "server_pir_calls": 29921,
+      "wall_s": 0.776145674
+    },
+    {
+      "cpu_client_s": 0.17903838,
+      "cpu_server_s": 0.589882726,
+      "cpu_total_s": 0.768921106,
+      "query_index": 125,
+      "server_pir_calls": 29556,
+      "wall_s": 0.747411765
+    },
+    {
+      "cpu_client_s": 0.308656325,
+      "cpu_server_s": 0.837717524,
+      "cpu_total_s": 1.146373849,
+      "query_index": 126,
+      "server_pir_calls": 30338,
+      "wall_s": 0.774704601
+    },
+    {
+      "cpu_client_s": 0.158141644,
+      "cpu_server_s": 0.565766647,
+      "cpu_total_s": 0.723908291,
+      "query_index": 127,
+      "server_pir_calls": 29751,
+      "wall_s": 0.722621953
+    },
+    {
+      "cpu_client_s": 0.164740396,
+      "cpu_server_s": 0.567221967,
+      "cpu_total_s": 0.731962363,
+      "query_index": 128,
+      "server_pir_calls": 29894,
+      "wall_s": 0.730673348
+    },
+    {
+      "cpu_client_s": 0.152314211,
+      "cpu_server_s": 0.565047745,
+      "cpu_total_s": 0.717361956,
+      "query_index": 129,
+      "server_pir_calls": 29697,
+      "wall_s": 0.716077721
+    },
+    {
+      "cpu_client_s": 0.167857248,
+      "cpu_server_s": 0.569808687,
+      "cpu_total_s": 0.737665935,
+      "query_index": 130,
+      "server_pir_calls": 29949,
+      "wall_s": 0.736473442
+    },
+    {
+      "cpu_client_s": 0.154202882,
+      "cpu_server_s": 0.566412423,
+      "cpu_total_s": 0.720615305,
+      "query_index": 131,
+      "server_pir_calls": 29679,
+      "wall_s": 0.719040752
+    },
+    {
+      "cpu_client_s": 0.176430294,
+      "cpu_server_s": 0.573655952,
+      "cpu_total_s": 0.750086246,
+      "query_index": 132,
+      "server_pir_calls": 30134,
+      "wall_s": 0.74877927
+    },
+    {
+      "cpu_client_s": 0.186551978,
+      "cpu_server_s": 0.579567652,
+      "cpu_total_s": 0.76611963,
+      "query_index": 133,
+      "server_pir_calls": 30348,
+      "wall_s": 0.764327427
+    },
+    {
+      "cpu_client_s": 0.180122053,
+      "cpu_server_s": 0.574121251,
+      "cpu_total_s": 0.754243304,
+      "query_index": 134,
+      "server_pir_calls": 30141,
+      "wall_s": 0.753064683
+    },
+    {
+      "cpu_client_s": 0.191739458,
+      "cpu_server_s": 0.580171622,
+      "cpu_total_s": 0.77191108,
+      "query_index": 135,
+      "server_pir_calls": 30371,
+      "wall_s": 0.770587237
+    },
+    {
+      "cpu_client_s": 0.155942546,
+      "cpu_server_s": 0.564689108,
+      "cpu_total_s": 0.720631654,
+      "query_index": 136,
+      "server_pir_calls": 29629,
+      "wall_s": 0.719439751
+    },
+    {
+      "cpu_client_s": 0.182497354,
+      "cpu_server_s": 0.57570582,
+      "cpu_total_s": 0.758203174,
+      "query_index": 137,
+      "server_pir_calls": 30183,
+      "wall_s": 0.75704304
+    },
+    {
+      "cpu_client_s": 0.158227705,
+      "cpu_server_s": 0.564575196,
+      "cpu_total_s": 0.722802901,
+      "query_index": 138,
+      "server_pir_calls": 29641,
+      "wall_s": 0.721498197
+    },
+    {
+      "cpu_client_s": 0.162913165,
+      "cpu_server_s": 0.567184537,
+      "cpu_total_s": 0.730097702,
+      "query_index": 139,
+      "server_pir_calls": 29768,
+      "wall_s": 0.728963675
+    },
+    {
+      "cpu_client_s": 0.180290676,
+      "cpu_server_s": 0.618847868,
+      "cpu_total_s": 0.799138544,
+      "query_index": 140,
+      "server_pir_calls": 30045,
+      "wall_s": 0.79773895
+    },
+    {
+      "cpu_client_s": 0.166354812,
+      "cpu_server_s": 0.571567416,
+      "cpu_total_s": 0.737922228,
+      "query_index": 141,
+      "server_pir_calls": 29899,
+      "wall_s": 0.736719949
+    },
+    {
+      "cpu_client_s": 0.175456322,
+      "cpu_server_s": 0.625628058,
+      "cpu_total_s": 0.80108438,
+      "query_index": 142,
+      "server_pir_calls": 30001,
+      "wall_s": 0.799966795
+    },
+    {
+      "cpu_client_s": 0.151916726,
+      "cpu_server_s": 0.562510638,
+      "cpu_total_s": 0.714427364,
+      "query_index": 143,
+      "server_pir_calls": 29521,
+      "wall_s": 0.713194334
+    },
+    {
+      "cpu_client_s": 0.170148684,
+      "cpu_server_s": 0.624134211,
+      "cpu_total_s": 0.794282895,
+      "query_index": 144,
+      "server_pir_calls": 29964,
+      "wall_s": 0.792597199
+    },
+    {
+      "cpu_client_s": 0.176956539,
+      "cpu_server_s": 0.573298564,
+      "cpu_total_s": 0.750255103,
+      "query_index": 145,
+      "server_pir_calls": 30051,
+      "wall_s": 0.749114152
+    },
+    {
+      "cpu_client_s": 0.148293682,
+      "cpu_server_s": 0.615261161,
+      "cpu_total_s": 0.763554843,
+      "query_index": 146,
+      "server_pir_calls": 29568,
+      "wall_s": 0.761893023
+    },
+    {
+      "cpu_client_s": 0.162486988,
+      "cpu_server_s": 0.606384553,
+      "cpu_total_s": 0.768871541,
+      "query_index": 147,
+      "server_pir_calls": 29752,
+      "wall_s": 0.767765926
+    },
+    {
+      "cpu_client_s": 0.181778987,
+      "cpu_server_s": 0.585573301,
+      "cpu_total_s": 0.767352288,
+      "query_index": 148,
+      "server_pir_calls": 30077,
+      "wall_s": 0.766177427
+    },
+    {
+      "cpu_client_s": 0.172035484,
+      "cpu_server_s": 0.621874869,
+      "cpu_total_s": 0.793910353,
+      "query_index": 149,
+      "server_pir_calls": 29904,
+      "wall_s": 0.792553553
+    },
+    {
+      "cpu_client_s": 0.155848346,
+      "cpu_server_s": 0.565341841,
+      "cpu_total_s": 0.721190187,
+      "query_index": 150,
+      "server_pir_calls": 29642,
+      "wall_s": 0.720156032
+    },
+    {
+      "cpu_client_s": 0.173134794,
+      "cpu_server_s": 0.620664322,
+      "cpu_total_s": 0.793799116,
+      "query_index": 151,
+      "server_pir_calls": 29939,
+      "wall_s": 0.792460439
+    },
+    {
+      "cpu_client_s": 0.147867124,
+      "cpu_server_s": 0.560874302,
+      "cpu_total_s": 0.708741426,
+      "query_index": 152,
+      "server_pir_calls": 29467,
+      "wall_s": 0.707615957
+    },
+    {
+      "cpu_client_s": 0.162147505,
+      "cpu_server_s": 0.618082707,
+      "cpu_total_s": 0.780230212,
+      "query_index": 153,
+      "server_pir_calls": 29809,
+      "wall_s": 0.77912042
+    },
+    {
+      "cpu_client_s": 0.16111312,
+      "cpu_server_s": 0.586445628,
+      "cpu_total_s": 0.747558748,
+      "query_index": 154,
+      "server_pir_calls": 29770,
+      "wall_s": 0.7462985
+    },
+    {
+      "cpu_client_s": 0.154463785,
+      "cpu_server_s": 0.595842891,
+      "cpu_total_s": 0.750306676,
+      "query_index": 155,
+      "server_pir_calls": 29692,
+      "wall_s": 0.749279601
+    },
+    {
+      "cpu_client_s": 0.179314309,
+      "cpu_server_s": 0.577887682,
+      "cpu_total_s": 0.757201991,
+      "query_index": 156,
+      "server_pir_calls": 30146,
+      "wall_s": 0.755915745
+    },
+    {
+      "cpu_client_s": 0.161077529,
+      "cpu_server_s": 0.567127383,
+      "cpu_total_s": 0.728204912,
+      "query_index": 157,
+      "server_pir_calls": 29809,
+      "wall_s": 0.727044942
+    },
+    {
+      "cpu_client_s": 0.165812293,
+      "cpu_server_s": 0.56851582,
+      "cpu_total_s": 0.734328113,
+      "query_index": 158,
+      "server_pir_calls": 29884,
+      "wall_s": 0.733327455
+    },
+    {
+      "cpu_client_s": 0.165931119,
+      "cpu_server_s": 0.570346173,
+      "cpu_total_s": 0.736277292,
+      "query_index": 159,
+      "server_pir_calls": 29947,
+      "wall_s": 0.734999676
+    },
+    {
+      "cpu_client_s": 0.1899422,
+      "cpu_server_s": 0.587759388,
+      "cpu_total_s": 0.777701588,
+      "query_index": 160,
+      "server_pir_calls": 29942,
+      "wall_s": 0.776463771
+    },
+    {
+      "cpu_client_s": 0.21488725,
+      "cpu_server_s": 0.587513632,
+      "cpu_total_s": 0.802400882,
+      "query_index": 161,
+      "server_pir_calls": 30426,
+      "wall_s": 0.801108388
+    },
+    {
+      "cpu_client_s": 0.194561648,
+      "cpu_server_s": 0.57917945,
+      "cpu_total_s": 0.773741098,
+      "query_index": 162,
+      "server_pir_calls": 30029,
+      "wall_s": 0.772542505
+    },
+    {
+      "cpu_client_s": 0.162011296,
+      "cpu_server_s": 0.566352326,
+      "cpu_total_s": 0.728363622,
+      "query_index": 163,
+      "server_pir_calls": 29483,
+      "wall_s": 0.727077205
+    },
+    {
+      "cpu_client_s": 0.171672949,
+      "cpu_server_s": 0.572184601,
+      "cpu_total_s": 0.74385755,
+      "query_index": 164,
+      "server_pir_calls": 29654,
+      "wall_s": 0.742261787
+    },
+    {
+      "cpu_client_s": 0.197914857,
+      "cpu_server_s": 0.579805558,
+      "cpu_total_s": 0.777720415,
+      "query_index": 165,
+      "server_pir_calls": 30135,
+      "wall_s": 0.776349129
+    },
+    {
+      "cpu_client_s": 0.18426329,
+      "cpu_server_s": 0.575623362,
+      "cpu_total_s": 0.759886652,
+      "query_index": 166,
+      "server_pir_calls": 29881,
+      "wall_s": 0.758732834
+    },
+    {
+      "cpu_client_s": 0.168525252,
+      "cpu_server_s": 0.567755691,
+      "cpu_total_s": 0.736280943,
+      "query_index": 167,
+      "server_pir_calls": 29540,
+      "wall_s": 0.735198711
+    },
+    {
+      "cpu_client_s": 0.184543386,
+      "cpu_server_s": 0.575208298,
+      "cpu_total_s": 0.759751684,
+      "query_index": 168,
+      "server_pir_calls": 29865,
+      "wall_s": 0.758304903
+    },
+    {
+      "cpu_client_s": 0.210325261,
+      "cpu_server_s": 0.580498553,
+      "cpu_total_s": 0.790823814,
+      "query_index": 169,
+      "server_pir_calls": 30330,
+      "wall_s": 0.788972794
+    },
+    {
+      "cpu_client_s": 0.165350328,
+      "cpu_server_s": 0.56579199,
+      "cpu_total_s": 0.731142318,
+      "query_index": 170,
+      "server_pir_calls": 29535,
+      "wall_s": 0.729820126
+    },
+    {
+      "cpu_client_s": 0.1930734,
+      "cpu_server_s": 0.574436294,
+      "cpu_total_s": 0.767509694,
+      "query_index": 171,
+      "server_pir_calls": 30003,
+      "wall_s": 0.766212542
+    },
+    {
+      "cpu_client_s": 0.182320292,
+      "cpu_server_s": 0.572393482,
+      "cpu_total_s": 0.754713774,
+      "query_index": 172,
+      "server_pir_calls": 29800,
+      "wall_s": 0.752993481
+    },
+    {
+      "cpu_client_s": 0.195572515,
+      "cpu_server_s": 0.578416606,
+      "cpu_total_s": 0.773989121,
+      "query_index": 173,
+      "server_pir_calls": 30108,
+      "wall_s": 0.772688572
+    },
+    {
+      "cpu_client_s": 0.187311918,
+      "cpu_server_s": 0.572797669,
+      "cpu_total_s": 0.760109587,
+      "query_index": 174,
+      "server_pir_calls": 29947,
+      "wall_s": 0.758856834
+    },
+    {
+      "cpu_client_s": 0.163931008,
+      "cpu_server_s": 0.566567759,
+      "cpu_total_s": 0.730498767,
+      "query_index": 175,
+      "server_pir_calls": 29519,
+      "wall_s": 0.729224672
+    },
+    {
+      "cpu_client_s": 0.181171755,
+      "cpu_server_s": 0.570072436,
+      "cpu_total_s": 0.751244191,
+      "query_index": 176,
+      "server_pir_calls": 29785,
+      "wall_s": 0.750051496
+    },
+    {
+      "cpu_client_s": 0.194885951,
+      "cpu_server_s": 0.578072184,
+      "cpu_total_s": 0.772958135,
+      "query_index": 177,
+      "server_pir_calls": 30103,
+      "wall_s": 0.771340556
+    },
+    {
+      "cpu_client_s": 0.195558501,
+      "cpu_server_s": 0.574494986,
+      "cpu_total_s": 0.770053487,
+      "query_index": 178,
+      "server_pir_calls": 30085,
+      "wall_s": 0.76889365
+    },
+    {
+      "cpu_client_s": 0.166827138,
+      "cpu_server_s": 0.564976303,
+      "cpu_total_s": 0.731803441,
+      "query_index": 179,
+      "server_pir_calls": 29419,
+      "wall_s": 0.730473847
+    },
+    {
+      "cpu_client_s": 0.210742197,
+      "cpu_server_s": 0.587032728,
+      "cpu_total_s": 0.797774925,
+      "query_index": 180,
+      "server_pir_calls": 30330,
+      "wall_s": 0.79633444
+    },
+    {
+      "cpu_client_s": 0.164627346,
+      "cpu_server_s": 0.565108578,
+      "cpu_total_s": 0.729735924,
+      "query_index": 181,
+      "server_pir_calls": 29558,
+      "wall_s": 0.728507576
+    },
+    {
+      "cpu_client_s": 0.184604619,
+      "cpu_server_s": 0.573481836,
+      "cpu_total_s": 0.758086455,
+      "query_index": 182,
+      "server_pir_calls": 29908,
+      "wall_s": 0.756910208
+    },
+    {
+      "cpu_client_s": 0.174485288,
+      "cpu_server_s": 0.566624804,
+      "cpu_total_s": 0.741110092,
+      "query_index": 183,
+      "server_pir_calls": 29662,
+      "wall_s": 0.739972318
+    },
+    {
+      "cpu_client_s": 0.185262286,
+      "cpu_server_s": 0.573919455,
+      "cpu_total_s": 0.759181741,
+      "query_index": 184,
+      "server_pir_calls": 29895,
+      "wall_s": 0.757898507
+    },
+    {
+      "cpu_client_s": 0.187230424,
+      "cpu_server_s": 0.572314876,
+      "cpu_total_s": 0.7595453,
+      "query_index": 185,
+      "server_pir_calls": 29917,
+      "wall_s": 0.758325704
+    },
+    {
+      "cpu_client_s": 0.179529027,
+      "cpu_server_s": 0.570373124,
+      "cpu_total_s": 0.749902151,
+      "query_index": 186,
+      "server_pir_calls": 29781,
+      "wall_s": 0.748636036
+    },
+    {
+      "cpu_client_s": 0.180563657,
+      "cpu_server_s": 0.5712158,
+      "cpu_total_s": 0.751779457,
+      "query_index": 187,
+      "server_pir_calls": 29816,
+      "wall_s": 0.750171374
+    },
+    {
+      "cpu_client_s": 0.187632562,
+      "cpu_server_s": 0.571766563,
+      "cpu_total_s": 0.759399125,
+      "query_index": 188,
+      "server_pir_calls": 29860,
+      "wall_s": 0.758248201
+    },
+    {
+      "cpu_client_s": 0.169891608,
+      "cpu_server_s": 0.570786368,
+      "cpu_total_s": 0.740677976,
+      "query_index": 189,
+      "server_pir_calls": 29652,
+      "wall_s": 0.739021502
+    },
+    {
+      "cpu_client_s": 0.175077043,
+      "cpu_server_s": 0.56834299,
+      "cpu_total_s": 0.743420033,
+      "query_index": 190,
+      "server_pir_calls": 29629,
+      "wall_s": 0.742125024
+    },
+    {
+      "cpu_client_s": 0.164251887,
+      "cpu_server_s": 0.565058715,
+      "cpu_total_s": 0.729310602,
+      "query_index": 191,
+      "server_pir_calls": 29467,
+      "wall_s": 0.72763924
+    },
+    {
+      "cpu_client_s": 0.199708134,
+      "cpu_server_s": 0.577052813,
+      "cpu_total_s": 0.776760947,
+      "query_index": 192,
+      "server_pir_calls": 30082,
+      "wall_s": 0.77552922
+    },
+    {
+      "cpu_client_s": 0.179929347,
+      "cpu_server_s": 0.569835847,
+      "cpu_total_s": 0.749765194,
+      "query_index": 193,
+      "server_pir_calls": 29756,
+      "wall_s": 0.748598452
+    },
+    {
+      "cpu_client_s": 0.16951542,
+      "cpu_server_s": 0.572820857,
+      "cpu_total_s": 0.742336277,
+      "query_index": 194,
+      "server_pir_calls": 29617,
+      "wall_s": 0.741160564
+    },
+    {
+      "cpu_client_s": 0.180610558,
+      "cpu_server_s": 0.569765212,
+      "cpu_total_s": 0.75037577,
+      "query_index": 195,
+      "server_pir_calls": 29734,
+      "wall_s": 0.749048532
+    },
+    {
+      "cpu_client_s": 0.187646885,
+      "cpu_server_s": 0.573350702,
+      "cpu_total_s": 0.760997587,
+      "query_index": 196,
+      "server_pir_calls": 29965,
+      "wall_s": 0.759820236
+    },
+    {
+      "cpu_client_s": 0.179866134,
+      "cpu_server_s": 0.569781634,
+      "cpu_total_s": 0.749647768,
+      "query_index": 197,
+      "server_pir_calls": 29780,
+      "wall_s": 0.748336152
+    },
+    {
+      "cpu_client_s": 0.196895666,
+      "cpu_server_s": 0.576430255,
+      "cpu_total_s": 0.773325921,
+      "query_index": 198,
+      "server_pir_calls": 30092,
+      "wall_s": 0.772017039
+    },
+    {
+      "cpu_client_s": 0.303475001,
+      "cpu_server_s": 0.87539812,
+      "cpu_total_s": 1.178873121,
+      "query_index": 199,
+      "server_pir_calls": 29852,
+      "wall_s": 0.756707733
+    },
+    {
+      "cpu_client_s": 0.165264351,
+      "cpu_server_s": 0.576463287,
+      "cpu_total_s": 0.741727638,
+      "query_index": 200,
+      "server_pir_calls": 29791,
+      "wall_s": 0.740654026
+    },
+    {
+      "cpu_client_s": 0.171905429,
+      "cpu_server_s": 0.569628466,
+      "cpu_total_s": 0.741533895,
+      "query_index": 201,
+      "server_pir_calls": 30044,
+      "wall_s": 0.74023561
+    },
+    {
+      "cpu_client_s": 0.153641697,
+      "cpu_server_s": 0.560655602,
+      "cpu_total_s": 0.714297299,
+      "query_index": 202,
+      "server_pir_calls": 29653,
+      "wall_s": 0.713189401
+    },
+    {
+      "cpu_client_s": 0.186897284,
+      "cpu_server_s": 0.572097286,
+      "cpu_total_s": 0.75899457,
+      "query_index": 203,
+      "server_pir_calls": 30234,
+      "wall_s": 0.757890422
+    },
+    {
+      "cpu_client_s": 0.144535661,
+      "cpu_server_s": 0.557703252,
+      "cpu_total_s": 0.702238913,
+      "query_index": 204,
+      "server_pir_calls": 29516,
+      "wall_s": 0.701001476
+    },
+    {
+      "cpu_client_s": 0.181767199,
+      "cpu_server_s": 0.572443355,
+      "cpu_total_s": 0.754210554,
+      "query_index": 205,
+      "server_pir_calls": 30227,
+      "wall_s": 0.752999088
+    },
+    {
+      "cpu_client_s": 0.161962733,
+      "cpu_server_s": 0.563983404,
+      "cpu_total_s": 0.725946137,
+      "query_index": 206,
+      "server_pir_calls": 29824,
+      "wall_s": 0.72468063
+    },
+    {
+      "cpu_client_s": 0.157043893,
+      "cpu_server_s": 0.562629946,
+      "cpu_total_s": 0.719673839,
+      "query_index": 207,
+      "server_pir_calls": 29754,
+      "wall_s": 0.718568683
+    },
+    {
+      "cpu_client_s": 0.190532167,
+      "cpu_server_s": 0.575210538,
+      "cpu_total_s": 0.765742705,
+      "query_index": 208,
+      "server_pir_calls": 30363,
+      "wall_s": 0.764629412
+    },
+    {
+      "cpu_client_s": 0.165329729,
+      "cpu_server_s": 0.565679606,
+      "cpu_total_s": 0.731009335,
+      "query_index": 209,
+      "server_pir_calls": 29884,
+      "wall_s": 0.729515283
+    },
+    {
+      "cpu_client_s": 0.169708083,
+      "cpu_server_s": 0.567535155,
+      "cpu_total_s": 0.737243238,
+      "query_index": 210,
+      "server_pir_calls": 30006,
+      "wall_s": 0.735964923
+    },
+    {
+      "cpu_client_s": 0.169663711,
+      "cpu_server_s": 0.567952108,
+      "cpu_total_s": 0.737615819,
+      "query_index": 211,
+      "server_pir_calls": 29982,
+      "wall_s": 0.736555292
+    },
+    {
+      "cpu_client_s": 0.149791891,
+      "cpu_server_s": 0.559773309,
+      "cpu_total_s": 0.7095652,
+      "query_index": 212,
+      "server_pir_calls": 29605,
+      "wall_s": 0.708405601
+    },
+    {
+      "cpu_client_s": 0.173871087,
+      "cpu_server_s": 0.568453573,
+      "cpu_total_s": 0.74232466,
+      "query_index": 213,
+      "server_pir_calls": 30067,
+      "wall_s": 0.741146981
+    },
+    {
+      "cpu_client_s": 0.178949297,
+      "cpu_server_s": 0.568616016,
+      "cpu_total_s": 0.747565313,
+      "query_index": 214,
+      "server_pir_calls": 29997,
+      "wall_s": 0.746585923
+    },
+    {
+      "cpu_client_s": 0.164161884,
+      "cpu_server_s": 0.564508311,
+      "cpu_total_s": 0.728670195,
+      "query_index": 215,
+      "server_pir_calls": 29772,
+      "wall_s": 0.727406254
+    },
+    {
+      "cpu_client_s": 0.168324712,
+      "cpu_server_s": 0.569047373,
+      "cpu_total_s": 0.737372085,
+      "query_index": 216,
+      "server_pir_calls": 29904,
+      "wall_s": 0.736305765
+    },
+    {
+      "cpu_client_s": 0.157403794,
+      "cpu_server_s": 0.561198153,
+      "cpu_total_s": 0.718601947,
+      "query_index": 217,
+      "server_pir_calls": 29622,
+      "wall_s": 0.717325762
+    },
+    {
+      "cpu_client_s": 0.143984158,
+      "cpu_server_s": 0.558520268,
+      "cpu_total_s": 0.702504426,
+      "query_index": 218,
+      "server_pir_calls": 29391,
+      "wall_s": 0.701371531
+    },
+    {
+      "cpu_client_s": 0.182593101,
+      "cpu_server_s": 0.571847778,
+      "cpu_total_s": 0.754440879,
+      "query_index": 219,
+      "server_pir_calls": 30165,
+      "wall_s": 0.753209716
+    },
+    {
+      "cpu_client_s": 0.157479902,
+      "cpu_server_s": 0.561154655,
+      "cpu_total_s": 0.718634557,
+      "query_index": 220,
+      "server_pir_calls": 29645,
+      "wall_s": 0.717570266
+    },
+    {
+      "cpu_client_s": 0.157904541,
+      "cpu_server_s": 0.563561147,
+      "cpu_total_s": 0.721465688,
+      "query_index": 221,
+      "server_pir_calls": 29763,
+      "wall_s": 0.720253797
+    },
+    {
+      "cpu_client_s": 0.182241087,
+      "cpu_server_s": 0.571702095,
+      "cpu_total_s": 0.753943182,
+      "query_index": 222,
+      "server_pir_calls": 30170,
+      "wall_s": 0.752764222
+    },
+    {
+      "cpu_client_s": 0.154050029,
+      "cpu_server_s": 0.607641207,
+      "cpu_total_s": 0.761691236,
+      "query_index": 223,
+      "server_pir_calls": 29644,
+      "wall_s": 0.76050609
+    },
+    {
+      "cpu_client_s": 0.170339179,
+      "cpu_server_s": 0.566518676,
+      "cpu_total_s": 0.736857855,
+      "query_index": 224,
+      "server_pir_calls": 29979,
+      "wall_s": 0.735559907
+    },
+    {
+      "cpu_client_s": 0.156589622,
+      "cpu_server_s": 0.614667203,
+      "cpu_total_s": 0.771256825,
+      "query_index": 225,
+      "server_pir_calls": 29672,
+      "wall_s": 0.770210889
+    },
+    {
+      "cpu_client_s": 0.330038641,
+      "cpu_server_s": 0.846537823,
+      "cpu_total_s": 1.176576464,
+      "query_index": 226,
+      "server_pir_calls": 30152,
+      "wall_s": 0.772893753
+    },
+    {
+      "cpu_client_s": 0.176504703,
+      "cpu_server_s": 0.618469818,
+      "cpu_total_s": 0.794974521,
+      "query_index": 227,
+      "server_pir_calls": 29767,
+      "wall_s": 0.793569548
+    },
+    {
+      "cpu_client_s": 0.169276995,
+      "cpu_server_s": 0.589627512,
+      "cpu_total_s": 0.758904507,
+      "query_index": 228,
+      "server_pir_calls": 29586,
+      "wall_s": 0.757188028
+    },
+    {
+      "cpu_client_s": 0.17871581,
+      "cpu_server_s": 0.601149823,
+      "cpu_total_s": 0.779865633,
+      "query_index": 229,
+      "server_pir_calls": 29798,
+      "wall_s": 0.778699783
+    },
+    {
+      "cpu_client_s": 0.192082165,
+      "cpu_server_s": 0.62377779,
+      "cpu_total_s": 0.815859955,
+      "query_index": 230,
+      "server_pir_calls": 29948,
+      "wall_s": 0.814603412
+    },
+    {
+      "cpu_client_s": 0.172966337,
+      "cpu_server_s": 0.570922473,
+      "cpu_total_s": 0.74388881,
+      "query_index": 231,
+      "server_pir_calls": 29662,
+      "wall_s": 0.742716553
+    },
+    {
+      "cpu_client_s": 0.151708742,
+      "cpu_server_s": 0.615852396,
+      "cpu_total_s": 0.767561138,
+      "query_index": 232,
+      "server_pir_calls": 29622,
+      "wall_s": 0.766431956
+    },
+    {
+      "cpu_client_s": 0.180211525,
+      "cpu_server_s": 0.574014055,
+      "cpu_total_s": 0.75422558,
+      "query_index": 233,
+      "server_pir_calls": 30169,
+      "wall_s": 0.752981093
+    },
+    {
+      "cpu_client_s": 0.153760739,
+      "cpu_server_s": 0.615398432,
+      "cpu_total_s": 0.769159171,
+      "query_index": 234,
+      "server_pir_calls": 29677,
+      "wall_s": 0.767539907
+    },
+    {
+      "cpu_client_s": 0.178121993,
+      "cpu_server_s": 0.611497467,
+      "cpu_total_s": 0.78961946,
+      "query_index": 235,
+      "server_pir_calls": 30094,
+      "wall_s": 0.788580218
+    },
+    {
+      "cpu_client_s": 0.14764247,
+      "cpu_server_s": 0.574682281,
+      "cpu_total_s": 0.722324751,
+      "query_index": 236,
+      "server_pir_calls": 29586,
+      "wall_s": 0.721136471
+    },
+    {
+      "cpu_client_s": 0.180872309,
+      "cpu_server_s": 0.624075559,
+      "cpu_total_s": 0.804947868,
+      "query_index": 237,
+      "server_pir_calls": 30228,
+      "wall_s": 0.803670066
+    },
+    {
+      "cpu_client_s": 0.160030167,
+      "cpu_server_s": 0.568838306,
+      "cpu_total_s": 0.728868473,
+      "query_index": 238,
+      "server_pir_calls": 29792,
+      "wall_s": 0.727674547
+    },
+    {
+      "cpu_client_s": 0.13071583,
+      "cpu_server_s": 0.558614308,
+      "cpu_total_s": 0.689330138,
+      "query_index": 239,
+      "server_pir_calls": 29199,
+      "wall_s": 0.688204403
+    },
+    {
+      "cpu_client_s": 0.187446806,
+      "cpu_server_s": 0.589051914,
+      "cpu_total_s": 0.77649872,
+      "query_index": 240,
+      "server_pir_calls": 30292,
+      "wall_s": 0.775147279
+    },
+    {
+      "cpu_client_s": 0.185025205,
+      "cpu_server_s": 0.575925801,
+      "cpu_total_s": 0.760951006,
+      "query_index": 241,
+      "server_pir_calls": 30199,
+      "wall_s": 0.759766658
+    },
+    {
+      "cpu_client_s": 0.153884649,
+      "cpu_server_s": 0.564938349,
+      "cpu_total_s": 0.718822998,
+      "query_index": 242,
+      "server_pir_calls": 29641,
+      "wall_s": 0.717604047
+    },
+    {
+      "cpu_client_s": 0.169110594,
+      "cpu_server_s": 0.5718281,
+      "cpu_total_s": 0.740938694,
+      "query_index": 243,
+      "server_pir_calls": 29890,
+      "wall_s": 0.73970761
+    },
+    {
+      "cpu_client_s": 0.171519909,
+      "cpu_server_s": 0.572503147,
+      "cpu_total_s": 0.744023056,
+      "query_index": 244,
+      "server_pir_calls": 29952,
+      "wall_s": 0.742521725
+    },
+    {
+      "cpu_client_s": 0.165367384,
+      "cpu_server_s": 0.56995858,
+      "cpu_total_s": 0.735325964,
+      "query_index": 245,
+      "server_pir_calls": 29831,
+      "wall_s": 0.734160803
+    },
+    {
+      "cpu_client_s": 0.17022167,
+      "cpu_server_s": 0.572956514,
+      "cpu_total_s": 0.743178184,
+      "query_index": 246,
+      "server_pir_calls": 29939,
+      "wall_s": 0.741983135
+    },
+    {
+      "cpu_client_s": 0.182469347,
+      "cpu_server_s": 0.575129282,
+      "cpu_total_s": 0.757598629,
+      "query_index": 247,
+      "server_pir_calls": 30205,
+      "wall_s": 0.756710237
+    },
+    {
+      "cpu_client_s": 0.163618977,
+      "cpu_server_s": 0.570136625,
+      "cpu_total_s": 0.733755602,
+      "query_index": 248,
+      "server_pir_calls": 29786,
+      "wall_s": 0.732445521
+    },
+    {
+      "cpu_client_s": 0.189619697,
+      "cpu_server_s": 0.57783517,
+      "cpu_total_s": 0.767454867,
+      "query_index": 249,
+      "server_pir_calls": 30276,
+      "wall_s": 0.766247767
+    },
+    {
+      "cpu_client_s": 0.1760673,
+      "cpu_server_s": 0.573591135,
+      "cpu_total_s": 0.749658435,
+      "query_index": 250,
+      "server_pir_calls": 29976,
+      "wall_s": 0.748560253
+    },
+    {
+      "cpu_client_s": 0.195677851,
+      "cpu_server_s": 0.582252032,
+      "cpu_total_s": 0.777929883,
+      "query_index": 251,
+      "server_pir_calls": 30388,
+      "wall_s": 0.776570947
+    },
+    {
+      "cpu_client_s": 0.225583494,
+      "cpu_server_s": 0.806570227,
+      "cpu_total_s": 1.032153721,
+      "query_index": 252,
+      "server_pir_calls": 29817,
+      "wall_s": 0.737126245
+    },
+    {
+      "cpu_client_s": 0.182845317,
+      "cpu_server_s": 0.615236524,
+      "cpu_total_s": 0.798081841,
+      "query_index": 253,
+      "server_pir_calls": 29687,
+      "wall_s": 0.725306794
+    },
+    {
+      "cpu_client_s": 0.163669536,
+      "cpu_server_s": 0.570741918,
+      "cpu_total_s": 0.734411454,
+      "query_index": 254,
+      "server_pir_calls": 29870,
+      "wall_s": 0.733152647
+    },
+    {
+      "cpu_client_s": 0.166883383,
+      "cpu_server_s": 0.569801177,
+      "cpu_total_s": 0.73668456,
+      "query_index": 255,
+      "server_pir_calls": 29870,
+      "wall_s": 0.735453831
+    },
+    {
+      "cpu_client_s": 0.147003423,
+      "cpu_server_s": 0.564866296,
+      "cpu_total_s": 0.711869719,
+      "query_index": 256,
+      "server_pir_calls": 29503,
+      "wall_s": 0.710644029
+    },
+    {
+      "cpu_client_s": 0.146307163,
+      "cpu_server_s": 0.561769419,
+      "cpu_total_s": 0.708076582,
+      "query_index": 257,
+      "server_pir_calls": 29473,
+      "wall_s": 0.706878675
+    },
+    {
+      "cpu_client_s": 0.168570632,
+      "cpu_server_s": 0.573152773,
+      "cpu_total_s": 0.741723405,
+      "query_index": 258,
+      "server_pir_calls": 29921,
+      "wall_s": 0.740532778
+    },
+    {
+      "cpu_client_s": 0.168580576,
+      "cpu_server_s": 0.570172436,
+      "cpu_total_s": 0.738753012,
+      "query_index": 259,
+      "server_pir_calls": 29772,
+      "wall_s": 0.737538556
+    },
+    {
+      "cpu_client_s": 0.151376574,
+      "cpu_server_s": 0.563471812,
+      "cpu_total_s": 0.714848386,
+      "query_index": 260,
+      "server_pir_calls": 29289,
+      "wall_s": 0.713693176
+    },
+    {
+      "cpu_client_s": 0.189632164,
+      "cpu_server_s": 0.57772203,
+      "cpu_total_s": 0.767354194,
+      "query_index": 261,
+      "server_pir_calls": 29955,
+      "wall_s": 0.766201447
+    },
+    {
+      "cpu_client_s": 0.17220799,
+      "cpu_server_s": 0.570523818,
+      "cpu_total_s": 0.742731808,
+      "query_index": 262,
+      "server_pir_calls": 29667,
+      "wall_s": 0.741390302
+    },
+    {
+      "cpu_client_s": 0.194581157,
+      "cpu_server_s": 0.578291228,
+      "cpu_total_s": 0.772872385,
+      "query_index": 263,
+      "server_pir_calls": 29997,
+      "wall_s": 0.771711368
+    },
+    {
+      "cpu_client_s": 0.181111847,
+      "cpu_server_s": 0.572506893,
+      "cpu_total_s": 0.75361874,
+      "query_index": 264,
+      "server_pir_calls": 29776,
+      "wall_s": 0.752343655
+    },
+    {
+      "cpu_client_s": 0.178831052,
+      "cpu_server_s": 0.572765259,
+      "cpu_total_s": 0.751596311,
+      "query_index": 265,
+      "server_pir_calls": 29763,
+      "wall_s": 0.750332018
+    },
+    {
+      "cpu_client_s": 0.186848936,
+      "cpu_server_s": 0.574647144,
+      "cpu_total_s": 0.76149608,
+      "query_index": 266,
+      "server_pir_calls": 29882,
+      "wall_s": 0.759971615
+    },
+    {
+      "cpu_client_s": 0.185663946,
+      "cpu_server_s": 0.573486173,
+      "cpu_total_s": 0.759150119,
+      "query_index": 267,
+      "server_pir_calls": 29823,
+      "wall_s": 0.757830515
+    },
+    {
+      "cpu_client_s": 0.180064681,
+      "cpu_server_s": 0.57072402,
+      "cpu_total_s": 0.750788701,
+      "query_index": 268,
+      "server_pir_calls": 29722,
+      "wall_s": 0.749572286
+    },
+    {
+      "cpu_client_s": 0.176222984,
+      "cpu_server_s": 0.571055715,
+      "cpu_total_s": 0.747278699,
+      "query_index": 269,
+      "server_pir_calls": 29750,
+      "wall_s": 0.746008808
+    },
+    {
+      "cpu_client_s": 0.184503453,
+      "cpu_server_s": 0.575846947,
+      "cpu_total_s": 0.7603504,
+      "query_index": 270,
+      "server_pir_calls": 29833,
+      "wall_s": 0.759105156
+    },
+    {
+      "cpu_client_s": 0.196893261,
+      "cpu_server_s": 0.57830465,
+      "cpu_total_s": 0.775197911,
+      "query_index": 271,
+      "server_pir_calls": 30071,
+      "wall_s": 0.773946239
+    },
+    {
+      "cpu_client_s": 0.185062692,
+      "cpu_server_s": 0.575173543,
+      "cpu_total_s": 0.760236235,
+      "query_index": 272,
+      "server_pir_calls": 29691,
+      "wall_s": 0.758996643
+    },
+    {
+      "cpu_client_s": 0.185352205,
+      "cpu_server_s": 0.573969486,
+      "cpu_total_s": 0.759321691,
+      "query_index": 273,
+      "server_pir_calls": 29828,
+      "wall_s": 0.75769282
+    },
+    {
+      "cpu_client_s": 0.201902823,
+      "cpu_server_s": 0.579712786,
+      "cpu_total_s": 0.781615609,
+      "query_index": 274,
+      "server_pir_calls": 30086,
+      "wall_s": 0.780262407
+    },
+    {
+      "cpu_client_s": 0.195134291,
+      "cpu_server_s": 0.577592176,
+      "cpu_total_s": 0.772726467,
+      "query_index": 275,
+      "server_pir_calls": 29986,
+      "wall_s": 0.771425295
+    },
+    {
+      "cpu_client_s": 0.207218689,
+      "cpu_server_s": 0.581546461,
+      "cpu_total_s": 0.78876515,
+      "query_index": 276,
+      "server_pir_calls": 30228,
+      "wall_s": 0.787124164
+    },
+    {
+      "cpu_client_s": 0.171518522,
+      "cpu_server_s": 0.569070258,
+      "cpu_total_s": 0.74058878,
+      "query_index": 277,
+      "server_pir_calls": 29636,
+      "wall_s": 0.739389888
+    },
+    {
+      "cpu_client_s": 0.186601878,
+      "cpu_server_s": 0.5748996,
+      "cpu_total_s": 0.761501478,
+      "query_index": 278,
+      "server_pir_calls": 29868,
+      "wall_s": 0.75975771
+    },
+    {
+      "cpu_client_s": 0.190690115,
+      "cpu_server_s": 0.576022764,
+      "cpu_total_s": 0.766712879,
+      "query_index": 279,
+      "server_pir_calls": 29932,
+      "wall_s": 0.76542369
+    },
+    {
+      "cpu_client_s": 0.237304851,
+      "cpu_server_s": 0.87911883,
+      "cpu_total_s": 1.116423681,
+      "query_index": 280,
+      "server_pir_calls": 29483,
+      "wall_s": 0.730995068
+    },
+    {
+      "cpu_client_s": 0.189827791,
+      "cpu_server_s": 0.580072477,
+      "cpu_total_s": 0.769900268,
+      "query_index": 281,
+      "server_pir_calls": 30372,
+      "wall_s": 0.768531739
+    },
+    {
+      "cpu_client_s": 0.181905472,
+      "cpu_server_s": 0.575833976,
+      "cpu_total_s": 0.757739448,
+      "query_index": 282,
+      "server_pir_calls": 30215,
+      "wall_s": 0.756590039
+    },
+    {
+      "cpu_client_s": 0.14438239,
+      "cpu_server_s": 0.56234822,
+      "cpu_total_s": 0.70673061,
+      "query_index": 283,
+      "server_pir_calls": 29530,
+      "wall_s": 0.705491692
+    },
+    {
+      "cpu_client_s": 0.130469761,
+      "cpu_server_s": 0.555780361,
+      "cpu_total_s": 0.686250122,
+      "query_index": 284,
+      "server_pir_calls": 29215,
+      "wall_s": 0.685165477
+    },
+    {
+      "cpu_client_s": 0.156767093,
+      "cpu_server_s": 0.566750785,
+      "cpu_total_s": 0.723517878,
+      "query_index": 285,
+      "server_pir_calls": 29731,
+      "wall_s": 0.722490709
+    },
+    {
+      "cpu_client_s": 0.172968963,
+      "cpu_server_s": 0.573050698,
+      "cpu_total_s": 0.746019661,
+      "query_index": 286,
+      "server_pir_calls": 30047,
+      "wall_s": 0.744666404
+    },
+    {
+      "cpu_client_s": 0.17381384,
+      "cpu_server_s": 0.573612629,
+      "cpu_total_s": 0.747426469,
+      "query_index": 287,
+      "server_pir_calls": 30110,
+      "wall_s": 0.746218482
+    },
+    {
+      "cpu_client_s": 0.182999366,
+      "cpu_server_s": 0.576381882,
+      "cpu_total_s": 0.759381248,
+      "query_index": 288,
+      "server_pir_calls": 30227,
+      "wall_s": 0.758068767
+    },
+    {
+      "cpu_client_s": 0.167968478,
+      "cpu_server_s": 0.570983665,
+      "cpu_total_s": 0.738952143,
+      "query_index": 289,
+      "server_pir_calls": 29975,
+      "wall_s": 0.73777632
+    },
+    {
+      "cpu_client_s": 0.158002448,
+      "cpu_server_s": 0.566647341,
+      "cpu_total_s": 0.724649789,
+      "query_index": 290,
+      "server_pir_calls": 29732,
+      "wall_s": 0.723532266
+    },
+    {
+      "cpu_client_s": 0.1693657,
+      "cpu_server_s": 0.570617626,
+      "cpu_total_s": 0.739983326,
+      "query_index": 291,
+      "server_pir_calls": 30003,
+      "wall_s": 0.738843865
+    },
+    {
+      "cpu_client_s": 0.172761363,
+      "cpu_server_s": 0.5735333,
+      "cpu_total_s": 0.746294663,
+      "query_index": 292,
+      "server_pir_calls": 30063,
+      "wall_s": 0.744938812
+    },
+    {
+      "cpu_client_s": 0.159445324,
+      "cpu_server_s": 0.567600223,
+      "cpu_total_s": 0.727045547,
+      "query_index": 293,
+      "server_pir_calls": 29776,
+      "wall_s": 0.72596914
+    },
+    {
+      "cpu_client_s": 0.159473472,
+      "cpu_server_s": 0.567524007,
+      "cpu_total_s": 0.726997479,
+      "query_index": 294,
+      "server_pir_calls": 29792,
+      "wall_s": 0.725699512
+    },
+    {
+      "cpu_client_s": 0.1763933,
+      "cpu_server_s": 0.57388729,
+      "cpu_total_s": 0.75028059,
+      "query_index": 295,
+      "server_pir_calls": 30087,
+      "wall_s": 0.749115835
+    },
+    {
+      "cpu_client_s": 0.16413146,
+      "cpu_server_s": 0.569455865,
+      "cpu_total_s": 0.733587325,
+      "query_index": 296,
+      "server_pir_calls": 29857,
+      "wall_s": 0.732470495
+    },
+    {
+      "cpu_client_s": 0.16442041,
+      "cpu_server_s": 0.568044324,
+      "cpu_total_s": 0.732464734,
+      "query_index": 297,
+      "server_pir_calls": 29772,
+      "wall_s": 0.731160171
+    },
+    {
+      "cpu_client_s": 0.16846883,
+      "cpu_server_s": 0.570442917,
+      "cpu_total_s": 0.738911747,
+      "query_index": 298,
+      "server_pir_calls": 29916,
+      "wall_s": 0.737794967
+    },
+    {
+      "cpu_client_s": 0.185582273,
+      "cpu_server_s": 0.577367073,
+      "cpu_total_s": 0.762949346,
+      "query_index": 299,
+      "server_pir_calls": 30295,
+      "wall_s": 0.761663476
+    },
+    {
+      "cpu_client_s": 0.165876659,
+      "cpu_server_s": 0.569336746,
+      "cpu_total_s": 0.735213405,
+      "query_index": 300,
+      "server_pir_calls": 29829,
+      "wall_s": 0.734081757
+    },
+    {
+      "cpu_client_s": 0.143344828,
+      "cpu_server_s": 0.560788271,
+      "cpu_total_s": 0.704133099,
+      "query_index": 301,
+      "server_pir_calls": 29408,
+      "wall_s": 0.702587367
+    },
+    {
+      "cpu_client_s": 0.170542978,
+      "cpu_server_s": 0.571662903,
+      "cpu_total_s": 0.742205881,
+      "query_index": 302,
+      "server_pir_calls": 29955,
+      "wall_s": 0.740980876
+    },
+    {
+      "cpu_client_s": 0.166381052,
+      "cpu_server_s": 0.569059534,
+      "cpu_total_s": 0.735440586,
+      "query_index": 303,
+      "server_pir_calls": 29798,
+      "wall_s": 0.734235237
+    },
+    {
+      "cpu_client_s": 0.164447703,
+      "cpu_server_s": 0.569601494,
+      "cpu_total_s": 0.734049197,
+      "query_index": 304,
+      "server_pir_calls": 29786,
+      "wall_s": 0.732883762
+    },
+    {
+      "cpu_client_s": 0.178847135,
+      "cpu_server_s": 0.574348095,
+      "cpu_total_s": 0.75319523,
+      "query_index": 305,
+      "server_pir_calls": 30091,
+      "wall_s": 0.751963374
+    },
+    {
+      "cpu_client_s": 0.139203762,
+      "cpu_server_s": 0.559073451,
+      "cpu_total_s": 0.698277213,
+      "query_index": 306,
+      "server_pir_calls": 29380,
+      "wall_s": 0.697174585
+    },
+    {
+      "cpu_client_s": 0.160074719,
+      "cpu_server_s": 0.568207653,
+      "cpu_total_s": 0.728282372,
+      "query_index": 307,
+      "server_pir_calls": 29750,
+      "wall_s": 0.727175778
+    },
+    {
+      "cpu_client_s": 0.168360476,
+      "cpu_server_s": 0.57123693,
+      "cpu_total_s": 0.739597406,
+      "query_index": 308,
+      "server_pir_calls": 29901,
+      "wall_s": 0.73828455
+    },
+    {
+      "cpu_client_s": 0.174127233,
+      "cpu_server_s": 0.573190113,
+      "cpu_total_s": 0.747317346,
+      "query_index": 309,
+      "server_pir_calls": 29987,
+      "wall_s": 0.746200419
+    },
+    {
+      "cpu_client_s": 0.176274886,
+      "cpu_server_s": 0.572523142,
+      "cpu_total_s": 0.748798028,
+      "query_index": 310,
+      "server_pir_calls": 30013,
+      "wall_s": 0.747453845
+    },
+    {
+      "cpu_client_s": 0.161933946,
+      "cpu_server_s": 0.568048362,
+      "cpu_total_s": 0.729982308,
+      "query_index": 311,
+      "server_pir_calls": 29748,
+      "wall_s": 0.728826681
+    },
+    {
+      "cpu_client_s": 0.170850637,
+      "cpu_server_s": 0.572710424,
+      "cpu_total_s": 0.743561061,
+      "query_index": 312,
+      "server_pir_calls": 29958,
+      "wall_s": 0.742362667
+    },
+    {
+      "cpu_client_s": 0.1553412,
+      "cpu_server_s": 0.566982618,
+      "cpu_total_s": 0.722323818,
+      "query_index": 313,
+      "server_pir_calls": 29649,
+      "wall_s": 0.72108367
+    },
+    {
+      "cpu_client_s": 0.167452645,
+      "cpu_server_s": 0.570850661,
+      "cpu_total_s": 0.738303306,
+      "query_index": 314,
+      "server_pir_calls": 29859,
+      "wall_s": 0.737105866
+    },
+    {
+      "cpu_client_s": 0.158366964,
+      "cpu_server_s": 0.567619276,
+      "cpu_total_s": 0.72598624,
+      "query_index": 315,
+      "server_pir_calls": 29697,
+      "wall_s": 0.724359191
+    },
+    {
+      "cpu_client_s": 0.172934081,
+      "cpu_server_s": 0.571986396,
+      "cpu_total_s": 0.744920477,
+      "query_index": 316,
+      "server_pir_calls": 30024,
+      "wall_s": 0.743767056
+    },
+    {
+      "cpu_client_s": 0.164708654,
+      "cpu_server_s": 0.569183193,
+      "cpu_total_s": 0.733891847,
+      "query_index": 317,
+      "server_pir_calls": 29861,
+      "wall_s": 0.732681527
+    },
+    {
+      "cpu_client_s": 0.15409215,
+      "cpu_server_s": 0.563679924,
+      "cpu_total_s": 0.717772074,
+      "query_index": 318,
+      "server_pir_calls": 29559,
+      "wall_s": 0.716737221
+    },
+    {
+      "cpu_client_s": 0.18562117,
+      "cpu_server_s": 0.577621929,
+      "cpu_total_s": 0.763243099,
+      "query_index": 319,
+      "server_pir_calls": 30264,
+      "wall_s": 0.761868219
+    },
+    {
+      "cpu_client_s": 0.152674395,
+      "cpu_server_s": 0.725420012,
+      "cpu_total_s": 0.878094407,
+      "query_index": 320,
+      "server_pir_calls": 29599,
+      "wall_s": 0.876757978
+    },
+    {
+      "cpu_client_s": 0.160478615,
+      "cpu_server_s": 0.616282792,
+      "cpu_total_s": 0.776761407,
+      "query_index": 321,
+      "server_pir_calls": 29759,
+      "wall_s": 0.775645373
+    },
+    {
+      "cpu_client_s": 0.156057992,
+      "cpu_server_s": 0.571114197,
+      "cpu_total_s": 0.727172189,
+      "query_index": 322,
+      "server_pir_calls": 29719,
+      "wall_s": 0.725904466
+    },
+    {
+      "cpu_client_s": 0.186195554,
+      "cpu_server_s": 0.630046167,
+      "cpu_total_s": 0.816241721,
+      "query_index": 323,
+      "server_pir_calls": 30333,
+      "wall_s": 0.814924977
+    },
+    {
+      "cpu_client_s": 0.16585295,
+      "cpu_server_s": 0.571142937,
+      "cpu_total_s": 0.736995887,
+      "query_index": 324,
+      "server_pir_calls": 29925,
+      "wall_s": 0.735752767
+    },
+    {
+      "cpu_client_s": 0.163431548,
+      "cpu_server_s": 0.621513732,
+      "cpu_total_s": 0.78494528,
+      "query_index": 325,
+      "server_pir_calls": 29849,
+      "wall_s": 0.783691511
+    },
+    {
+      "cpu_client_s": 0.182063239,
+      "cpu_server_s": 0.579755974,
+      "cpu_total_s": 0.761819213,
+      "query_index": 326,
+      "server_pir_calls": 30230,
+      "wall_s": 0.76071718
+    },
+    {
+      "cpu_client_s": 0.160630017,
+      "cpu_server_s": 0.615027409,
+      "cpu_total_s": 0.775657426,
+      "query_index": 327,
+      "server_pir_calls": 29794,
+      "wall_s": 0.774404851
+    },
+    {
+      "cpu_client_s": 0.182812965,
+      "cpu_server_s": 0.62447624,
+      "cpu_total_s": 0.807289205,
+      "query_index": 328,
+      "server_pir_calls": 30195,
+      "wall_s": 0.806012647
+    },
+    {
+      "cpu_client_s": 0.167144455,
+      "cpu_server_s": 0.572364374,
+      "cpu_total_s": 0.739508829,
+      "query_index": 329,
+      "server_pir_calls": 29896,
+      "wall_s": 0.738356833
+    },
+    {
+      "cpu_client_s": 0.16013526,
+      "cpu_server_s": 0.619283592,
+      "cpu_total_s": 0.779418852,
+      "query_index": 330,
+      "server_pir_calls": 29808,
+      "wall_s": 0.777753008
+    },
+    {
+      "cpu_client_s": 0.152650849,
+      "cpu_server_s": 0.564673489,
+      "cpu_total_s": 0.717324338,
+      "query_index": 331,
+      "server_pir_calls": 29649,
+      "wall_s": 0.716143463
+    },
+    {
+      "cpu_client_s": 0.166369119,
+      "cpu_server_s": 0.573082778,
+      "cpu_total_s": 0.739451897,
+      "query_index": 332,
+      "server_pir_calls": 29909,
+      "wall_s": 0.738307098
+    },
+    {
+      "cpu_client_s": 0.153318574,
+      "cpu_server_s": 0.5675065,
+      "cpu_total_s": 0.720825074,
+      "query_index": 333,
+      "server_pir_calls": 29689,
+      "wall_s": 0.719603031
+    },
+    {
+      "cpu_client_s": 0.143786429,
+      "cpu_server_s": 0.561385421,
+      "cpu_total_s": 0.70517185,
+      "query_index": 334,
+      "server_pir_calls": 29490,
+      "wall_s": 0.704193286
+    },
+    {
+      "cpu_client_s": 0.157220006,
+      "cpu_server_s": 0.568488007,
+      "cpu_total_s": 0.725708013,
+      "query_index": 335,
+      "server_pir_calls": 29727,
+      "wall_s": 0.723275249
+    },
+    {
+      "cpu_client_s": 0.179308253,
+      "cpu_server_s": 0.574913375,
+      "cpu_total_s": 0.754221628,
+      "query_index": 336,
+      "server_pir_calls": 30179,
+      "wall_s": 0.752976842
+    },
+    {
+      "cpu_client_s": 0.147690789,
+      "cpu_server_s": 0.563599357,
+      "cpu_total_s": 0.711290146,
+      "query_index": 337,
+      "server_pir_calls": 29532,
+      "wall_s": 0.710346619
+    },
+    {
+      "cpu_client_s": 0.155789373,
+      "cpu_server_s": 0.566576036,
+      "cpu_total_s": 0.722365409,
+      "query_index": 338,
+      "server_pir_calls": 29720,
+      "wall_s": 0.720694403
+    },
+    {
+      "cpu_client_s": 0.159852495,
+      "cpu_server_s": 0.569089778,
+      "cpu_total_s": 0.728942273,
+      "query_index": 339,
+      "server_pir_calls": 29827,
+      "wall_s": 0.72772159
+    },
+    {
+      "cpu_client_s": 0.15300001,
+      "cpu_server_s": 0.565115976,
+      "cpu_total_s": 0.718115986,
+      "query_index": 340,
+      "server_pir_calls": 29640,
+      "wall_s": 0.716985848
+    },
+    {
+      "cpu_client_s": 0.181407989,
+      "cpu_server_s": 0.577113648,
+      "cpu_total_s": 0.758521637,
+      "query_index": 341,
+      "server_pir_calls": 30149,
+      "wall_s": 0.757249575
+    },
+    {
+      "cpu_client_s": 0.180957323,
+      "cpu_server_s": 0.576901476,
+      "cpu_total_s": 0.757858799,
+      "query_index": 342,
+      "server_pir_calls": 30183,
+      "wall_s": 0.756672058
+    },
+    {
+      "cpu_client_s": 0.179148939,
+      "cpu_server_s": 0.574586466,
+      "cpu_total_s": 0.753735405,
+      "query_index": 343,
+      "server_pir_calls": 30157,
+      "wall_s": 0.75254086
+    },
+    {
+      "cpu_client_s": 0.163692395,
+      "cpu_server_s": 0.569685282,
+      "cpu_total_s": 0.733377677,
+      "query_index": 344,
+      "server_pir_calls": 29782,
+      "wall_s": 0.732079409
+    },
+    {
+      "cpu_client_s": 0.153501836,
+      "cpu_server_s": 0.564535149,
+      "cpu_total_s": 0.718036985,
+      "query_index": 345,
+      "server_pir_calls": 29644,
+      "wall_s": 0.716921459
+    },
+    {
+      "cpu_client_s": 0.154328159,
+      "cpu_server_s": 0.567211492,
+      "cpu_total_s": 0.721539651,
+      "query_index": 346,
+      "server_pir_calls": 29676,
+      "wall_s": 0.719838801
+    },
+    {
+      "cpu_client_s": 0.166641949,
+      "cpu_server_s": 0.569617938,
+      "cpu_total_s": 0.736259887,
+      "query_index": 347,
+      "server_pir_calls": 29892,
+      "wall_s": 0.7351978
+    },
+    {
+      "cpu_client_s": 0.17418555,
+      "cpu_server_s": 0.572472049,
+      "cpu_total_s": 0.746657599,
+      "query_index": 348,
+      "server_pir_calls": 30019,
+      "wall_s": 0.745517512
+    },
+    {
+      "cpu_client_s": 0.157420757,
+      "cpu_server_s": 0.567483407,
+      "cpu_total_s": 0.724904164,
+      "query_index": 349,
+      "server_pir_calls": 29734,
+      "wall_s": 0.723187773
+    },
+    {
+      "cpu_client_s": 0.139971145,
+      "cpu_server_s": 0.55998711,
+      "cpu_total_s": 0.699958255,
+      "query_index": 350,
+      "server_pir_calls": 29357,
+      "wall_s": 0.698794498
+    },
+    {
+      "cpu_client_s": 0.155940624,
+      "cpu_server_s": 0.567550765,
+      "cpu_total_s": 0.723491389,
+      "query_index": 351,
+      "server_pir_calls": 29665,
+      "wall_s": 0.721969959
+    },
+    {
+      "cpu_client_s": 0.185345285,
+      "cpu_server_s": 0.577575417,
+      "cpu_total_s": 0.762920702,
+      "query_index": 352,
+      "server_pir_calls": 30267,
+      "wall_s": 0.761650976
+    },
+    {
+      "cpu_client_s": 0.19739475,
+      "cpu_server_s": 0.712069648,
+      "cpu_total_s": 0.909464398,
+      "query_index": 353,
+      "server_pir_calls": 29659,
+      "wall_s": 0.730413942
+    },
+    {
+      "cpu_client_s": 0.230366447,
+      "cpu_server_s": 0.725576338,
+      "cpu_total_s": 0.955942785,
+      "query_index": 354,
+      "server_pir_calls": 29886,
+      "wall_s": 0.746790109
+    },
+    {
+      "cpu_client_s": 0.157333016,
+      "cpu_server_s": 0.5659007,
+      "cpu_total_s": 0.723233716,
+      "query_index": 355,
+      "server_pir_calls": 29685,
+      "wall_s": 0.721485687
+    },
+    {
+      "cpu_client_s": 0.164549727,
+      "cpu_server_s": 0.564588113,
+      "cpu_total_s": 0.72913784,
+      "query_index": 356,
+      "server_pir_calls": 29889,
+      "wall_s": 0.727776408
+    },
+    {
+      "cpu_client_s": 0.145721204,
+      "cpu_server_s": 0.558544309,
+      "cpu_total_s": 0.704265513,
+      "query_index": 357,
+      "server_pir_calls": 29508,
+      "wall_s": 0.703035391
+    },
+    {
+      "cpu_client_s": 0.182700797,
+      "cpu_server_s": 0.572367244,
+      "cpu_total_s": 0.755068041,
+      "query_index": 358,
+      "server_pir_calls": 30267,
+      "wall_s": 0.753812095
+    },
+    {
+      "cpu_client_s": 0.163070231,
+      "cpu_server_s": 0.564218113,
+      "cpu_total_s": 0.727288344,
+      "query_index": 359,
+      "server_pir_calls": 29693,
+      "wall_s": 0.72618327
+    },
+    {
+      "cpu_client_s": 0.186757545,
+      "cpu_server_s": 0.581705354,
+      "cpu_total_s": 0.768462899,
+      "query_index": 360,
+      "server_pir_calls": 29910,
+      "wall_s": 0.767184977
+    },
+    {
+      "cpu_client_s": 0.216930931,
+      "cpu_server_s": 0.581619329,
+      "cpu_total_s": 0.79855026,
+      "query_index": 361,
+      "server_pir_calls": 30403,
+      "wall_s": 0.797181028
+    },
+    {
+      "cpu_client_s": 0.209028864,
+      "cpu_server_s": 0.580293464,
+      "cpu_total_s": 0.789322328,
+      "query_index": 362,
+      "server_pir_calls": 30306,
+      "wall_s": 0.788022172
+    },
+    {
+      "cpu_client_s": 0.17192169,
+      "cpu_server_s": 0.564475825,
+      "cpu_total_s": 0.736397515,
+      "query_index": 363,
+      "server_pir_calls": 29625,
+      "wall_s": 0.735137146
+    },
+    {
+      "cpu_client_s": 0.191974692,
+      "cpu_server_s": 0.57550277,
+      "cpu_total_s": 0.767477462,
+      "query_index": 364,
+      "server_pir_calls": 29929,
+      "wall_s": 0.766093963
+    },
+    {
+      "cpu_client_s": 0.168585196,
+      "cpu_server_s": 0.563714575,
+      "cpu_total_s": 0.732299771,
+      "query_index": 365,
+      "server_pir_calls": 29511,
+      "wall_s": 0.731080744
+    },
+    {
+      "cpu_client_s": 0.182095956,
+      "cpu_server_s": 0.570155284,
+      "cpu_total_s": 0.75225124,
+      "query_index": 366,
+      "server_pir_calls": 29763,
+      "wall_s": 0.751007135
+    },
+    {
+      "cpu_client_s": 0.168272788,
+      "cpu_server_s": 0.562845584,
+      "cpu_total_s": 0.731118372,
+      "query_index": 367,
+      "server_pir_calls": 29509,
+      "wall_s": 0.729845327
+    },
+    {
+      "cpu_client_s": 0.177276464,
+      "cpu_server_s": 0.567835886,
+      "cpu_total_s": 0.74511235,
+      "query_index": 368,
+      "server_pir_calls": 29741,
+      "wall_s": 0.743966221
+    },
+    {
+      "cpu_client_s": 0.175907886,
+      "cpu_server_s": 0.56656776,
+      "cpu_total_s": 0.742475646,
+      "query_index": 369,
+      "server_pir_calls": 29685,
+      "wall_s": 0.741167921
+    },
+    {
+      "cpu_client_s": 0.211679958,
+      "cpu_server_s": 0.579231873,
+      "cpu_total_s": 0.790911831,
+      "query_index": 370,
+      "server_pir_calls": 30330,
+      "wall_s": 0.789620708
+    },
+    {
+      "cpu_client_s": 0.190936077,
+      "cpu_server_s": 0.570957197,
+      "cpu_total_s": 0.761893274,
+      "query_index": 371,
+      "server_pir_calls": 29954,
+      "wall_s": 0.760569142
+    },
+    {
+      "cpu_client_s": 0.173239933,
+      "cpu_server_s": 0.565997274,
+      "cpu_total_s": 0.739237207,
+      "query_index": 372,
+      "server_pir_calls": 29660,
+      "wall_s": 0.737959897
+    },
+    {
+      "cpu_client_s": 0.199868544,
+      "cpu_server_s": 0.576294923,
+      "cpu_total_s": 0.776163467,
+      "query_index": 373,
+      "server_pir_calls": 30180,
+      "wall_s": 0.774994647
+    },
+    {
+      "cpu_client_s": 0.174552339,
+      "cpu_server_s": 0.566322821,
+      "cpu_total_s": 0.74087516,
+      "query_index": 374,
+      "server_pir_calls": 29696,
+      "wall_s": 0.739539715
+    },
+    {
+      "cpu_client_s": 0.173050201,
+      "cpu_server_s": 0.567326805,
+      "cpu_total_s": 0.740377006,
+      "query_index": 375,
+      "server_pir_calls": 29726,
+      "wall_s": 0.739100304
+    },
+    {
+      "cpu_client_s": 0.178977364,
+      "cpu_server_s": 0.568173235,
+      "cpu_total_s": 0.747150599,
+      "query_index": 376,
+      "server_pir_calls": 29801,
+      "wall_s": 0.745891365
+    },
+    {
+      "cpu_client_s": 0.166535893,
+      "cpu_server_s": 0.564918354,
+      "cpu_total_s": 0.731454247,
+      "query_index": 377,
+      "server_pir_calls": 29594,
+      "wall_s": 0.730216444
+    },
+    {
+      "cpu_client_s": 0.19085877,
+      "cpu_server_s": 0.572349835,
+      "cpu_total_s": 0.763208605,
+      "query_index": 378,
+      "server_pir_calls": 29973,
+      "wall_s": 0.761871869
+    },
+    {
+      "cpu_client_s": 0.196688672,
+      "cpu_server_s": 0.573420203,
+      "cpu_total_s": 0.770108875,
+      "query_index": 379,
+      "server_pir_calls": 30042,
+      "wall_s": 0.768864619
+    },
+    {
+      "cpu_client_s": 0.264841786,
+      "cpu_server_s": 0.719253504,
+      "cpu_total_s": 0.98409529,
+      "query_index": 380,
+      "server_pir_calls": 30043,
+      "wall_s": 0.770236749
+    },
+    {
+      "cpu_client_s": 0.219962271,
+      "cpu_server_s": 0.693499836,
+      "cpu_total_s": 0.913462107,
+      "query_index": 381,
+      "server_pir_calls": 29685,
+      "wall_s": 0.725009782
+    },
+    {
+      "cpu_client_s": 0.175960785,
+      "cpu_server_s": 0.57169934,
+      "cpu_total_s": 0.747660125,
+      "query_index": 382,
+      "server_pir_calls": 30102,
+      "wall_s": 0.746343192
+    },
+    {
+      "cpu_client_s": 0.162254925,
+      "cpu_server_s": 0.566189209,
+      "cpu_total_s": 0.728444134,
+      "query_index": 383,
+      "server_pir_calls": 29824,
+      "wall_s": 0.727124126
+    },
+    {
+      "cpu_client_s": 0.152955926,
+      "cpu_server_s": 0.562806461,
+      "cpu_total_s": 0.715762387,
+      "query_index": 384,
+      "server_pir_calls": 29653,
+      "wall_s": 0.7141791
+    },
+    {
+      "cpu_client_s": 0.154969927,
+      "cpu_server_s": 0.565151185,
+      "cpu_total_s": 0.720121112,
+      "query_index": 385,
+      "server_pir_calls": 29718,
+      "wall_s": 0.718770448
+    },
+    {
+      "cpu_client_s": 0.173874422,
+      "cpu_server_s": 0.571335256,
+      "cpu_total_s": 0.745209678,
+      "query_index": 386,
+      "server_pir_calls": 30055,
+      "wall_s": 0.744228005
+    },
+    {
+      "cpu_client_s": 0.170701094,
+      "cpu_server_s": 0.569153898,
+      "cpu_total_s": 0.739854992,
+      "query_index": 387,
+      "server_pir_calls": 29934,
+      "wall_s": 0.738501597
+    },
+    {
+      "cpu_client_s": 0.166042856,
+      "cpu_server_s": 0.566972605,
+      "cpu_total_s": 0.733015461,
+      "query_index": 388,
+      "server_pir_calls": 29855,
+      "wall_s": 0.731707836
+    },
+    {
+      "cpu_client_s": 0.192551265,
+      "cpu_server_s": 0.576901063,
+      "cpu_total_s": 0.769452328,
+      "query_index": 389,
+      "server_pir_calls": 30282,
+      "wall_s": 0.768203021
+    },
+    {
+      "cpu_client_s": 0.165324799,
+      "cpu_server_s": 0.567076021,
+      "cpu_total_s": 0.73240082,
+      "query_index": 390,
+      "server_pir_calls": 29811,
+      "wall_s": 0.731031108
+    },
+    {
+      "cpu_client_s": 0.188803328,
+      "cpu_server_s": 0.575789403,
+      "cpu_total_s": 0.764592731,
+      "query_index": 391,
+      "server_pir_calls": 30235,
+      "wall_s": 0.763211914
+    },
+    {
+      "cpu_client_s": 0.174181787,
+      "cpu_server_s": 0.570251338,
+      "cpu_total_s": 0.744433125,
+      "query_index": 392,
+      "server_pir_calls": 30041,
+      "wall_s": 0.743142316
+    },
+    {
+      "cpu_client_s": 0.178213025,
+      "cpu_server_s": 0.572463352,
+      "cpu_total_s": 0.750676377,
+      "query_index": 393,
+      "server_pir_calls": 30133,
+      "wall_s": 0.749410357
+    },
+    {
+      "cpu_client_s": 0.1645701,
+      "cpu_server_s": 0.568495228,
+      "cpu_total_s": 0.733065328,
+      "query_index": 394,
+      "server_pir_calls": 29924,
+      "wall_s": 0.731774122
+    },
+    {
+      "cpu_client_s": 0.175133944,
+      "cpu_server_s": 0.571179326,
+      "cpu_total_s": 0.74631327,
+      "query_index": 395,
+      "server_pir_calls": 30077,
+      "wall_s": 0.745123081
+    },
+    {
+      "cpu_client_s": 0.183904654,
+      "cpu_server_s": 0.57527483,
+      "cpu_total_s": 0.759179484,
+      "query_index": 396,
+      "server_pir_calls": 30249,
+      "wall_s": 0.757861904
+    },
+    {
+      "cpu_client_s": 0.169565014,
+      "cpu_server_s": 0.570327744,
+      "cpu_total_s": 0.739892758,
+      "query_index": 397,
+      "server_pir_calls": 29991,
+      "wall_s": 0.738759834
+    },
+    {
+      "cpu_client_s": 0.15198384,
+      "cpu_server_s": 0.567351653,
+      "cpu_total_s": 0.719335493,
+      "query_index": 398,
+      "server_pir_calls": 29641,
+      "wall_s": 0.718042759
+    },
+    {
+      "cpu_client_s": 0.160058453,
+      "cpu_server_s": 0.564937113,
+      "cpu_total_s": 0.724995566,
+      "query_index": 399,
+      "server_pir_calls": 29740,
+      "wall_s": 0.723817055
+    }
+  ],
+  "queries": 400,
+  "searches_per_epoch": 41.03333333333333,
+  "server_pir_calls_total": 11942980,
+  "server_role": "PianoPIRServer.PrivateQuery only; in Piano the offline phase is a raw database stream the client consumes, so the server performs no offline computation in this reference implementation",
+  "steps": 20,
+  "succ_query_num": 766741,
+  "support_batch_num": 2462,
+  "total_query_num": 768000,
+  "vectors": 2681468,
+  "wall_prep_client_hint_s": 4.906974938
+}

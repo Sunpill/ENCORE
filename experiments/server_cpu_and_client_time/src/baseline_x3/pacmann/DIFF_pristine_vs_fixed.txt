@@ -1,0 +1,165 @@
+diff -r /encore/runs/followup_0917/baselines/work/pacmann/pianopir/batch-pir.go /encore/runs/pacmann_recovery_0924/fixed/pacmann/pianopir/batch-pir.go
+175c175,182
+< 	queryNumToMake := len(idx) / int(p.config.PartitionNum)
+---
+> 	// FIX(record-delivery): the per-partition allowance has to be big enough that no
+> 	// requested index is dropped. len(idx)/PartitionNum only suffices for a perfectly
+> 	// balanced placement, but the partitions are contiguous id ranges and graph
+> 	// neighbour lists are clustered in id space, so real batches overflow and the
+> 	// overflow was zero-filled below without an error. len(idx) is the worst case, and
+> 	// every partition still issues exactly the same number of sub-PIR queries, so the
+> 	// access pattern stays index-independent.
+> 	queryNumToMake := len(idx)
+188a196,228
+> 	// ---- DIAG (counting only) ----
+> 	DiagCalls++
+> 	DiagTotalIdx += uint64(len(idx))
+> 	DiagCap = uint64(queryNumToMake)
+> 	{
+> 		seen := make(map[uint64]bool, len(idx))
+> 		for _, v := range idx {
+> 			seen[v] = true
+> 		}
+> 		DiagDistinctIdx += uint64(len(seen))
+> 		for i := uint64(0); i < p.config.PartitionNum; i++ {
+> 			load := len(partitionQueries[i])
+> 			if uint64(load) > DiagMaxLoad {
+> 				DiagMaxLoad = uint64(load)
+> 			}
+> 			if load < diagHistMax {
+> 				DiagLoadHist[load]++
+> 			}
+> 			if load > queryNumToMake {
+> 				DiagOverflow += uint64(load - queryNumToMake)
+> 			}
+> 			for c := 0; c < diagHistMax; c++ {
+> 				if load < c {
+> 					DiagServedIfCap[c] += uint64(load)
+> 				} else {
+> 					DiagServedIfCap[c] += uint64(c)
+> 				}
+> 			}
+> 		}
+> 		DiagReqTotal += uint64(len(idx))
+> 	}
+> 	// ---- end DIAG ----
+> 
+203c243,245
+< 				_, _ = p.subPIR[i].Query(0, false) // just make a dummy query
+---
+> 				_, __derr := p.subPIR[i].Query(0, false) // just make a dummy query
+> 				DiagDummyIssued++
+> 				DiagClassify(__derr)
+205c247,249
+< 				query, _ := p.subPIR[i].Query(partitionQueries[i][j]-i*p.config.PartitionSize, true)
+---
+> 				query, __rerr := p.subPIR[i].Query(partitionQueries[i][j]-i*p.config.PartitionSize, true)
+> 				DiagRealIssued++
+> 				DiagClassify(__rerr)
+226a271
+> 			DiagOutServed++
+228a274
+> 			DiagOutMissing++
+244c290,292
+< 		p.QueriesMadeInPartition += uint64(queryNumToMake)
+---
+> 		// budget accounting charges only the real queries, i.e. the old queryNumToMake,
+> 		// so the epoch cadence is unchanged from the published run.
+> 		p.QueriesMadeInPartition += uint64(len(idx) / int(p.config.PartitionNum))
+Only in /encore/runs/pacmann_recovery_0924/fixed/pacmann/pianopir: cpuacct.go
+Only in /encore/runs/pacmann_recovery_0924/fixed/pacmann/pianopir: diag.go
+diff -r /encore/runs/followup_0917/baselines/work/pacmann/pianopir/pir.go /encore/runs/pacmann_recovery_0924/fixed/pacmann/pianopir/pir.go
+41a42,43
+> 	__c0 := CPUNanos()
+> 	defer func() { addServerCPU(CPUNanos() - __c0) }()
+65a68,69
+> 	__c0 := CPUNanos()
+> 	defer func() { addServerCPU(CPUNanos() - __c0) }()
+diff -r /encore/runs/followup_0917/baselines/work/pacmann/private-search.go /encore/runs/pacmann_recovery_0924/fixed/pacmann/private-search.go
+6a7
+> 	"encoding/json"
+35a37,42
+> // Per-party CPU accounting added for the baseline computation measurement.
+> var prepRawDBCPU int64
+> var prepAllocCPU int64
+> var prepHintCPU int64
+> var prepHintWall float64
+> 
+219a227,228
+> 	perQuery := make([]map[string]float64, 0, q)
+> 	maintenanceEvents := make([]map[string]float64, 0)
+223a233,235
+> 		__s0, __n0 := pianopir.ServerCPU()
+> 		__c0 := pianopir.CPUNanos()
+> 		__w0 := time.Now()
+224a237,247
+> 		__wall := time.Since(__w0).Seconds()
+> 		__c1 := pianopir.CPUNanos()
+> 		__s1, __n1 := pianopir.ServerCPU()
+> 		perQuery = append(perQuery, map[string]float64{
+> 			"query_index":      float64(i),
+> 			"wall_s":           __wall,
+> 			"cpu_total_s":      float64(__c1-__c0) / 1e9,
+> 			"cpu_server_s":     float64(__s1-__s0) / 1e9,
+> 			"cpu_client_s":     float64((__c1-__c0)-(__s1-__s0)) / 1e9,
+> 			"server_pir_calls": float64(__n1 - __n0),
+> 		})
+228a252,253
+> 			__m0 := pianopir.CPUNanos()
+> 			__ms0, _ := pianopir.ServerCPU()
+229a255,256
+> 			__m1 := pianopir.CPUNanos()
+> 			__ms1, _ := pianopir.ServerCPU()
+231a259,264
+> 			maintenanceEvents = append(maintenanceEvents, map[string]float64{
+> 				"after_query":  float64(i),
+> 				"wall_s":       end.Sub(start).Seconds(),
+> 				"cpu_total_s":  float64(__m1-__m0) / 1e9,
+> 				"cpu_server_s": float64(__ms1-__ms0) / 1e9,
+> 			})
+245a279
+> 	pianopir.DiagDump(os.Getenv("PACMANN_DIAG_REPORT"))
+331a366,395
+> 
+> 	if path := os.Getenv("PACMANN_CPU_REPORT"); path != "" {
+> 		__sTot, __sCalls := pianopir.ServerCPU()
+> 		report := map[string]interface{}{
+> 			"dimension":                     dim,
+> 			"vectors":                       n,
+> 			"queries":                       q,
+> 			"steps":                         *stepN,
+> 			"parallel":                      *parallelN,
+> 			"cpu_clock":                     "CLOCK_PROCESS_CPUTIME_ID, ns, all threads of this process",
+> 			"server_role":                   "PianoPIRServer.PrivateQuery only; in Piano the offline phase is a raw database stream the client consumes, so the server performs no offline computation in this reference implementation",
+> 			"cpu_prep_rawdb_build_s":        float64(prepRawDBCPU) / 1e9,
+> 			"cpu_prep_pir_alloc_s":          float64(prepAllocCPU) / 1e9,
+> 			"cpu_prep_client_hint_s":        float64(prepHintCPU) / 1e9,
+> 			"wall_prep_client_hint_s":       prepHintWall,
+> 			"support_batch_num":             queryEngine.PIR.SupportBatchNum,
+> 			"searches_per_epoch":            float64(queryEngine.PIR.SupportBatchNum) / (float64(*stepN) * float64(*parallelN)),
+> 			"cpu_server_total_s":            float64(__sTot) / 1e9,
+> 			"server_pir_calls_total":        __sCalls,
+> 			"cpu_whole_process_at_end_s":    float64(pianopir.CPUNanos()) / 1e9,
+> 			"per_query":                     perQuery,
+> 			"maintenance_events":            maintenanceEvents,
+> 			"avg_online_wall_s_as_reported": avgTime,
+> 			"total_query_num":               queryEngine.totalQueryNum,
+> 			"succ_query_num":                queryEngine.succQueryNum,
+> 		}
+> 		b, _ := json.MarshalIndent(report, "", "  ")
+> 		_ = os.WriteFile(path, b, 0644)
+> 		log.Printf("Wrote CPU report to %s", path)
+> 	}
+355a420
+> 	__a0 := pianopir.CPUNanos()
+404a470
+> 	__a1 := pianopir.CPUNanos()
+405a472,473
+> 	__a2 := pianopir.CPUNanos()
+> 	__hw := time.Now()
+411a480,484
+> 	__a3 := pianopir.CPUNanos()
+> 	prepRawDBCPU = __a1 - __a0
+> 	prepAllocCPU = __a2 - __a1
+> 	prepHintCPU = __a3 - __a2
+> 	prepHintWall = time.Since(__hw).Seconds()

@@ -1,0 +1,187 @@
+{
+ "L": 16384,
+ "system_seed": 3,
+ "perm_seed": 2,
+ "saq_srand_seed": 20260917,
+ "capacity": 3012,
+ "assignment": {
+  "N": 32893221,
+  "L": 16384,
+  "cap": 3012,
+  "max": 3012,
+  "min": 1,
+  "empty_cells": 0,
+  "cells_at_cap": 3601,
+  "spill_fraction": 0.0682223853966749,
+  "fallback_count": 5561,
+  "cap_s": 126.60844850540161
+ },
+ "kmeans": {
+  "L": 16384,
+  "system_seed": 3,
+  "sample_seed": 2,
+  "kmeans_seed": 3,
+  "training_points": 1600000,
+  "niter": 20,
+  "obj": [
+   1932367.3000634313,
+   1136119.2560203671,
+   1107646.7421600223,
+   1097713.800256908,
+   1092603.0529973507,
+   1089531.0662293434,
+   1087507.00452286,
+   1086083.80123955,
+   1085034.6738573313,
+   1084238.3670625687,
+   1083623.7066793442,
+   1083129.0499156713,
+   1082719.439059198,
+   1082393.554909587,
+   1082123.2739601731,
+   1081900.5937993526,
+   1081714.9505448937,
+   1081560.7879175544,
+   1081429.880042255,
+   1081318.7872474194
+  ],
+  "empty_splits": 0,
+  "train_s": 93.88471865653992,
+  "sample_index_sha256": "ba9eff8148111d4cc7200dc20f8330f1c567afdfc36aad7c0a524d3accddcaa3"
+ },
+ "codecs": {
+  "1": {
+   "official_saq_commit": "2163ebcedd0ad9c9f4de326e6ca7a860f9eafe52",
+   "implementation": "official_source_plus_onebit_code_transfer_fix",
+   "N": 32893221,
+   "D": 768,
+   "L": 16384,
+   "average_bits_requested": 1,
+   "native_record_bytes": 192,
+   "packed_record_bytes_with_ID": 132,
+   "document_ID_bytes": 4,
+   "packed_roundtrip_mismatches": 0,
+   "serialized_all_bytes_equal": true,
+   "reloaded_estimator_samples": 32,
+   "reloaded_estimator_max_error": 0,
+   "nonfinite_long_factor_fields": 0,
+   "pruning_used": false,
+   "plan": [
+    [
+     384,
+     2
+    ],
+    [
+     384,
+     0
+    ]
+   ],
+   "sections": [
+    {
+     "offset": 0,
+     "bytes": 16
+    },
+    {
+     "offset": 64,
+     "bytes": 48
+    },
+    {
+     "offset": 128,
+     "bytes": 48
+    },
+    {
+     "offset": 176,
+     "bytes": 16
+    }
+   ],
+   "packed_sha256": "10832f46d8345ec9f55f2f0b06092f7139cf428bc1a6a9804c86bd7533dcf3b7",
+   "packed_file_bytes": 4341905172
+  },
+  "2": {
+   "official_saq_commit": "2163ebcedd0ad9c9f4de326e6ca7a860f9eafe52",
+   "implementation": "official_source_plus_onebit_code_transfer_fix",
+   "N": 32893221,
+   "D": 768,
+   "L": 16384,
+   "average_bits_requested": 2,
+   "native_record_bytes": 272,
+   "packed_record_bytes_with_ID": 244,
+   "document_ID_bytes": 4,
+   "packed_roundtrip_mismatches": 0,
+   "serialized_all_bytes_equal": true,
+   "reloaded_estimator_samples": 32,
+   "reloaded_estimator_max_error": 0,
+   "nonfinite_long_factor_fields": 0,
+   "pruning_used": false,
+   "plan": [
+    [
+     64,
+     5
+    ],
+    [
+     192,
+     3
+    ],
+    [
+     256,
+     2
+    ],
+    [
+     256,
+     0
+    ]
+   ],
+   "sections": [
+    {
+     "offset": 0,
+     "bytes": 32
+    },
+    {
+     "offset": 64,
+     "bytes": 64
+    },
+    {
+     "offset": 128,
+     "bytes": 112
+    },
+    {
+     "offset": 240,
+     "bytes": 32
+    }
+   ],
+   "packed_sha256": "41cc1434f5be122f4acb24f093712f0b4efd2abee9b994a26b3f337048f9cb53",
+   "packed_file_bytes": 8025945924
+  }
+ },
+ "timing": {
+  "1": {
+   "encode_s": 318.22661447525024,
+   "search_s": [
+    16.50558876991272,
+    13.334472894668579,
+    8.512617826461792
+   ]
+  },
+  "2": {
+   "encode_s": 321.5970597267151,
+   "search_s": [
+    19.00791621208191,
+    18.401191234588623,
+    12.0827157497406
+   ]
+  }
+ },
+ "mean_pool": {
+  "64": 123424.69712140175,
+  "128": 243328.63829787233,
+  "256": 480325.1351689612
+ },
+ "grid": [
+  64,
+  128,
+  256
+ ],
+ "encoder_sha256": "8ad2c5021f6ec0b6b86d1b408048241891360f363d9ed8b5d132dead541b9b72",
+ "script_sha256": "f57ae9eca508438a3992e238a5cd6905bda97b789082adbb832e71412e2614b0",
+ "seconds": 1170.988224029541
+}

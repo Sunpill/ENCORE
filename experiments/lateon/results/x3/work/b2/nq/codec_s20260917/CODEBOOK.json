@@ -1,0 +1,21 @@
+{
+  "sample_docs": 26200,
+  "sample_tokens": 2606608,
+  "heldout_tokens": 50000,
+  "estimated_total_tokens": 266776180.9367939,
+  "centroids": 131072,
+  "formula": "floor power of two of 16 * sqrt(estimated corpus tokens)",
+  "kmeans_iterations": 20,
+  "seed": 20260917,
+  "codec_sha256": "aef54095b4722ed33dff43d153a69ff9a4b5650075844983ef4c085f59dd4a9f",
+  "dtype": "normalized fp16 document input, fp16 centroids, fp16 reconstruction weights",
+  "cutoffs": "global heldout residual quantiles, np.searchsorted side=left",
+  "sample_doc_rows_sha256": "347930152fd0d6bd3cc1c327455b0e79c2f0ebd1f41a957b242c69e627a6e34a",
+  "sample_source": "/encore/runs/lateon_x3_0930/work/b2/nq/sample_s20260917",
+  "gpu_placement": [
+    "820843, GPU-044b7ef2-7bca-5f9f-f195-1fe391e7c57b"
+  ],
+  "faiss_version": "1.14.3",
+  "elapsed_s": 101.71792483329773,
+  "recipe_source": "campaign_0915/.../quality/build_native_index.py make_codebook, verbatim"
+}

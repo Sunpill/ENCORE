@@ -1,0 +1,80 @@
+{
+  "kmeans_seed": 1235,
+  "documents": 8841823,
+  "queries": 400,
+  "dimension": 192,
+  "slot_bits": 5,
+  "clusters": 4224,
+  "probes": 1,
+  "duplicate_percentile": 20,
+  "source": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_msmarco/sweep_prepared",
+  "s0": 354.0,
+  "t_native": 16.46174720171588,
+  "t_range": 10.133600007889337,
+  "rms_target": 1.33,
+  "records_rms": 1.3246390895338525,
+  "records_clip_fraction": 0.0,
+  "variance_kept_by_192": 0.6892735481078553,
+  "encoder": "Same normalized DenseOn FP32 embeddings as COURIER (fresh_msmarco sweep_prepared, full orthogonal rotation)",
+  "transform": "rint(x*s0) @ PCA192 (fitted on rint(x*s0), uncentered), / t, clip [-16,15]; routing k-means on rint(x*s0)",
+  "quality_plaintext": {
+    "pca192_5bit_native_rms": {
+      "t": 16.46174720171588,
+      "rms": 1.3246390895338525,
+      "clip_fraction": 0.0,
+      "mrr_at10": 0.17362202380952382,
+      "ndcg_at10": 0.21106033857436216
+    },
+    "pca192_5bit_range_filling": {
+      "t": 10.133600007889337,
+      "rms": 2.1132550428806973,
+      "clip_fraction": 7.465584303146534e-05,
+      "mrr_at10": 0.18700793650793648,
+      "ndcg_at10": 0.22120625520792886
+    },
+    "pca192_float": {
+      "mrr_at10": 0.18823412698412695,
+      "ndcg_at10": 0.22279315292316937
+    },
+    "full768_float_same_routing": {
+      "mrr_at10": 0.20489583333333336,
+      "ndcg_at10": 0.23665864094050762
+    }
+  },
+  "elapsed_s": 1621.8233473300934,
+  "script_sha256": "4b5e439bea257cf4901a07a23c1db0f39c8ee8a5130796a7efcb551081bb62c2",
+  "files": {
+    "tiptoe_rows.u32": {
+      "bytes": 42440732,
+      "sha256": "271b031c5a739917b6926e0e2b184141c715f9fe04e54bfdcfa6a2ee18d64283"
+    },
+    "tiptoe_records.i8": {
+      "bytes": 2037155136,
+      "sha256": "314c42fadde4ebb0aadaa2ed39267fdcf54a907c3329451a0dd6a07bf2437ae6"
+    },
+    "quality_plaintext.json": {
+      "bytes": 624,
+      "sha256": "14e33e8801830cb16f0704766402beb3b498defbc1db54496f17c2af54ecf8b9"
+    },
+    "tiptoe_pca.npy": {
+      "bytes": 1179776,
+      "sha256": "4021078e4fae5e454fae79ed763bc7d05d6d7a6fbee77cd224279f3b07fbbe88"
+    },
+    "tiptoe_bounds.json": {
+      "bytes": 37837,
+      "sha256": "dfc2d6fd7d1c39d609866475421c2a031c961f3d284c5d1793a3c3dacf638b83"
+    },
+    "tiptoe_centroids.npy": {
+      "bytes": 12976256,
+      "sha256": "c3002312ecec8ec171afd1512cc94e8d6e6ad18d46fe3c9add8c37ac3a0e21dd"
+    },
+    "tiptoe_plaintext_oracle.json": {
+      "bytes": 353680,
+      "sha256": "6473d9b7f444c7c6a6d341df6def15be27ccd9a262d51d9941576c61a68bc246"
+    },
+    "tiptoe_queries.json": {
+      "bytes": 267824,
+      "sha256": "6f4075aa7e97416e45c5247b21e6fafd412f7c127f5cb7cff7de45c944827d90"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+	Command being timed: "env GOMAXPROCS=8 OMP_NUM_THREADS=8 OPENBLAS_NUM_THREADS=8 MKL_NUM_THREADS=8 MATCHED_INPUT=/encore/runs/tiptoe_pca192_0922/inputs MATCHED_OUTPUT=/encore/runs/baseline_x3_0927/tiptoe/run1 SCALING_CTRL=/encore/runs/baseline_x3_0927/tiptoe/ctrl1 MATCHED_DIMS=192 MATCHED_BITS=5 LD_LIBRARY_PATH=/encore/runs/followup_0917/baselines/prefix/lib:/encore/runs/followup_0917/baselines/prefix/lib64 CUDA_VISIBLE_DEVICES= numactl --membind=1 taskset -c 56-63 /encore/runs/baseline_x3_0927/bin/tiptoe_scaling.test -test.run ^TestScalingBaseline$ -test.v -test.timeout 12h"
+	User time (seconds): 10831.05
+	System time (seconds): 414.24
+	Percent of CPU this job got: 57%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 5:23:31
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 16255748
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 43
+	Minor (reclaiming a frame) page faults: 59564280
+	Voluntary context switches: 28163371
+	Involuntary context switches: 1624355
+	Swaps: 0
+	File system inputs: 1248040
+	File system outputs: 3944
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

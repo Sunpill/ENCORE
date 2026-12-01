@@ -1,0 +1,19 @@
+[
+  "/encore/runs/followup_0917/client_cost_v2/compile_preflight_v1/inspire_actor",
+  "--socket",
+  "/tmp/bcpu_2173739_miracl_pillar_c3_level3.sock",
+  "--record-count",
+  "461718",
+  "--record-bytes",
+  "10",
+  "--dim0",
+  "2048",
+  "--warmup-trials",
+  "1",
+  "--out",
+  "/encore/runs/inspire_swap_1119/out/miracl_pillar_c3_level3",
+  "--role",
+  "client",
+  "--target-records",
+  "0,51302,102604,153906,205208,256509,307811,359113,410415,461717"
+]

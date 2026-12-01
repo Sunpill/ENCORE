@@ -1,0 +1,18 @@
+diff -r /encore/runs/tiptoe_pca192_0922/tiptoe/search/utils/rpc.go tiptoe/search/utils/rpc.go
+8a9
+>   "os"
+33,36c34,40
+< const (
+<   ServerPort = 1234
+<   ServerPort2 = 1235
+<   CoordinatorPort = 1237
+---
+> var portOffset, _ = strconv.Atoi(os.Getenv("TIPTOE_PORT_OFFSET"))
+> 
+> var (
+>   ServerPort = 1234 + portOffset
+>   ServerPort2 = 1235 + portOffset
+>   CoordinatorPort = 1237 + portOffset
+> )
+37a42
+> const (

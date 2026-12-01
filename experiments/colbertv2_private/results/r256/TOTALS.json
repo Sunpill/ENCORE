@@ -1,0 +1,239 @@
+{
+  "report": {
+    "1": {
+      "stages_R8192": [
+        {
+          "stage": "cluster",
+          "buckets": 669,
+          "measured_bucket_index": 401,
+          "bucket_records": 842,
+          "record_bytes": 65536,
+          "dim0": 2048,
+          "request_bytes": 311296,
+          "key_bytes": 98304,
+          "response_bytes": 221184,
+          "per_bucket_wire_bytes": 532480,
+          "stage_total_bytes": 356229120,
+          "measurement_source": "REUSED (R-independent, verified identical)",
+          "source_file": "/encore/runs/followup_0917/client_cost_warm_v3/results/COMPLETE.json"
+        },
+        {
+          "stage": "document",
+          "buckets": 12288,
+          "measured_bucket_index": 8378,
+          "bucket_records": 746,
+          "record_bytes": 6004,
+          "dim0": 2048,
+          "request_bytes": 311296,
+          "key_bytes": 98304,
+          "response_bytes": 24576,
+          "per_bucket_wire_bytes": 335872,
+          "stage_total_bytes": 4127195136,
+          "measurement_source": "MEASURED for this R",
+          "source_file": "/encore/runs/followup_0917/client_cost_warm_v3/results/COMPLETE.json"
+        },
+        {
+          "stage": "text",
+          "buckets": 15,
+          "measured_bucket_index": 11,
+          "bucket_records": 502243,
+          "record_bytes": 2048,
+          "dim0": 32768,
+          "request_bytes": 557056,
+          "key_bytes": 98304,
+          "response_bytes": 12288,
+          "per_bucket_wire_bytes": 569344,
+          "stage_total_bytes": 8540160,
+          "measurement_source": "REUSED (R-independent, verified identical)",
+          "source_file": "/encore/runs/followup_0917/client_cost_warm_v3/results/COMPLETE.json"
+        }
+      ],
+      "stages_R256": [
+        {
+          "stage": "cluster",
+          "buckets": 669,
+          "measured_bucket_index": 401,
+          "bucket_records": 842,
+          "record_bytes": 65536,
+          "dim0": 2048,
+          "request_bytes": 311296,
+          "key_bytes": 98304,
+          "response_bytes": 221184,
+          "per_bucket_wire_bytes": 532480,
+          "stage_total_bytes": 356229120,
+          "measurement_source": "REUSED (R-independent, verified identical)",
+          "source_file": "/encore/runs/followup_0917/client_cost_warm_v3/results/COMPLETE.json"
+        },
+        {
+          "stage": "document",
+          "buckets": 384,
+          "measured_bucket_index": 382,
+          "bucket_records": 21277,
+          "record_bytes": 6004,
+          "dim0": 16384,
+          "request_bytes": 425984,
+          "key_bytes": 98304,
+          "response_bytes": 24576,
+          "per_bucket_wire_bytes": 450560,
+          "stage_total_bytes": 173015040,
+          "measurement_source": "MEASURED for this R",
+          "source_file": "/encore/runs/colbert_r256_0923/results/COMPLETE.json"
+        },
+        {
+          "stage": "text",
+          "buckets": 15,
+          "measured_bucket_index": 11,
+          "bucket_records": 502243,
+          "record_bytes": 2048,
+          "dim0": 32768,
+          "request_bytes": 557056,
+          "key_bytes": 98304,
+          "response_bytes": 12288,
+          "per_bucket_wire_bytes": 569344,
+          "stage_total_bytes": 8540160,
+          "measurement_source": "REUSED (R-independent, verified identical)",
+          "source_file": "/encore/runs/followup_0917/client_cost_warm_v3/results/COMPLETE.json"
+        }
+      ],
+      "total_R8192": {
+        "bytes": 4491964416,
+        "MiB": 4283.87
+      },
+      "total_R256": {
+        "bytes": 537784320,
+        "MiB": 512.87
+      },
+      "reproduces_reported_R8192": true,
+      "reported_R8192_MiB": 4283.87,
+      "paper_estimate_recomputed": {
+        "bytes": 493744128,
+        "MiB": 470.87
+      },
+      "paper_estimate_rounded_MiB": 471.0,
+      "measured_vs_estimate_ratio": 1.0892,
+      "estimate_understates_pct": 8.92,
+      "reduction_vs_R8192": 8.353,
+      "vs_courier_ratio": 2.344
+    },
+    "2": {
+      "stages_R8192": [
+        {
+          "stage": "cluster",
+          "buckets": 1083,
+          "measured_bucket_index": 86,
+          "bucket_records": 695,
+          "record_bytes": 65536,
+          "dim0": 2048,
+          "request_bytes": 311296,
+          "key_bytes": 98304,
+          "response_bytes": 221184,
+          "per_bucket_wire_bytes": 532480,
+          "stage_total_bytes": 576675840,
+          "measurement_source": "REUSED (R-independent, verified identical)",
+          "source_file": "/encore/runs/followup_0917/client_cost_warm_v3/results/COMPLETE.json"
+        },
+        {
+          "stage": "document",
+          "buckets": 12288,
+          "measured_bucket_index": 8378,
+          "bucket_records": 746,
+          "record_bytes": 10804,
+          "dim0": 2048,
+          "request_bytes": 311296,
+          "key_bytes": 98304,
+          "response_bytes": 36864,
+          "per_bucket_wire_bytes": 348160,
+          "stage_total_bytes": 4278190080,
+          "measurement_source": "MEASURED for this R",
+          "source_file": "/encore/runs/followup_0917/client_cost_warm_v3/results/COMPLETE.json"
+        },
+        {
+          "stage": "text",
+          "buckets": 15,
+          "measured_bucket_index": 11,
+          "bucket_records": 502243,
+          "record_bytes": 2048,
+          "dim0": 32768,
+          "request_bytes": 557056,
+          "key_bytes": 98304,
+          "response_bytes": 12288,
+          "per_bucket_wire_bytes": 569344,
+          "stage_total_bytes": 8540160,
+          "measurement_source": "REUSED (R-independent, verified identical)",
+          "source_file": "/encore/runs/followup_0917/client_cost_warm_v3/results/COMPLETE.json"
+        }
+      ],
+      "stages_R256": [
+        {
+          "stage": "cluster",
+          "buckets": 1083,
+          "measured_bucket_index": 86,
+          "bucket_records": 695,
+          "record_bytes": 65536,
+          "dim0": 2048,
+          "request_bytes": 311296,
+          "key_bytes": 98304,
+          "response_bytes": 221184,
+          "per_bucket_wire_bytes": 532480,
+          "stage_total_bytes": 576675840,
+          "measurement_source": "REUSED (R-independent, verified identical)",
+          "source_file": "/encore/runs/followup_0917/client_cost_warm_v3/results/COMPLETE.json"
+        },
+        {
+          "stage": "document",
+          "buckets": 384,
+          "measured_bucket_index": 382,
+          "bucket_records": 21277,
+          "record_bytes": 10804,
+          "dim0": 16384,
+          "request_bytes": 425984,
+          "key_bytes": 98304,
+          "response_bytes": 36864,
+          "per_bucket_wire_bytes": 462848,
+          "stage_total_bytes": 177733632,
+          "measurement_source": "MEASURED for this R",
+          "source_file": "/encore/runs/colbert_r256_0923/results/COMPLETE.json"
+        },
+        {
+          "stage": "text",
+          "buckets": 15,
+          "measured_bucket_index": 11,
+          "bucket_records": 502243,
+          "record_bytes": 2048,
+          "dim0": 32768,
+          "request_bytes": 557056,
+          "key_bytes": 98304,
+          "response_bytes": 12288,
+          "per_bucket_wire_bytes": 569344,
+          "stage_total_bytes": 8540160,
+          "measurement_source": "REUSED (R-independent, verified identical)",
+          "source_file": "/encore/runs/followup_0917/client_cost_warm_v3/results/COMPLETE.json"
+        }
+      ],
+      "total_R8192": {
+        "bytes": 4863406080,
+        "MiB": 4638.11
+      },
+      "total_R256": {
+        "bytes": 762949632,
+        "MiB": 727.61
+      },
+      "reproduces_reported_R8192": true,
+      "reported_R8192_MiB": 4638.11,
+      "paper_estimate_recomputed": {
+        "bytes": 718909440,
+        "MiB": 685.61
+      },
+      "paper_estimate_rounded_MiB": 686.0,
+      "measured_vs_estimate_ratio": 1.0613,
+      "estimate_understates_pct": 6.13,
+      "reduction_vs_R8192": 6.374,
+      "vs_courier_ratio": 3.325
+    }
+  },
+  "courier_MiB": 218.81,
+  "formula": "sum_stages buckets * (request_bytes + response_bytes)",
+  "key_bytes_note": "key_bytes is a prefix of request_bytes (inspire_actor.rs request[..key_bytes]); it is a component of the request, not an additional term.",
+  "measured_parts": "Per-bucket request/key/response byte lengths for all three stages (cluster+text reused from the R=8192 warm run because the R=256 layout is provably identical; document re-measured at 384 buckets).",
+  "arithmetic_parts": "Multiplying a measured per-bucket length by the public bucket count, and summing stages. Bucket counts are public layout parameters, not measurements. This is NOT a measured full-search end-to-end number."
+}

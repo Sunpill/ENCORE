@@ -1,0 +1,34 @@
+Working directory:  /encore/runs/efficient_followup_0917/baselines_v3/inputs
+Data name:  pacmann_documents
+Dataset name:  pacmann_documents_2681468_768_32
+2026/09/24 13:05:38 Loading vectors from file: /encore/runs/efficient_followup_0917/baselines_v3/inputs/pacmann_documents.fvecs
+2026/09/24 13:05:50 Loading graph from file /encore/runs/efficient_followup_0917/baselines_v3/inputs/pacmann_documents_2681468_768_32_graph.npy
+2026/09/24 13:05:51 Loading queries from file: /encore/runs/efficient_followup_0917/baselines_v3/inputs/pacmann_queries.fvecs
+DBEntryByteNum:  3200
+DB Entry Number:  2681468
+The raw DB has size (GB):  7.991397380828857
+DB size:  1072587200
+-----------BatchPIR config --------
+DB size in MB = 8183.19091796875
+DBSize: 2681468, DBEntryByteNum: 3200, BatchSize: 32, PartitionNum: 16, PartitionSize: 167592, ThreadNum: 1, FailureProbLog2: 8
+max query num = 2462
+max query per chunk = 96
+total storage = 1893.09375 MB
+comm cost per batch = 120 KB
+amortized preprocessing comm cost = 3403.56925264013 KB
+total amortized comm cost = 3524.06925264013 KB
+-----------------------------
+2026/09/24 13:06:30 Preprocessing time = 22.888626746s
+2026/09/24 13:06:30 Preprocessing time:  38.884211315s
+2026/09/24 13:06:30 Processing query 0
+2026/09/24 13:06:31 Processing query 100
+2026/09/24 13:06:31 Processing query 200
+2026/09/24 13:06:32 Processing query 300
+2026/09/24 13:06:32 Total Online time:  1.922130419s
+2026/09/24 13:06:32 Average search time:  0.0048053260475  seconds per query
+2026/09/24 13:06:32 Average maintainence time:  0  seconds per query
+2026/09/24 13:06:32 Total query number:  768000
+2026/09/24 13:06:32 Successful query number:  0
+2026/09/24 13:06:32 Success rate:  0
+2026/09/24 13:06:32 Writing answers to the output file:  /encore/runs/pacmann_recovery_0924/results/nonpriv768/rankings.txt
+2026/09/24 13:06:32 Writing the report to the file: /encore/runs/pacmann_recovery_0924/results/nonpriv768/cost_report.txt

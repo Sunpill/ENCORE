@@ -1,0 +1,15 @@
+Loading weights:   0%|          | 0/44 [00:00<?, ?it/s]Loading weights: 100%|██████████| 44/44 [00:00<00:00, 14038.44it/s]
+/encore/runs/pillar_cmp_1104/src/pl_score.py:84: DeprecationWarning: The `max_length` property was renamed and is now deprecated. Please use `max_seq_length` instead.
+  assert ce.max_length == identity['max_length']
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]Loading weights: 100%|██████████| 134/134 [00:00<00:00, 12253.35it/s]
+{"phase": "scored", "dataset": "hotpotqa", "pairs": 48563, "cached17": 25057}
+{"dataset": "hotpotqa", "variant": "bin_beta3_t1000", "runs": 1, "pool": 2632.0225, "own_ndcg": 30.02, "crec": 31.25, "ce17": 34.21, "ce150": 34.48}
+{"dataset": "hotpotqa", "variant": "bin_beta3_t1500", "runs": 1, "pool": 3873.7975, "own_ndcg": 32.84, "crec": 34.38, "ce17": 37.77, "ce150": 37.95}
+{"dataset": "hotpotqa", "variant": "bin_beta3_t2000", "runs": 1, "pool": 5084.0725, "own_ndcg": 34.55, "crec": 36.75, "ce17": 40.24, "ce150": 40.57}
+{"dataset": "hotpotqa", "variant": "bin_beta3_t250", "runs": 1, "pool": 692.555, "own_ndcg": 23.11, "crec": 22.62, "ce17": 25.06, "ce150": 25.23}
+{"dataset": "hotpotqa", "variant": "bin_beta3_t2500", "runs": 1, "pool": 6269.585, "own_ndcg": 36.5, "crec": 38.62, "ce17": 42.48, "ce150": 42.86}
+{"dataset": "hotpotqa", "variant": "bin_code14_t1000", "runs": 1, "pool": 7665.2075, "own_ndcg": 56.23, "crec": 62.88, "ce17": 65.43, "ce150": 66.14}
+{"dataset": "hotpotqa", "variant": "bin_code14_t1500", "runs": 1, "pool": 11277.9275, "own_ndcg": 58.23, "crec": 65.88, "ce17": 68.39, "ce150": 69.19}
+{"dataset": "hotpotqa", "variant": "bin_code14_t2000", "runs": 1, "pool": 14801.33, "own_ndcg": 59.68, "crec": 68.88, "ce17": 71.06, "ce150": 72.08}
+{"dataset": "hotpotqa", "variant": "bin_code14_t250", "runs": 1, "pool": 2012.5675, "own_ndcg": 45.71, "crec": 48.62, "ce17": 51.59, "ce150": 52.08}
+{"dataset": "hotpotqa", "variant": "bin_code14_t2500", "runs": 1, "pool": 18256.625, "own_ndcg": 60.21, "crec": 70.25, "ce17": 72.25, "ce150": 73.11}

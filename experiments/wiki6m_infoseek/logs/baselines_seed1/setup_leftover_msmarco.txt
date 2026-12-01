@@ -1,0 +1,1 @@
+/encore/runs/beir4_baselines_1103/imgquery/src/prep_tiptoe.py:175:                    encoder='Same normalized DenseOn FP32 embeddings as COURIER (fresh_msmarco sweep_prepared, full orthogonal rotation)',

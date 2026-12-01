@@ -1,0 +1,10 @@
+{
+ "queries": 74,
+ "judgments": 24728,
+ "positives": 3845,
+ "judged_in_corpus": 1.0,
+ "positives_in_corpus": 1.0,
+ "text_rule": "page_title. section_title. context_section_description",
+ "truncate_dim": 768,
+ "finished": 1793827726.37137
+}

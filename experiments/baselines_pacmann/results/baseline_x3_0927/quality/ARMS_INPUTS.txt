@@ -1,0 +1,8 @@
+p192_s1=/encore/runs/baseline_x3_0927/pacmann/runs/pac192_s1_a1/rankings.txt
+p192_s2=/encore/runs/baseline_x3_0927/pacmann/runs/pac192_s2_a1/rankings.txt
+p192_s3=/encore/runs/baseline_x3_0927/pacmann/runs/pac192_s3_a1/rankings.txt
+p768_s1=/encore/runs/baseline_x3_0927/pacmann/runs/pac768_s1_a1/rankings.txt
+p768_s2=/encore/runs/baseline_x3_0927/pacmann/runs/pac768_s2_a1/rankings.txt
+p768_s3=/encore/runs/baseline_x3_0927/pacmann/runs/pac768_s3_a1/rankings.txt
+ctrl_fixed192=/encore/runs/pacmann_recovery_0924/results/fixed192/rankings.txt
+ctrl_fixed768=/encore/runs/pacmann_recovery_0924/results/fixed768/rankings.txt

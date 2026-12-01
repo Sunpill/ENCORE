@@ -1,0 +1,11 @@
+{
+ "scanned_until": "oven_05064908",
+ "skipped_no_image": 1563,
+ "skipped_no_entity": 0,
+ "dev_entities": 238,
+ "test_entities": 243,
+ "shared_entities": 144,
+ "dtype": "bf16",
+ "truncate_dim": 768,
+ "finished": 1793646255.9671717
+}

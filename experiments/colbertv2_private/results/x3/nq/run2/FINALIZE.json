@@ -1,0 +1,20 @@
+{
+  "dataset": "nq",
+  "run": 2,
+  "seed": 20260916,
+  "documents": 2681468,
+  "tokens": 248073752,
+  "published_tokens": 248073752,
+  "chunks": 328,
+  "cells": 131072,
+  "max_cell_tokens": 37955,
+  "empty_cells": 0,
+  "codec_sha256": "803f5d4008bd20ff173b99d1864bb6e95824db6548114d3d0fe04d0f1f7ccec3",
+  "codec_equals_published": false,
+  "token_counts_and_doclens_equal_published_every_chunk": true,
+  "chunks_with_packer_cross_check": 12,
+  "chunks_compared_with_published_bytes": 0,
+  "chunks_byte_identical_to_published": 0,
+  "chunks_not_identical": [],
+  "elapsed_s": 48.68804359436035
+}

@@ -1,0 +1,19 @@
+[
+  "/encore/runs/followup_0917/client_cost_v2/compile_preflight_v1/inspire_actor",
+  "--socket",
+  "/tmp/bcpu_2167570_msmarco_pillar_c3_level2.sock",
+  "--record-count",
+  "16441",
+  "--record-bytes",
+  "136",
+  "--dim0",
+  "2048",
+  "--warmup-trials",
+  "1",
+  "--out",
+  "/encore/runs/inspire_swap_1119/out/msmarco_pillar_c3_level2",
+  "--role",
+  "client",
+  "--target-records",
+  "0,1827,3653,5480,7307,9133,10960,12787,14613,16440"
+]

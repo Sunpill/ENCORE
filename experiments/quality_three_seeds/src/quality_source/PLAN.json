@@ -1,0 +1,61 @@
+{
+  "datasets": [
+    "nq",
+    "hotpotqa"
+  ],
+  "L": 4096,
+  "policies": [
+    "raw",
+    "strict_cap1.5"
+  ],
+  "probes": [
+    1,
+    4,
+    16,
+    32,
+    64,
+    100,
+    128,
+    256,
+    512
+  ],
+  "average_bits": [
+    0.5,
+    1,
+    1.5,
+    2,
+    3,
+    4
+  ],
+  "R_values": [
+    32,
+    64,
+    128,
+    256
+  ],
+  "primary_R": 256,
+  "selection": {
+    "quality_tolerance_absolute": 0.005,
+    "reference": "maximum observed MRR and nDCG over SAQ1 p sweep",
+    "choose": "smallest p within tolerance for both metrics; if none, smallest maximum-regret p",
+    "sensitivity_tolerances": [
+      0,
+      0.005,
+      0.01
+    ],
+    "inference": "exploratory reused 400 queries; not held-out tuning"
+  },
+  "precision_arms": [
+    "inherited_fp16_cache",
+    "fresh_fp32"
+  ],
+  "scorer": {
+    "model": "cross-encoder/ettin-reranker-17m-v1",
+    "revision": "9e4aa35321a6dd1a43ca313f500c4b4f7cfb5cc6",
+    "max_length": 7999
+  },
+  "text_bytes": 2048,
+  "centroid_control": "same previously trained public 4096 centroids in both precision arms",
+  "raw_and_strict": "exact full-vector probe sweep for both; SAQ1 sweep and bit study for strict cap1.5",
+  "reporting": "retain every point; no plateau or equivalence claim without evidence; candidate-R overlap and ANN-top10 agreement separate"
+}

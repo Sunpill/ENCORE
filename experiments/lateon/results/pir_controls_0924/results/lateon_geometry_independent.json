@@ -1,0 +1,213 @@
+{
+  "this_session": {
+    "cells": 131072,
+    "tokens": 266464562,
+    "cell_capacity": 39073,
+    "nonempty_cells": 131061,
+    "empty_cells": 11,
+    "tokens_reproduce_published": true,
+    "published_tokens": 266464562,
+    "tokens_per_document": 99.37264289560792,
+    "codebook": "this session, work/index/codec.npz",
+    "per_nbits": {
+      "1": {
+        "page_capacity": 2730,
+        "page_count": 173544,
+        "max_pages_per_cell": 15,
+        "cluster_store_bytes": 11373379584,
+        "page_padding_bytes": 4976841744,
+        "shapes": [
+          {
+            "nprobe": 1,
+            "max_selected_unique_cells": 32,
+            "fixed_page_batch": 216,
+            "stage1_buckets": 324,
+            "measured_bucket_index": 201,
+            "bucket_records": 1701,
+            "dim0": 2048,
+            "directory_sha256": "1183ce1d9cbcda828328bc5d03fff5abd2c67e1630d2758b067c0f81cbf98205"
+          },
+          {
+            "nprobe": 2,
+            "max_selected_unique_cells": 64,
+            "fixed_page_batch": 376,
+            "stage1_buckets": 564,
+            "measured_bucket_index": 32,
+            "bucket_records": 1014,
+            "dim0": 2048,
+            "directory_sha256": "c198ab8e10ddc281893da0da7e98f863241de21efb28c1429575cc71eae299c2"
+          },
+          {
+            "nprobe": 4,
+            "max_selected_unique_cells": 128,
+            "fixed_page_batch": 696,
+            "stage1_buckets": 1044,
+            "measured_bucket_index": 655,
+            "bucket_records": 574,
+            "dim0": 2048,
+            "directory_sha256": "6b517dfeafa530ad8b30185a35a74e5eea0dd8b6adbd869e5e0334b6089faefb"
+          },
+          {
+            "nprobe": 8,
+            "max_selected_unique_cells": 256,
+            "fixed_page_batch": 1216,
+            "stage1_buckets": 1824,
+            "measured_bucket_index": 781,
+            "bucket_records": 341,
+            "dim0": 2048,
+            "directory_sha256": "eb974717eddd364ffae0209b067647b70463e68ff1381ab4e1bd1b9c7b2ecfda"
+          }
+        ]
+      },
+      "2": {
+        "page_capacity": 1638,
+        "page_count": 234503,
+        "max_pages_per_cell": 24,
+        "cluster_store_bytes": 15368388608,
+        "page_padding_bytes": 4707930104,
+        "shapes": [
+          {
+            "nprobe": 1,
+            "max_selected_unique_cells": 32,
+            "fixed_page_batch": 349,
+            "stage1_buckets": 524,
+            "measured_bucket_index": 171,
+            "bucket_records": 1439,
+            "dim0": 2048,
+            "directory_sha256": "a013efa911787f99122aff29585acc427f511957de94f2aa302455d3b55c5040"
+          },
+          {
+            "nprobe": 2,
+            "max_selected_unique_cells": 64,
+            "fixed_page_batch": 615,
+            "stage1_buckets": 923,
+            "measured_bucket_index": 362,
+            "bucket_records": 857,
+            "dim0": 2048,
+            "directory_sha256": "503ba31cbad2bcdc5b7e357df1cf4e5bfc09b254b647c95ecef0d561305c2e76"
+          },
+          {
+            "nprobe": 4,
+            "max_selected_unique_cells": 128,
+            "fixed_page_batch": 1105,
+            "stage1_buckets": 1658,
+            "measured_bucket_index": 973,
+            "bucket_records": 507,
+            "dim0": 2048,
+            "directory_sha256": "1a34a678a31c6af759261712c10ff9bd0dc3926939b83d92b2a958f5865465d4"
+          },
+          {
+            "nprobe": 8,
+            "max_selected_unique_cells": 256,
+            "fixed_page_batch": 2001,
+            "stage1_buckets": 3002,
+            "measured_bucket_index": 237,
+            "bucket_records": 286,
+            "dim0": 2048,
+            "directory_sha256": "b373475335637c63982fe748e8c46a5148c83bd901100011b5cabd76af1d78e5"
+          }
+        ]
+      }
+    }
+  },
+  "comparison": {
+    "nbits1": {
+      "other_export": "/encore/runs/lateon_pir_b_0924/work/pages_nq_b1/EXPORT_COMPLETE.json",
+      "other_tokens": 266464562,
+      "this_tokens": 266464562,
+      "tokens_identical": true,
+      "other_cells": 131072,
+      "other_page_count": 173458,
+      "this_page_count": 173544,
+      "page_count_relative_difference": 0.000496,
+      "other_cell_capacity": 56675,
+      "this_cell_capacity": 39073,
+      "shapes": [
+        {
+          "nprobe": 1,
+          "this_session_fixed_page_batch": 216,
+          "other_session_fixed_page_batch": 306,
+          "relative_difference": -0.294118,
+          "this_session_stage1_buckets": 324,
+          "other_session_stage1_buckets": 459
+        },
+        {
+          "nprobe": 2,
+          "this_session_fixed_page_batch": 376,
+          "other_session_fixed_page_batch": 488,
+          "relative_difference": -0.229508,
+          "this_session_stage1_buckets": 564,
+          "other_session_stage1_buckets": 732
+        },
+        {
+          "nprobe": 4,
+          "this_session_fixed_page_batch": 696,
+          "other_session_fixed_page_batch": 808,
+          "relative_difference": -0.138614,
+          "this_session_stage1_buckets": 1044,
+          "other_session_stage1_buckets": 1212
+        },
+        {
+          "nprobe": 8,
+          "this_session_fixed_page_batch": 1216,
+          "other_session_fixed_page_batch": 1383,
+          "relative_difference": -0.120752,
+          "this_session_stage1_buckets": 1824,
+          "other_session_stage1_buckets": 2075
+        }
+      ]
+    },
+    "nbits2": {
+      "other_export": "/encore/runs/lateon_pir_b_0924/work/pages_nq_b2/EXPORT_COMPLETE.json",
+      "other_tokens": 266464562,
+      "this_tokens": 266464562,
+      "tokens_identical": true,
+      "other_cells": 131072,
+      "other_page_count": 234734,
+      "this_page_count": 234503,
+      "page_count_relative_difference": -0.000984,
+      "other_cell_capacity": 56675,
+      "this_cell_capacity": 39073,
+      "shapes": [
+        {
+          "nprobe": 1,
+          "this_session_fixed_page_batch": 349,
+          "other_session_fixed_page_batch": 499,
+          "relative_difference": -0.300601,
+          "this_session_stage1_buckets": 524,
+          "other_session_stage1_buckets": 749
+        },
+        {
+          "nprobe": 2,
+          "this_session_fixed_page_batch": 615,
+          "other_session_fixed_page_batch": 800,
+          "relative_difference": -0.23125,
+          "this_session_stage1_buckets": 923,
+          "other_session_stage1_buckets": 1200
+        },
+        {
+          "nprobe": 4,
+          "this_session_fixed_page_batch": 1105,
+          "other_session_fixed_page_batch": 1312,
+          "relative_difference": -0.157774,
+          "this_session_stage1_buckets": 1658,
+          "other_session_stage1_buckets": 1968
+        },
+        {
+          "nprobe": 8,
+          "this_session_fixed_page_batch": 2001,
+          "other_session_fixed_page_batch": 2224,
+          "relative_difference": -0.10027,
+          "this_session_stage1_buckets": 3002,
+          "other_session_stage1_buckets": 3336
+        }
+      ]
+    }
+  },
+  "labels": {
+    "MEASURED": "the per-cell token counts (faiss GpuIndexFlatIP argmax over every token of the corpus, accumulated during this session's encode) and the total token count.",
+    "ARITHMETIC_OVER_MEASURED": "page counts, fixed_page_batch, bucket counts, bucket record counts, dim0, store sizes.",
+    "UNMEASURED": "no PIR request or response was executed in this file. The LateOn per-bucket byte lengths belong to the other session."
+  },
+  "why": "Two independent runs of the same codebook recipe on the same sample produced different centroid tables, so this reports how far the public padded-page geometry moves between them. A difference here is codebook nondeterminism, not a difference between models: both sessions encode the same corpus with the same LateOn snapshot and got the same token count."
+}

@@ -1,0 +1,17 @@
+=== RUN   TestMatchedBaseline
+TCP server listening on SERVER:1235
+TCP server listening on SERVER:1234
+TLS server listening on SERVER:1237
+Preprocessing a corpus of 6279994 embeddings of length 192
+  Building db with 6279994 embeddings
+The longest row has length 12899 -- max capacity is 62500
+DB size is 1211980608 -- best possible would be 1205758848
+2026/11/03 03:47:46 Total packed db size is ~2456.148903 MB
+DB dimensions: 62499 by 19392
+    done
+		Embeddings hint: 1098.14 MB
+		Embeddings map: 0.02 MB
+	Total metadata: 1098.16 MB
+	Embeddings client: M = 19392; L = 62499; p = 131072; n = 2048
+--- PASS: TestMatchedBaseline (4003.19s)
+PASS

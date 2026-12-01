@@ -1,0 +1,2 @@
+bin192_t250_rows4096 {'records': 4096, 'mean_bucket': 4096, 'bucket_rule': 'fixed', 'width': 193000, 'dim0': 4096}
+DONE bin192_t250_rows4096

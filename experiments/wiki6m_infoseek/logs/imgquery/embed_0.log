@@ -1,0 +1,9 @@
+/encore/base/hf_cache/modules/transformers_modules/jinaai/jina-clip-implementation/39e6a55ae971b59bea6e44675d237c99762e7ee2/modeling_clip.py:140: UserWarning: Flash attention is not installed. Check https://github.com/Dao-AILab/flash-attention?tab=readme-ov-file#installation-and-features for installation instructions, disabling
+  warnings.warn(
+/encore/base/hf_cache/modules/transformers_modules/jinaai/jina-clip-implementation/39e6a55ae971b59bea6e44675d237c99762e7ee2/modeling_clip.py:175: UserWarning: xFormers is not installed. Check https://github.com/facebookresearch/xformers?tab=readme-ov-file#installing-xformers for installation instructions, disabling
+  warnings.warn(
+{"worker": 0, "part": 0, "docs": 250000, "done": 250000, "sec": 1294}
+{"worker": 0, "part": 1, "docs": 250000, "done": 500000, "sec": 2626}
+{"worker": 0, "part": 2, "docs": 250000, "done": 750000, "sec": 3922}
+{"worker": 0, "part": 3, "docs": 250000, "done": 1000000, "sec": 5285}
+{"worker": 0, "part": 4, "docs": 14082, "done": 1014082, "sec": 5359}

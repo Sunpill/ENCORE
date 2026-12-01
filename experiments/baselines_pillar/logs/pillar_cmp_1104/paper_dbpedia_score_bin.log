@@ -1,0 +1,15 @@
+Loading weights:   0%|          | 0/44 [00:00<?, ?it/s]Loading weights: 100%|██████████| 44/44 [00:00<00:00, 10394.22it/s]
+/encore/runs/pillar_cmp_1104/src/pl_score.py:84: DeprecationWarning: The `max_length` property was renamed and is now deprecated. Please use `max_seq_length` instead.
+  assert ce.max_length == identity['max_length']
+Loading weights:   0%|          | 0/134 [00:00<?, ?it/s]Loading weights: 100%|██████████| 134/134 [00:00<00:00, 10418.51it/s]
+{"phase": "scored", "dataset": "dbpedia", "pairs": 31467, "cached17": 23749}
+{"dataset": "dbpedia", "variant": "bin_beta3_t1000", "runs": 1, "pool": 2570.195, "own_ndcg": 31.39, "crec": 27.95, "ce17": 36.09, "ce150": 37.46}
+{"dataset": "dbpedia", "variant": "bin_beta3_t1500", "runs": 1, "pool": 3775.745, "own_ndcg": 32.72, "crec": 29.66, "ce17": 38.17, "ce150": 40.05}
+{"dataset": "dbpedia", "variant": "bin_beta3_t2000", "runs": 1, "pool": 4954.2375, "own_ndcg": 33.27, "crec": 30.42, "ce17": 39.44, "ce150": 41.18}
+{"dataset": "dbpedia", "variant": "bin_beta3_t250", "runs": 1, "pool": 671.26, "own_ndcg": 24.29, "crec": 19.88, "ce17": 26.44, "ce150": 27.6}
+{"dataset": "dbpedia", "variant": "bin_beta3_t2500", "runs": 1, "pool": 6109.275, "own_ndcg": 33.94, "crec": 31.09, "ce17": 40.37, "ce150": 42.12}
+{"dataset": "dbpedia", "variant": "bin_code14_t1000", "runs": 1, "pool": 3452.9475, "own_ndcg": 34.58, "crec": 31.31, "ce17": 40.03, "ce150": 41.78}
+{"dataset": "dbpedia", "variant": "bin_code14_t1500", "runs": 1, "pool": 5070.2975, "own_ndcg": 35.62, "crec": 32.94, "ce17": 41.83, "ce150": 44.12}
+{"dataset": "dbpedia", "variant": "bin_code14_t2000", "runs": 1, "pool": 6645.115, "own_ndcg": 35.96, "crec": 33.59, "ce17": 42.87, "ce150": 45.09}
+{"dataset": "dbpedia", "variant": "bin_code14_t250", "runs": 1, "pool": 904.5, "own_ndcg": 28.13, "crec": 23.32, "ce17": 30.63, "ce150": 32.29}
+{"dataset": "dbpedia", "variant": "bin_code14_t2500", "runs": 1, "pool": 8190.3, "own_ndcg": 36.51, "crec": 34.18, "ce17": 43.63, "ce150": 46.02}

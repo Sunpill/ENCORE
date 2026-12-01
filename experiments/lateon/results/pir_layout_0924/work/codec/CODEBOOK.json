@@ -1,0 +1,21 @@
+{
+  "sample_docs": 26200,
+  "sample_tokens": 2596638,
+  "heldout_tokens": 50000,
+  "estimated_total_tokens": 265755790.25129768,
+  "centroids": 131072,
+  "formula": "floor power of two of 16 * sqrt(estimated corpus tokens)",
+  "kmeans_iterations": 20,
+  "seed": 20260915,
+  "codec_sha256": "4a581a8cfce16b982c4f0c74dd295dff980c05ce822c6135d1feb9417b59d498",
+  "dtype": "normalized fp16 document input, fp16 centroids, fp16 reconstruction weights",
+  "cutoffs": "global heldout residual quantiles, np.searchsorted side=left",
+  "sample_doc_rows_sha256": "218a5332158e7b1393a25244f92bd7181949cc151d9f2554fdb755e8e8b38e8a",
+  "sample_source": "../work/sample",
+  "gpu_placement": [
+    "321311, GPU-83e09a0c-9f4d-4c2c-e224-c56893d4796e"
+  ],
+  "faiss_version": "1.14.3",
+  "elapsed_s": 106.76218819618225,
+  "recipe_source": "campaign_0915/.../quality/build_native_index.py make_codebook, verbatim"
+}

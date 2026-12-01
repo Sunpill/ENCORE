@@ -1,0 +1,26 @@
+{
+  "dataset": "fever",
+  "run": 1,
+  "seed": 20260915,
+  "documents": 5416568,
+  "tokens": 507779329,
+  "published_tokens": 507779329,
+  "chunks": 662,
+  "cells": 262144,
+  "max_cell_tokens": 49085,
+  "empty_cells": 0,
+  "codec_sha256": "49292f8152d93c8edf2548d357f263c6769c2dd68f00562e4d0e8296e9bd567f",
+  "codec_equals_published": true,
+  "token_counts_and_doclens_equal_published_every_chunk": true,
+  "chunks_with_packer_cross_check": 12,
+  "chunks_compared_with_published_bytes": 662,
+  "chunks_byte_identical_to_published": 662,
+  "chunks_not_identical": [],
+  "elapsed_s": 108.94568228721619,
+  "inverted_files_equal_published": {
+    "inverted_token_ids.u64": true,
+    "inverted_offsets.npy": true,
+    "document_offsets.npy": true,
+    "doc_ids.json": true
+  }
+}

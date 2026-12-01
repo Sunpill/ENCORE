@@ -1,0 +1,13 @@
+{
+  "dataset": "nq",
+  "query_manifest_sha256": "3d43ab9b04885128067cfd175c4a80178ab7f71a0300b41fc16960889a52c040",
+  "source_manifest_sha256": "adf42d69480c991d4a49652e37929ab1a03cda53da2968821bddc0df2c25b502",
+  "cpu": 67,
+  "gpu": 3,
+  "host_RAM_budget_bytes": 8589934592,
+  "disk_budget_bytes": 2147483648,
+  "model": "fresh actual FP32 DenseOn + fixed FP32 Ettin17M",
+  "scope": "held out from fresh400 p/R/bit sweep only; earlier canonical routing exposure recorded; not a globally pristine benchmark test",
+  "started": 1789598647.0150511,
+  "pid": 3575523
+}

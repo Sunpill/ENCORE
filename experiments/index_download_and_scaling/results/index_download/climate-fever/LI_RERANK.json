@@ -1,0 +1,58 @@
+{
+ "dataset": "climate-fever",
+ "R": 32,
+ "selected_p": 64,
+ "model": "/encore/base/hf_cache/hub/models--lightonai--LateOn/snapshots/62911e105059585d244384c7d17826e35f669c17",
+ "document_length": 300,
+ "query_length": 32,
+ "docs_encoded": 6804,
+ "runs": {
+  "courier": {
+   "pub_s1": {
+    "ndcg_at10": 0.38319250503002467,
+    "mrr_at10": 0.5042093253968254,
+    "qrels_candidate_recall": 0.5270833333333332
+   },
+   "leg_s2": {
+    "ndcg_at10": 0.3757145372541681,
+    "mrr_at10": 0.5049037698412698,
+    "qrels_candidate_recall": 0.5177916666666667
+   },
+   "leg_s3": {
+    "ndcg_at10": 0.3848448861627851,
+    "mrr_at10": 0.507093253968254,
+    "qrels_candidate_recall": 0.5372916666666667
+   }
+  },
+  "exhaustive": {
+   "pub_s1": {
+    "ndcg_at10": 0.38624632278019916,
+    "mrr_at10": 0.5095168650793651,
+    "qrels_candidate_recall": 0.5381666666666667
+   },
+   "leg_s2": {
+    "ndcg_at10": 0.38786182742825814,
+    "mrr_at10": 0.5150664682539683,
+    "qrels_candidate_recall": 0.5405833333333334
+   },
+   "leg_s3": {
+    "ndcg_at10": 0.3895210503931402,
+    "mrr_at10": 0.5134444444444444,
+    "qrels_candidate_recall": 0.545875
+   }
+  }
+ },
+ "means": {
+  "courier": {
+   "ndcg_at10": 0.3812506428156593,
+   "mrr_at10": 0.5054021164021164,
+   "qrels_candidate_recall": 0.5273888888888888
+  },
+  "exhaustive": {
+   "ndcg_at10": 0.38787640020053243,
+   "mrr_at10": 0.5126759259259259,
+   "qrels_candidate_recall": 0.5415416666666667
+  }
+ },
+ "elapsed_s": 35.6751868724823
+}

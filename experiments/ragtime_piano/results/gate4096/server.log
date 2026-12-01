@@ -1,0 +1,20 @@
+2026/09/23 07:57:51 port number:  50078
+2026/09/23 07:57:51 90301 1211212
+2026/09/23 07:57:51 DB N: 4096, Entry Size 8192 Bytes, DB Size 32 MB
+2026/09/23 07:57:51 Chunk Size: 128 Set Size: 32
+2026/09/23 07:57:51 Processing file /encore/runs/misc_0923/ragtime/gate4096/db.txt
+2026/09/23 07:57:51 DB Real N: 4194304
+2026/09/23 07:57:51 Reading number of entries: 4096
+2026/09/23 07:57:51 Expected number of entries: 4096
+Successfully read 4096 entries
+Entry size: 1024
+
+
+Total entries read: 4096
+2026/09/23 07:57:51 DB Ideal N: 4194304
+2026/09/23 07:57:51 DB Real N: 4194304
+2026/09/23 07:57:51 server listening at [::]:50078
+2026/09/23 07:57:51 Starting gRPC server on :50051
+2026/09/23 07:58:01 Received OS interrupt signal
+2026/09/23 07:58:01 Shutting down server...
+2026/09/23 07:58:01 Server stopped successfully

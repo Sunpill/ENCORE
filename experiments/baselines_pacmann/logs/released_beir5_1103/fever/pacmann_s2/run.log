@@ -1,0 +1,328 @@
+Working directory:  /encore/runs/released_beir5_1103/fever/tiptoe_s1/inputs/fever
+Data name:  pacmann_documents
+Dataset name:  pacmann_documents_5416568_192_32
+2026/11/03 18:23:37 Loading vectors from file: /encore/runs/released_beir5_1103/fever/tiptoe_s1/inputs/fever/pacmann_documents.fvecs
+2026/11/03 18:23:46 Loading graph from file /encore/runs/released_beir5_1103/fever/tiptoe_s1/inputs/fever/pacmann_documents_5416568_192_32_graph.npy
+2026/11/03 18:23:49 Loading queries from file: /encore/runs/released_beir5_1103/fever/tiptoe_s1/inputs/fever/pacmann_queries.fvecs
+DBEntryByteNum:  896
+DB Entry Number:  5416568
+The raw DB has size (GB):  4.519936561584473
+DB size:  606655616
+-----------BatchPIR config --------
+DB size in MB = 4628.4150390625
+DBSize: 5416568, DBEntryByteNum: 896, BatchSize: 32, PartitionNum: 16, PartitionSize: 338536, ThreadNum: 1, FailureProbLog2: 8
+max query num = 3704
+max query per chunk = 136
+total storage = 829.828125 MB
+comm cost per batch = 49 KB
+amortized preprocessing comm cost = 1279.5618250539958 KB
+total amortized comm cost = 1328.5618250539958 KB
+-----------------------------
+2026/11/03 18:24:12 Preprocessing time = 13.097518906s
+2026/11/03 18:24:12 Preprocessing time:  22.840116061s
+2026/11/03 18:24:12 Processing query 0
+2026/11/03 18:24:18 Too many queries in chunk 112
+2026/11/03 18:24:18 Max query per chunk = 136
+2026/11/03 18:24:18 Too many queries in chunk 112
+2026/11/03 18:24:18 Max query per chunk = 136
+2026/11/03 18:24:18 Too many queries in chunk 112
+2026/11/03 18:24:18 Max query per chunk = 136
+2026/11/03 18:24:19 Too many queries in chunk 112
+2026/11/03 18:24:19 Max query per chunk = 136
+2026/11/03 18:24:19 Too many queries in chunk 112
+2026/11/03 18:24:19 Max query per chunk = 136
+2026/11/03 18:24:19 Too many queries in chunk 112
+2026/11/03 18:24:19 Max query per chunk = 136
+2026/11/03 18:24:19 Too many queries in chunk 112
+2026/11/03 18:24:19 Max query per chunk = 136
+2026/11/03 18:24:19 Too many queries in chunk 112
+2026/11/03 18:24:19 Max query per chunk = 136
+2026/11/03 18:24:19 Too many queries in chunk 112
+2026/11/03 18:24:19 Max query per chunk = 136
+2026/11/03 18:24:19 Too many queries in chunk 112
+2026/11/03 18:24:19 Max query per chunk = 136
+2026/11/03 18:24:19 Too many queries in chunk 112
+2026/11/03 18:24:19 Max query per chunk = 136
+2026/11/03 18:24:19 Too many queries in chunk 112
+2026/11/03 18:24:19 Max query per chunk = 136
+2026/11/03 18:24:19 Too many queries in chunk 112
+2026/11/03 18:24:19 Max query per chunk = 136
+2026/11/03 18:24:19 Too many queries in chunk 112
+2026/11/03 18:24:19 Max query per chunk = 136
+2026/11/03 18:24:20 Too many queries in chunk 76
+2026/11/03 18:24:20 Max query per chunk = 136
+2026/11/03 18:24:20 Too many queries in chunk 76
+2026/11/03 18:24:20 Max query per chunk = 136
+2026/11/03 18:24:20 Too many queries in chunk 76
+2026/11/03 18:24:20 Max query per chunk = 136
+2026/11/03 18:24:20 Too many queries in chunk 112
+2026/11/03 18:24:20 Max query per chunk = 136
+2026/11/03 18:24:20 Too many queries in chunk 76
+2026/11/03 18:24:20 Max query per chunk = 136
+2026/11/03 18:24:20 Too many queries in chunk 76
+2026/11/03 18:24:20 Max query per chunk = 136
+2026/11/03 18:24:20 Too many queries in chunk 76
+2026/11/03 18:24:20 Max query per chunk = 136
+2026/11/03 18:24:20 Too many queries in chunk 76
+2026/11/03 18:24:20 Max query per chunk = 136
+2026/11/03 18:24:20 Too many queries in chunk 76
+2026/11/03 18:24:20 Max query per chunk = 136
+2026/11/03 18:24:20 Too many queries in chunk 112
+2026/11/03 18:24:20 Max query per chunk = 136
+2026/11/03 18:24:20 Too many queries in chunk 112
+2026/11/03 18:24:20 Max query per chunk = 136
+2026/11/03 18:24:20 Too many queries in chunk 76
+2026/11/03 18:24:20 Max query per chunk = 136
+2026/11/03 18:24:20 Too many queries in chunk 76
+2026/11/03 18:24:20 Max query per chunk = 136
+2026/11/03 18:24:20 Too many queries in chunk 76
+2026/11/03 18:24:20 Max query per chunk = 136
+2026/11/03 18:24:20 Too many queries in chunk 76
+2026/11/03 18:24:20 Max query per chunk = 136
+2026/11/03 18:24:20 Too many queries in chunk 76
+2026/11/03 18:24:20 Max query per chunk = 136
+2026/11/03 18:24:20 Too many queries in chunk 76
+2026/11/03 18:24:20 Max query per chunk = 136
+2026/11/03 18:24:20 Too many queries in chunk 76
+2026/11/03 18:24:20 Max query per chunk = 136
+2026/11/03 18:24:20 Too many queries in chunk 112
+2026/11/03 18:24:20 Max query per chunk = 136
+2026/11/03 18:24:20 Too many queries in chunk 112
+2026/11/03 18:24:20 Max query per chunk = 136
+-----------BatchPIR config --------
+DB size in MB = 4628.4150390625
+DBSize: 5416568, DBEntryByteNum: 896, BatchSize: 32, PartitionNum: 16, PartitionSize: 338536, ThreadNum: 1, FailureProbLog2: 8
+max query num = 3704
+max query per chunk = 136
+total storage = 829.828125 MB
+comm cost per batch = 49 KB
+amortized preprocessing comm cost = 1279.5618250539958 KB
+total amortized comm cost = 1328.5618250539958 KB
+-----------------------------
+2026/11/03 18:24:33 Preprocessing time = 13.052280797s
+2026/11/03 18:24:37 Processing query 100
+2026/11/03 18:24:39 Too many queries in chunk 92
+2026/11/03 18:24:39 Max query per chunk = 136
+2026/11/03 18:24:39 Too many queries in chunk 76
+2026/11/03 18:24:39 Max query per chunk = 136
+2026/11/03 18:24:40 Too many queries in chunk 76
+2026/11/03 18:24:40 Max query per chunk = 136
+2026/11/03 18:24:40 Too many queries in chunk 76
+2026/11/03 18:24:40 Max query per chunk = 136
+2026/11/03 18:24:40 Too many queries in chunk 76
+2026/11/03 18:24:40 Max query per chunk = 136
+2026/11/03 18:24:40 Too many queries in chunk 76
+2026/11/03 18:24:40 Max query per chunk = 136
+2026/11/03 18:24:40 Too many queries in chunk 76
+2026/11/03 18:24:40 Max query per chunk = 136
+2026/11/03 18:24:40 Too many queries in chunk 92
+2026/11/03 18:24:40 Max query per chunk = 136
+2026/11/03 18:24:40 Too many queries in chunk 76
+2026/11/03 18:24:40 Max query per chunk = 136
+2026/11/03 18:24:40 Too many queries in chunk 76
+2026/11/03 18:24:40 Max query per chunk = 136
+2026/11/03 18:24:40 Too many queries in chunk 76
+2026/11/03 18:24:40 Max query per chunk = 136
+2026/11/03 18:24:40 Too many queries in chunk 76
+2026/11/03 18:24:40 Max query per chunk = 136
+2026/11/03 18:24:40 Too many queries in chunk 76
+2026/11/03 18:24:40 Max query per chunk = 136
+2026/11/03 18:24:40 Too many queries in chunk 76
+2026/11/03 18:24:40 Max query per chunk = 136
+2026/11/03 18:24:40 Too many queries in chunk 76
+2026/11/03 18:24:40 Max query per chunk = 136
+2026/11/03 18:24:40 Too many queries in chunk 76
+2026/11/03 18:24:40 Max query per chunk = 136
+2026/11/03 18:24:40 Too many queries in chunk 92
+2026/11/03 18:24:40 Max query per chunk = 136
+2026/11/03 18:24:40 Too many queries in chunk 92
+2026/11/03 18:24:40 Max query per chunk = 136
+2026/11/03 18:24:40 Too many queries in chunk 92
+2026/11/03 18:24:40 Max query per chunk = 136
+2026/11/03 18:24:40 Too many queries in chunk 92
+2026/11/03 18:24:40 Max query per chunk = 136
+-----------BatchPIR config --------
+DB size in MB = 4628.4150390625
+DBSize: 5416568, DBEntryByteNum: 896, BatchSize: 32, PartitionNum: 16, PartitionSize: 338536, ThreadNum: 1, FailureProbLog2: 8
+max query num = 3704
+max query per chunk = 136
+total storage = 829.828125 MB
+comm cost per batch = 49 KB
+amortized preprocessing comm cost = 1279.5618250539958 KB
+total amortized comm cost = 1328.5618250539958 KB
+-----------------------------
+2026/11/03 18:24:53 Preprocessing time = 12.844953078s
+2026/11/03 18:25:00 Too many queries in chunk 76
+2026/11/03 18:25:00 Max query per chunk = 136
+2026/11/03 18:25:00 Too many queries in chunk 76
+2026/11/03 18:25:00 Max query per chunk = 136
+2026/11/03 18:25:00 Too many queries in chunk 76
+2026/11/03 18:25:00 Max query per chunk = 136
+2026/11/03 18:25:00 Too many queries in chunk 76
+2026/11/03 18:25:00 Max query per chunk = 136
+2026/11/03 18:25:00 Too many queries in chunk 76
+2026/11/03 18:25:00 Max query per chunk = 136
+2026/11/03 18:25:00 Too many queries in chunk 76
+2026/11/03 18:25:00 Max query per chunk = 136
+2026/11/03 18:25:00 Too many queries in chunk 76
+2026/11/03 18:25:00 Max query per chunk = 136
+2026/11/03 18:25:00 Too many queries in chunk 76
+2026/11/03 18:25:00 Max query per chunk = 136
+2026/11/03 18:25:00 Too many queries in chunk 76
+2026/11/03 18:25:00 Max query per chunk = 136
+-----------BatchPIR config --------
+DB size in MB = 4628.4150390625
+DBSize: 5416568, DBEntryByteNum: 896, BatchSize: 32, PartitionNum: 16, PartitionSize: 338536, ThreadNum: 1, FailureProbLog2: 8
+max query num = 3704
+max query per chunk = 136
+total storage = 829.828125 MB
+comm cost per batch = 49 KB
+amortized preprocessing comm cost = 1279.5618250539958 KB
+total amortized comm cost = 1328.5618250539958 KB
+-----------------------------
+2026/11/03 18:25:14 Preprocessing time = 13.170868523s
+2026/11/03 18:25:16 Processing query 200
+2026/11/03 18:25:19 Too many queries in chunk 112
+2026/11/03 18:25:19 Max query per chunk = 136
+2026/11/03 18:25:19 Too many queries in chunk 112
+2026/11/03 18:25:19 Max query per chunk = 136
+2026/11/03 18:25:19 Too many queries in chunk 112
+2026/11/03 18:25:19 Max query per chunk = 136
+2026/11/03 18:25:19 Too many queries in chunk 112
+2026/11/03 18:25:19 Max query per chunk = 136
+2026/11/03 18:25:19 Too many queries in chunk 112
+2026/11/03 18:25:19 Max query per chunk = 136
+2026/11/03 18:25:19 Too many queries in chunk 112
+2026/11/03 18:25:19 Max query per chunk = 136
+2026/11/03 18:25:19 Too many queries in chunk 112
+2026/11/03 18:25:19 Max query per chunk = 136
+2026/11/03 18:25:19 Too many queries in chunk 112
+2026/11/03 18:25:19 Max query per chunk = 136
+2026/11/03 18:25:20 Too many queries in chunk 112
+2026/11/03 18:25:20 Max query per chunk = 136
+2026/11/03 18:25:20 Too many queries in chunk 112
+2026/11/03 18:25:20 Max query per chunk = 136
+2026/11/03 18:25:20 Too many queries in chunk 112
+2026/11/03 18:25:20 Max query per chunk = 136
+2026/11/03 18:25:20 Too many queries in chunk 112
+2026/11/03 18:25:20 Max query per chunk = 136
+2026/11/03 18:25:20 Too many queries in chunk 112
+2026/11/03 18:25:20 Max query per chunk = 136
+2026/11/03 18:25:20 Too many queries in chunk 112
+2026/11/03 18:25:20 Max query per chunk = 136
+2026/11/03 18:25:20 Too many queries in chunk 112
+2026/11/03 18:25:20 Max query per chunk = 136
+2026/11/03 18:25:20 Too many queries in chunk 112
+2026/11/03 18:25:20 Max query per chunk = 136
+-----------BatchPIR config --------
+DB size in MB = 4628.4150390625
+DBSize: 5416568, DBEntryByteNum: 896, BatchSize: 32, PartitionNum: 16, PartitionSize: 338536, ThreadNum: 1, FailureProbLog2: 8
+max query num = 3704
+max query per chunk = 136
+total storage = 829.828125 MB
+comm cost per batch = 49 KB
+amortized preprocessing comm cost = 1279.5618250539958 KB
+total amortized comm cost = 1328.5618250539958 KB
+-----------------------------
+2026/11/03 18:25:34 Preprocessing time = 13.042090588s
+2026/11/03 18:25:40 Processing query 300
+2026/11/03 18:25:40 Too many queries in chunk 76
+2026/11/03 18:25:40 Max query per chunk = 136
+2026/11/03 18:25:40 Too many queries in chunk 76
+2026/11/03 18:25:40 Max query per chunk = 136
+2026/11/03 18:25:40 Too many queries in chunk 76
+2026/11/03 18:25:40 Max query per chunk = 136
+2026/11/03 18:25:40 Too many queries in chunk 76
+2026/11/03 18:25:40 Max query per chunk = 136
+2026/11/03 18:25:40 Too many queries in chunk 76
+2026/11/03 18:25:40 Max query per chunk = 136
+2026/11/03 18:25:40 Too many queries in chunk 76
+2026/11/03 18:25:40 Max query per chunk = 136
+2026/11/03 18:25:40 Too many queries in chunk 76
+2026/11/03 18:25:40 Max query per chunk = 136
+2026/11/03 18:25:40 Too many queries in chunk 76
+2026/11/03 18:25:40 Max query per chunk = 136
+2026/11/03 18:25:40 Too many queries in chunk 76
+2026/11/03 18:25:40 Max query per chunk = 136
+2026/11/03 18:25:40 Too many queries in chunk 76
+2026/11/03 18:25:40 Max query per chunk = 136
+2026/11/03 18:25:40 Too many queries in chunk 76
+2026/11/03 18:25:40 Max query per chunk = 136
+2026/11/03 18:25:40 Too many queries in chunk 76
+2026/11/03 18:25:40 Max query per chunk = 136
+2026/11/03 18:25:40 Too many queries in chunk 76
+2026/11/03 18:25:40 Max query per chunk = 136
+2026/11/03 18:25:40 Too many queries in chunk 76
+2026/11/03 18:25:40 Max query per chunk = 136
+2026/11/03 18:25:40 Too many queries in chunk 76
+2026/11/03 18:25:40 Max query per chunk = 136
+2026/11/03 18:25:40 Too many queries in chunk 76
+2026/11/03 18:25:40 Max query per chunk = 136
+-----------BatchPIR config --------
+DB size in MB = 4628.4150390625
+DBSize: 5416568, DBEntryByteNum: 896, BatchSize: 32, PartitionNum: 16, PartitionSize: 338536, ThreadNum: 1, FailureProbLog2: 8
+max query num = 3704
+max query per chunk = 136
+total storage = 829.828125 MB
+comm cost per batch = 49 KB
+amortized preprocessing comm cost = 1279.5618250539958 KB
+total amortized comm cost = 1328.5618250539958 KB
+-----------------------------
+2026/11/03 18:25:53 Preprocessing time = 12.601435407s
+2026/11/03 18:25:59 Too many queries in chunk 76
+2026/11/03 18:25:59 Max query per chunk = 136
+2026/11/03 18:25:59 Too many queries in chunk 76
+2026/11/03 18:25:59 Max query per chunk = 136
+2026/11/03 18:25:59 Too many queries in chunk 76
+2026/11/03 18:25:59 Max query per chunk = 136
+2026/11/03 18:25:59 Too many queries in chunk 76
+2026/11/03 18:25:59 Max query per chunk = 136
+2026/11/03 18:25:59 Too many queries in chunk 76
+2026/11/03 18:25:59 Max query per chunk = 136
+2026/11/03 18:25:59 Too many queries in chunk 76
+2026/11/03 18:25:59 Max query per chunk = 136
+2026/11/03 18:25:59 Too many queries in chunk 76
+2026/11/03 18:25:59 Max query per chunk = 136
+2026/11/03 18:25:59 Too many queries in chunk 76
+2026/11/03 18:25:59 Max query per chunk = 136
+2026/11/03 18:26:00 Too many queries in chunk 76
+2026/11/03 18:26:00 Max query per chunk = 136
+2026/11/03 18:26:00 Too many queries in chunk 76
+2026/11/03 18:26:00 Max query per chunk = 136
+2026/11/03 18:26:00 Too many queries in chunk 76
+2026/11/03 18:26:00 Max query per chunk = 136
+2026/11/03 18:26:00 Too many queries in chunk 76
+2026/11/03 18:26:00 Max query per chunk = 136
+2026/11/03 18:26:00 Too many queries in chunk 76
+2026/11/03 18:26:00 Max query per chunk = 136
+2026/11/03 18:26:00 Too many queries in chunk 76
+2026/11/03 18:26:00 Max query per chunk = 136
+2026/11/03 18:26:00 Too many queries in chunk 76
+2026/11/03 18:26:00 Max query per chunk = 136
+2026/11/03 18:26:00 Too many queries in chunk 76
+2026/11/03 18:26:00 Max query per chunk = 136
+2026/11/03 18:26:00 Too many queries in chunk 76
+2026/11/03 18:26:00 Max query per chunk = 136
+2026/11/03 18:26:00 Too many queries in chunk 76
+2026/11/03 18:26:00 Max query per chunk = 136
+2026/11/03 18:26:00 Too many queries in chunk 76
+2026/11/03 18:26:00 Max query per chunk = 136
+-----------BatchPIR config --------
+DB size in MB = 4628.4150390625
+DBSize: 5416568, DBEntryByteNum: 896, BatchSize: 32, PartitionNum: 16, PartitionSize: 338536, ThreadNum: 1, FailureProbLog2: 8
+max query num = 3704
+max query per chunk = 136
+total storage = 829.828125 MB
+comm cost per batch = 49 KB
+amortized preprocessing comm cost = 1279.5618250539958 KB
+total amortized comm cost = 1328.5618250539958 KB
+-----------------------------
+2026/11/03 18:26:14 Preprocessing time = 12.886615243s
+2026/11/03 18:26:18 Total Online time:  48.030081418s
+2026/11/03 18:26:18 Average search time:  0.12007520354500001  seconds per query
+2026/11/03 18:26:18 Average maintainence time:  0.19399700030999997  seconds per query
+2026/11/03 18:26:18 Total query number:  768000
+2026/11/03 18:26:18 Successful query number:  443531
+2026/11/03 18:26:18 Success rate:  0.57751435
+2026/11/03 18:26:18 Writing answers to the output file:  /encore/runs/released_beir5_1103/fever/pacmann_s2/rankings.txt
+2026/11/03 18:26:18 Writing the report to the file: /encore/runs/released_beir5_1103/fever/pacmann_s2/cost_report.txt

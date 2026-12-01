@@ -1,0 +1,21 @@
+[
+  {
+    "command": [
+      "/encore/base/micromamba/envs/encbench/bin/python",
+      "/encore/runs/followup_0917/baselines/source_v13/prepare_ann_inputs.py",
+      "--root",
+      "/encore/runs/followup_0917/baselines",
+      "--dataset",
+      "nq",
+      "--group",
+      "encodings",
+      "--out-group",
+      "inputs",
+      "--clusters",
+      "1280",
+      "--threads",
+      "16"
+    ],
+    "cwd": "/encore/runs/followup_0917/baselines"
+  }
+]

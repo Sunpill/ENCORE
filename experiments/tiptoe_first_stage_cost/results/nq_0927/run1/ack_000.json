@@ -1,0 +1,29 @@
+{
+  "all_threads_on_cpus": true,
+  "cmd": {
+    "name": "smoke_k8_a1",
+    "cpus": [
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "gomaxprocs": 8,
+    "warmup": [],
+    "queries": [
+      0
+    ],
+    "exit": false
+  },
+  "gomaxprocs": 8,
+  "gomaxprocs_before": 8,
+  "masks": {
+    "56-63": 13
+  },
+  "t": 1790518552.4184837,
+  "threads": 13
+}

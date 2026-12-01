@@ -1,0 +1,2 @@
+hotpotqa_pillar_c3_level3 {'records': 49157, 'mean_bucket': 48277.4025, 'bucket_rule': 'mean + 4 sd', 'width': 10, 'dim0': 2048}
+DONE hotpotqa_pillar_c3_level3

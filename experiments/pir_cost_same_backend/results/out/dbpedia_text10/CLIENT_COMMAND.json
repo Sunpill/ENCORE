@@ -1,0 +1,19 @@
+[
+  "/encore/runs/followup_0917/client_cost_v2/compile_preflight_v1/inspire_actor",
+  "--socket",
+  "/tmp/bcpu_2436247_dbpedia_text10.sock",
+  "--record-count",
+  "867909",
+  "--record-bytes",
+  "2048",
+  "--dim0",
+  "32768",
+  "--warmup-trials",
+  "1",
+  "--out",
+  "/encore/runs/inspire_swap_1119/out/dbpedia_text10",
+  "--role",
+  "client",
+  "--target-records",
+  "0,96434,192868,289303,385737,482171,578605,675040,771474,867908"
+]

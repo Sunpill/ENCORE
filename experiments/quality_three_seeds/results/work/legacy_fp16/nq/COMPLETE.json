@@ -1,0 +1,12 @@
+{
+  "dataset": "nq",
+  "N": 2681468,
+  "chunks": 108,
+  "identical_chunks": 108,
+  "status": "PASS",
+  "seconds": 6316.089114904404,
+  "gpu": "GPU-4ed2b07d-8b87-040c-7d41-069f56a7e760",
+  "torch": "2.11.0+cu126",
+  "finished": 1790734448.5111098,
+  "script_sha256": "23f7d86eff27cf8baad399441a47eeccb32805f6193c9f59de4e5d5dc4ab649e"
+}

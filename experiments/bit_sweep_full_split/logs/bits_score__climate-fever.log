@@ -1,0 +1,9 @@
+{"phase": "read_candidate_texts", "dataset": "climate-fever", "elapsed": 0.6, "unique_docs": 11343, "pairs": 31351, "tags": ["pub_s1", "leg_s2", "leg_s3"]}
+Loading weights:   0%|          | 0/44 [00:00<?, ?it/s]Loading weights: 100%|██████████| 44/44 [00:00<00:00, 8080.80it/s]
+/encore/runs/bits_full_1029/src/score_bits.py:178: DeprecationWarning: The `max_length` property was renamed and is now deprecated. Please use `max_seq_length` instead.
+  assert ce.max_length == identity['max_length'] == SCORER['max_length']
+{"phase": "score_pairs", "dataset": "climate-fever", "elapsed": 15.5, "new": 128, "own": 0, "published": 31223}
+{"phase": "build_scored", "dataset": "climate-fever", "elapsed": 15.8, "tag": "pub_s1", "cells": 9}
+{"phase": "build_scored", "dataset": "climate-fever", "elapsed": 16.0, "tag": "leg_s2", "cells": 9}
+{"phase": "build_scored", "dataset": "climate-fever", "elapsed": 16.3, "tag": "leg_s3", "cells": 9}
+{"phase": "complete", "dataset": "climate-fever", "elapsed": 16.3, "pid": 2137207, "new": 128, "own": 0, "published": 31223}

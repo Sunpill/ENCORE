@@ -1,0 +1,1103 @@
+{
+  "variant": "quality",
+  "results_dir": "b2",
+  "accounting": "total = sum over stages of buckets * (request + response)",
+  "labels": {
+    "page_count": "MEASURED (gated store)",
+    "fixed_page_batch": "MEASURED (public directory)",
+    "stage1_buckets": "ARITHMETIC ceil(1.5 * fixed_page_batch)",
+    "dim0": "ARITHMETIC public_dim0(max bucket records, 65536), imported rule",
+    "stage1_mib": "ARITHMETIC buckets x published measured per-bucket lengths",
+    "total_mib": "ARITHMETIC Stage-1 + published Stage-2 (R 8192) + published Stage-3 (K 10)"
+  },
+  "document_stage": {
+    "1": {
+      "buckets": 12288,
+      "request": 311296,
+      "response": 24576,
+      "dim0": 2048
+    },
+    "2": {
+      "buckets": 12288,
+      "request": 311296,
+      "response": 36864,
+      "dim0": 2048
+    }
+  },
+  "regression": {
+    "nq": {
+      "b1": {
+        "page_count": 173458,
+        "nprobe2": {
+          "fixed_page_batch": 488,
+          "stage1_buckets": 732,
+          "stage1_mib": 371.71875,
+          "published_stage1_mib": 371.72,
+          "total_mib": 4315.86328125,
+          "published_total_mib": 4315.86,
+          "reproduced": true
+        },
+        "nprobe8": {
+          "fixed_page_batch": 1383,
+          "stage1_buckets": 2075,
+          "stage1_mib": 1053.7109375,
+          "published_stage1_mib": 1053.71,
+          "total_mib": 4997.85546875,
+          "published_total_mib": 4997.86,
+          "reproduced": true
+        }
+      },
+      "b2": {
+        "page_count": 234734,
+        "nprobe2": {
+          "fixed_page_batch": 800,
+          "stage1_buckets": 1200,
+          "stage1_mib": 609.375,
+          "published_stage1_mib": 609.38,
+          "total_mib": 4697.51953125,
+          "published_total_mib": 4697.52,
+          "reproduced": true
+        },
+        "nprobe8": {
+          "fixed_page_batch": 2224,
+          "stage1_buckets": 3336,
+          "stage1_mib": 1694.0625,
+          "published_stage1_mib": 1694.06,
+          "total_mib": 5782.20703125,
+          "published_total_mib": 5782.21,
+          "reproduced": true
+        }
+      }
+    },
+    "climate-fever": {
+      "b1": {
+        "page_count": 375345,
+        "nprobe2": {
+          "fixed_page_batch": 768,
+          "stage1_buckets": 1152,
+          "stage1_mib": 585.0,
+          "published_stage1_mib": 585.0,
+          "total_mib": 4532.89453125,
+          "published_total_mib": 4532.89,
+          "reproduced": true
+        },
+        "nprobe8": {
+          "fixed_page_batch": 2025,
+          "stage1_buckets": 3038,
+          "stage1_mib": 1542.734375,
+          "published_stage1_mib": 1542.73,
+          "total_mib": 5490.62890625,
+          "published_total_mib": 5490.63,
+          "reproduced": true
+        }
+      },
+      "b2": {
+        "page_count": 515316,
+        "nprobe2": {
+          "fixed_page_batch": 1260,
+          "stage1_buckets": 1890,
+          "stage1_mib": 959.765625,
+          "published_stage1_mib": 959.77,
+          "total_mib": 5051.66015625,
+          "published_total_mib": 5051.66,
+          "reproduced": true
+        },
+        "nprobe8": {
+          "fixed_page_batch": 3310,
+          "stage1_buckets": 4965,
+          "stage1_mib": 2521.2890625,
+          "published_stage1_mib": 2521.29,
+          "total_mib": 6613.18359375,
+          "published_total_mib": 6613.18,
+          "reproduced": true
+        }
+      }
+    }
+  },
+  "corpora": {
+    "nq": {
+      "seeds": {
+        "20260915": {
+          "b1": {
+            "codec_sha256": "4a581a8cfce16b982c4f0c74dd295dff980c05ce822c6135d1feb9417b59d498",
+            "cells": 131072,
+            "tokens": 266464562,
+            "token_control_equal": true,
+            "page_capacity": 2730,
+            "page_count": 173458,
+            "max_pages_per_cell": 21,
+            "cell_capacity": 56668,
+            "nonempty_cells": 131059,
+            "padded_page_store_gib": 10.5870361328125,
+            "layout_gate": {
+              "status": "PASS",
+              "pages_checked": 173458,
+              "tokens_checked": 266464562,
+              "padding_all_zero": true,
+              "cells_recovered": 259,
+              "pages_byte_equal": 360,
+              "store_sha256_matches": true
+            },
+            "nprobe": {
+              "1": {
+                "nprobe": 1,
+                "fixed_page_batch": 306,
+                "stage1_buckets": 459,
+                "bucket_records": 1222,
+                "dim0": 2048,
+                "shape_equals_measured_shape": true,
+                "stage1_mib": 233.0859375,
+                "stage2_mib_R8192": 3936.0,
+                "stage3_mib_K10": 8.14453125,
+                "total_mib_R8192": 4177.23046875
+              },
+              "2": {
+                "nprobe": 2,
+                "fixed_page_batch": 488,
+                "stage1_buckets": 732,
+                "bucket_records": 794,
+                "dim0": 2048,
+                "shape_equals_measured_shape": true,
+                "stage1_mib": 371.71875,
+                "stage2_mib_R8192": 3936.0,
+                "stage3_mib_K10": 8.14453125,
+                "total_mib_R8192": 4315.86328125
+              },
+              "4": {
+                "nprobe": 4,
+                "fixed_page_batch": 808,
+                "stage1_buckets": 1212,
+                "bucket_records": 498,
+                "dim0": 2048,
+                "shape_equals_measured_shape": true,
+                "stage1_mib": 615.46875,
+                "stage2_mib_R8192": 3936.0,
+                "stage3_mib_K10": 8.14453125,
+                "total_mib_R8192": 4559.61328125
+              },
+              "8": {
+                "nprobe": 8,
+                "fixed_page_batch": 1383,
+                "stage1_buckets": 2075,
+                "bucket_records": 308,
+                "dim0": 2048,
+                "shape_equals_measured_shape": true,
+                "stage1_mib": 1053.7109375,
+                "stage2_mib_R8192": 3936.0,
+                "stage3_mib_K10": 8.14453125,
+                "total_mib_R8192": 4997.85546875
+              }
+            }
+          },
+          "b2": {
+            "codec_sha256": "4a581a8cfce16b982c4f0c74dd295dff980c05ce822c6135d1feb9417b59d498",
+            "cells": 131072,
+            "tokens": 266464562,
+            "token_control_equal": true,
+            "page_capacity": 1638,
+            "page_count": 234736,
+            "max_pages_per_cell": 35,
+            "cell_capacity": 56668,
+            "nonempty_cells": 131059,
+            "padded_page_store_gib": 14.3271484375,
+            "layout_gate": {
+              "status": "PASS",
+              "pages_checked": 234736,
+              "tokens_checked": 266464562,
+              "padding_all_zero": true,
+              "cells_recovered": 259,
+              "pages_byte_equal": 503,
+              "store_sha256_matches": true
+            },
+            "nprobe": {
+              "1": {
+                "nprobe": 1,
+                "fixed_page_batch": 499,
+                "stage1_buckets": 749,
+                "bucket_records": 1034,
+                "dim0": 2048,
+                "shape_equals_measured_shape": true,
+                "stage1_mib": 380.3515625,
+                "stage2_mib_R8192": 4080.0,
+                "stage3_mib_K10": 8.14453125,
+                "total_mib_R8192": 4468.49609375
+              },
+              "2": {
+                "nprobe": 2,
+                "fixed_page_batch": 800,
+                "stage1_buckets": 1200,
+                "bucket_records": 668,
+                "dim0": 2048,
+                "shape_equals_measured_shape": true,
+                "stage1_mib": 609.375,
+                "stage2_mib_R8192": 4080.0,
+                "stage3_mib_K10": 8.14453125,
+                "total_mib_R8192": 4697.51953125
+              },
+              "4": {
+                "nprobe": 4,
+                "fixed_page_batch": 1312,
+                "stage1_buckets": 1968,
+                "bucket_records": 419,
+                "dim0": 2048,
+                "shape_equals_measured_shape": true,
+                "stage1_mib": 999.375,
+                "stage2_mib_R8192": 4080.0,
+                "stage3_mib_K10": 8.14453125,
+                "total_mib_R8192": 5087.51953125
+              },
+              "8": {
+                "nprobe": 8,
+                "fixed_page_batch": 2224,
+                "stage1_buckets": 3336,
+                "bucket_records": 261,
+                "dim0": 2048,
+                "shape_equals_measured_shape": true,
+                "stage1_mib": 1694.0625,
+                "stage2_mib_R8192": 4080.0,
+                "stage3_mib_K10": 8.14453125,
+                "total_mib_R8192": 5782.20703125
+              }
+            }
+          }
+        },
+        "20260916": {
+          "b1": {
+            "codec_sha256": "2c2f4edf562279bf87f0c48692b2143493d78ead4c8329bc726c622b79fd5c82",
+            "cells": 131072,
+            "tokens": 266464562,
+            "token_control_equal": true,
+            "page_capacity": 2730,
+            "page_count": 173828,
+            "max_pages_per_cell": 23,
+            "cell_capacity": 61749,
+            "nonempty_cells": 131055,
+            "padded_page_store_gib": 10.609619140625,
+            "layout_gate": {
+              "status": "PASS",
+              "pages_checked": 173828,
+              "tokens_checked": 266464562,
+              "padding_all_zero": true,
+              "cells_recovered": 259,
+              "pages_byte_equal": 356,
+              "store_sha256_matches": true
+            },
+            "nprobe": {
+              "1": {
+                "nprobe": 1,
+                "fixed_page_batch": 329,
+                "stage1_buckets": 494,
+                "bucket_records": 1145,
+                "dim0": 2048,
+                "shape_equals_measured_shape": true,
+                "stage1_mib": 250.859375,
+                "stage2_mib_R8192": 3936.0,
+                "stage3_mib_K10": 8.14453125,
+                "total_mib_R8192": 4195.00390625
+              },
+              "2": {
+                "nprobe": 2,
+                "fixed_page_batch": 518,
+                "stage1_buckets": 777,
+                "bucket_records": 741,
+                "dim0": 2048,
+                "shape_equals_measured_shape": true,
+                "stage1_mib": 394.5703125,
+                "stage2_mib_R8192": 3936.0,
+                "stage3_mib_K10": 8.14453125,
+                "total_mib_R8192": 4338.71484375
+              },
+              "4": {
+                "nprobe": 4,
+                "fixed_page_batch": 838,
+                "stage1_buckets": 1257,
+                "bucket_records": 475,
+                "dim0": 2048,
+                "shape_equals_measured_shape": true,
+                "stage1_mib": 638.3203125,
+                "stage2_mib_R8192": 3936.0,
+                "stage3_mib_K10": 8.14453125,
+                "total_mib_R8192": 4582.46484375
+              },
+              "8": {
+                "nprobe": 8,
+                "fixed_page_batch": 1417,
+                "stage1_buckets": 2126,
+                "bucket_records": 298,
+                "dim0": 2048,
+                "shape_equals_measured_shape": true,
+                "stage1_mib": 1079.609375,
+                "stage2_mib_R8192": 3936.0,
+                "stage3_mib_K10": 8.14453125,
+                "total_mib_R8192": 5023.75390625
+              }
+            }
+          },
+          "b2": {
+            "codec_sha256": "2c2f4edf562279bf87f0c48692b2143493d78ead4c8329bc726c622b79fd5c82",
+            "cells": 131072,
+            "tokens": 266464562,
+            "token_control_equal": true,
+            "page_capacity": 1638,
+            "page_count": 234617,
+            "max_pages_per_cell": 38,
+            "cell_capacity": 61749,
+            "nonempty_cells": 131055,
+            "padded_page_store_gib": 14.31988525390625,
+            "layout_gate": {
+              "status": "PASS",
+              "pages_checked": 234617,
+              "tokens_checked": 266464562,
+              "padding_all_zero": true,
+              "cells_recovered": 259,
+              "pages_byte_equal": 480,
+              "store_sha256_matches": true
+            },
+            "nprobe": {
+              "1": {
+                "nprobe": 1,
+                "fixed_page_batch": 533,
+                "stage1_buckets": 800,
+                "bucket_records": 979,
+                "dim0": 2048,
+                "shape_equals_measured_shape": true,
+                "stage1_mib": 406.25,
+                "stage2_mib_R8192": 4080.0,
+                "stage3_mib_K10": 8.14453125,
+                "total_mib_R8192": 4494.39453125
+              },
+              "2": {
+                "nprobe": 2,
+                "fixed_page_batch": 834,
+                "stage1_buckets": 1251,
+                "bucket_records": 652,
+                "dim0": 2048,
+                "shape_equals_measured_shape": true,
+                "stage1_mib": 635.2734375,
+                "stage2_mib_R8192": 4080.0,
+                "stage3_mib_K10": 8.14453125,
+                "total_mib_R8192": 4723.41796875
+              },
+              "4": {
+                "nprobe": 4,
+                "fixed_page_batch": 1362,
+                "stage1_buckets": 2043,
+                "bucket_records": 398,
+                "dim0": 2048,
+                "shape_equals_measured_shape": true,
+                "stage1_mib": 1037.4609375,
+                "stage2_mib_R8192": 4080.0,
+                "stage3_mib_K10": 8.14453125,
+                "total_mib_R8192": 5125.60546875
+              },
+              "8": {
+                "nprobe": 8,
+                "fixed_page_batch": 2280,
+                "stage1_buckets": 3420,
+                "bucket_records": 262,
+                "dim0": 2048,
+                "shape_equals_measured_shape": true,
+                "stage1_mib": 1736.71875,
+                "stage2_mib_R8192": 4080.0,
+                "stage3_mib_K10": 8.14453125,
+                "total_mib_R8192": 5824.86328125
+              }
+            }
+          }
+        },
+        "20260917": {
+          "b1": {
+            "codec_sha256": "aef54095b4722ed33dff43d153a69ff9a4b5650075844983ef4c085f59dd4a9f",
+            "cells": 131072,
+            "tokens": 266464562,
+            "token_control_equal": true,
+            "page_capacity": 2730,
+            "page_count": 173819,
+            "max_pages_per_cell": 24,
+            "cell_capacity": 64127,
+            "nonempty_cells": 131062,
+            "padded_page_store_gib": 10.60906982421875,
+            "layout_gate": {
+              "status": "PASS",
+              "pages_checked": 173819,
+              "tokens_checked": 266464562,
+              "padding_all_zero": true,
+              "cells_recovered": 259,
+              "pages_byte_equal": 345,
+              "store_sha256_matches": true
+            },
+            "nprobe": {
+              "1": {
+                "nprobe": 1,
+                "fixed_page_batch": 355,
+                "stage1_buckets": 533,
+                "bucket_records": 1068,
+                "dim0": 2048,
+                "shape_equals_measured_shape": true,
+                "stage1_mib": 270.6640625,
+                "stage2_mib_R8192": 3936.0,
+                "stage3_mib_K10": 8.14453125,
+                "total_mib_R8192": 4214.80859375
+              },
+              "2": {
+                "nprobe": 2,
+                "fixed_page_batch": 543,
+                "stage1_buckets": 815,
+                "bucket_records": 718,
+                "dim0": 2048,
+                "shape_equals_measured_shape": true,
+                "stage1_mib": 413.8671875,
+                "stage2_mib_R8192": 3936.0,
+                "stage3_mib_K10": 8.14453125,
+                "total_mib_R8192": 4358.01171875
+              },
+              "4": {
+                "nprobe": 4,
+                "fixed_page_batch": 863,
+                "stage1_buckets": 1295,
+                "bucket_records": 483,
+                "dim0": 2048,
+                "shape_equals_measured_shape": true,
+                "stage1_mib": 657.6171875,
+                "stage2_mib_R8192": 3936.0,
+                "stage3_mib_K10": 8.14453125,
+                "total_mib_R8192": 4601.76171875
+              },
+              "8": {
+                "nprobe": 8,
+                "fixed_page_batch": 1433,
+                "stage1_buckets": 2150,
+                "bucket_records": 300,
+                "dim0": 2048,
+                "shape_equals_measured_shape": true,
+                "stage1_mib": 1091.796875,
+                "stage2_mib_R8192": 3936.0,
+                "stage3_mib_K10": 8.14453125,
+                "total_mib_R8192": 5035.94140625
+              }
+            }
+          },
+          "b2": {
+            "codec_sha256": "aef54095b4722ed33dff43d153a69ff9a4b5650075844983ef4c085f59dd4a9f",
+            "cells": 131072,
+            "tokens": 266464562,
+            "token_control_equal": true,
+            "page_capacity": 1638,
+            "page_count": 234615,
+            "max_pages_per_cell": 40,
+            "cell_capacity": 64127,
+            "nonempty_cells": 131062,
+            "padded_page_store_gib": 14.31976318359375,
+            "layout_gate": {
+              "status": "PASS",
+              "pages_checked": 234615,
+              "tokens_checked": 266464562,
+              "padding_all_zero": true,
+              "cells_recovered": 259,
+              "pages_byte_equal": 474,
+              "store_sha256_matches": true
+            },
+            "nprobe": {
+              "1": {
+                "nprobe": 1,
+                "fixed_page_batch": 584,
+                "stage1_buckets": 876,
+                "bucket_records": 887,
+                "dim0": 2048,
+                "shape_equals_measured_shape": true,
+                "stage1_mib": 444.84375,
+                "stage2_mib_R8192": 4080.0,
+                "stage3_mib_K10": 8.14453125,
+                "total_mib_R8192": 4532.98828125
+              },
+              "2": {
+                "nprobe": 2,
+                "fixed_page_batch": 887,
+                "stage1_buckets": 1331,
+                "bucket_records": 600,
+                "dim0": 2048,
+                "shape_equals_measured_shape": true,
+                "stage1_mib": 675.8984375,
+                "stage2_mib_R8192": 4080.0,
+                "stage3_mib_K10": 8.14453125,
+                "total_mib_R8192": 4764.04296875
+              },
+              "4": {
+                "nprobe": 4,
+                "fixed_page_batch": 1401,
+                "stage1_buckets": 2102,
+                "bucket_records": 395,
+                "dim0": 2048,
+                "shape_equals_measured_shape": true,
+                "stage1_mib": 1067.421875,
+                "stage2_mib_R8192": 4080.0,
+                "stage3_mib_K10": 8.14453125,
+                "total_mib_R8192": 5155.56640625
+              },
+              "8": {
+                "nprobe": 8,
+                "fixed_page_batch": 2300,
+                "stage1_buckets": 3450,
+                "bucket_records": 254,
+                "dim0": 2048,
+                "shape_equals_measured_shape": true,
+                "stage1_mib": 1751.953125,
+                "stage2_mib_R8192": 4080.0,
+                "stage3_mib_K10": 8.14453125,
+                "total_mib_R8192": 5840.09765625
+              }
+            }
+          }
+        }
+      },
+      "summary": {
+        "b1": {
+          "page_count": {
+            "mean": 173701.66666666666,
+            "min": 173458.0,
+            "max": 173828.0,
+            "values": [
+              173458.0,
+              173828.0,
+              173819.0
+            ]
+          },
+          "cell_capacity": {
+            "mean": 60848.0,
+            "min": 56668.0,
+            "max": 64127.0,
+            "values": [
+              56668.0,
+              61749.0,
+              64127.0
+            ]
+          },
+          "max_pages_per_cell": {
+            "mean": 22.666666666666668,
+            "min": 21.0,
+            "max": 24.0,
+            "values": [
+              21.0,
+              23.0,
+              24.0
+            ]
+          },
+          "cells": [
+            131072,
+            131072,
+            131072
+          ],
+          "nprobe": {
+            "1": {
+              "fixed_page_batch": {
+                "mean": 330.0,
+                "min": 306.0,
+                "max": 355.0,
+                "values": [
+                  306.0,
+                  329.0,
+                  355.0
+                ]
+              },
+              "stage1_buckets": {
+                "mean": 495.3333333333333,
+                "min": 459.0,
+                "max": 533.0,
+                "values": [
+                  459.0,
+                  494.0,
+                  533.0
+                ]
+              },
+              "bucket_records": {
+                "mean": 1145.0,
+                "min": 1068.0,
+                "max": 1222.0,
+                "values": [
+                  1222.0,
+                  1145.0,
+                  1068.0
+                ]
+              },
+              "dim0": [
+                2048,
+                2048,
+                2048
+              ],
+              "shape_unchanged": true,
+              "stage1_mib": {
+                "mean": 251.53645833333334,
+                "min": 233.0859375,
+                "max": 270.6640625,
+                "values": [
+                  233.0859375,
+                  250.859375,
+                  270.6640625
+                ]
+              },
+              "total_mib_R8192": {
+                "mean": 4195.680989583333,
+                "min": 4177.23046875,
+                "max": 4214.80859375,
+                "values": [
+                  4177.23046875,
+                  4195.00390625,
+                  4214.80859375
+                ]
+              }
+            },
+            "2": {
+              "fixed_page_batch": {
+                "mean": 516.3333333333334,
+                "min": 488.0,
+                "max": 543.0,
+                "values": [
+                  488.0,
+                  518.0,
+                  543.0
+                ]
+              },
+              "stage1_buckets": {
+                "mean": 774.6666666666666,
+                "min": 732.0,
+                "max": 815.0,
+                "values": [
+                  732.0,
+                  777.0,
+                  815.0
+                ]
+              },
+              "bucket_records": {
+                "mean": 751.0,
+                "min": 718.0,
+                "max": 794.0,
+                "values": [
+                  794.0,
+                  741.0,
+                  718.0
+                ]
+              },
+              "dim0": [
+                2048,
+                2048,
+                2048
+              ],
+              "shape_unchanged": true,
+              "stage1_mib": {
+                "mean": 393.3854166666667,
+                "min": 371.71875,
+                "max": 413.8671875,
+                "values": [
+                  371.71875,
+                  394.5703125,
+                  413.8671875
+                ]
+              },
+              "total_mib_R8192": {
+                "mean": 4337.529947916667,
+                "min": 4315.86328125,
+                "max": 4358.01171875,
+                "values": [
+                  4315.86328125,
+                  4338.71484375,
+                  4358.01171875
+                ]
+              }
+            },
+            "4": {
+              "fixed_page_batch": {
+                "mean": 836.3333333333334,
+                "min": 808.0,
+                "max": 863.0,
+                "values": [
+                  808.0,
+                  838.0,
+                  863.0
+                ]
+              },
+              "stage1_buckets": {
+                "mean": 1254.6666666666667,
+                "min": 1212.0,
+                "max": 1295.0,
+                "values": [
+                  1212.0,
+                  1257.0,
+                  1295.0
+                ]
+              },
+              "bucket_records": {
+                "mean": 485.3333333333333,
+                "min": 475.0,
+                "max": 498.0,
+                "values": [
+                  498.0,
+                  475.0,
+                  483.0
+                ]
+              },
+              "dim0": [
+                2048,
+                2048,
+                2048
+              ],
+              "shape_unchanged": true,
+              "stage1_mib": {
+                "mean": 637.1354166666666,
+                "min": 615.46875,
+                "max": 657.6171875,
+                "values": [
+                  615.46875,
+                  638.3203125,
+                  657.6171875
+                ]
+              },
+              "total_mib_R8192": {
+                "mean": 4581.279947916667,
+                "min": 4559.61328125,
+                "max": 4601.76171875,
+                "values": [
+                  4559.61328125,
+                  4582.46484375,
+                  4601.76171875
+                ]
+              }
+            },
+            "8": {
+              "fixed_page_batch": {
+                "mean": 1411.0,
+                "min": 1383.0,
+                "max": 1433.0,
+                "values": [
+                  1383.0,
+                  1417.0,
+                  1433.0
+                ]
+              },
+              "stage1_buckets": {
+                "mean": 2117.0,
+                "min": 2075.0,
+                "max": 2150.0,
+                "values": [
+                  2075.0,
+                  2126.0,
+                  2150.0
+                ]
+              },
+              "bucket_records": {
+                "mean": 302.0,
+                "min": 298.0,
+                "max": 308.0,
+                "values": [
+                  308.0,
+                  298.0,
+                  300.0
+                ]
+              },
+              "dim0": [
+                2048,
+                2048,
+                2048
+              ],
+              "shape_unchanged": true,
+              "stage1_mib": {
+                "mean": 1075.0390625,
+                "min": 1053.7109375,
+                "max": 1091.796875,
+                "values": [
+                  1053.7109375,
+                  1079.609375,
+                  1091.796875
+                ]
+              },
+              "total_mib_R8192": {
+                "mean": 5019.18359375,
+                "min": 4997.85546875,
+                "max": 5035.94140625,
+                "values": [
+                  4997.85546875,
+                  5023.75390625,
+                  5035.94140625
+                ]
+              }
+            }
+          }
+        },
+        "b2": {
+          "page_count": {
+            "mean": 234656.0,
+            "min": 234615.0,
+            "max": 234736.0,
+            "values": [
+              234736.0,
+              234617.0,
+              234615.0
+            ]
+          },
+          "cell_capacity": {
+            "mean": 60848.0,
+            "min": 56668.0,
+            "max": 64127.0,
+            "values": [
+              56668.0,
+              61749.0,
+              64127.0
+            ]
+          },
+          "max_pages_per_cell": {
+            "mean": 37.666666666666664,
+            "min": 35.0,
+            "max": 40.0,
+            "values": [
+              35.0,
+              38.0,
+              40.0
+            ]
+          },
+          "cells": [
+            131072,
+            131072,
+            131072
+          ],
+          "nprobe": {
+            "1": {
+              "fixed_page_batch": {
+                "mean": 538.6666666666666,
+                "min": 499.0,
+                "max": 584.0,
+                "values": [
+                  499.0,
+                  533.0,
+                  584.0
+                ]
+              },
+              "stage1_buckets": {
+                "mean": 808.3333333333334,
+                "min": 749.0,
+                "max": 876.0,
+                "values": [
+                  749.0,
+                  800.0,
+                  876.0
+                ]
+              },
+              "bucket_records": {
+                "mean": 966.6666666666666,
+                "min": 887.0,
+                "max": 1034.0,
+                "values": [
+                  1034.0,
+                  979.0,
+                  887.0
+                ]
+              },
+              "dim0": [
+                2048,
+                2048,
+                2048
+              ],
+              "shape_unchanged": true,
+              "stage1_mib": {
+                "mean": 410.4817708333333,
+                "min": 380.3515625,
+                "max": 444.84375,
+                "values": [
+                  380.3515625,
+                  406.25,
+                  444.84375
+                ]
+              },
+              "total_mib_R8192": {
+                "mean": 4498.626302083333,
+                "min": 4468.49609375,
+                "max": 4532.98828125,
+                "values": [
+                  4468.49609375,
+                  4494.39453125,
+                  4532.98828125
+                ]
+              }
+            },
+            "2": {
+              "fixed_page_batch": {
+                "mean": 840.3333333333334,
+                "min": 800.0,
+                "max": 887.0,
+                "values": [
+                  800.0,
+                  834.0,
+                  887.0
+                ]
+              },
+              "stage1_buckets": {
+                "mean": 1260.6666666666667,
+                "min": 1200.0,
+                "max": 1331.0,
+                "values": [
+                  1200.0,
+                  1251.0,
+                  1331.0
+                ]
+              },
+              "bucket_records": {
+                "mean": 640.0,
+                "min": 600.0,
+                "max": 668.0,
+                "values": [
+                  668.0,
+                  652.0,
+                  600.0
+                ]
+              },
+              "dim0": [
+                2048,
+                2048,
+                2048
+              ],
+              "shape_unchanged": true,
+              "stage1_mib": {
+                "mean": 640.1822916666666,
+                "min": 609.375,
+                "max": 675.8984375,
+                "values": [
+                  609.375,
+                  635.2734375,
+                  675.8984375
+                ]
+              },
+              "total_mib_R8192": {
+                "mean": 4728.326822916667,
+                "min": 4697.51953125,
+                "max": 4764.04296875,
+                "values": [
+                  4697.51953125,
+                  4723.41796875,
+                  4764.04296875
+                ]
+              }
+            },
+            "4": {
+              "fixed_page_batch": {
+                "mean": 1358.3333333333333,
+                "min": 1312.0,
+                "max": 1401.0,
+                "values": [
+                  1312.0,
+                  1362.0,
+                  1401.0
+                ]
+              },
+              "stage1_buckets": {
+                "mean": 2037.6666666666667,
+                "min": 1968.0,
+                "max": 2102.0,
+                "values": [
+                  1968.0,
+                  2043.0,
+                  2102.0
+                ]
+              },
+              "bucket_records": {
+                "mean": 404.0,
+                "min": 395.0,
+                "max": 419.0,
+                "values": [
+                  419.0,
+                  398.0,
+                  395.0
+                ]
+              },
+              "dim0": [
+                2048,
+                2048,
+                2048
+              ],
+              "shape_unchanged": true,
+              "stage1_mib": {
+                "mean": 1034.7526041666667,
+                "min": 999.375,
+                "max": 1067.421875,
+                "values": [
+                  999.375,
+                  1037.4609375,
+                  1067.421875
+                ]
+              },
+              "total_mib_R8192": {
+                "mean": 5122.897135416667,
+                "min": 5087.51953125,
+                "max": 5155.56640625,
+                "values": [
+                  5087.51953125,
+                  5125.60546875,
+                  5155.56640625
+                ]
+              }
+            },
+            "8": {
+              "fixed_page_batch": {
+                "mean": 2268.0,
+                "min": 2224.0,
+                "max": 2300.0,
+                "values": [
+                  2224.0,
+                  2280.0,
+                  2300.0
+                ]
+              },
+              "stage1_buckets": {
+                "mean": 3402.0,
+                "min": 3336.0,
+                "max": 3450.0,
+                "values": [
+                  3336.0,
+                  3420.0,
+                  3450.0
+                ]
+              },
+              "bucket_records": {
+                "mean": 259.0,
+                "min": 254.0,
+                "max": 262.0,
+                "values": [
+                  261.0,
+                  262.0,
+                  254.0
+                ]
+              },
+              "dim0": [
+                2048,
+                2048,
+                2048
+              ],
+              "shape_unchanged": true,
+              "stage1_mib": {
+                "mean": 1727.578125,
+                "min": 1694.0625,
+                "max": 1751.953125,
+                "values": [
+                  1694.0625,
+                  1736.71875,
+                  1751.953125
+                ]
+              },
+              "total_mib_R8192": {
+                "mean": 5815.72265625,
+                "min": 5782.20703125,
+                "max": 5840.09765625,
+                "values": [
+                  5782.20703125,
+                  5824.86328125,
+                  5840.09765625
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "climate-fever": {
+      "seeds": {},
+      "summary": {}
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "model_identity": {
+    "model": "cross-encoder/ettin-reranker-17m-v1",
+    "revision": "9e4aa35321a6dd1a43ca313f500c4b4f7cfb5cc6",
+    "cached_revision": "9e4aa35321a6dd1a43ca313f500c4b4f7cfb5cc6",
+    "snapshot": "/encore/base/hf_cache/hub/models--cross-encoder--ettin-reranker-17m-v1/snapshots/9e4aa35321a6dd1a43ca313f500c4b4f7cfb5cc6",
+    "model_files_sha256": {
+      "1_Pooling/config.json": "343d502263e29ac81758d9d8f250e52d9420ecc3dfc771303e7d91f56bad5ef2",
+      "2_Dense/config.json": "acea183be3358e74570d01645bf1688fea67bd54cb3043b46c4a898950f43462",
+      "2_Dense/model.safetensors": "85e9596d9250a871deb159fb5db6979e910b4cf181d05c806733c49bc43d47c8",
+      "3_LayerNorm/config.json": "d0db57df3d6d4cce730fd010f7dadbd6b3ad36277c9e66cb2077ebcbe68f8b75",
+      "3_LayerNorm/model.safetensors": "de99fa351fb4badb74b56e85fa70b5bbd3fcf4d0e74de79eb749dba1e9e28b4a",
+      "4_Dense/config.json": "b6e9ce4b52d9801d2d2dcc9da7bbcfbb75aae11aefe616af75d1f58f8cc2482b",
+      "4_Dense/model.safetensors": "654827171b89c76d19d663162243f38d63d1ba812ac1ec9c1b36512f1a8e9ce8",
+      "README.md": "49ba569c156baeafdbe0ca6c902f0eee796bf8f597e607c4c16c1405f99d1a65",
+      "config.json": "f83c222e8684701525bfa5e0aaa2371724974dc7fb728174cca02e280feda1ad",
+      "config_sentence_transformers.json": "58704a86e4fe20f511de172ce623498c68991abfa7b330740d642d8e049affb7",
+      "model.safetensors": "f970cbb7ae7f14082852ca6fb91a3171b346bdd9c78e871e1e8a0fdbde98ceb3",
+      "modules.json": "d8394ab6c24cb0fb80229dafb886fac022ff489e757e3e6ed7d69603d5ae5942",
+      "sentence_bert_config.json": "3084164002c0bca01b0259c5327123803fce32e660a57feb93184ffead186fc8",
+      "tokenizer.json": "28c5e078e4c52aa37cf0e6de1a212878f3dbd58dd1c70466298efe0b6b86db35",
+      "tokenizer_config.json": "2b85302525d8c528a9e1fbaea2733472bd00d4755eae881441c8c52b90e2d600"
+    },
+    "dtype": "torch.float32",
+    "max_length": 7999,
+    "tokenizer_max_length": 7999,
+    "query_sha256": "1587bd3b802659aed4b80b1a5d8e8664901ee00ba7ff6f6b9f670bf5673e9f71",
+    "prefix_mode": "title+space+body UTF-8 prefix",
+    "special_tokens": "tokenizer native; model-native truncation after text prefix"
+  },
+  "source_model_metadata_sha256": "7b5047691c0ec37ee0791e83b9555ef3e2ef26a844e6db4dfebc193f285b7f68",
+  "query_file_sha256": "34b5d8aec7ebc093f0264b8ae9037b7054cd6c772fd9f65b80767ef5b29796e1",
+  "campaign_400_query_sha256": "1587bd3b802659aed4b80b1a5d8e8664901ee00ba7ff6f6b9f670bf5673e9f71",
+  "query_binding": "full split; the campaign 400-query hash is recorded, not asserted",
+  "shared_query_texts_identical": true,
+  "text_hashes_sha256": "ef418192e0890a6fcb766f777217085bbddc5c5b1ed8805aeb78d123df4fe172",
+  "candidates_sha256": "12766e8eb1f0ad9ab34d5031da4524b8afdc37e91bab31fb98de33b0505e1582",
+  "source_caches": [
+    {
+      "path": "/encore/runs/campaign_0915/quality/climate-fever/ettin-reranker-17m-v1/scores.sqlite",
+      "sha256": "2452081491c5a79e2bc72799457aba16dc78720582ef9aca8193b64a298bfcf2"
+    },
+    {
+      "path": "/encore/runs/quality_seeds_0930/results/cells/climate-fever/scores.sqlite",
+      "sha256": "9a3fcd634e854268fb696924c3dd4f9d2cbc50ddab0a2841ec9f1b7061873fc9"
+    },
+    {
+      "path": "/encore/runs/misc_0923/fullsplit/climate-fever/scores/scores.sqlite",
+      "sha256": "c93f3e5d6c4ce6e640d3f53a4c1733fb802399a5b7d6d9b52bc4fd9a48d14d86"
+    },
+    {
+      "path": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_climate-fever/A1/scores.sqlite",
+      "sha256": "515ccddec04e8c24228d09b43a1aed368b8265beeb203fac78d3de4146416c1d"
+    },
+    {
+      "path": "/encore/runs/eval_0916/quality_campaign_1789487160/fresh_climate-fever/A2/scores.sqlite",
+      "sha256": "a1d087a53921e26740e18dd38f8fab9953512f3d4dee1cf0ad6beef6fe8d7aaf"
+    }
+  ],
+  "batch_size": 64,
+  "script_sha256": "4bb7a1bacc75a9aece226625de9c253636b9ced270331c0ad5749a415210daec",
+  "scope": "full evaluation split; R=32 only; 2 KiB UTF-8-safe text prefixes"
+}

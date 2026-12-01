@@ -1,0 +1,9 @@
+{"phase": "read_candidate_texts", "dataset": "fever", "elapsed": 0.5, "unique_docs": 25196, "pairs": 30785, "tags": ["pub_s1", "leg_s2", "leg_s3"]}
+Loading weights:   0%|          | 0/44 [00:00<?, ?it/s]Loading weights: 100%|██████████| 44/44 [00:00<00:00, 8778.87it/s]
+/encore/runs/bits_full_1029/src/score_bits.py:178: DeprecationWarning: The `max_length` property was renamed and is now deprecated. Please use `max_seq_length` instead.
+  assert ce.max_length == identity['max_length'] == SCORER['max_length']
+{"phase": "score_pairs", "dataset": "fever", "elapsed": 19.5, "new": 146, "own": 0, "published": 30639}
+{"phase": "build_scored", "dataset": "fever", "elapsed": 19.9, "tag": "pub_s1", "cells": 9}
+{"phase": "build_scored", "dataset": "fever", "elapsed": 20.3, "tag": "leg_s2", "cells": 9}
+{"phase": "build_scored", "dataset": "fever", "elapsed": 20.7, "tag": "leg_s3", "cells": 9}
+{"phase": "complete", "dataset": "fever", "elapsed": 20.7, "pid": 2135979, "new": 146, "own": 0, "published": 30639}

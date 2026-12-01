@@ -1,0 +1,39 @@
+{
+  "datasets": [
+    "nq",
+    "hotpotqa",
+    "climate-fever"
+  ],
+  "query_manifest_sha256": "3d43ab9b04885128067cfd175c4a80178ab7f71a0300b41fc16960889a52c040",
+  "selection": "dev-only joint FP32 p/R with joint 0.005 margin to metric maxima; min p then R, minimax-regret fallback. Then lowest SAQ1/2 bit within joint 0.005 of selected FP32 at matched p/R, FP32 fallback if none. Freeze before test scoring.",
+  "test_scope": "New to fresh400 p/R/bit sweep; historical canonical routing exposure disclosed",
+  "cpu": 67,
+  "gpu": 3,
+  "per_process_threads": 1,
+  "R_grid": [
+    32,
+    64,
+    128,
+    256
+  ],
+  "p_grid": [
+    1,
+    4,
+    16,
+    32,
+    64,
+    100,
+    128,
+    256,
+    512
+  ],
+  "bits": [
+    1,
+    2
+  ],
+  "max_child_RSS": 7516192768,
+  "max_host_RAM_budget": 8589934592,
+  "max_output_bytes_per_dataset": 2147483648,
+  "gate": "Separate actual-FP32 encoder numeric gate(20 original queries, maxabs2e-5) from retrieval gate(original cached projected FP32 queries/probes, original B16/docblock65536 GEMM, exact ordered candidates across20x18cells). All new400 queries remain actualFP32 re-encodings. Failed combined-gate attempt preserved.",
+  "version": 2
+}

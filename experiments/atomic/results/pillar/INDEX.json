@@ -1,0 +1,13 @@
+{
+ "N": 11019202,
+ "vocab": 4773434,
+ "nnz": 204034207,
+ "avgdl": 67.34524941098276,
+ "empty_docs": 401536,
+ "fields": [
+  "caption_reference_description",
+  "caption_alt_text_description",
+  "caption_attribution_description"
+ ],
+ "seconds": 82.67377281188965
+}

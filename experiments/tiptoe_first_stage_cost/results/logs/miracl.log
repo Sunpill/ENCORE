@@ -1,0 +1,14 @@
+=== RUN   TestScalingBaseline
+TCP server listening on SERVER:1235
+TCP server listening on SERVER:1234
+TLS server listening on SERVER:1237
+Preprocessing a corpus of 39471833 embeddings of length 192
+  Building db with 39471833 embeddings
+The longest row has length 10976 -- max capacity is 62500
+DB size is 7583878656 -- best possible would be 7578591936
+2026/11/19 04:47:22 Total packed db size is ~15369.169373 MB
+DB dimensions: 62499 by 121344
+    done
+	Embeddings client: M = 121344; L = 62499; p = 131072; n = 2048
+--- PASS: TestScalingBaseline (11418.82s)
+PASS

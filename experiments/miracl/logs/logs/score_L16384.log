@@ -1,0 +1,22 @@
+{"lists": 30, "new_pairs": 66985}
+Loading weights:   0%|          | 0/44 [00:00<?, ?it/s]Loading weights: 100%|██████████| 44/44 [00:00<00:00, 11415.90it/s]
+{"done": 8192, "of": 66985, "pairs_per_s": 570}
+{"done": 16384, "of": 66985, "pairs_per_s": 590}
+{"done": 24576, "of": 66985, "pairs_per_s": 593}
+{"done": 32768, "of": 66985, "pairs_per_s": 598}
+{"done": 40960, "of": 66985, "pairs_per_s": 600}
+{"done": 49152, "of": 66985, "pairs_per_s": 598}
+{"done": 57344, "of": 66985, "pairs_per_s": 599}
+{"done": 65536, "of": 66985, "pairs_per_s": 600}
+{"done": 66985, "of": 66985, "pairs_per_s": 599}
+selected p = 128 on 400 train queries: p64 nDCG 52.11 MRR 59.80, p128 nDCG 54.15 MRR 61.28
+dev L16384 exact_fp32_p128    runs 3  CE nDCG@10 54.54  MRR 64.43  own 50.23  Crec@32 72.66  Judged@10 34.0  nDCG'@10 68.61
+dev L16384 exact_fp32_p256    runs 3  CE nDCG@10 56.37  MRR 65.93  own 51.74  Crec@32 75.47  Judged@10 35.1  nDCG'@10 70.86
+dev L16384 exact_fp32_p64     runs 3  CE nDCG@10 52.43  MRR 62.42  own 48.51  Crec@32 69.54  Judged@10 32.6  nDCG'@10 66.06
+dev L16384 exhaustive_fp32    runs 1  CE nDCG@10 60.25  MRR 68.93  own 54.50  Crec@32 81.45  Judged@10 37.4  nDCG'@10 75.56
+dev L16384 saq_b1_p128        runs 3  CE nDCG@10 54.00  MRR 64.07  own 46.87  Crec@32 70.63  Judged@10 33.1  nDCG'@10 67.54
+dev L16384 saq_b1_p256        runs 3  CE nDCG@10 55.85  MRR 65.70  own 48.35  Crec@32 73.36  Judged@10 34.1  nDCG'@10 69.77
+dev L16384 saq_b1_p64         runs 3  CE nDCG@10 51.85  MRR 62.05  own 45.48  Crec@32 67.52  Judged@10 31.8  nDCG'@10 64.99
+dev L16384 saq_b2_p128        runs 3  CE nDCG@10 54.39  MRR 64.23  own 49.32  Crec@32 72.29  Judged@10 33.7  nDCG'@10 68.63
+dev L16384 saq_b2_p256        runs 3  CE nDCG@10 56.30  MRR 65.85  own 50.76  Crec@32 75.16  Judged@10 34.9  nDCG'@10 70.91
+dev L16384 saq_b2_p64         runs 3  CE nDCG@10 52.21  MRR 62.20  own 47.67  Crec@32 69.05  Judged@10 32.4  nDCG'@10 65.94

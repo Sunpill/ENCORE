@@ -1,0 +1,32 @@
+Working directory:  /encore/scratch/atomic_run/pacmann/inputs
+Data name:  pacmann_documents
+Dataset name:  pacmann_documents_11019202_192_32
+2026/11/05 07:05:41 Loading vectors from file: /encore/scratch/atomic_run/pacmann/inputs/pacmann_documents.fvecs
+2026/11/05 07:06:01 Loading graph from file /encore/scratch/atomic_run/pacmann/inputs/pacmann_documents_11019202_192_32_graph.npy
+2026/11/05 07:06:07 Loading queries from file: /encore/scratch/atomic_run/pacmann/inputs/pacmann_queries.fvecs
+DBEntryByteNum:  896
+DB Entry Number:  11019202
+The raw DB has size (GB):  9.195138692855835
+DB size:  1234150624
+-----------BatchPIR config --------
+DB size in MB = 9415.822021484375
+DBSize: 11019202, DBEntryByteNum: 896, BatchSize: 32, PartitionNum: 16, PartitionSize: 688701, ThreadNum: 1, FailureProbLog2: 8
+max query num = 5577
+max query per chunk = 96
+total storage = 1099.96875 MB
+comm cost per batch = 70 KB
+amortized preprocessing comm cost = 1728.8509503317196 KB
+total amortized comm cost = 1799.3509503317196 KB
+-----------------------------
+2026/11/05 07:07:12 Preprocessing time = 43.057509266s
+2026/11/05 07:07:12 Preprocessing time:  1m5.787339011s
+2026/11/05 07:07:12 Processing query 0
+2026/11/05 07:09:57 Total Online time:  2m44.488001282s
+2026/11/05 07:09:57 Average search time:  2.222810828135135  seconds per query
+2026/11/05 07:09:57 Average maintainence time:  0  seconds per query
+2026/11/05 07:09:57 Total query number:  142080
+2026/11/05 07:09:57 Successful query number:  141940
+2026/11/05 07:09:57 Success rate:  0.9990146
+2026/11/05 07:09:57 Writing answers to the output file:  /encore/scratch/atomic_run/pacmann/runs/pac192_s1/rankings.txt
+2026/11/05 07:09:57 Writing the report to the file: /encore/scratch/atomic_run/pacmann/runs/pac192_s1/cost_report.txt
+2026/11/05 07:09:57 Wrote CPU report to /encore/scratch/atomic_run/pacmann/runs/pac192_s1/cpu_report.json

@@ -1,0 +1,432 @@
+{
+  "model": "colbert-ir/colbertv2.0 rev c1e84128e85ef755c096a95bdb06b47793b13acf",
+  "dataset": "nq",
+  "report": {
+    "1": {
+      "cells": 131072,
+      "query_maxlen": 32,
+      "token_count": 248073752,
+      "documents": 2681468,
+      "page_bytes": 65536,
+      "page_capacity": 2730,
+      "page_count": 167142,
+      "max_pages_per_cell": 11,
+      "cell_capacity": 29240,
+      "page_padding_bytes": 4998710928,
+      "stores": {
+        "cluster": {
+          "records": 167142,
+          "record_bytes": 65536,
+          "bytes": 10953818112
+        },
+        "document": {
+          "records": 2681468,
+          "record_bytes": 6004,
+          "bytes": 16099533872
+        },
+        "text": {
+          "records": 2681468,
+          "record_bytes": 2048,
+          "bytes": 5491646464
+        }
+      },
+      "total_store_logical_bytes": 32544998448,
+      "shapes": [
+        {
+          "nprobe": 1,
+          "max_selected_unique_cells": 32,
+          "fixed_page_batch": 254,
+          "recorded_fixed_page_batch": 254,
+          "reproduces_recorded": true,
+          "stage1_buckets": 381,
+          "measured_bucket_index": 362,
+          "bucket_records": 1457,
+          "directory_sha256": "2b97733eecdcde620a4ad8955978fd309c5cab7c8b08a3478cccabe3c49b3e02",
+          "dim0": 2048,
+          "dim0_equals_measured_case": true,
+          "stage1_bytes": 202874880,
+          "stage1_MiB": 193.48
+        },
+        {
+          "nprobe": 2,
+          "max_selected_unique_cells": 64,
+          "fixed_page_batch": 446,
+          "recorded_fixed_page_batch": 446,
+          "reproduces_recorded": true,
+          "stage1_buckets": 669,
+          "measured_bucket_index": 401,
+          "bucket_records": 842,
+          "directory_sha256": "3284d3d7e0efb0b838002f64aa51af2db032cf4c7fdb4e5d89e3d5486d980992",
+          "dim0": 2048,
+          "dim0_equals_measured_case": true,
+          "stage1_bytes": 356229120,
+          "stage1_MiB": 339.73
+        },
+        {
+          "nprobe": 4,
+          "max_selected_unique_cells": 128,
+          "fixed_page_batch": 784,
+          "recorded_fixed_page_batch": 784,
+          "reproduces_recorded": true,
+          "stage1_buckets": 1176,
+          "measured_bucket_index": 965,
+          "bucket_records": 503,
+          "directory_sha256": "ff37750ff02c1510e61ddc501c67a29f5f16e5f35c12fe51a55d8632527f27c4",
+          "dim0": 2048,
+          "dim0_equals_measured_case": true,
+          "stage1_bytes": 626196480,
+          "stage1_MiB": 597.19
+        },
+        {
+          "nprobe": 8,
+          "max_selected_unique_cells": 256,
+          "fixed_page_batch": 1415,
+          "recorded_fixed_page_batch": null,
+          "reproduces_recorded": null,
+          "stage1_buckets": 2123,
+          "measured_bucket_index": 1149,
+          "bucket_records": 286,
+          "directory_sha256": "6e4391ce9bf5e7006808be57e8fe43b4a532fbec990694262a908a62301cbde8",
+          "dim0": 2048,
+          "dim0_equals_measured_case": true,
+          "stage1_bytes": 1130455040,
+          "stage1_MiB": 1078.09
+        }
+      ],
+      "per_search_totals": {
+        "p1_R8192": {
+          "nprobe": 1,
+          "candidates": 8192,
+          "bytes": 4338610176,
+          "MiB": 4137.62,
+          "stage1_MiB": 193.48,
+          "stage2_MiB": 3936.0,
+          "stage3_MiB": 8.14,
+          "published_MiB": null,
+          "reproduces_published": null
+        },
+        "p2_R8192": {
+          "nprobe": 2,
+          "candidates": 8192,
+          "bytes": 4491964416,
+          "MiB": 4283.87,
+          "stage1_MiB": 339.73,
+          "stage2_MiB": 3936.0,
+          "stage3_MiB": 8.14,
+          "published_MiB": 4283.87,
+          "reproduces_published": true
+        },
+        "p4_R8192": {
+          "nprobe": 4,
+          "candidates": 8192,
+          "bytes": 4761931776,
+          "MiB": 4541.33,
+          "stage1_MiB": 597.19,
+          "stage2_MiB": 3936.0,
+          "stage3_MiB": 8.14,
+          "published_MiB": null,
+          "reproduces_published": null
+        },
+        "p8_R8192": {
+          "nprobe": 8,
+          "candidates": 8192,
+          "bytes": 5266190336,
+          "MiB": 5022.23,
+          "stage1_MiB": 1078.09,
+          "stage2_MiB": 3936.0,
+          "stage3_MiB": 8.14,
+          "published_MiB": null,
+          "reproduces_published": null
+        },
+        "p1_R256": {
+          "nprobe": 1,
+          "candidates": 256,
+          "bytes": 384430080,
+          "MiB": 366.62,
+          "stage1_MiB": 193.48,
+          "stage2_MiB": 165.0,
+          "stage3_MiB": 8.14,
+          "published_MiB": null,
+          "reproduces_published": null
+        },
+        "p2_R256": {
+          "nprobe": 2,
+          "candidates": 256,
+          "bytes": 537784320,
+          "MiB": 512.87,
+          "stage1_MiB": 339.73,
+          "stage2_MiB": 165.0,
+          "stage3_MiB": 8.14,
+          "published_MiB": 512.87,
+          "reproduces_published": true
+        },
+        "p4_R256": {
+          "nprobe": 4,
+          "candidates": 256,
+          "bytes": 807751680,
+          "MiB": 770.33,
+          "stage1_MiB": 597.19,
+          "stage2_MiB": 165.0,
+          "stage3_MiB": 8.14,
+          "published_MiB": null,
+          "reproduces_published": null
+        },
+        "p8_R256": {
+          "nprobe": 8,
+          "candidates": 256,
+          "bytes": 1312010240,
+          "MiB": 1251.23,
+          "stage1_MiB": 1078.09,
+          "stage2_MiB": 165.0,
+          "stage3_MiB": 8.14,
+          "published_MiB": null,
+          "reproduces_published": null
+        }
+      },
+      "directory": "/encore/runs/pir_completion_0916/inputs/native_b1/page_directory.npz",
+      "directory_sha256": "ee651d83ea1e5a2151786056cd0cf31d3cc8aa27a3675702fb9d3c1be4ee940c",
+      "manifest_sha256": "a12f51439f05fbc38fa491ffac5c110418922d3dfcc8d804b3cc71ec08ae624b"
+    },
+    "2": {
+      "cells": 131072,
+      "query_maxlen": 32,
+      "token_count": 248073752,
+      "documents": 2681468,
+      "page_bytes": 65536,
+      "page_capacity": 1638,
+      "page_count": 222472,
+      "max_pages_per_cell": 18,
+      "cell_capacity": 29240,
+      "page_padding_bytes": 4655195136,
+      "stores": {
+        "cluster": {
+          "records": 222472,
+          "record_bytes": 65536,
+          "bytes": 14579924992
+        },
+        "document": {
+          "records": 2681468,
+          "record_bytes": 10804,
+          "bytes": 28970580272
+        },
+        "text": {
+          "records": 2681468,
+          "record_bytes": 2048,
+          "bytes": 5491646464
+        }
+      },
+      "total_store_logical_bytes": 49042151728,
+      "shapes": [
+        {
+          "nprobe": 1,
+          "max_selected_unique_cells": 32,
+          "fixed_page_batch": 412,
+          "recorded_fixed_page_batch": 412,
+          "reproduces_recorded": true,
+          "stage1_buckets": 618,
+          "measured_bucket_index": 459,
+          "bucket_records": 1176,
+          "directory_sha256": "744ed91cef636b77456260a55f59233b95b02784ddef808f59bb9d1ed9859167",
+          "dim0": 2048,
+          "dim0_equals_measured_case": true,
+          "stage1_bytes": 329072640,
+          "stage1_MiB": 313.83
+        },
+        {
+          "nprobe": 2,
+          "max_selected_unique_cells": 64,
+          "fixed_page_batch": 722,
+          "recorded_fixed_page_batch": 722,
+          "reproduces_recorded": true,
+          "stage1_buckets": 1083,
+          "measured_bucket_index": 86,
+          "bucket_records": 695,
+          "directory_sha256": "3834f0c388f09245098b81337856a1932bb76849363a58b25b6832d4a5b16672",
+          "dim0": 2048,
+          "dim0_equals_measured_case": true,
+          "stage1_bytes": 576675840,
+          "stage1_MiB": 549.96
+        },
+        {
+          "nprobe": 4,
+          "max_selected_unique_cells": 128,
+          "fixed_page_batch": 1268,
+          "recorded_fixed_page_batch": 1268,
+          "reproduces_recorded": true,
+          "stage1_buckets": 1902,
+          "measured_bucket_index": 798,
+          "bucket_records": 413,
+          "directory_sha256": "4ae0a4f899924b94f640aa1a0e2392fa42df218365b33c0f56228fc46f59614a",
+          "dim0": 2048,
+          "dim0_equals_measured_case": true,
+          "stage1_bytes": 1012776960,
+          "stage1_MiB": 965.86
+        },
+        {
+          "nprobe": 8,
+          "max_selected_unique_cells": 256,
+          "fixed_page_batch": 2235,
+          "recorded_fixed_page_batch": null,
+          "reproduces_recorded": null,
+          "stage1_buckets": 3353,
+          "measured_bucket_index": 1302,
+          "bucket_records": 265,
+          "directory_sha256": "1acaef8103d28973daf561d246509da4f7c0d5b870ea09d57247a6c3920511a9",
+          "dim0": 2048,
+          "dim0_equals_measured_case": true,
+          "stage1_bytes": 1785405440,
+          "stage1_MiB": 1702.7
+        }
+      ],
+      "per_search_totals": {
+        "p1_R8192": {
+          "nprobe": 1,
+          "candidates": 8192,
+          "bytes": 4615802880,
+          "MiB": 4401.97,
+          "stage1_MiB": 313.83,
+          "stage2_MiB": 4080.0,
+          "stage3_MiB": 8.14,
+          "published_MiB": null,
+          "reproduces_published": null
+        },
+        "p2_R8192": {
+          "nprobe": 2,
+          "candidates": 8192,
+          "bytes": 4863406080,
+          "MiB": 4638.11,
+          "stage1_MiB": 549.96,
+          "stage2_MiB": 4080.0,
+          "stage3_MiB": 8.14,
+          "published_MiB": 4638.11,
+          "reproduces_published": true
+        },
+        "p4_R8192": {
+          "nprobe": 4,
+          "candidates": 8192,
+          "bytes": 5299507200,
+          "MiB": 5054.0,
+          "stage1_MiB": 965.86,
+          "stage2_MiB": 4080.0,
+          "stage3_MiB": 8.14,
+          "published_MiB": null,
+          "reproduces_published": null
+        },
+        "p8_R8192": {
+          "nprobe": 8,
+          "candidates": 8192,
+          "bytes": 6072135680,
+          "MiB": 5790.84,
+          "stage1_MiB": 1702.7,
+          "stage2_MiB": 4080.0,
+          "stage3_MiB": 8.14,
+          "published_MiB": null,
+          "reproduces_published": null
+        },
+        "p1_R256": {
+          "nprobe": 1,
+          "candidates": 256,
+          "bytes": 515346432,
+          "MiB": 491.47,
+          "stage1_MiB": 313.83,
+          "stage2_MiB": 169.5,
+          "stage3_MiB": 8.14,
+          "published_MiB": null,
+          "reproduces_published": null
+        },
+        "p2_R256": {
+          "nprobe": 2,
+          "candidates": 256,
+          "bytes": 762949632,
+          "MiB": 727.61,
+          "stage1_MiB": 549.96,
+          "stage2_MiB": 169.5,
+          "stage3_MiB": 8.14,
+          "published_MiB": 727.61,
+          "reproduces_published": true
+        },
+        "p4_R256": {
+          "nprobe": 4,
+          "candidates": 256,
+          "bytes": 1199050752,
+          "MiB": 1143.5,
+          "stage1_MiB": 965.86,
+          "stage2_MiB": 169.5,
+          "stage3_MiB": 8.14,
+          "published_MiB": null,
+          "reproduces_published": null
+        },
+        "p8_R256": {
+          "nprobe": 8,
+          "candidates": 256,
+          "bytes": 1971679232,
+          "MiB": 1880.34,
+          "stage1_MiB": 1702.7,
+          "stage2_MiB": 169.5,
+          "stage3_MiB": 8.14,
+          "published_MiB": null,
+          "reproduces_published": null
+        }
+      },
+      "directory": "/encore/runs/pir_completion_0916/inputs/native_b2/page_directory.npz",
+      "directory_sha256": "c92e7467962ad045a852d1b6aaa1ea82e7dbda7c2e6f13861374b488ad592a90",
+      "manifest_sha256": "5110744f774a108295f6c0a761daf6e061baa9e998d33487dea7f41a8b61ee21"
+    }
+  },
+  "pylate_defaults": {
+    "n_ivf_probe": 8,
+    "n_full_scores": 8192,
+    "source": "/encore/base/micromamba/envs/encbench/lib/python3.11/site-packages/pylate/indexes/plaid.py lines 141-142 (PLAID.__init__ signature, FastPlaid backend)",
+    "note": "ndocs defaults to n_full_scores in the Stanford backend (plaid.py:208) and ncells to n_ivf_probe (plaid.py:210)"
+  },
+  "measured_reused": {
+    "cluster": {
+      "request": 311296,
+      "key": 98304,
+      "response": 221184,
+      "dim0": 2048,
+      "record_bytes": 65536,
+      "source": "client_cost_warm_v3 cluster stage; identical at nbits 1 (842 records) and nbits 2 (695 records), i.e. invariant in the bucket record count at fixed dim0 and record width"
+    },
+    "text": {
+      "request": 557056,
+      "key": 98304,
+      "response": 12288,
+      "buckets": 15,
+      "dim0": 32768,
+      "source": "client_cost_warm_v3 text stage"
+    },
+    "document": {
+      "b1_R8192": {
+        "request": 311296,
+        "response": 24576,
+        "buckets": 12288,
+        "dim0": 2048
+      },
+      "b2_R8192": {
+        "request": 311296,
+        "response": 36864,
+        "buckets": 12288,
+        "dim0": 2048
+      },
+      "b1_R256": {
+        "request": 425984,
+        "response": 24576,
+        "buckets": 384,
+        "dim0": 16384
+      },
+      "b2_R256": {
+        "request": 425984,
+        "response": 36864,
+        "buckets": 384,
+        "dim0": 16384
+      }
+    }
+  },
+  "labels": {
+    "MEASURED": "nothing in this file. No PIR request/response was executed here.",
+    "ARITHMETIC_OVER_MEASURED": "every fixed_page_batch, bucket count, bucket record count and dim0 (from the measured public per-cell page counts), and every MiB total (a measured per-bucket length times a public bucket count, summed over stages).",
+    "UNMEASURED": "the per-bucket request/response length of the nprobe=1, 4 and 8 Stage-1 buckets was not executed. It is taken to equal the measured nprobe=2 cluster length because dim0 (2048) and the record width (65536) are identical and the two measured cluster cases gave identical lengths at different bucket record counts (842 and 695). That is an inference, not a measurement."
+  },
+  "scope": "Recomputed public geometry of the already-exported ColBERTv2 NQ padded page layout. No store was rebuilt; the stores themselves were deleted by the 2026-09-23/24 cleanup and only the public page directory survives, which is all the geometry needs."
+}

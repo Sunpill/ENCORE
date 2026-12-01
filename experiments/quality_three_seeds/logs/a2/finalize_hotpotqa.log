@@ -1,0 +1,1 @@
+{"dataset": "hotpotqa", "N": 5233329, "chunks": 210, "rows": 5233329, "missing": 0, "first_missing": [], "batch_sizes_used": [256], "verified": "per-chunk sha256 == input_manifest.json at write time", "reverified_all_chunks": true, "status": "PASS", "identical_chunks": 210}

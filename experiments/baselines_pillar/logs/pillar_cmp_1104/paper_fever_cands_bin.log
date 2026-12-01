@@ -1,0 +1,12 @@
+{"t": 1793770437, "phase": "loaded", "dataset": "fever", "N": 5416568, "vocab": 2930117, "s": 15}
+{"t": 1793770446, "phase": "bin", "variant": "beta3_t250", "mean_pool": 699.5625}
+{"t": 1793770451, "phase": "bin", "variant": "beta3_t1000", "mean_pool": 2605.035}
+{"t": 1793770456, "phase": "bin", "variant": "beta3_t1500", "mean_pool": 3801.51}
+{"t": 1793770461, "phase": "bin", "variant": "beta3_t2000", "mean_pool": 4955.6625}
+{"t": 1793770467, "phase": "bin", "variant": "beta3_t2500", "mean_pool": 6086.63}
+{"t": 1793770473, "phase": "bin", "variant": "code14_t250", "mean_pool": 1213.49}
+{"t": 1793770480, "phase": "bin", "variant": "code14_t1000", "mean_pool": 4608.115}
+{"t": 1793770488, "phase": "bin", "variant": "code14_t1500", "mean_pool": 6768.93}
+{"t": 1793770496, "phase": "bin", "variant": "code14_t2000", "mean_pool": 8867.8425}
+{"t": 1793770504, "phase": "bin", "variant": "code14_t2500", "mean_pool": 10932.9625}
+{"t": 1793770505, "phase": "complete", "dataset": "fever", "seconds": 84}

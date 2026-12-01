@@ -1,0 +1,118 @@
+Working directory:  /encore/archive/miracl/base/rel/tiptoe_s1/inputs/miracl
+Data name:  pacmann_documents
+Dataset name:  pacmann_documents_32893221_192_32
+2026/11/07 02:19:53 Loading vectors from file: /encore/archive/miracl/base/rel/tiptoe_s1/inputs/miracl/pacmann_documents.fvecs
+2026/11/07 02:21:04 Loading graph from file /encore/archive/miracl/base/rel/tiptoe_s1/inputs/miracl/pacmann_documents_32893221_192_32_graph.npy
+2026/11/07 02:21:23 Loading queries from file: /encore/archive/miracl/base/rel/tiptoe_s1/inputs/miracl/pacmann_queries.fvecs
+DBEntryByteNum:  896
+DB Entry Number:  32893221
+The raw DB has size (GB):  27.44824254512787
+DB size:  3684040752
+-----------BatchPIR config --------
+DB size in MB = 28107.000366210938
+DBSize: 32893221, DBEntryByteNum: 896, BatchSize: 32, PartitionNum: 16, PartitionSize: 2055827, ThreadNum: 1, FailureProbLog2: 8
+max query num = 10421
+max query per chunk = 128
+total storage = 2178.75 MB
+comm cost per batch = 91 KB
+amortized preprocessing comm cost = 2761.8816212455617 KB
+total amortized comm cost = 2852.8816212455617 KB
+-----------------------------
+2026/11/07 02:25:05 Preprocessing time = 2m19.17959216s
+2026/11/07 02:25:05 Preprocessing time:  3m41.727859229s
+2026/11/07 02:25:05 Processing query 0
+2026/11/07 02:26:04 Processing query 100
+-----------BatchPIR config --------
+DB size in MB = 28107.000366210938
+DBSize: 32893221, DBEntryByteNum: 896, BatchSize: 32, PartitionNum: 16, PartitionSize: 2055827, ThreadNum: 1, FailureProbLog2: 8
+max query num = 10421
+max query per chunk = 128
+total storage = 2178.75 MB
+comm cost per batch = 91 KB
+amortized preprocessing comm cost = 2761.8816212455617 KB
+total amortized comm cost = 2852.8816212455617 KB
+-----------------------------
+2026/11/07 02:28:35 Preprocessing time = 2m0.106309772s
+2026/11/07 02:28:52 Processing query 200
+2026/11/07 02:29:34 Processing query 300
+2026/11/07 02:29:41 Too many queries in chunk 339
+2026/11/07 02:29:41 Max query per chunk = 128
+2026/11/07 02:29:41 Too many queries in chunk 339
+2026/11/07 02:29:41 Max query per chunk = 128
+2026/11/07 02:29:41 Too many queries in chunk 339
+2026/11/07 02:29:41 Max query per chunk = 128
+2026/11/07 02:29:41 Too many queries in chunk 339
+2026/11/07 02:29:41 Max query per chunk = 128
+2026/11/07 02:29:41 Too many queries in chunk 339
+2026/11/07 02:29:41 Max query per chunk = 128
+2026/11/07 02:29:41 Too many queries in chunk 339
+2026/11/07 02:29:41 Max query per chunk = 128
+2026/11/07 02:29:41 Too many queries in chunk 339
+2026/11/07 02:29:41 Max query per chunk = 128
+2026/11/07 02:29:41 Too many queries in chunk 339
+2026/11/07 02:29:41 Max query per chunk = 128
+2026/11/07 02:29:41 Too many queries in chunk 339
+2026/11/07 02:29:41 Max query per chunk = 128
+2026/11/07 02:29:41 Too many queries in chunk 339
+2026/11/07 02:29:41 Max query per chunk = 128
+2026/11/07 02:29:41 Too many queries in chunk 339
+2026/11/07 02:29:41 Max query per chunk = 128
+2026/11/07 02:29:42 Too many queries in chunk 339
+2026/11/07 02:29:42 Max query per chunk = 128
+-----------BatchPIR config --------
+DB size in MB = 28107.000366210938
+DBSize: 32893221, DBEntryByteNum: 896, BatchSize: 32, PartitionNum: 16, PartitionSize: 2055827, ThreadNum: 1, FailureProbLog2: 8
+max query num = 10421
+max query per chunk = 128
+total storage = 2178.75 MB
+comm cost per batch = 91 KB
+amortized preprocessing comm cost = 2761.8816212455617 KB
+total amortized comm cost = 2852.8816212455617 KB
+-----------------------------
+2026/11/07 02:31:42 Preprocessing time = 1m50.955936334s
+2026/11/07 02:32:07 Processing query 400
+2026/11/07 02:32:43 Processing query 500
+2026/11/07 02:32:47 Too many queries in chunk 119
+2026/11/07 02:32:47 Max query per chunk = 128
+2026/11/07 02:32:47 Too many queries in chunk 119
+2026/11/07 02:32:47 Max query per chunk = 128
+2026/11/07 02:32:47 Too many queries in chunk 119
+2026/11/07 02:32:47 Max query per chunk = 128
+2026/11/07 02:32:48 Too many queries in chunk 119
+2026/11/07 02:32:48 Max query per chunk = 128
+2026/11/07 02:32:48 Too many queries in chunk 119
+2026/11/07 02:32:48 Max query per chunk = 128
+2026/11/07 02:32:48 Too many queries in chunk 119
+2026/11/07 02:32:48 Max query per chunk = 128
+-----------BatchPIR config --------
+DB size in MB = 28107.000366210938
+DBSize: 32893221, DBEntryByteNum: 896, BatchSize: 32, PartitionNum: 16, PartitionSize: 2055827, ThreadNum: 1, FailureProbLog2: 8
+max query num = 10421
+max query per chunk = 128
+total storage = 2178.75 MB
+comm cost per batch = 91 KB
+amortized preprocessing comm cost = 2761.8816212455617 KB
+total amortized comm cost = 2852.8816212455617 KB
+-----------------------------
+2026/11/07 02:34:45 Preprocessing time = 1m54.617731353s
+2026/11/07 02:35:13 Processing query 600
+-----------BatchPIR config --------
+DB size in MB = 28107.000366210938
+DBSize: 32893221, DBEntryByteNum: 896, BatchSize: 32, PartitionNum: 16, PartitionSize: 2055827, ThreadNum: 1, FailureProbLog2: 8
+max query num = 10421
+max query per chunk = 128
+total storage = 2178.75 MB
+comm cost per batch = 91 KB
+amortized preprocessing comm cost = 2761.8816212455617 KB
+total amortized comm cost = 2852.8816212455617 KB
+-----------------------------
+2026/11/07 02:37:39 Preprocessing time = 1m52.038327301s
+2026/11/07 02:37:41 Processing query 700
+2026/11/07 02:38:19 Total Online time:  5m36.489347054s
+2026/11/07 02:38:19 Average search time:  0.4211381064505632  seconds per query
+2026/11/07 02:38:19 Average maintainence time:  0.5728647032315395  seconds per query
+2026/11/07 02:38:19 Total query number:  1534080
+2026/11/07 02:38:19 Successful query number:  1081372
+2026/11/07 02:38:19 Success rate:  0.7048994
+2026/11/07 02:38:19 Writing answers to the output file:  /encore/archive/miracl/base/rel/pacmann_s3/rankings.txt
+2026/11/07 02:38:19 Writing the report to the file: /encore/archive/miracl/base/rel/pacmann_s3/cost_report.txt

@@ -1,0 +1,13 @@
+{
+  "p": 512,
+  "R": 128,
+  "bit": 2,
+  "compressed_choice_feasible": true,
+  "tolerance": 0.005,
+  "FP32_development_selection_sha256": "7c16795a339d7931ff5a72a4e6d0bba32baf538407f6a31ea439caaf7b0ba685",
+  "bit_development_results_sha256": "cbe4eb6b44d62124d4ff8a0102a304d93d7f9e67b14d2398bbc60c9a15574bc5",
+  "selection_scope": "Sequential FP32 p/R selection followed by bit1/2 at matched p/R; no claim of full p/R/bit grid optimum",
+  "test_query_ids_sha256": "174dbf0da438c48c142a2396507769292df1efb4278c85bb629774af1f2edb9a",
+  "frozen_before_test_scoring": true,
+  "frozen_time": 1789599840.1747105
+}
