@@ -1,7 +1,9 @@
 cff-version: 1.2.0
-message: "If you use this repository, please cite the paper."
+message: "If you use this repository, please cite it as below."
 title: "ENCORE: Private Retrieval Beyond Vector Similarity (artifact)"
+abstract: "Artifact of the paper ENCORE: Private Retrieval Beyond Vector Similarity, submitted to PVLDB Volume 20. It holds the code that ran, the raw outputs of the runs, and tooling that recomputes every number of the paper from those outputs."
 type: software
+license: Apache-2.0
 authors:
   - family-names: Kim
     given-names: Yunki
@@ -15,19 +17,3 @@ authors:
   - family-names: Seo
     given-names: Jae Hong
     affiliation: Hanyang University
-preferred-citation:
-  type: article
-  title: "ENCORE: Private Retrieval Beyond Vector Similarity"
-  authors:
-    - family-names: Kim
-      given-names: Yunki
-    - family-names: Kim
-      given-names: Sunpill
-    - family-names: Son
-      given-names: Hyunjung
-    - family-names: Seo
-      given-names: Jae Hong
-  journal: "Proceedings of the VLDB Endowment"
-  volume: 20
-  year: 2027
-  notes: "Submitted; volume, issue and pages to be filled in after acceptance."
